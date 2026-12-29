@@ -16,23 +16,50 @@ Object.assign(SK,{
  volley:{n:'Loose!',r:'B',t:'volley',p:20,cd:5,d:'Every archer and mage you have fires at once at your target.'},
  glory:{n:'Glorious Charge',r:'S',t:'glory',p:0,cd:7,d:'The whole company strikes faster and harder, and nobody runs.'},
  smoke:{n:'Smoke Bomb',r:'B',t:'smoke',p:0,cd:5,d:'Foes around you lose their footing. Friends slip their blows.'},
+ kindle:{n:'Kindled Blood',r:'C',t:'amp',p:0,cd:5,d:'Everyone near you hits a quarter harder for ten seconds.'},
+ frost:{n:'Frost Lance',r:'D',t:'frost',p:20,cd:3,d:'A spear of ice. What it hits is slowed to a stop for a moment.'},
+ rime:{n:'Rime Armour',r:'C',t:'guard',p:0,cd:4,d:'Ice closes over you and those beside you. Blows glance off.'},
+ blizz:{n:'Whiteout',r:'B',t:'stun',p:22,cd:5,d:'A blizzard over your target. Nobody in it can act.'},
+ zero:{n:'Absolute Zero',r:'S',t:'zero',p:44,cd:7,d:'Everything around you stops. Then it breaks.'},
+ gale:{n:'Tailwind',r:'C',t:'haste',p:0,cd:5,d:'The wind is at your company\'s back. They strike half again as fast.'},
+ tempest:{n:'Tempest',r:'S',t:'tempest',p:40,cd:6,d:'A storm of edges across the whole field in front of you.'},
+ chain:{n:'Chain Lightning',r:'B',t:'chain',p:28,cd:4,d:'Leaps from foe to foe, six deep.'},
+ spark:{n:'Quickening',r:'B',t:'quick',p:0,cd:6,d:'Your other skills are ready again almost at once.'},
+ judg:{n:'Heaven\'s Judgment',r:'S',t:'judge',p:70,cd:6,d:'One bolt, for one enemy, from a clear sky.'},
+ miasma:{n:'Miasma',r:'B',t:'miasma',p:20,cd:5,d:'A wide cloud that eats at everything in it for nine seconds.'},
+ hex:{n:'Hex',r:'C',t:'mark',p:16,cd:4,d:'Curse a foe. Everything hits it a third harder for ten seconds.'},
+ frenzy:{n:'Frenzy',r:'B',t:'frenzy',p:0,cd:5,d:'You strike faster and harder for ten seconds, and feel nothing.'},
+ unmake:{n:'Unmaking',r:'S',t:'exec',p:58,cd:6,d:'Whatever is already breaking, you finish.'},
+ smite:{n:'Smite',r:'C',t:'atk',p:26,cd:3,d:'Light, falling like a hammer.'},
  venom:{n:'Venom Edge',r:'A',t:'venom',p:30,cd:4,d:'One cut that keeps killing for eight seconds.'}});
-const SK_SUP=['heal','guard','ward','rally','haste','glory','smoke'],skCat=id=>!SK[id]||SK[id].t==='pas'?'':SK_SUP.includes(SK[id].t)?'sup':'dmg';
-/* [what it is, name, description, payload] */
-const TCOST=[1,1,2,2,2,3,3,3,4],TREE={
- blade:{n:'Blade',d:'Steel, and the arm behind it.',c:'#e2a36a',s:[['st','Strong arm','Strength +6',{str:6}],['sk','slash'],['md','Keen edge','Attack +8%',{atk:.08}],['sk','mark'],['md','Killer\'s eye','Critical hits +10%',{crit:.1}],['sk','whirl'],['md','Weapon master','Attack +12%, Strength +10',{atk:.12,str:10}],['sk','memory'],['sk','exec']]},
- arcana:{n:'Arcana',d:'Fire, storm and the words for them.',c:'#c59bff',s:[['st','Open mind','Magic +6',{mag:6}],['sk','ember'],['md','Focus','Skills hit 12% harder',{skp:.12}],['sk','burn'],['md','Quick tongue','Skills are ready 12% sooner',{cdr:.12}],['sk','storm'],['md','Deep well','Skills hit 18% harder, Magic +10',{skp:.18,mag:10}],['sk','grave'],['sk','sun']]},
- ward:{n:'Ward',d:'Staying alive, and keeping others so.',c:'#7fd08a',s:[['md','Hardy','Health +10%',{hp:.1}],['sk','mend'],['md','Thick hide','Blows hurt 6% less',{def:.06}],['sk','iron'],['md','Enduring','Health +15%',{hp:.15}],['sk','mist'],['md','Unbowed','Blows hurt 8% less',{def:.08}],['sk','ward'],['sk','aegis']]},
- command:{n:'Command',d:'The company fights as you lead it.',c:'#f2c94c',s:[['st','Presence','Charm +6',{cha:6}],['sk','rally'],['md','Steady ranks','Your side starts every battle with better morale',{mor:6}],['sk','drum'],['md','Drilled','Your soldiers hit 6% harder',{tatk:.06}],['sk','volley'],['md','Quartermaster','Room for 6 more in the company',{cap:6}],['md','Veterans','Your soldiers have 10% more health',{thp:.1}],['sk','glory']]},
- shadow:{n:'Shadow',d:'Not being where the blow lands.',c:'#8aa0c8',s:[['st','Light feet','Agility +6',{agi:6}],['sk','step'],['md','Opportunist','Critical hits +8%',{crit:.08}],['sk','drain'],['md','Fleet','You move 10% faster in battle',{spd:.1}],['sk','smoke'],['md','Fortune\'s friend','Critical hits +10%, Luck +8',{crit:.1,luck:8}],['sk','venom'],['sk','tide']]}};
+const SK_SUP=['heal','guard','ward','rally','haste','glory','smoke','amp','quick','frenzy'],skCat=id=>!SK[id]||SK[id].t==='pas'?'':SK_SUP.includes(SK[id].t)?'sup':'dmg';
+/* The tree is a compass. The skill you were born with sits in the middle, and eight elements grow outward from it.
+   Each element is a trunk of five steps with two side shoots and an ultimate at the tip:
+     t1 a gift, t2 a skill, t3 a gift, t4 a skill, t5 a gift, s1 a gift off t2, s2 a skill off t4, u the ultimate.
+   Ultimates stay sealed until the Calamity has fallen. [name, colour, stat, [skill t2, skill t4, skill s2, ultimate], gifts t3, t5, s1] */
+const ELEM={
+ fire:['Fire','#ff8a3c','str',['ember','burn','kindle','sun'],['Hot blood','Attack +6%',{atk:.06}],['Forge heart','Attack +10%',{atk:.1}],['Searing','Critical hits +6%',{crit:.06}]],
+ light:['Lightning','#ffe27a','mag',['storm','chain','spark','judg'],['Charged','Skills hit 10% harder',{skp:.1}],['Live wire','Skills are ready 10% sooner',{cdr:.1}],['Overload','Skills hit 8% harder',{skp:.08}]],
+ wind:['Wind','#9fe3d0','agi',['slash','step','gale','tempest'],['Fleet','You move 8% faster in battle',{spd:.08}],['Gale hands','You attack 8% faster',{fast:.08}],['Sharp air','Critical hits +6%',{crit:.06}]],
+ div:['Divinity','#fff0b0','cha',['mend','ward','smite','aegis'],['Blessed','Health +10%',{hp:.1}],['Anointed','Blows hurt 5% less',{def:.05}],['Shepherd','Your side starts every battle with better morale',{mor:6}]],
+ ice:['Ice','#9fd0ff','wit',['frost','rime','blizz','zero'],['Cold skin','Blows hurt 5% less',{def:.05}],['Glacier','Blows hurt 8% less',{def:.08}],['Winter heart','Health +8%',{hp:.08}]],
+ steel:['Steel','#c9ced6','str',['memory','rally','whirl','glory'],['Drilled','Your soldiers hit 6% harder',{tatk:.06}],['Veterans','Your soldiers have 10% more health',{thp:.1}],['Quartermaster','Room for 6 more in the company',{cap:6}]],
+ poison:['Poison','#9be36a','luck',['venom','smoke','miasma','tide'],['Patient','Critical hits +6%',{crit:.06}],['Virulent','Skills hit 8% harder',{skp:.08}],['Bitter','Attack +5%',{atk:.05}]],
+ chaos:['Chaos','#c08bff','mag',['drain','hex','frenzy','unmake'],['Unbound','Skills hit 8% harder',{skp:.08}],['Ruinous','Attack +8%',{atk:.08}],['Wild','Critical hits +8%',{crit:.08}]]};
+const TSLOT=['t1','t2','t3','t4','t5','s1','s2','u'],TCOSTS={t1:1,t2:1,t3:2,t4:2,t5:3,s1:2,s2:2,u:5},TPREV={t1:null,t2:'t1',t3:'t2',t4:'t3',t5:'t4',s1:'t2',s2:'t4',u:'t5'};
+/* every step as {id, el, slot, kind 'st'|'md'|'sk', name, desc, give, cost, prev, x, y} on an 820 square */
+const TNODE={},TSIZE=820;{let i=0;for(const el in ELEM){const E=ELEM[el],a=(-90+i++*45)*Math.PI/180,P=(r,off=0)=>[TSIZE/2+Math.cos(a+off)*r,TSIZE/2+Math.sin(a+off)*r];
+ const def={t1:['st',STATS[E[2]]+' +6',STATS[E[2]]+' +6',{[E[2]]:6},P(74)],t2:['sk',E[3][0],0,0,P(124)],t3:['md',...E[4],P(174)],t4:['sk',E[3][1],0,0,P(224)],t5:['md',...E[5],P(274)],s1:['md',...E[6],P(158,.27)],s2:['sk',E[3][2],0,0,P(254,-.2)],u:['sk',E[3][3],0,0,P(338)]};
+ for(const s of TSLOT){const d=def[s],id=el+'.'+s;TNODE[id]={id,el,slot:s,kind:d[0],sk:d[0]==='sk'?d[1]:null,name:d[0]==='sk'?null:d[1],desc:d[2],give:d[3],cost:TCOSTS[s],prev:TPREV[s]?el+'.'+TPREV[s]:null,x:d[4][0],y:d[4][1],lx:P(382)}}}}
 const MODN={atk:'Attack',hp:'Health',def:'Blows hurt less',crit:'Critical hits',skp:'Skill power',cdr:'Skills ready sooner',spd:'Speed',fast:'Attack speed',mor:'Company morale'};
-function treeSt(){const p=S.p;if(!p.tree)p.tree={got:[],seen:0};return p.tree}
-/* the path you chose at rank C makes its own branch cheaper */
-const TPATH={blade:'blade',arcanist:'arcana',shadow:'shadow',saint:'ward',warlord:'command',sovereign:'command'},tCost=(b,i)=>Math.max(1,TCOST[i]-(S.p&&TPATH[S.p.cls]===b?1:0));
-const treeId=(b,i)=>b+i,treeHas=(b,i)=>treeSt().got.includes(treeId(b,i)),
- treeEarned=()=>{const p=S.p;return 2+p.rk*2+Math.floor((p.n?.wins||0)/2)+Math.floor((p.tower||0)/5)},
- treeSpent=()=>treeSt().got.reduce((s,id)=>s+tCost(id.slice(0,-1),+id.slice(-1)),0),treePts=()=>treeEarned()-treeSpent();
-function treeMods(){const o={};if(!S.p)return o;for(const id of treeSt().got){const st=TREE[id.slice(0,-1)]?.s[+id.slice(-1)];if(st&&st[0]==='md')for(const k in st[3])if(!(k in STATS))o[k]=(o[k]||0)+st[3][k]}return o}
+function treeSt(){const p=S.p;if(!p.tree)p.tree={got:[],seen:0};const t=p.tree;if(t.got.some(id=>!TNODE[id]))t.got=[];if(!t.add)t.add={};return t}
+/* eight ultimates. While the Calamity walks, a person can hold four of them and carry two into battle; after it falls, all of them */
+const ULTS=Object.values(ELEM).map(E=>E[3][3]),ULT_HOLD=4,ULT_CARRY=2;
+const treeHas=id=>treeSt().got.includes(id),treeFree=()=>S.p.slain>0,treeUlts=()=>treeSt().got.filter(id=>id.endsWith('.u')).length,treeSealed=()=>!treeFree()&&treeUlts()>=ULT_HOLD,
+ /* enough by the late game for about four fifths of the tree; the rest comes after the Calamity */
+ treeEarned=()=>{const p=S.p,n=p.n||{};return 3+p.rk*4+Math.min(40,Math.floor((n.wins||0)/2))+Math.min(10,Math.floor((p.tower||0)/5))+Math.min(8,Math.floor((n.gates||0)/3))+Math.min(6,Math.floor((n.quests||0)/4))+(p.slain>0?46:0)},
+ treeSpent=()=>treeSt().got.reduce((s,id)=>s+TNODE[id].cost,0),treePts=()=>treeEarned()-treeSpent();
+function treeMods(){const o={};if(!S.p)return o;for(const id of treeSt().got){const n=TNODE[id];if(n.kind==='md')for(const k in n.give)o[k]=(o[k]||0)+n.give[k]}return o}
 function treeCap(){return S.p?treeMods().cap||0:0}
 /* ---------- equipment: every kind of piece does something of its own, and rarity makes it do more ---------- */
 const IFX={Saber:{fast:.04},Spear:{atk:.03,def:.012},Longsword:{atk:.05},'Twin Daggers':{crit:.04},'War Bow':{atk:.03,crit:.02},Staff:{skp:.06},Glaive:{atk:.04,hp:.03},'Iron Fan':{def:.02,cdr:.02},
@@ -44,6 +71,7 @@ function heroMods(){const o=treeMods();if(S.p)for(const k in S.p.eq){const f=ite
 /* ---------- the battle loadout ---------- */
 function skLoad(){const p=S.p,ok=id=>p.sk.some(x=>x.id===id)&&skCat(id);if(!Array.isArray(p.load)){p.load=[];for(const x of p.sk)skToggle(x.id,1)}p.load=p.load.filter(ok);return p.load}
 function skToggle(id,quiet){const p=S.p,c=skCat(id);if(!c)return;const L=p.load,i=L.indexOf(id);if(i>=0){L.splice(i,1);return}
+ if(!treeFree()&&ULTS.includes(id)&&L.filter(x=>ULTS.includes(x)).length>=ULT_CARRY){if(!quiet)UI.toast(`Only ${ULT_CARRY} ultimates can be carried into battle while the Calamity walks`);return}
  if(L.filter(x=>skCat(x)===c).length>=2||L.length>=4){if(!quiet)UI.toast(c==='dmg'?'Two striking skills at most. Set one aside first':'Two support skills at most. Set one aside first');return}L.push(id)}
 const skBattle=()=>{const L=skLoad();return S.p.sk.filter(k=>L.includes(k.id))};
 /* ---------- battle ---------- */
@@ -56,7 +84,14 @@ btSkill=function(id){const me=BT.U.find(u=>u.me),x=S.p.sk.find(k=>k.id===id),k=x
  const blast=(R,m,col,stun,each)=>{if(!t)return 0;let tot=0;for(const e of E){const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<R){const dm=me.atk*m*(e===t?1:.6);tot+=dm;btHit(me,e,dm,{col,big:1});if(stun)e.stun=Math.max(e.stun||0,stun);if(each)each(e)}}BT.fx.push({k:'r',x:t.x,y:t.y,t:.5,c:col,R});if(Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:col});return tot};
  const T=k.t;
  if(T==='atk')blast(34,pw/7,'#ffd27a');else if(T==='stun')blast(60,pw/12,'#9fd0ff',2.6);else if(T==='drain'){const d=blast(30,pw/8,'#ff5f8a');me.hp=Math.min(me.mhp,me.hp+d*.5)}
- else if(T==='sweep')blast(72,pw/9,'#ffd27a');
+ else if(T==='sweep')blast(72,pw/9,'#ffd27a');else if(T==='tempest')blast(125,pw/9,'#9fe3d0');else if(T==='frost')blast(30,pw/7,'#9fd0ff',1.4);
+ else if(T==='zero'){const s=t;t=me;blast(150,pw/11,'#cfe8ff',4.5);t=s}
+ else if(T==='judge'){if(t){btHit(me,t,me.atk*pw/6,{col:'#ffe27a',big:1});t.stun=Math.max(t.stun||0,3);blast(40,pw/22,'#ffe27a');btJolt(.12,.35,35)}}
+ else if(T==='chain'){let c=t,d=pw/7;const seen=new Set();for(let i=0;i<6&&c;i++){seen.add(c);btHit(me,c,me.atk*d,{col:'#ffe27a',big:1});d*=.8;const nx=E.filter(e=>!seen.has(e)&&e.st<2).sort((a,z)=>Math.hypot(a.x-c.x,a.y-c.y)-Math.hypot(z.x-c.x,z.y-c.y))[0];if(nx&&Math.hypot(nx.x-c.x,nx.y-c.y)<90){BT.fx.push({k:'b',x:c.x,y:c.y,tx:nx.x,ty:nx.y,t:.2,c:'#ffe27a'});c=nx}else c=null}if(t&&Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:'#ffe27a'})}
+ else if(T==='miasma')blast(85,pw/22,'#9be36a',0,e=>{e.dot=me.atk*pw/30;e.dotT=9;e.dotC='#9be36a'});
+ else if(T==='amp'){for(const a of near(me,120))a.amp=BT.t+10;ring(me,120,'#ff8a3c')}
+ else if(T==='quick'){for(const i in BT.skcd)if(i!==id)BT.skcd[i]*=.25;ring(me,40,'#ffe27a')}
+ else if(T==='frenzy'){me.haste=me.amp=BT.t+10;me.sh=Math.max(me.sh||0,3);ring(me,36,'#c08bff')}
  else if(T==='mark'){if(t){t.mark=BT.t+10;blast(14,pw/9,'#ff8a5c')}}
  else if(T==='exec'){if(t){const low=t.hp<t.mhp*.45;btHit(me,t,me.atk*pw/7*(low?2.6:1),{col:'#ff5f6d',big:1});ring(t,22,'#ff5f6d');if(low)btSay('A killing stroke!')}}
  else if(T==='burn')blast(58,pw/14,'#ff8a3c',0,e=>{e.dot=me.atk*pw/26;e.dotT=6;e.dotC='#ff8a3c'});
@@ -84,21 +119,22 @@ const skKnown=(...ids)=>ids.find(id=>S.p.sk.some(x=>x.id===id)),skDay=()=>S.camp
  skReady=k=>((S.p.skd||(S.p.skd={}))[k]||0)<=skDay(),skWait=k=>Math.max(0,(S.p.skd?.[k]||0)-skDay()),skSpend=(k,d)=>{(S.p.skd||(S.p.skd={}))[k]=skDay()+d},
  skBtn=(k,id,title,sub,x)=>b(`${title}<small><span style="color:var(--sys)">${esc(SK[id].n)}</span> · ${skReady(k)?sub:`ready again in ${skWait(k)} day${skWait(k)===1?'':'s'}`}</small>`,'skuse',k+(x?':'+x:''),'choice',skReady(k)?'':'disabled');
 function skEnc(){const cp=S.camp,e=cp.enc,q=e&&cp.parties[e.id];if(!q||e.k==='defend'||q.k==='cal')return'';const hos=hostile(q),r=myStr()/Math.max(1,pStr(q));let h='',id;
- if(hos){if(id=skKnown('mark'))h+=skBtn('ambush',id,'Strike from ambush','They start the fight already bloodied');
-  if(q.k==='bandit'&&(id=skKnown('storm','sun','burn','ember')))h+=skBtn('awe',id,'Show them what you are',r>.5?'Rabble like this will scatter':'They are many. It may only amuse them');
-  if(q.k==='bandit'&&(id=skKnown('rally','tongue')))h+=skBtn('sway',id,'Offer them a place with you',r>1?'Hungry men listen to a full company':'They will not follow someone weaker');
-  if(e.caught&&(id=skKnown('mist','smoke','step')))h+=skBtn('vanish',id,'Vanish','Leave without losing a soul')}
+ if(hos){if(id=skKnown('mark','hex','venom','step'))h+=skBtn('ambush',id,'Strike from ambush','They start the fight already bloodied');
+  if(q.k==='bandit'&&(id=skKnown('storm','sun','burn','ember','chain','judg','smite','tempest','zero')))h+=skBtn('awe',id,'Show them what you are',r>.5?'Rabble like this will scatter':'They are many. It may only amuse them');
+  if(q.k==='bandit'&&(id=skKnown('rally','tongue','glory')))h+=skBtn('sway',id,'Offer them a place with you',r>1?'Hungry men listen to a full company':'They will not follow someone weaker');
+  if(e.caught&&(id=skKnown('mist','smoke','step','gale')))h+=skBtn('vanish',id,'Vanish','Leave without losing a soul')}
  return h}
 function skCamp(){const p=S.p;let h='',id;
- if(id=skKnown('mend','aegis'))h+=skBtn('tend',id,'Tend the wounded',`${p.tr.reduce((s,x)=>s+(x.w||0),0)} soldiers hurt. They stand again by morning`);
- if(id=skKnown('rally','drum','glory'))h+=skBtn('speech',id,'Speak to the company','Morale rises');
- if(id=skKnown('mark'))h+=skBtn('hunt',id,'Hunt for the pot','Fresh meat. Several days of food');
- if(id=skKnown('grave'))h+=skBtn('dead',id,'Call the fallen','The dead of your battles answer, and follow');
+ if(id=skKnown('mend','aegis','ward'))h+=skBtn('tend',id,'Tend the wounded',`${p.tr.reduce((s,x)=>s+(x.w||0),0)} soldiers hurt. They stand again by morning`);
+ if(id=skKnown('rally','drum','glory','kindle'))h+=skBtn('speech',id,'Speak to the company','Morale rises');
+ if(id=skKnown('frost','rime','blizz','zero'))h+=skBtn('ice',id,'Pack the stores in ice','Nothing spoils. Food lasts longer');
+ if(id=skKnown('mark','venom','slash','hex'))h+=skBtn('hunt',id,'Hunt for the pot','Fresh meat. Several days of food');
+ if(id=skKnown('grave','drain','unmake','tide'))h+=skBtn('dead',id,'Call the fallen','The dead of your battles answer, and follow');
  return h?`<h3>Your skills</h3>${h}`:''}
 function skSite(s,hos){let h='',id;if(s.kind==='tower')return'';
- if(!hos&&(id=skKnown('mend','aegis')))h+=skBtn('heal',id,'Heal the sick','They will remember you here',s.id);
- if(s.kind==='town'&&(id=skKnown('smoke','mist','step')))h+=skBtn('purse',id,'Work the crowd','Light fingers. Gold if it goes well',s.id);
- if(s.kind!=='village'&&!hos&&(id=skKnown('storm','sun','burn','whirl','memory','exec')))h+=skBtn('show',id,'Give a display in the square','Renown, and a few coins in the hat',s.id);
+ if(!hos&&(id=skKnown('mend','aegis','ward')))h+=skBtn('heal',id,'Heal the sick','They will remember you here',s.id);
+ if(s.kind==='town'&&(id=skKnown('smoke','mist','step','gale','hex')))h+=skBtn('purse',id,'Work the crowd','Light fingers. Gold if it goes well',s.id);
+ if(s.kind!=='village'&&!hos&&(id=skKnown('storm','sun','burn','whirl','memory','exec','chain','tempest','blizz','ember','smite','frost')))h+=skBtn('show',id,'Give a display in the square','Renown, and a few coins in the hat',s.id);
  return h?`<h3>Your skills</h3>${h}`:''}
 A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=cp.enc,q=e&&cp.parties[e.id],T=p.tier,done=(t,kind)=>{note(t,kind||'up');UI.toast(t);prog();draw()};if(!skReady(k))return;
  if(k==='ambush'&&q){skSpend(k,5);S.ambushNext=1;return A.enc('fight')}
@@ -107,6 +143,7 @@ A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=c
  if(k==='vanish'&&q){skSpend(k,3);cp.enc=null;q.cool=cp.t+2;q.chase=null;q.path=null;return done('When the dust settles you are simply not there.')}
  if(k==='tend'){skSpend(k,4);let n=0;for(const t of p.tr){n+=t.w||0;t.w=0}m.hp=Math.min(m.mhp,m.hp+Math.round(m.mhp*.3));return done(n?`${n} wounded are on their feet again.`:'You bind what small hurts there are.')}
  if(k==='speech'){skSpend(k,5);p.mor=Math.min(100,p.mor+12);return done('They cheer you hoarse. Morale rises.')}
+ if(k==='ice'){skSpend(k,5);const f=3+T;p.food+=f;return done(`Frost on every sack and barrel. The stores will last ${f} days longer.`)}
  if(k==='hunt'){skSpend(k,3);const f=4+T*2;p.food+=f;return done(`You come back with a deer over the saddle. Food for ${f} more days.`)}
  if(k==='dead'){skSpend(k,7);const n=2+Math.min(8,Math.floor((p.n?.kills||0)/20));p.shades=(p.shades||0)+n;return done(`${n} shades rise out of old ground and fall in behind you.`)}
  const s=arg&&site(arg),g=s&&S.regions[s.reg];if(!s)return;
@@ -118,19 +155,43 @@ A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=c
  const c0=SH.camp;SH.camp=function(sh){const r=c0(sh);if(r)r[1]+=skCamp();return r};
  const s0=SH.site;SH.site=function(sh){const r=s0(sh);if(r&&!sh.t){const s=site(sh.id),f=siteFac(s);r[1]+=skSite(s,f&&facHostile(f.id))}return r}}
 /* ---------- the tree sheet ---------- */
-function treeTake(b,i){const st=TREE[b]?.s[i],m=me();if(!st||treeHas(b,i)||(i>0&&!treeHas(b,i-1))||treePts()<tCost(b,i))return;treeSt().got.push(treeId(b,i));
- if(st[0]==='sk'){const had=S.p.sk.some(x=>x.id===st[1]);learn(st[1]);if(!had){skLoad();skToggle(st[1],1)}UI.toast(had?`${SK[st[1]].n} grows stronger`:`Learned ${SK[st[1]].n}`)}
- else{for(const k in st[3])if(k in STATS)m.stats[k]+=st[3][k];UI.toast(st[1])}sfx('up');buzz(20);prog()}
-A.tree=function(x){const[b,i]=x.split(':');treeTake(b,+i);keepSheet()};A.skload=function(id){skLoad();skToggle(id);keepSheet()};A.treetab=function(b){UI.sheets.at(-1).b=b;draw()};
-SH.tree=function(sh){const p=S.p,pts=treePts(),cur=TREE[sh.b]?sh.b:'blade',B=TREE[cur],L=skLoad();treeSt().seen=treeEarned();
- const node=(st,i)=>{const has=treeHas(cur,i),open=!has&&(i===0||treeHas(cur,i-1)),sk=st[0]==='sk'?SK[st[1]]:null,name=sk?sk.n:st[1],desc=sk?`${skCat(st[1])==='sup'?'Support':'Strike'} skill. ${sk.d}`:st[2];
-  return`<button class="choice tn ${has?'has':open?'':'far'}" data-a="tree" data-x="${cur}:${i}" ${open&&pts>=tCost(cur,i)?'':'disabled'}><span class="tc" style="${has?`background:${B.c};color:#1a120a`:''}">${has?'✓':tCost(cur,i)}</span><span><strong>${esc(name)}</strong><small>${esc(desc)}</small></span></button>`};
+/* why a step cannot be taken yet, or '' if it can */
+function treeWhy(n){if(treeHas(n.id))return'Yours';if(n.prev&&!treeHas(n.prev))return'Take the step before it first';if(n.slot==='u'&&treeSealed())return`Sealed. Nobody has held more than ${ULT_HOLD} ultimates while the Calamity still walks`;if(treePts()<n.cost)return`Needs ${n.cost} points`;return''}
+function treeTake(id){const n=TNODE[id],m=me(),t=treeSt();if(!n||treeWhy(n))return;t.got.push(id);
+ if(n.kind==='sk'){const had=S.p.sk.some(x=>x.id===n.sk);learn(n.sk);t.add[id]=had?'lv':'new';if(!had){skLoad();skToggle(n.sk,1)}UI.toast(had?`${SK[n.sk].n} grows stronger`:`Learned ${SK[n.sk].n}`)}
+ else{if(n.kind==='st')for(const k in n.give)m.stats[k]+=n.give[k];UI.toast(n.name)}sfx('up');buzz(20);prog()}
+/* forgetting: everything the tree gave is handed back, and the points with it */
+function treeReset(){const t=treeSt(),p=S.p,m=me();for(const id of t.got){const n=TNODE[id];if(n.kind==='st')for(const k in n.give)m.stats[k]=Math.max(1,m.stats[k]-n.give[k]);
+  if(n.kind==='sk'){const i=p.sk.findIndex(x=>x.id===n.sk);if(i>=0){if(t.add[id]==='lv')p.sk[i].lv=Math.max(0,p.sk[i].lv-1);else p.sk.splice(i,1)}}}t.got=[];t.add={};skLoad();prog()}
+A.tree=function(id){treeTake(id);treeRedraw()};A.tnode=function(id){UI.sheets.at(-1).sel=id;sfx('tap');treeRedraw()};A.skload=function(id){skLoad();skToggle(id);keepSheet()};
+A.respec=function(){const p=S.p;if(!(p.respec>0)||!treeSt().got.length)return;p.respec--;treeReset();note('You drink the draught of forgetting. Everything you trained comes loose, ready to be shaped again.','up');UI.toast('Your points are returned');treeRedraw()};
+const TV={x:null,y:null,zoom:0};A.treezoom=function(){TV.zoom=TV.zoom?0:1;TV.x=null;treeRedraw()};function treeRedraw(){const e=document.querySelector('.sheet .body'),t=e?e.scrollTop:0;draw();const n=document.querySelector('.sheet .body');if(n)n.scrollTop=t}
+document.addEventListener('scroll',e=>{if(e.target&&e.target.id==='treebox'){TV.x=e.target.scrollLeft;TV.y=e.target.scrollTop}},true);
+function treeSvg(sel){const m=me(),C0=TSIZE/2,seal=treeSealed();let s='',lab='';
+ for(const id in TNODE){const n=TNODE[id],E=ELEM[n.el],px=n.prev?TNODE[n.prev].x:C0,py=n.prev?TNODE[n.prev].y:C0,on=treeHas(id);s+=`<line x1="${px.toFixed(1)}" y1="${py.toFixed(1)}" x2="${n.x.toFixed(1)}" y2="${n.y.toFixed(1)}" stroke="${on?E[1]:'#5a4a36'}" stroke-width="${on?4:2}" ${on?'':'stroke-dasharray="3 5"'}/>`}
+ for(const el in ELEM){const E=ELEM[el],n=TNODE[el+'.u'],got=TSLOT.filter(x=>treeHas(el+'.'+x)).length;lab+=`<text x="${n.lx[0].toFixed(1)}" y="${n.lx[1].toFixed(1)}" text-anchor="middle" dominant-baseline="middle" fill="${E[1]}" font-family="Cinzel,serif" font-weight="700" font-size="17">${E[0]}</text><text x="${n.lx[0].toFixed(1)}" y="${(n.lx[1]+17).toFixed(1)}" text-anchor="middle" fill="#b9a98a" font-size="12">${got}/8</text>`}
+ let nodes='';for(const id in TNODE){const n=TNODE[id],E=ELEM[n.el],on=treeHas(id),why=on?'':treeWhy(n),can=!on&&!why,near=!on&&(!n.prev||treeHas(n.prev)),u=n.slot==='u',sk=n.kind==='sk',r=u?24:sk?19:14,x=n.x.toFixed(1),y=n.y.toFixed(1),
+   shape=sk&&!u?`<rect x="${(n.x-r).toFixed(1)}" y="${(n.y-r).toFixed(1)}" width="${r*2}" height="${r*2}" rx="6" transform="rotate(45 ${x} ${y})"`:`<circle cx="${x}" cy="${y}" r="${r}"`;
+  nodes+=`<g data-a="tnode" data-x="${id}" style="cursor:pointer" opacity="${on||near?1:.42}">${id===sel?`<circle cx="${x}" cy="${y}" r="${r+11}" fill="none" stroke="#f1e6cc" stroke-width="2"/>`:''}${can?`<circle cx="${x}" cy="${y}" r="${r+6}" fill="none" stroke="${E[1]}" stroke-width="2" class="tpulse"/>`:''}
+   ${shape} fill="${on?E[1]:'#2a2014'}" stroke="${u&&seal&&!on?'#7a6a5a':E[1]}" stroke-width="${on?2:2.5}"/><text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-size="${u?20:sk?15:14}" font-weight="700" fill="${on?'#1a120a':u&&seal?'#7a6a5a':E[1]}" style="pointer-events:none">${u?(!seal||on?'★':'🔒'):sk?'✦':'+'}</text><circle cx="${x}" cy="${y}" r="${Math.max(r,22)}" fill="transparent"/></g>`}
+ return`<svg ${TV.zoom?`width="${TSIZE}" height="${TSIZE}" style="max-width:none"`:'style="width:100%;height:auto"'} viewBox="-34 -8 ${TSIZE+68} ${TSIZE+30}" role="img" aria-label="Skill tree"><circle cx="${C0}" cy="${C0}" r="338" fill="none" stroke="#3a2d1c" stroke-width="1"/><circle cx="${C0}" cy="${C0}" r="224" fill="none" stroke="#3a2d1c" stroke-width="1"/><circle cx="${C0}" cy="${C0}" r="124" fill="none" stroke="#3a2d1c" stroke-width="1"/>
+  ${s}<circle cx="${C0}" cy="${C0}" r="40" fill="#3a2d1c" stroke="#f2c94c" stroke-width="3"/><text x="${C0}" y="${C0-4}" text-anchor="middle" font-size="22" fill="#f2c94c">✺</text><text x="${C0}" y="${C0+16}" text-anchor="middle" font-size="9.5" fill="#f1e6cc" font-family="Cinzel,serif">${esc((m.sss?.name||'Your gift').slice(0,16))}</text>${nodes}${lab}</svg>`}
+SH.tree=function(sh){const p=S.p,pts=treePts(),L=skLoad(),t=treeSt(),n=TNODE[sh.sel],tot=Object.keys(TNODE).length;t.seen=treeEarned();
+ let card='<p class="dim">Tap a step on the diagram to read it. Diamonds are skills, circles are lasting gifts, and the star at each tip is that element\'s ultimate.</p>';
+ if(n){const E=ELEM[n.el],k=n.sk&&SK[n.sk],why=treeWhy(n),on=treeHas(n.id);card=`<div class="where here" style="border-color:${E[1]}"><strong style="color:${E[1]}">${esc(k?k.n:n.name)}</strong> <small>${E[0]} · ${k?(n.slot==='u'?'ultimate ':'')+(skCat(n.sk)==='sup'?'support skill':'strike skill'):'lasting gift'}</small><br>${esc(k?k.d:n.desc)}
+  ${on?'<br><small>You have this.</small>':`<div class="row" style="margin-top:8px">${b(`Learn · ${n.cost} point${n.cost===1?'':'s'}`,'tree',n.id,'go',why?'disabled':'')}${why?`<small>${esc(why)}</small>`:''}</div>`}</div>`}
  const act=p.sk.filter(k=>skCat(k.id));
- return['Skills',`<p><strong style="color:var(--gold)">${pts}</strong> point${pts===1?'':'s'} to spend. Points come with each new rank, every second victory and every fifth floor of the Tower.</p>
- <div class="seg">${Object.keys(TREE).map(k=>b(`${TREE[k].n}<small>${TREE[k].s.filter((_,i)=>treeHas(k,i)).length}/9</small>`,'treetab',k,k===cur?'on':'')).join('')}</div>
- <p class="dim">${B.d} Each step needs the one before it.${TPATH[p.cls]===cur?' Your path makes this branch cheaper.':''}</p>${B.s.map(node).join('')}
- <h3>Taken into battle <small>${L.length}/4 · two strikes and two supports at most</small></h3>
- ${act.length?act.map(k=>{const o=SK[k.id],on=L.includes(k.id);return b(`${esc(o.n)} <small>${skCat(k.id)==='sup'?'Support':'Strike'}, level ${k.lv+1}. ${esc(o.d)}</small>`,'skload',k.id,'choice '+(on?'on':''),`aria-pressed="${on}"`)}).join(''):'<p class="dim">You know no battle skills yet. The first steps of any branch teach one.</p>'}
- <p class="dim">Outside battle you can use every skill you know. Look for them on the road, in camp and in towns.</p>`]};
-/* tell the player when a point arrives */
-{const d0=draw;draw=function(){d0();try{if(S&&S.p&&me()&&!BT.on){const t=treeSt(),e=treeEarned();if(e>t.seen){if(t.seen)UI.toast(`Skill point gained. ${treePts()} to spend`);t.seen=e}}}catch(e){console.warn(e)}}}
+ return['Skills',`<p><strong style="color:var(--gold)">${pts}</strong> point${pts===1?'':'s'} to spend · ${t.got.length}/${tot} steps taken. ${esc(me().sss?.name||'Your gift')} is where you began; every element grows out from it.</p>
+ <div id="treebox" class="${TV.zoom?'zoom':''}">${treeSvg(sh.sel)}</div><div class="row">${b(TV.zoom?'Show the whole tree':'Zoom in','treezoom')}<small class="dim">${treeFree()?'The Calamity has fallen. Nothing is sealed.':`Ultimates held: ${treeUlts()} of ${ULT_HOLD} while the Calamity walks. All ${ULTS.length} after it falls.`}</small></div>${card}
+ <h3>Taken into battle <small>${L.length}/4 · two strikes and two supports at most${treeFree()?'':', and two ultimates'}</small></h3>
+ ${act.length?act.map(k=>{const o=SK[k.id],on=L.includes(k.id);return b(`${esc(o.n)} <small>${skCat(k.id)==='sup'?'Support':'Strike'}, level ${k.lv+1}. ${esc(o.d)}</small>`,'skload',k.id,'choice '+(on?'on':''),`aria-pressed="${on}"`)}).join(''):'<p class="dim">You know no battle skills yet. The second step of any element teaches one.</p>'}
+ <p class="dim">Outside battle you can use every skill you know. Look for them on the road, in camp and in towns.</p>
+ <h3>Starting over</h3><p class="dim">Points come with rank, victories, cleared gates, quests and the Tower. A draught of forgetting returns every point you have spent. Hermits on the road sometimes offer one, and the Tower leaves one every tenth floor.</p>
+ ${b(`Drink a draught of forgetting<small>${p.respec>0?p.respec+' in your pack':'You have none'}</small>`,'respec','','choice',p.respec>0&&t.got.length?'':'disabled')}`]};
+/* after any redraw, put the diagram back where the player left it (or on its centre the first time) */
+{const d0=draw;draw=function(){d0();try{const bx=$('treebox');if(bx&&TV.zoom){if(TV.x===null){TV.x=(TSIZE-bx.clientWidth)/2;TV.y=(TSIZE-bx.clientHeight)/2}bx.scrollLeft=TV.x;bx.scrollTop=TV.y}
+  if(S&&S.p&&me()&&!BT.on){const t=treeSt(),e=treeEarned();if(e>t.seen){if(t.seen)UI.toast(`Skill point gained. ${treePts()} to spend`);t.seen=e}
+   /* draughts of forgetting: one from the Tower every tenth floor, one when the Calamity falls */
+   const due=Math.floor((S.p.tower||0)/10)+(S.p.slain>0?1:0);if(due>(t.dr||0)){S.p.respec=(S.p.respec||0)+due-(t.dr||0);t.dr=due;if(S.p.tower||S.p.slain)UI.toast('You find a draught of forgetting')}}}catch(e){console.warn(e)}}}
+/* a hermit on the road, now and then, with the same draught */
+{const c0=campDaily;campDaily=function(){c0();try{const p=S.p;if(p&&me()&&S.camp.d%DAYS===7&&(p.respec||0)<2&&treeSt().got.length>=6&&rnd()<.3){p.respec=(p.respec||0)+1;note('A hermit shares your fire and leaves a small clay bottle behind. "For when you are tired of who you became."','up');UI.toast('A hermit leaves you a draught of forgetting')}}catch(e){console.warn(e)}}}
