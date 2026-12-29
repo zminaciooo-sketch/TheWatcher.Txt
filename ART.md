@@ -99,7 +99,7 @@ Laid flat over the battlefield. It must be a straight top-down texture with no p
 ## Characters
 
 Portraits and full figures are drawn by the game from each character's look (hair, eyes, marks, outfit, body),
-so every person in a generated world has a face without any files. They stay as they are.
+so every person in a generated world has a face without any files.
 
 ## Portrait layers: `www/art/part/<type>/<name>.png`, 512 × 512, transparent
 
@@ -118,6 +118,15 @@ Every layer is the same front-facing bust in the same pose, lit from the upper l
 - the game shows the full height and crops the sides to x = 37…474, so nothing important goes outside that
 
 **Approved v2 master:** `www/art/part/preview.png` is the refined standalone art-direction preview, not a layer composite. The old composite is preserved as `tools/portrait-pilot-v1.png`. See `tools/portrait-master-guide-v2.png` and `reports/Portrait art direction v2.md` for the revised, approximately measured landmarks and anatomy research. The feminine master is `tools/portrait-master-female.png`. The refined editable pilot is deployed in `www/art/part/v2/m/<type>/<name>.png` and `www/art/part/v2/f/<type>/<name>.png`; files use the same type/name rules below. The renderer selects a whole v2 profile, otherwise falls back to the whole v1 set and then the original procedural face. Do not mix the two generations. See `tools/portrait-v2-combinations.jpg` for actual rendered combinations. The older v1 guide and layer files remain valid for v1. The v2 master landmarks are approximate: pupils (218,224) and (297,224), nose base y274, mouth y298, chin y345. Two independent iris colors share the same grayscale iris mask, divided at canvas center.
+
+**Colour.** Skin and hair layers are read as light, not multiplied: the game maps the darkest paint to a
+shadow colour, the mid-tone to the character's own colour and the brightest to a highlight. Paint a full range from
+dark linework to clean highlights, without paper grain, which would show as blotches.
+
+**Personal features.** The game bends each face a little per person (eye spacing and opening, brows, nose, mouth, jaw,
+chin), so draw every face at rest, symmetrical and on the anchors. Leave the jaw outline, nose shading and lip shading
+on the plate; keep eyes and brows off it. `node tools/portrait-gallery.js` renders galleries to judge the result.
+The next pictures wanted are listed in `reports/Portrait art brief.md`.
 
 Two kinds of file:
 

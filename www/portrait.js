@@ -33,13 +33,13 @@ function randomLook(sex,cls){const f=sex==='f',m=sex==='m',r=pick,e=r(EYEC);
  eyes:r(LOOK.eyes),eyeL:e,eyeR:rnd()<.04?r(EYEC):e,glow:false,brow:r(LOOK.brow.slice(0,4)),nose:r(['line','line','button','hook']),lips:f&&rnd()<.5?r(['#c2475b','#a83246','#d9737f']):'',
  beard:m&&rnd()<.3?r(LOOK.beard.slice(1)):'none',ears:rnd()<.06?'elf':'human',mark:rnd()<.22?r(['scar','cheekscar','freckles','mole','tattoo','blush']):'none',
  acc:rnd()<.12?r(['glasses','eyepatch','earring','earring']):'none',head:rnd()<.1?r(['circlet','headband','hairpin','hat']):'none',
- fit:cls==='noble'&&f&&rnd()<.6?'gown':CLS[cls]?.fit||'tunic',fitc:'',build:(e2=>e2)(r(f?['slight','lean','lean','athletic']:['lean','athletic','broad','athletic','towering','slight'])),aura:'',ageless:false,b:null}}
+ fit:cls==='noble'&&f&&rnd()<.6?'gown':CLS[cls]?.fit||'tunic',fitc:'',build:(e2=>e2)(r(f?['slight','lean','lean','athletic']:['lean','athletic','broad','athletic','towering','slight'])),aura:'',ageless:false,fs:ri(1,1e9),b:null}}
 function normLook(l,sex,cls){const b=randomLook(sex,cls);if(!l||typeof l!=='object')return b;
  if(l.style!==undefined||l.hf===undefined){ // first-version and pack format
   if(HAIR1[l.hair]||okHex(l.hair))b.hair=HAIR1[l.hair]||l.hair;if(EYE1[l.eyes]||okHex(l.eyes))b.eyeL=b.eyeR=EYE1[l.eyes]||l.eyes;if(SKIN1[l.skin]||okHex(l.skin))b.skin=SKIN1[l.skin]||l.skin;
   const st={short:['short','none'],long:['curtain','long'],tied:['swept','ponytail'],wild:['spiky','mane'],shaved:['buzz','none']}[l.style];if(st){b.hf=st[0];b.hb=st[1]}
   if(l.mark==='scar'||l.mark==='tattoo')b.mark=l.mark;if(l.mark==='eyepatch')b.acc='eyepatch';if(l.mark==='horns'||l.mark==='crown')b.head=l.mark;if(LOOK.build.includes(l.build))b.build=l.build;b.b=randBody(sex,b.build);return b}
- for(const k in LOOK)if(LOOK[k].includes(l[k]))b[k]=l[k];for(const k of['skin','hair','eyeL','eyeR'])if(okHex(l[k]))b[k]=l[k];
+ if(l.fs>0&&isFinite(l.fs))b.fs=Math.floor(+l.fs);for(const k in LOOK)if(LOOK[k].includes(l[k]))b[k]=l[k];for(const k of['skin','hair','eyeL','eyeR'])if(okHex(l[k]))b[k]=l[k];
  for(const k of['hair2','lips','fitc','aura'])b[k]=okHex(l[k])||(k==='aura'&&l[k]==='none')?l[k]:'';b.glow=!!l.glow;b.ageless=!!l.ageless;b.b=normBody(l.b,sex,b.build);return b}
 const lookText=c=>{const L=c.look;return[hueName(L.hair)+' hair',hueName(L.eyeL)+(L.eyeR!==L.eyeL?' and '+hueName(L.eyeR):'')+' eyes',L.ears!=='human'?L.ears+' ears':'',L.mark!=='none'?L.mark:'',L.head!=='none'?L.head:''].filter(Boolean).join(', ')};
 function face(c){if(c.cal)return monArt('demon',c.name,'#ff5f6d');

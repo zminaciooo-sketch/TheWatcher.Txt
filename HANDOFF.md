@@ -38,7 +38,7 @@ Read this before changing anything. `README.md` describes the game for players a
 - On hold by the owner's choice: parchment restyle of the campaign map, the three.js upgrade needed for glTF models.
 - Old `.tn` rules in `www/index.html` are unused since the tree became a diagram.
 
-**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-10`) when shipped files change.
+**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-11`) when shipped files change.
 
 ## What the game is now
 
@@ -167,3 +167,12 @@ Still open: the three.js upgrade needed for glTF models, the gameplay gaps liste
 - `parts.js` prefers the complete v2 set for matching masculine/feminine characters. If the set doesn't cover a required look, it tries the whole v1 set, then the original procedural face. No mixed generations in one portrait. In exact mode v2 also requires known non-empty optional features; everyone mode substitutes available required pieces as before. Gender-neutral characters use the original selection path. No save-schema changes. Eye tint now supports different left and right iris colors in both layer generations. Full body and expressions remain procedural.
 - Tested the actual rendering function via a Node canvas adapter: 24 combinations (two anatomy profiles, three front hairstyles including bald, long/no back hair, two outfits), all 28 files 512 × 512, exact/everyone/off, v1 fallback, independent right-eye tint, calamity fallback. The full gallery was reviewed visually, and the back hair cap was corrected for bald-front + long-back. Some fine edges and shading differ from the masters; full variants are not complete. Browser tests added to `tools/smoke.js`, not run locally because Chromium is unavailable. Test on a phone still needed.
 - Manifest regenerated (145 files). v1 assets, original guide and non-portrait art preserved. Expand further only after looking at the actual v2 combination gallery; additional face shapes, alternate eyes, brows, nose, ears, marks, beards, accessories, headwear and outfits still need artwork. 
+
+## Portrait colouring and personal features (branch `claude/dreamy-fermat-z4cp9o`, on top of `claude/amazing-wozniak-0h0mwd`)
+
+- **Colouring** (`partTones`, `partTone` in `www/parts.js`): skin and hair use a shadow / own colour / highlight ramp instead of multiply. Irises are muted (`partIris`) unless the look has `glow`. Brows darken when they would vanish into the skin (`partBrow`). Lids and eye whites are shaded on darker skin.
+- **Personal features** (`partTraits`, `partWarp`): `look.fs` is a number made in `randomLook` and kept by `normLook`. It sets eye spacing, opening and tilt, brows, nose, mouth, jaw and chin. Saves without it use a hash of the name. Ears, hairline and collar never move, so all layers still line up. Anchors per art generation are in `PART_AT`.
+- **Stand-ins**: with "everyone" on, a missing brow or nose is now substituted (before, it was left off, so most people had no eyebrows). A substituted face, eye or brow shape is bent toward the shape asked for (`PART_FACE`, `PART_EYE`, `PART_BROW`); this stops by itself once the real picture exists.
+- **Bald** drops the back hair in illustrated portraits.
+- **Coverage, measured on 20,000 random looks per sex before this change:** the default "exact" setting shows illustrated portraits for about 0.6% of characters; 8 of 12 classes wear an outfit that has no picture. The next art is chosen for coverage: `reports/Portrait art brief.md`.
+- `node tools/portrait-gallery.js` writes `tools/portrait-colours.jpg`, `portrait-people.jpg` and `portrait-features.jpg` with the game's own code. The older `portrait-v2-*.jpg` show the previous colouring.

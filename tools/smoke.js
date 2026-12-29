@@ -50,6 +50,19 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  if(!portrait.skip){check(portrait.n===24,'all 24 real-art portrait stacks render');check(portrait.tint,'iris and cloth colour changes update rendered portrait');check(portrait.off&&portrait.exact&&portrait.everyone,'off, exact match and everyone modes work')}
 
 
+ console.log('Personal features');
+ const own=await page.evaluate(async()=>{
+  if(!ART.list?.includes('part/v2/m/face/oval.png'))return {skip:true};
+  const mode=META.set.ill,c={name:'A',sex:'m',age:25,alive:true,emo:{},look:{...normLook(null,'m','sword'),face:'oval',eyes:'sharp',brow:'arched',nose:'hook',hf:'short',hb:'none',fit:'tunic',mark:'none',acc:'none',head:'none',beard:'none',ears:'human',fs:11}};
+  const draw1=async()=>{let s;for(let i=0;i<80&&!s;i++){s=partFace(c);if(!s)await new Promise(r=>setTimeout(r,50))}return s&&s.match(/data:[^"]+/)[0]};
+  try{META.set.ill=2;PART.cache.clear();const a=await draw1(),brow=[...PART.cache.keys()][0].includes('brow:straight');
+   c.name='B';PART.cache.clear();const b=await draw1();c.look.fs=12;const d=await draw1();
+   c.look.hf='bald';const e=await draw1();c.look.hb='long';const f=await draw1();
+   const kept=normLook(clone(c.look),'m').fs===12;delete c.look.fs;const old=await draw1();
+   return{same:!!a&&a===b,differ:a!==d,brow,bald:!!e&&e===f,kept,old:!!old};
+  }finally{META.set.ill=mode;PART.cache.clear()}
+ });
+ if(!own.skip){check(own.same,'a person keeps their face, whatever they are called');check(own.differ,'two people with the same look have different faces');check(own.brow,'missing brow shapes get a stand-in');check(own.bald,'no long hair behind a bald scalp');check(own.kept&&own.old,'face numbers are kept, and older saves without one still render')}
  console.log('V2 portrait profiles');
  const v2=await page.evaluate(async()=>{
   if(!ART.list?.includes('part/v2/m/face/oval.png'))return {skip:true};
