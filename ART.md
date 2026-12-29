@@ -101,6 +101,47 @@ Laid flat over the battlefield. It must be a straight top-down texture with no p
 Portraits and full figures are drawn by the game from each character's look (hair, eyes, marks, outfit, body),
 so every person in a generated world has a face without any files. They stay as they are.
 
+## Portrait layers: `www/art/part/<type>/<name>.png`, 512 × 512, transparent
+
+A character's portrait is stacked from these layers when every part of their look has a picture. Until then the
+portrait drawn in code is used, so the set can be filled in a little at a time. `www/parts.js` does the stacking.
+The menu setting "Illustrated portraits" chooses between off, only where the art fits a character exactly, and
+everyone (any available hair, face, eyes and outfit stands in; useful while the set is small).
+
+Every layer is the same front-facing bust in the same pose, lit from the upper left, with only its own part on it.
+`tools/part-guide.png` shows the anchor points to trace over:
+
+- eye line at y = 230, pupils at x = 206 and x = 306
+- top of the skull at y = 95, chin at y = 345
+- shoulders run off the bottom edge
+- the game shows the full height and crops the sides to x = 37…474, so nothing important goes outside that
+
+Two kinds of file:
+
+- `<name>.png` is drawn as it is. For the types marked "tinted whole" below, it is painted in **light grey**
+  (mid-tone about #c8c8c8, with shading and dark linework) and the game colours all of it.
+- `<name>.tint.png` is optional and sits on top of the first. It holds only the areas the game should colour, in
+  the same light grey: the irises of an eye set, the cloth of an outfit, the gem of a crown.
+
+| Type | Names | Colour |
+| --- | --- | --- |
+| `hb` back hair | bob, long, wavy, ponytail, twin, braid, bun, mane, cascade | tinted whole, hair colour |
+| `face` head, neck, bare shoulders, human ears | oval, sharp, round, square, long | tinted whole, skin colour |
+| `ears` | elf, beast | tinted whole, skin colour |
+| `fit` outfit | tunic, robe, armor, coat, cloak, rags, gown | real colour, cloth in `.tint.png` |
+| `mark` | scar, cheekscar, freckles, mole, tattoo, warpaint, rune, blush | real colour |
+| `nose` | line, button, hook | real colour (dark linework) |
+| `lips` | neutral | real colour, or `.tint.png` for lip colour |
+| `eyes` whites, lashes, lids | sharp, round, droopy, narrow, wide | real colour, irises in `.tint.png` |
+| `brow` | arched, straight, thick, thin, slashed | tinted whole, dark hair colour |
+| `beard` | stubble, mustache, goatee, full | tinted whole, hair colour |
+| `hf` front hair | short, messy, sidepart, curtain, fringe, swept, spiky, slick, hime, buzz | tinted whole, hair colour |
+| `acc` | glasses, monocle, eyepatch, blindfold, mask, earring | real colour |
+| `head` | circlet, crown, horns, demonhorns, halo, hood, hat, headband, hairpin | real colour, cloth or gem in `.tint.png` |
+
+Layers stack in the order of the table, back hair at the bottom. A portrait needs `face`, `eyes`, `hf`, `hb`
+and `fit`; the rest are left off if there is no picture. Expressions and the full-body figure are still drawn in code.
+
 ## Current artwork pack
 
 The manhwa-inspired campaign pack fills the title, all 14 active scene slots, 11 campaign map icons, all 67 troop IDs (including the shade), and all six battlefield ground textures. The reserved victory, defeat and captive banners retain their fallback until they are used. Map icons use transparent PNG; all troop cards are square PNG. Generated character portraits and body customisation still use the original procedural renderer.
