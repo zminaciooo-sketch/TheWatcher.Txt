@@ -40,3 +40,7 @@ Source `batch2-robe-coat-sheet.png`; `extract-outfits.py` splits teal fabric int
 ## Batch 3 completed (29 December 2026)
 
 `batch3-front-sheet.png` and `batch3-back-sheet.png` are the original neutral-gray hairstyle atlases. `extract-hair.py --mode front|back` removes the near-white matte, registers strands to v2 head landmarks and separates rear geometry so the front remains the primary silhouette. 18 newly shipped transparent grayscale files (17 requested plus feminine swept). `hair-templates.py` measures mask geometry and pairwise overlap, `verify-hair.js front|back` tests real v2 selection and colour differences. Both exact-match galleries and the 32 random portraits were inspected, full smoke test passed.
+
+## Batch 4 initial facial details
+
+Original eyebrow/nose atlas `batch4-brow-nose-sheet.png`; `extract-brow-nose.py` registers grayscale brows and tiny nose-base paint, reinforcing the shaved notch. `verify-brow-nose.js brow|nose` checks selected v2 parts and produces the two controlled galleries. `portrait-coverage.js` measures exact v2 coverage against synthetic generated looks, with a pre-brow/nose counterfactual and missing paths in the output JSON. All smoke checks pass including a revised fallback fixture that explicitly hides the requested brow temporarily instead of holding a populated asset back. Original renderer unchanged.
