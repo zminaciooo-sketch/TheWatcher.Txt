@@ -26,6 +26,15 @@ function b3Geo(T){
   pauld:M([[box(.17,.09,.18,-.25,.665,0),1],[box(.17,.09,.18,.25,.665,0),1]]),
   head:M([[new T.SphereGeometry(.16,7,5).translate(0,HY,0),1],[box(.036,.05,.02,-.06,HY+.012,.148),.14],[box(.036,.05,.02,.06,HY+.012,.148),.14]]),
   hair:M([[dome(.176,7,3,1.5,0,HY+.005,-.008),1],[box(.26,.14,.1,0,HY-.05,-.12),1]]),
+  /* parts only named characters wear, so that they look like themselves */
+  hairL:M([[dome(.178,7,3,1.5,0,HY+.005,-.008),1],[box(.29,.38,.1,0,HY-.17,-.125),.92],[box(.05,.2,.12,-.15,HY-.1,-.03),.88],[box(.05,.2,.12,.15,HY-.1,-.03),.88]]),
+  tail:M([[dome(.176,7,3,1.5,0,HY+.005,-.008),1],[box(.08,.08,.08,0,HY+.03,-.19),.8],[box(.075,.36,.075,0,HY-.17,-.24,.22),.92]]),
+  bun:M([[dome(.176,7,3,1.5,0,HY+.005,-.008),1],[new T.SphereGeometry(.085,6,5).translate(0,HY+.17,-.07),.88]]),
+  beard:M([[box(.2,.1,.07,0,HY-.115,.105),1],[box(.12,.07,.06,0,HY-.185,.11),.9]]),
+  crown:M([[cyl(.13,.14,.045,8,0,HY+.145,0),1],...[0,1,2,3,4,5].map(i=>[cone(.02,.06,4,Math.cos(i*1.047)*.125,HY+.195,Math.sin(i*1.047)*.125),1.15])]),
+  horns:M([[cone(.045,.26,5,-.15,HY+.2,0,0,.5),1],[cone(.045,.26,5,.15,HY+.2,0,0,-.5),1]]),
+  halo:M([[new T.TorusGeometry(.15,.018,4,12).rotateX(Math.PI/2).translate(0,HY+.3,0),1]]),
+  dagger:M([[box(.04,.25,.014,0,.21,0),1],[box(.1,.026,.034,0,.08,0),.6],[box(.032,.08,.032,0,.03,0),.3]]),
   hood:M([[dome(.186,7,3,1.42,0,HY+.012,-.015),1],[cone(.11,.2,5,0,HY+.03,-.2,-1.9),.9],[cyl(.2,.24,.1,6,0,HY-.2,0,.8),.85]]),
   helm1:M([[dome(.18,8,3,1.45,0,HY+.01,0),1],[cyl(.25,.25,.028,8,0,HY+.03,0),.82]]),
   helm2:M([[dome(.182,8,3,1.6,0,HY+.01,0),1],[box(.035,.15,.03,0,HY-.02,.168),.8],[cyl(.19,.22,.14,7,0,HY-.13,-.02,.9),.62],[cone(.04,.09,5,0,HY+.22,0),.9]]),
@@ -98,7 +107,7 @@ function bt3Init(cv,W,H,dpr){const T=THREE,r=new T.WebGLRenderer({canvas:cv,anti
  const cap=BT.U.length+BT.rsv[0].length+BT.rsv[1].length+2,GEO=b3Geo(T),
   lam=new T.MeshLambertMaterial({vertexColors:true,flatShading:true}),metal=new T.MeshPhongMaterial({vertexColors:true,flatShading:true,shininess:70,specular:'#8a8a80'}),
   mk=(geo,m,per=1)=>{const im=new T.InstancedMesh(geo,m,cap*per);im.per=per;im.nn=0;im.frustumCulled=false;im.instanceMatrix.setUsage(T.DynamicDrawUsage);sc.add(im);return im};
- const M={};for(const k in GEO)M[k]=mk(GEO[k],k==='orb'||k==='eyes'?new T.MeshBasicMaterial({color:'#ffffff'}):/helm|sword|pauld/.test(k)?metal:lam,k==='leg'||k==='arm'?2:k==='hleg'?4:1);
+ const M={};for(const k in GEO)M[k]=mk(GEO[k],k==='orb'||k==='eyes'?new T.MeshBasicMaterial({color:'#ffffff'}):/helm|sword|pauld|dagger|crown/.test(k)?metal:k==='halo'?new T.MeshBasicMaterial({color:'#ffffff'}):lam,k==='leg'||k==='arm'||k==='dagger'?2:k==='hleg'?4:1);
  const zero=new T.Matrix4().makeScale(0,0,0),white=new T.Color('#fff');for(const k in M){for(let i=0;i<cap*M[k].per;i++){M[k].setMatrixAt(i,zero);M[k].setColorAt(i,white)}M[k].count=0}
  const blob=new T.InstancedMesh(blobG,blobM(),cap);blob.frustumCulled=false;blob.renderOrder=1;for(let i=0;i<cap;i++)blob.setMatrixAt(i,zero);sc.add(blob);
  const arrows=new T.InstancedMesh(new T.BoxGeometry(.025,.025,.5),new T.MeshBasicMaterial({color:'#f3e7c4'}),90),bolts=new T.InstancedMesh(new T.SphereGeometry(.14,6,5),new T.MeshBasicMaterial({color:'#ffffff'}),40);arrows.frustumCulled=bolts.frustumCulled=false;sc.add(arrows,bolts);
@@ -109,7 +118,24 @@ function bt3Init(cv,W,H,dpr){const T=THREE,r=new T.WebGLRenderer({canvas:cv,anti
  btPoint=(px,py)=>{const t=BT.three;if(!t)return[-99,-99];t.ray.setFromCamera({x:px/BT.vw*2-1,y:-(py/BT.vh*2-1)},t.cam);const p=t.ray.ray.intersectPlane(t.plane,new T.Vector3());return p?[p.x*B3K+FW/2,p.z*B3K+FH/2]:[-99,-99]}}
 function bt3Size(W,H,dpr){const t=BT.three;t.dpr=dpr;t.r.setPixelRatio(Math.min(dpr,B3Q));t.r.setSize(W,H,false);t.cam.aspect=W/H;t.cam.updateProjectionMatrix()}
 /* what a unit wears and carries, decided once */
+/* a named character is dressed from who they are: their hair, skin, build and outfit, and for the player what is equipped */
+const B3ARM={Plate:['#c4cad2','#aab0b8',1],'Scale Coat':['#8d939b','#6e7379',1],Chainmail:['#8d939b','#6e7379',0],Leathers:['#7a5636','#4e4034',0],'Shadow Wrap':['#2e2a36','#24212b',0]};
+function b3Hero(u,c){const L=c.look,k={},eq=(c.id===S.me&&S.p&&S.p.eq)||{},wn=eq.w?eq.w.n:'',an=eq.a?eq.a.n:'',ty=u.type,H=u.h3={};
+ let hc=okHex(L.hair)?L.hair:'#4a3626';if(c.age>58&&!L.ageless)hc=mix(hc,'#d9d9de',clamp((c.age-58)/24,0,.85));H.hair=hc;H.skin=okHex(L.skin)?L.skin:'#dba77e';
+ H.fit=okHex(L.fitc)?L.fitc:(S.facs[c.fac]?.color||null);H.wr=eq.w?eq.w.r:-1;
+ /* what is in the hand: a ranged fighter keeps bow or staff, anyone else shows the blade they carry */
+ const w=ty==='arc'?'bow':ty==='mag'?'staff':/Spear|Glaive/.test(wn)?'spear':/Dagger|Fan/.test(wn)?'dagger':/Staff/.test(wn)?'staff':'sword';k[w]=1;if(w==='bow'||/Bow/.test(wn))k.quiver=1;if(w==='sword'&&u.role==='tank')k.shieldK=1;
+ /* armour: the piece worn, or else the outfit they were born into */
+ const ak=Object.keys(B3ARM).find(n=>an.includes(n)),A=ak?B3ARM[ak]:L.fit==='armor'?B3ARM.Plate:null;
+ if(A){H.arm=A[0];H.leg=A[1];if(A[2])k.pauld=1}else{H.arm=H.fit?dark(H.fit,.25):'#9a8a6a';H.leg=L.fit==='rags'?'#6f665c':'#4e4034'}
+ if(an.includes('Battle Robe')||(!ak&&(L.fit==='robe'||L.fit==='gown'))||ty==='mag')k.robe=1;if(ak==='Shadow Wrap'||L.fit==='cloak'||L.fit==='coat'||u.me)k.cape=1;
+ /* head */
+ if(L.head==='hood')k.hood=1;else{const hb=L.hb,bald=L.hf==='bald';if(['long','wavy','mane','cascade'].includes(hb))k.hairL=1;else if(['ponytail','braid','twin'].includes(hb))k.tail=1;else if(hb==='bun')k.bun=1;else if(!bald)k.hair=1;
+  if(L.head==='hat')k.hat=1;else if(L.head==='crown'||L.head==='circlet')k.crown=1;else if(/horns/.test(L.head||''))k.horns=1;else if(L.head==='halo')k.halo=1}
+ if(L.beard==='full'||L.beard==='goatee')k.beard=1;
+ const b=L.b||{};H.w=clamp(1+((b.sho||40)-40)/160+((b.mus||30)-30)/500+((b.fat||20)-20)/400,.88,1.2);H.h=clamp(1+((b.h??40)-40)/400,.9,1.12);H.demon=L.head==='demonhorns';return k}
 function b3Kit(u){const ty=u.type,t=Math.min(5,u.tier||1),h=u.hero,k={};if(ty==='mon')return k;
+ if(h&&!u.boss&&u.id&&typeof C==='function'){const c=C(u.id);if(c&&c.look)try{return b3Hero(u,c)}catch(e){console.warn(e);u.h3=null}}
  if(ty==='mag'){k.hat=k.robe=k.staff=1}else if(ty==='arc'){k.hood=k.bow=k.quiver=1}
  else if(ty==='cav'&&!h){k[t>=4?'helm3':'helm2']=1;k.shieldK=k.lance=1;if(t>=4)k.plume=1;if(t>=3)k.pauld=1;if(t>=5)k.cape=1}
  else if(ty==='spr'){if(t<2)k.hair=1;else k[t>=4?'helm2':'helm1']=1;if(t>=2)k.shieldR=1;k.spear=1;if(t>=4)k.pauld=1}
@@ -125,6 +151,9 @@ function bt3Add(u){const t=BT.three,T=t.T;if(t.n>=t.cap)return;u.i3=t.n++;const 
  set('head',B3SKIN[u.idx%5]);set('hair',B3HAIR[(u.idx*7)%5]);for(const k of['helm1','helm2','helm3','pauld'])set(k,steel);set('sword','#e2e6ea');set('spear','#8a6a44');set('staff','#6b4a2a');set('bow','#7a5632');set('quiver','#6b4a30');
  set('orb',u.team?'#ff8a5c':'#c59bff');const coat=B3COAT[u.idx%5];set('horse',coat);for(let j=0;j<4;j++)set('hleg',coat,j);
  u.b3=u.boss?0x6a3048:u.tid==='m2'?0x8a4a30:u.tid==='m5'?0x8a8a74:0x5a4470;set('beast',u.b3);set('eyes',u.boss?'#ff5a3c':'#ffd24a');
+ if(u.h3){const H=u.h3,wc=H.wr>=2&&typeof RARC!=='undefined'?mix('#e2e6ea',RARC[H.wr],.55):'#e2e6ea';if(H.fit)u.c3=new T.Color(H.fit).getHex();set('torso',u.c3);set('robe',H.fit?dark(H.fit,.22):dk);set('head',H.skin);
+  for(const k of['hair','hairL','tail','bun','beard'])set(k,H.hair);set('hood',H.fit?dark(H.fit,.4):dk);set('hat',H.fit?dark(H.fit,.4):dk);set('crown','#e8c860');set('horns',H.demon?'#5a2630':'#e6dcc6');set('halo','#fff0b0');
+  for(let j=0;j<2;j++){set('arm',H.arm,j);set('leg',H.leg,j);set('dagger',wc,j)}set('sword',wc);set('pauld',H.arm);if(H.wr>=2)set('orb',RARC[H.wr]);if(H.wr>=3){set('spear',mix('#8a6a44',RARC[H.wr],.4));set('bow',mix('#7a5632',RARC[H.wr],.4));set('staff',mix('#6b4a2a',RARC[H.wr],.4))}}
  for(const k in M)if(M[k].instanceColor)M[k].instanceColor.needsUpdate=true;
  if(u.hero&&u.img){const tex=new T.Texture(u.img);const up=()=>{tex.needsUpdate=true};if(u.img.complete&&u.img.naturalWidth)up();else u.img.addEventListener('load',up);const sp=new T.Sprite(new T.SpriteMaterial({map:tex,depthWrite:false}));const s=u.boss?3:1.25;sp.scale.set(s,s*1.17,1);t.sc.add(sp);u.sp=sp;
   const ring=new T.Mesh(new T.RingGeometry(u.r/B3K*1.1,u.r/B3K*1.45,24),new T.MeshBasicMaterial({color:u.me?'#f2c94c':tc,side:T.DoubleSide,transparent:true,opacity:.9}));ring.rotation.x=-Math.PI/2;t.sc.add(ring);u.ring=ring}}
@@ -153,7 +182,7 @@ function bt3Draw(dt){const t=BT.three,{cam,M,o,p,m,ma,T}=t,C=BT.cam,W=BT.vw,H=BT
   if(u.flash>0&&!u.f3&&!dead){u.f3=1;b3Puff(wx,h+.7*s,wz,mon?3:2,mon?'#c7b0e8':'#fff3c4',1.3,1.2)}else if(u.flash<=0)u.f3=0;
   if(run&&mv&&(cav||mon||u.boss)&&Math.random()<dt*(cav?7:4))b3Puff(wx,h+.05,wz,1,t.dust,.4,.5);
   const q=u.swing>0?1-u.swing/.3:1,sw=u.swing>0?Math.sin(q*Math.PI):0,hit=u.flash>0&&!dead?u.flash/.14:0,bob=mv?Math.abs(sn)*(cav?.07:.035):Math.sin(t.time*2+u.idx)*.008,lunge=sw*.09;
-  o.position.set(wx+Math.cos(u.a3)*lunge,h+bob-kk*.05-sink,wz+Math.sin(u.a3)*lunge);o.rotation.order='YXZ';o.rotation.set(-kk*1.5+(mv?(cav?.06:flee?.3:.14):0)-hit*.18,Math.PI/2-u.a3,dead?.35*((u.idx%2)*2-1)*kk:0);o.scale.setScalar(s);o.updateMatrix();
+  o.position.set(wx+Math.cos(u.a3)*lunge,h+bob-kk*.05-sink,wz+Math.sin(u.a3)*lunge);o.rotation.order='YXZ';o.rotation.set(-kk*1.5+(mv?(cav?.06:flee?.3:.14):0)-hit*.18,Math.PI/2-u.a3,dead?.35*((u.idx%2)*2-1)*kk:0);if(u.h3)o.scale.set(s*u.h3.w,s*u.h3.h,s*u.h3.w);else o.scale.setScalar(s);o.updateMatrix();
   const col=u.flash>0&&!dead?0xffffff:dead?0x5a5048:flee?0xd9d2c0:u.c3;if(u.lc!==col){u.lc=col;if(!mon){M.torso.setColorAt(P.torso,t.c.setHex(col));M.torso.instanceColor.needsUpdate=true}else{M.beast.setColorAt(P.beast,t.c.setHex(u.flash>0&&!dead?0xffffff:dead?0x2a2428:u.b3));M.beast.instanceColor.needsUpdate=true}
    if(dead){for(const n of['shieldR','shieldK','cloth','plume','cape'])if(P[n]!==undefined){M[n].setColorAt(P[n],t.c.setHex(0x5a5048));M[n].instanceColor.needsUpdate=true}}}
   const bs=(mon?1.5:cav?1.9:.95)*s*(dead?1.25:1);p.position.set(wx,h+.03,wz);p.rotation.set(0,0,0);p.scale.set(bs,1,bs*(cav?1.3:1));p.updateMatrix();t.blob.setMatrixAt(i,sink>.3?t.zero:p.matrix);
@@ -165,22 +194,22 @@ function bt3Draw(dt){const t=BT.three,{cam,M,o,p,m,ma,T}=t,C=BT.cam,W=BT.vw,H=BT
    if(K.robe)put(M.robe,P.robe,0,ry,0,stride*.08);else if(cav){put(M.leg,P.leg,-.2,ry+.36,.04,-.5,0,-.42);put(M.leg,P.leg+1,.2,ry+.36,.04,-.5,0,.42)}
    else{put(M.leg,P.leg,-.09,.33,0,-stride);put(M.leg,P.leg+1,.09,.33,0,stride)}
    put(M.torso,P.torso,0,ry,0,sw*.12);put(M.head,P.head,0,ry,0,sw*.1);
-   for(const n of['hair','hood','hat','helm1','helm2','helm3','plume'])if(K[n])put(M[n],P[n],0,ry,0,sw*.1);
+   for(const n of['hair','hairL','tail','bun','beard','crown','horns','halo','hood','hat','helm1','helm2','helm3','plume'])if(K[n])put(M[n],P[n],0,ry,0,sw*.1);
    if(K.pauld)put(M.pauld,P.pauld,0,ry,0,sw*.12);if(K.cape)put(M.cape,P.cape,0,ry,0,mv?.25+sn*.06:.02);if(K.quiver)put(M.quiver,P.quiver,0,ry,0);
    const armed=!dead&&!flee,sy=ry+.64;
    /* left arm: shield, bow, or swinging free */
-   let la=mv?stride*.7:0;if(flee)la=-2.7+sn*.5;else if(K.bow&&armed)la=-1.45;else if((K.shieldR||K.shieldK)&&armed)la=-.75;
+   let la=mv?stride*.7:0;if(flee)la=-2.7+sn*.5;else if(K.bow&&armed)la=-1.45;else if((K.shieldR||K.shieldK)&&armed)la=-.75;else if(K.dagger&&armed)la=-.9+sw*.5;
    put(M.arm,P.arm,-.25,sy,0,la,0,flee?-.3:-.08);
-   if(armed){const sm=K.shieldK?M.shieldK:K.shieldR?M.shieldR:null;if(sm)put(sm,K.shieldK?P.shieldK:P.shieldR,cav?-.3:-.25,ry+.5,cav?.12:.19,0,cav?-.9:-.28,0);if(K.bow)put(M.bow,P.bow,-.2,ry+.6,.33+sw*.02,0,.12,0)}
+   if(armed){const sm=K.shieldK?M.shieldK:K.shieldR?M.shieldR:null;if(sm)put(sm,K.shieldK?P.shieldK:P.shieldR,cav?-.3:-.25,ry+.5,cav?.12:.19,0,cav?-.9:-.28,0);if(K.bow)put(M.bow,P.bow,-.2,ry+.6,.33+sw*.02,0,.12,0);if(K.dagger)put(M.dagger,P.dagger+1,-.26,ry+.42,.2,1.35-sw*.4,0,0)}
    /* right arm and what it holds */
    let ra=mv?-stride*.7:0,al=0,ext=0;
    if(flee)ra=-2.7-sn*.5;
-   else if(K.sword){ra=b3Key(q,[-.45,-2.5,-1.05,-.45]);al=b3Key(q,[.55,-.5,1.5,.55])}
+   else if(K.sword||K.dagger){ra=b3Key(q,[-.45,-2.5,-1.05,-.45]);al=b3Key(q,[.55,-.5,1.5,.55])}
    else if(K.spear){const level=u.tgt||sw>0;ra=level?-.75-sw*.3:-.3;al=level?1.42:0;ext=sw*.34}
    else if(K.lance){const level=u.cg>.15||sw>0||(mv&&u.tgt);ra=level?-.5:-.25;al=level?1.5:.06;ext=sw*.3}
    else if(K.bow){ra=-1.25+sw*.5}else if(K.staff){ra=-.5-sw*1.1;al=.12+sw*.5}
    p.position.set(.25,sy,0);p.rotation.set(ra,0,flee?.3:.08);p.scale.setScalar(1);p.updateMatrix();ma.multiplyMatrices(o.matrix,p.matrix);M.arm.setMatrixAt(P.arm+1,ma);
-   if(armed){const wr=al-ra;if(K.sword)kid(M.sword,P.sword,0,-.27,.03,wr);else if(K.spear)kid(M.spear,P.spear,0,-.27,.03,wr,0,0,1,1);else if(K.lance)kid(M.spear,P.spear,0,-.27,.03,wr,0,0,1.15,1.3);
+   if(armed){const wr=al-ra;if(K.sword)kid(M.sword,P.sword,0,-.27,.03,wr);else if(K.dagger)kid(M.dagger,P.dagger,0,-.27,.03,wr);else if(K.spear)kid(M.spear,P.spear,0,-.27,.03,wr,0,0,1,1);else if(K.lance)kid(M.spear,P.spear,0,-.27,.03,wr,0,0,1.15,1.3);
     else if(K.staff){kid(M.staff,P.staff,0,-.27,.03,wr);p.position.set(0,-.27,.03);p.rotation.set(wr,0,0);p.scale.setScalar(1);p.updateMatrix();m.multiplyMatrices(ma,p.matrix);ma.copy(m);kid(M.orb,P.orb,0,1.0,0,0,0,0,1+sw*1.3,1+sw*1.3)}
     if(ext&&(K.spear||K.lance)){/* thrust: slide the shaft along itself */p.position.set(0,-.27,.03);p.rotation.set(wr,0,0);p.scale.set(K.lance?1.15:1,K.lance?1.3:1,K.lance?1.15:1);p.updateMatrix();m.multiplyMatrices(ma,p.matrix);p.position.set(0,ext,0);p.rotation.set(0,0,0);p.scale.setScalar(1);p.updateMatrix();m.multiply(p.matrix);M.spear.setMatrixAt(P.spear,m)}}}
   if(u.sp){u.sp.visible=!dead;u.sp.position.set(wx,h+(u.boss?4.6:2.6)+bob,wz);u.ring.visible=!dead;u.ring.position.set(wx,h+.04,wz)}}

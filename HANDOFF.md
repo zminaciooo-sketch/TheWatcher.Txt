@@ -81,6 +81,7 @@ The research behind it is in `reports/Mobile game quality study.md`.
 What changed:
 
 - **Battle soldiers** (`www/battle3d.js`, rewritten): units are built from parts (legs, torso, arms, head, helm, shield, weapon, horse) with gear chosen by troop type and tier in `b3Kit`. Each unit only takes slots for the parts it wears (`u.p3`). Resolution drops by itself when frames get slow (`B3Q`).
+- **Named characters in battle** (`b3Hero` in `www/battle3d.js`): heroes are dressed from their look (hair style and colour, skin, beard, crown, horns, halo, hood, hat, outfit, build). The player's equipped weapon and armour show too: the weapon's base name picks sword, spear or daggers, its rarity tints it, and the armour's base name sets limbs, pauldrons, robe or cape.
 - **Battle feel** (`www/battle.js`): sounds, hit-stop, screen shake, vibration, morale words in the header, and time slows while an order is being chosen.
 - **Interface** (`www/index.html`, `www/ui.js`): bundled fonts in `www/fonts/` (Cinzel, Alegreya, Atkinson Hyperlegible Next, all under the Open Font License, licence files alongside), a text size setting (`--ts`), buttons at least 44px, Android back button, save when the app is hidden.
 - **Map** (`www/mapview.js`): first tap marks a route, second tap rides. Labels move out of each other's way.
