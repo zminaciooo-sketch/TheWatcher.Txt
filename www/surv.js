@@ -22,8 +22,8 @@ const SV={on:false,phase:'',raf:0,last:0,el:null,keys:{},joy:null,bot:false,rate
    and at the end of each what you carry is made safe */
 const svLen=rank=>rank<2?330:rank<4?540:SV_BOSS,SV_ACTS=3,svM=()=>SV.t*SV.k/60,svActN=()=>Math.min(SV_ACTS-1,Math.floor(SV.t/(SV.len/SV_ACTS)));
 const svRank=r=>r==='S'?2:'AB'.includes(r)?1:0,svUp=k=>SV.up[k]||0,svMight=()=>1+.2*svUp('might'),svReach=()=>1+.15*svUp('reach');
-function svOpen(run){const p=S.p,m=me(),U=heroUnit(m,0),T=p.tier-1,wb=p.eq.w?itemBase(p.eq.w):(['arcanist','saint'].includes(p.cls)?'Staff':'Longsword'),W=SVWPN[wb]||SVWPN.Longsword,q=clamp(run.base/Math.max(1,power(m)),.35,3.5);
- const len=run.len||(run.len=svLen(run.rank));run.bank={n:run.loot.length,gold:run.gold};
+function svOpen(run,back){const p=S.p,m=me(),U=heroUnit(m,0),T=p.tier-1,wb=p.eq.w?itemBase(p.eq.w):(['arcanist','saint'].includes(p.cls)?'Staff':'Longsword'),W=SVWPN[wb]||SVWPN.Longsword,q=clamp(run.base/Math.max(1,power(m)),.35,3.5);
+ const len=run.len||(run.len=svLen(run.rank)),snap=back&&run.snap&&run.snap.v===SV_SNAPV?run.snap:null;if(!snap){run.bank={n:run.loot.length,gold:run.gold};run.snap=null}
  Object.assign(SV,{on:true,phase:'run',run,t:0,q,dif:[.8,1,1.25][S.diff]||1,tr:0,hurtT:0,stop:0,vig:-1,hudK:'',hudT:0,grace:0,gv:null,popT:0,gemT:0,gemN:0,bossAt:len,len,k:(len>=SV_BOSS?15:len>=540?12:8)*60/len,act:0,peak:-1,mult:1,maxE:0,bossT:0,deep:false,E:[],B:[],SH:[],G:[],FX:[],TG:[],lv:1,xp:0,need:6,up:{},picks:null,kills:0,acc:0,evT:0,eliteN:0,boss:null,won:false,dead:false,queue:0,bonus:'',view:SV.view||520,msg:'',msgT:0,near:null,
   P:{x:SV_W/2,y:SV_H/2,r:12,mhp:U.mhp,hp:Math.max(U.mhp*.35,U.mhp*(m.hp/m.mhp)),atk:U.atk,crit:U.crit||.04,def:Math.min(.6,U.def||0),sp:165*clamp((U.spd||50)/50,.8,1.4),fx:1,fy:0,inv:0,sh:0,slowT:0},
   w:{kind:W[0],iv:W[1]*clamp((U.iv||1),.6,1.4),R:W[2],dm:W[3],t:.4,name:wb},orbA:0,stormT:1.5,novaT:3,
@@ -33,7 +33,15 @@ function svOpen(run){const p=S.p,m=me(),U=heroUnit(m,0),T=p.tier-1,wb=p.eq.w?ite
  const far=(d0)=>{for(let i=0;i<60;i++){const x=140+Math.random()*(SV_W-280),y=140+Math.random()*(SV_H-280);if(Math.hypot(x-SV_W/2,y-SV_H/2)>d0&&!SV.chests.some(c=>Math.hypot(c.x-x,c.y-y)<500)&&!SV.secrets.some(c=>Math.hypot(c.x-x,c.y-y)<400))return{x,y}}return{x:300+Math.random()*(SV_W-600),y:300}};
  SV.chests=[];SV.secrets=[];for(let i=0,n=2+Math.min(2,Math.floor(run.rank/3));i<n;i++)SV.chests.push(Object.assign(far(650),{c:0,open:false}));
  SV.secrets.push(Object.assign(far(500),{k:'rune',c:0,done:false}),Object.assign(far(800),{k:'altar',c:0,done:false,woke:false}));
- svRing('grunt',6,250);svDom();SV.el.hidden=false;SV.W=0;svHud(true);svSay(`${run.name}. Three acts, then its lord.`);SV.last=performance.now();cancelAnimationFrame(SV.raf);if(!SV.bot)SV.raf=requestAnimationFrame(svFrame)}
+ if(snap)svLoad(snap);else svRing('grunt',6,250);svDom();SV.el.hidden=false;SV.W=0;svHud(true);svSay(snap?'You are back where you left it.':`${run.name}. Three acts, then its lord.`);SV.last=performance.now();cancelAnimationFrame(SV.raf);if(!SV.bot)SV.raf=requestAnimationFrame(svFrame)}
+/* the gate as it stands, kept on the run so that a call, a closed app or a dead battery costs nothing.
+   Taken at every level, every act, every pause, when the app is hidden, and every fifteen seconds in between */
+const SV_SNAPV=1,SV_SNAPK=['t','q','dif','bossAt','len','k','act','peak','mult','maxE','bossT','deep','B','G','lv','xp','need','up','picks','kills','acc','evT','eliteN','queue','bonus','P','w','orbA','stormT','novaT','sk','pals','gold','chests','secrets'];
+function svSnap(store){const r=SV.run;if(!SV.on||!r||SV.dead||SV.won||SV.phase==='end'||!S||!S.p||S.p.run!==r)return;const o={};for(const k of SV_SNAPK)o[k]=SV[k];
+ r.snap=JSON.parse(JSON.stringify({v:SV_SNAPV,o,phase:SV.phase,boss:SV.boss?SV.E.indexOf(SV.boss):-1,E:SV.E.map(e=>e.altar?Object.assign({},e,{altar:SV.secrets.indexOf(e.altar)}):e),
+  TG:SV.TG.map(g=>g.mover?Object.assign({},g,{mover:1}):g),SH:SV.SH.map(x=>x.last?Object.assign({},x,{last:null}):x)}));SV.snapT=SV.t;if(store&&!SV.bot)try{saveGame()}catch(_){}}
+function svLoad(n){Object.assign(SV,n.o);SV.E=n.E;for(const e of SV.E)if(typeof e.altar==='number')e.altar=SV.secrets[e.altar]||null;SV.boss=n.boss>=0?SV.E[n.boss]||null:null;SV.TG=n.TG;for(const g of SV.TG)if(g.mover)g.mover=SV.boss;SV.SH=n.SH;SV.FX=[];
+ SV.phase=n.phase==='pick'&&SV.picks?'pick':n.phase==='ask'?'ask':'pause';SV.snapT=SV.t}
 function svClose(){SV.on=false;SV.phase='';cancelAnimationFrame(SV.raf);if(SV.el)SV.el.hidden=true}
 const svSay=t=>{SV.msg=t;SV.msgT=3.5};
 /* feel. One budget for all of it: nothing in the hand for kills or shards; a light tap for a choice, a firmer one when you are hurt, a heavy one for a level
@@ -58,7 +66,7 @@ function svKill(e){SV.kills++;const K=SVK[e.k];if(e.k==='boss'){SV.boss=null;svJ
  if(e.k==='elite'){SV.G.push({k:'heart',x:e.x+14,y:e.y+6});if(e.altar){const it=runLoot();SV.run.loot.push(it);svSay(`The thing the altar called is dead. It carried ${it.n}.`);e.altar.done=true;svHud(true)}}}
 function svXp(v){SV.xp+=v;while(SV.xp>=SV.need){SV.xp-=SV.need;SV.lv++;SV.need=Math.round(6+SV.lv*4.2+SV.lv**1.6*.6);svOffer()}}
 function svOffer(){const L=Object.keys(SVU).filter(k=>svUp(k)<SVU[k][2]);if(!L.length){SV.P.hp=Math.min(SV.P.mhp,SV.P.hp+SV.P.mhp*.15);return}const pk=[];while(pk.length<3&&L.length)pk.push(L.splice(Math.floor(Math.random()*L.length),1)[0]);
- if(SV.bot)return svTake((['might','haste','vigor','multi','orbit','storm','guard','mend'].find(k=>pk.includes(k)))||pk[0]);SV.queue=(SV.queue||0)+(SV.picks?1:0);if(!SV.picks){SV.picks=pk;SV.phase='pick';svSnd('up');svBuzz(45);svHud(true)}}
+ if(SV.bot)return svTake((['might','haste','vigor','multi','orbit','storm','guard','mend'].find(k=>pk.includes(k)))||pk[0]);SV.queue=(SV.queue||0)+(SV.picks?1:0);if(!SV.picks){SV.picks=pk;SV.phase='pick';svSnd('up');svBuzz(45);svSnap(true);svHud(true)}}
 function svTake(k){if(!SVU[k]||svUp(k)>=SVU[k][2])return;SV.up[k]=svUp(k)+1;const P=SV.P;if(k==='vigor'){const a=P.mhp*.2;P.mhp+=a;P.hp+=a}if(k==='swift')P.sp*=1.1;
  SV.picks=null;svBuzz(10);if(SV.phase==='pick'){SV.phase='run';SV.last=performance.now()}if(SV.queue>0){SV.queue--;svOffer()}svHud(true)}
 /* the weapon in your hand */
@@ -89,7 +97,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  /* what comes */
  if(!SV.boss){const m=svM();let mult=1;
   if(!SV.deep){const AL=SV.len/SV_ACTS,a=svActN(),rem=(a+1)*AL-SV.t,last=a===SV_ACTS-1,lull=last?8:10,pk=clamp(AL*.22,20,50);
-   if(a>SV.act){SV.act=a;const r=SV.run;r.bank={n:r.loot.length,gold:r.gold};P.hp=Math.min(P.mhp,P.hp+P.mhp*.1);svSay(`Act ${a+1} of ${SV_ACTS}. What you carry is safe now.`);svHud(true)}
+   if(a>SV.act){SV.act=a;const r=SV.run;r.bank={n:r.loot.length,gold:r.gold};P.hp=Math.min(P.mhp,P.hp+P.mhp*.1);svSay(`Act ${a+1} of ${SV_ACTS}. What you carry is safe now.`);svSnap();svHud(true)}
    if(rem<=lull)mult=last?0:.12;else if(rem<=lull+pk){mult=2.2;if(SV.peak<a){SV.peak=a;svRing('grunt',12+Math.floor(m*2),SV.view+40);
      if(!last){SV.eliteN++;const an=Math.random()*6.283;svSpawn('elite',clamp(P.x+Math.cos(an)*(SV.view+80),40,SV_W-40),clamp(P.y+Math.sin(an)*(SV.view+80),40,SV_H-40));svSay('Something larger has noticed you.')}else svSay('They come from every side.')}}}
   SV.mult=mult;SV.acc+=(1.5+m*.42+(SV.deep?3:0))*mult*dt;while(SV.acc>=1){SV.acc--;if(SV.E.length<SV_CAP){const a=Math.random()*6.283,d=SV.view+60+Math.random()*120;svSpawn(svKind(),clamp(P.x+Math.cos(a)*d,20,SV_W-20),clamp(P.y+Math.sin(a)*d,20,SV_H-20))}}
@@ -141,7 +149,7 @@ function svEnd(how){const r=SV.run,m=me(),P=SV.P;if(!r||S.p.run!==r){svClose();r
   res('Carried out',kept.length||bk.gold?'You wake outside, on the grass, holding what you had made safe before the last act and nothing after it.':'You wake outside, on the grass, with nothing you found in there and no memory of who carried you.',`Health low${kept.length||bk.gold?` · Kept: ${bk.gold} gold${kept.length?' · '+kept.map(i=>i.n).join(' · '):''}`:' · Everything from this gate is lost'}`);prog()}
  else{r.done=how==='win';finishRun(how==='win')}draw()}
 function svAct(x){if(!SV.on)return;const[a,v]=x.split(':');
- if(a==='pick'&&SV.phase==='pick')return svTake(v);if(a==='pause'&&SV.phase==='run'){SV.phase='pause';return svHud(true)}if(a==='resume'&&SV.phase==='pause'){SV.phase='run';SV.last=performance.now();return svHud(true)}
+ if(a==='pick'&&SV.phase==='pick')return svTake(v);if(a==='pause'&&SV.phase==='run'){SV.phase='pause';svSnap(true);return svHud(true)}if(a==='resume'&&SV.phase==='pause'){SV.phase='run';SV.last=performance.now();return svHud(true)}
  if(a==='leave'&&SV.phase==='pause')return svEnd('leave');if(a==='end'&&SV.phase==='end')return svEnd(SV.dead?'dead':'win');
  if(SV.phase==='ask'){if(a==='seal')return svWin();if(a==='down'){const r=SV.run;r.deep=1;r.base*=1.4;r.name='the depths of the '+r.name;SV.deep=true;SV.q=clamp(r.base/Math.max(1,power(me())),.35,3.5);SV.bossAt=SV.t+SV_DEEP;SV.phase='run';SV.P.hp=Math.min(SV.P.mhp,SV.P.hp+SV.P.mhp*.4);note('You go down past the place where the gate should have ended.','up');svSay('The stair goes down. Three minutes to the Heart.');return svHud(true)}}}
 /* ---------- screen ---------- */
@@ -158,13 +166,13 @@ function svDom(){if(SV.el)return;const d=document.createElement('div');d.id='sur
  cv.addEventListener('pointermove',e=>{if(!down||e.pointerId!==down.id)return;const dx=e.clientX-down.x,dy=e.clientY-down.y,dd=Math.hypot(dx,dy),k=dd<8?0:Math.min(1,(dd-8)/24);SV.joy={ox:down.x,oy:down.y,dx:dx/(dd||1)*k,dy:dy/(dd||1)*k,kx:dx/(dd||1)*Math.min(1,dd/50),ky:dy/(dd||1)*Math.min(1,dd/50)}});
  const up=e=>{if(down&&e.pointerId===down.id){down=null;if(SV.joy&&(SV.joy.dx||SV.joy.dy)){SV.gv=[SV.joy.dx,SV.joy.dy];SV.grace=.1}SV.joy=null}};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
  const key=(e,v)=>{if(!SV.on)return;const k={ArrowUp:'u',w:'u',W:'u',ArrowDown:'d',s:'d',S:'d',ArrowLeft:'l',a:'l',A:'l',ArrowRight:'r',d:'r',D:'r'}[e.key];if(k){SV.keys[k]=v;e.preventDefault()}else if(v&&(e.key==='Escape'||e.key==='p'))svAct(SV.phase==='pause'?'resume':'pause');else if(v&&SV.phase==='pick'&&'123'.includes(e.key)&&SV.picks[+e.key-1])svTake(SV.picks[+e.key-1])};
- window.addEventListener('keydown',e=>key(e,1));window.addEventListener('keyup',e=>key(e,0));window.addEventListener('resize',()=>{SV.W=0});document.addEventListener('visibilitychange',()=>{if(document.hidden&&SV.on&&SV.phase==='run')svAct('pause')})}
+ window.addEventListener('keydown',e=>key(e,1));window.addEventListener('keyup',e=>key(e,0));window.addEventListener('resize',()=>{SV.W=0});document.addEventListener('visibilitychange',()=>{if(document.hidden&&SV.on&&SV.phase!=='run')svSnap(true);if(document.hidden&&SV.on&&SV.phase==='run')svAct('pause')})}
 const svClock=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 function svHud(full){if(!SV.el||SV.bot)return;const P=SV.P,top=SV.el.querySelector('#svtop'),b=SV.boss;
  if(full||!top.firstChild){top.innerHTML=`<span class="t" id="svt"></span><div class="bars"><div class="bar hp"><i id="svhp"></i></div><div class="bar ${b?'bs':'xp'}"><i id="svxp"></i></div><span id="svobj"></span></div><button data-a="surv" data-x="pause">Pause</button>`;
   const pn=SV.el.querySelector('#svpanel'),r=SV.run,ob=`Chests ${SV.chests.filter(c=>c.open).length}/${SV.chests.length} · Secrets ${SV.secrets.filter(s=>s.done).length}/${SV.secrets.length}`;let h='';
   if(SV.phase==='pick')h=`<h2>Level ${SV.lv}</h2><p>Choose a gift. It lasts until you leave the gate.</p><div class="opts">${SV.picks.map((k,i)=>`<button data-a="surv" data-x="pick:${k}"><strong>${SVU[k][0]}${svUp(k)?' '+(svUp(k)+1):''}</strong><small>${SVU[k][1]}</small></button>`).join('')}</div>`;
-  else if(SV.phase==='pause')h=`<h2>Paused</h2><p>${esc(r.name)}. ${ob}. ${SV.kills} killed. Found so far: ${r.loot.length} thing${r.loot.length===1?'':'s'} and ${r.gold} gold.</p><div class="opts"><button data-a="surv" data-x="resume"><strong>Go on</strong></button><button data-a="surv" data-x="leave"><strong>Leave with what you have</strong><small>The gate stays uncleared</small></button></div>`;
+  else if(SV.phase==='pause')h=`<h2>Paused</h2><p>${esc(r.name)}. ${SV.boss?'The lord is here':SV.deep?'The depths':`Act ${SV.act+1} of ${SV_ACTS}, ${svClock(SV.bossAt-SV.t)} to the lord`}. ${ob}. ${SV.kills} killed. Found so far: ${r.loot.length} thing${r.loot.length===1?'':'s'} and ${r.gold} gold.</p><div class="opts"><button data-a="surv" data-x="resume"><strong>Go on</strong></button><button data-a="surv" data-x="leave"><strong>Leave with what you have</strong><small>The gate stays uncleared</small></button></div>`;
   else if(SV.phase==='ask')h=`<h2>The lord is dead. Something under it is not</h2><p>Where it fell, the floor has opened on a stair going down. Whatever is at the bottom is what the gate grew around, and it is far stronger than what you just killed.</p><div class="opts"><button data-a="surv" data-x="down"><strong>Go down</strong><small>Three more minutes, harder, then the Heart of the Gate. A relic, if you live</small></button><button data-a="surv" data-x="seal"><strong>Seal the gate</strong><small>Take what you have</small></button></div>`;
   else if(SV.phase==='end')h=SV.dead?`<h2 style="color:var(--hot)">You fall</h2><p>Level ${SV.lv}, ${svClock(SV.t)} inside, ${SV.kills} killed. ${r.bank&&(r.bank.n||r.bank.gold)?`You keep what was safe: ${r.bank.n} thing${r.bank.n===1?'':'s'} and ${r.bank.gold} gold. The rest stays in there.`:'What you found stays in there.'}</p><div class="opts"><button data-a="surv" data-x="end"><strong>Wake outside</strong></button></div>`
    :`<h2>The gate is yours</h2><p>Level ${SV.lv}, ${SV.kills} killed. ${ob}.${SV.bonus?` You left nothing unfound: ${esc(SV.bonus)} as well.`:' Some of it stayed hidden.'}</p><div class="opts"><button data-a="surv" data-x="end"><strong>Walk out</strong><small>${r.loot.length} thing${r.loot.length===1?'':'s'} and ${r.gold} gold</small></button></div>`;
@@ -174,7 +182,7 @@ function svHud(full){if(!SV.el||SV.bot)return;const P=SV.P,top=SV.el.querySelect
  q('#svt').textContent=b?'':svClock(SV.bossAt-SV.t);q('#svhp').style.width=clamp(P.hp/P.mhp*100,0,100)+'%';q('#svxp').style.width=(b?clamp(b.hp/b.mhp*100,0,100):clamp(SV.xp/SV.need*100,0,100))+'%';
  const m=SV.el.querySelector('#svmsg');m.textContent=SV.msgT>0?SV.msg:b?b.n:''}
 function svFrame(now){if(!SV.on)return;SV.raf=requestAnimationFrame(svFrame);const dt=Math.min(.05,(now-SV.last)/1000)*SV.rate;SV.last=now;if(!S||!S.p||S.p.run!==SV.run)return svClose();
- const had=!!SV.boss;let left=dt;if(SV.stop>0){SV.stop-=dt;left=0}while(left>1e-4){const d=Math.min(.033,left);svStep(d);left-=d}if(had!==!!SV.boss)svHud(true);svDraw();svHud()}
+ const had=!!SV.boss;let left=dt;if(SV.stop>0){SV.stop-=dt;left=0}while(left>1e-4){const d=Math.min(.033,left);svStep(d);left-=d}if(had!==!!SV.boss)svHud(true);if(SV.phase==='run'&&SV.t-(SV.snapT||0)>15)svSnap();svDraw();svHud()}
 function svDraw(){const cv=SV.el.querySelector('canvas'),P=SV.P;if(!SV.W||SV.W!==innerWidth||SV.H!==innerHeight){SV.W=innerWidth;SV.H=innerHeight;SV.dpr=Math.min(2,devicePixelRatio||1);cv.width=Math.round(SV.W*SV.dpr);cv.height=Math.round(SV.H*SV.dpr);SV.z=clamp(Math.min(SV.W/900,SV.H/520),.45,1.4);SV.view=Math.hypot(SV.W,SV.H)/2/SV.z}
  const g=cv.getContext('2d'),z=SV.z*SV.dpr,vw=SV.W/SV.z,vh=SV.H/SV.z;let cx=P.x-vw/2,cy=P.y-vh/2;if(SV.tr>0&&!svCalm()){const a=SV.tr*SV.tr*6/SV.z,n=performance.now()/1000;cx+=a*Math.sin(n*61)*Math.cos(n*23);cy+=a*Math.sin(n*47+1.3)*Math.cos(n*31)}g.setTransform(1,0,0,1,0,0);g.fillStyle='#0d0a08';g.fillRect(0,0,cv.width,cv.height);g.setTransform(z,0,0,z,-cx*z,-cy*z);
  g.fillStyle=SV.deep?'#241a2c':'#2a2620';g.fillRect(0,0,SV_W,SV_H);g.strokeStyle='#ffffff0d';g.lineWidth=1;g.beginPath();for(let x=Math.max(0,Math.floor(cx/80)*80);x<Math.min(SV_W,cx+vw);x+=80){g.moveTo(x,Math.max(0,cy));g.lineTo(x,Math.min(SV_H,cy+vh))}for(let y=Math.max(0,Math.floor(cy/80)*80);y<Math.min(SV_H,cy+vh);y+=80){g.moveTo(Math.max(0,cx),y);g.lineTo(Math.min(SV_W,cx+vw),y)}g.stroke();
@@ -202,7 +210,7 @@ function svDraw(){const cv=SV.el.querySelector('canvas'),P=SV.P;if(!SV.W||SV.W!=
  if(SV.joy&&(SV.joy.dx||SV.joy.dy)){g.strokeStyle='#fff5';g.lineWidth=2;g.beginPath();g.arc(SV.joy.ox,SV.joy.oy,50,0,7);g.stroke();g.fillStyle='#fff4';g.beginPath();g.arc(SV.joy.ox+SV.joy.kx*50,SV.joy.oy+SV.joy.ky*50,20,0,7);g.fill()}}
 /* ---------- into the game: a gate is entered this way; the Tower keeps its old floors ---------- */
 {const e0=enterGate;enterGate=function(i){e0(i);const r=S.p&&S.p.run;if(r&&r.kind==='gate'&&!S.p.battle){r.cur={t:'surv',mon:r.cur&&r.cur.mon||pick(MON)};svOpen(r)}};
- const r0=roomAct;roomAct=function(a){const r=S.p.run;if(r&&r.cur&&r.cur.t==='surv'&&a==='again')return svOpen(r);return r0(a)}}
+ const r0=roomAct;roomAct=function(a){const r=S.p.run;if(r&&r.cur&&r.cur.t==='surv'&&a==='again')return svOpen(r);if(r&&r.cur&&r.cur.t==='surv'&&a==='back')return svOpen(r,true);return r0(a)}}
 Object.assign(A,{surv(x){svAct(x)}});
 /* the gate seen from outside: how long, and how it stands against you */
 const svWord=q=>q<.6?'far beneath you':q<.9?'within your strength':q<1.15?'an even fight':q<1.5?'hard':'deadly';

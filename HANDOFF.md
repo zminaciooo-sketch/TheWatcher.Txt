@@ -355,3 +355,14 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - **Numbers after this cycle** (stand-in, wins out of runs at 0.7, 1.0 and 1.4 of your power): rank E 8/8, 8/8, 5/8; rank C at 1.0 and 1.4: 5/6, 3/6; rank A at 1.0 and 1.4: 4/4, 4/4 (the earlier 1/4 at 1.4 was also four runs, so treat rank A at 1.4 as unknown). The shortest gate's clock was eased once more (`SV.k` reaches minute 8, not 9).
 - **Checks.** New smoke line: "a blow flashes and pushes, a wound shakes the screen, and the shake can be turned off". The stick, the red edge and the HUD refresh were checked once in a headless browser with real touch events, not on a phone.
 - **Not done.** No pooled objects yet: `svStep` still builds a Map and filters arrays every frame. Sounds were not heard by anyone; they are synthesised and their loudness is a guess. Hit-stop and shake amounts are starting values.
+
+### A gate waits for you (cycle 5)
+
+`www/surv.js`, and the gate-mouth card in `www/ui.js`.
+
+- `svSnap(store)` copies the arena onto the run as `run.snap` (plain data: the fields in `SV_SNAPK`, the enemies, shots, warnings on the floor, and where the lord is in the list). References are turned into numbers on the way out (`e.altar` to an index into `SV.secrets`, a warning's `mover` to a flag) and back into objects in `svLoad`. `SV_SNAPV` is the format number; a snapshot with another number is ignored and the gate starts over. Add a field to `SV_SNAPK` when you add state to `SV` that must survive.
+- It is taken at every level-up, every new act, every pause, when the app is hidden, and every fifteen seconds of play. With `store` it also calls `saveGame()` (level-up, pause, hidden); the others only update the run in memory and reach storage with the next save.
+- The gate-mouth card (the one a save opens on if the app closed inside a gate) offers "Back to where you were" (`roomAct('back')`, which is `svOpen(run,true)`) above "Start it over". Coming back always lands on the pause panel, or on the gift choice if that was open.
+- Measured in a headless browser on a new world: the save is about 174,000 characters and takes 4 ms, so saving at each level-up is not felt there. A long life will be larger; not measured.
+- **Check.** New smoke line: "a gate left in the middle waits as it was, lord and all" (the state goes through JSON, as a save does, with the lord mid-charge and an altar's creature alive). Also done once by hand in the headless browser: hide the page, reload, load the slot, go back in.
+- **Not done.** A gate closed on the "The gate is yours" panel before "Walk out" is pressed comes back up to fifteen seconds before the lord died. The title screen still needs one tap on the save to continue. Closing the app without it ever being hidden (a crash) loses up to one level's worth of play.

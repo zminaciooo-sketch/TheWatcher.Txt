@@ -2,6 +2,27 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 5, 29 December 2026: a gate waits for you
+
+**What I did.** A gate is now remembered as it stands. Take a call, switch apps, or close the game: when you come back, the save opens at the gate's mouth with "Back to where you were" as the first button, and you return paused at the same second, with the same enemies, level, gifts and the lord mid-swing if it was there. "Start it over" is still offered.
+
+**Why.** Two separate research reports called this the largest gap for a phone (R1, R11), and Android's own quality guidance is that leaving and returning must put you where you were (R1, R15). Before this, closing the app at minute fourteen cost fourteen minutes.
+
+**Measured.** In the headless browser: hide the page at 2:20 of a gate, reload, load the save, go back in: same time, same level, same 38 enemies. Saving a new world takes 4 ms there. All automatic checks pass, with a new one for this.
+
+**Departed from.** Nothing.
+
+**What to try** (build from the earlier run is older than this change; a new one is noted below).
+1. In a gate, press the home button in the middle of a fight, open something else, come back. You should be paused where you were.
+2. In a gate, swipe the game away entirely. Open it, tap your save. "Back to where you were" should be there and should work.
+3. Do it once while the lord is attacking.
+
+**Not done or not sure.** If you close the game on the victory panel before pressing "Walk out", you come back a few seconds before the lord died. A crash (not a normal close) can lose up to about twenty seconds.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 15%. Stop line is 75%.
+
+**Next.** Item 4: a named person as the reason for a gate and the consequence of it. This touches the cast, so I will read how the cast and its requests work before changing anything, and go back to the research on storylets first.
+
 ## Cycle 4, 29 December 2026: how the gate feels and reads
 
 **What I did.** Still no artwork, but the circles now behave like things.
@@ -21,7 +42,7 @@ Newest entry first. One entry per work cycle. Written for the owner to read on a
 
 **Departed from.** Nothing new.
 
-**What to try. A build is being made from this branch (see the run noted below).**
+**What to try.** A build was started from this branch: Actions run 52638011842 ("Android APK"). It has cycles 3 and 4, not the later ones.
 1. Start a new life, tap any gate marker on the map (purple teardrops), ride to it, step through. Before stepping in: does the card tell you clearly how long it is and how hard?
 2. Play one E-rank gate to the end. Was there something to hit in the first two seconds? Did it feel crowded at the three peaks and calm between? Was about six minutes right, too long, too short?
 3. Die on purpose in act two or three. Did you keep what the game said you would?
