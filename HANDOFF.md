@@ -290,3 +290,9 @@ The owner asked for depth: "real connections, the world needs to feel alive", a 
 - **Place.** People stay in their own town or village when at home, stand at their own door in the walking view, and companions speak up when you bring them home or near someone they are tied to.
 
 **Not done, in rough order of value.** Looks are still random (a `look` field is read if given; nobody has one yet). Requests are one per person and do not chain. The stories have no endings of their own: beats stop and the world carries on. Nothing in a gate arena refers to the cast yet (Kestrel's brother, Ivo's heart). The company have no requests. Children and marriages of cast members are left to the old simulation.
+
+## Artwork production pilot (29 December 2026)
+
+The artwork manager's working inventory is `reports/Artwork production backlog.md`, regenerated from the current manifest and slot reports by `python3 tools/art-production/backlog.py`. The current branch remains the working branch; do not merge to main or overwrite other contributors' changes.
+
+First pilot: one original 2×2 sheet, four newly registered v2 face plates (`face/sharp.png`, `face/round.png` for m and f). Existing oval and colour processing unchanged. Original sheet, extraction tooling, test and actual rendered comparison are in `tools/art-production/`. All twelve controlled exact-match v2 portraits render with the selected layer and distinct output; the random portrait gallery renders and the full `tools/smoke.js` suite passes. Facial-plane variation is visible but modest; stronger distinct anatomy and different eye shapes are the next target, not a bulk generation gate pass. No phone testing. Face/eye Batch 1 has 20 remaining files at this checkpoint. Complete Batch 1 and inspect the real gallery before moving to outfits. The skills/items report has 171 registered slots and none filled yet; stay with the approved portrait-first order.

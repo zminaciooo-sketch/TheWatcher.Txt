@@ -1,0 +1,381 @@
+# Artwork production backlog
+
+Source of truth: latest HANDOFF.md, ART.md, reports/Portrait art brief.md, and generated reports/Art slots.md. Run this after rebuilding the manifest. Existing-file status is not a new artistic approval; review all new assets before checking them in.
+
+Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item/worn art by coverage and current handoff priorities. No duplicate generation, no renderer/gameplay changes without need.
+
+| Batch | Files present | Remaining |
+|---|---:|---:|
+| 1. Faces and eyes | 4/24 | 20 |
+| 2. Everyday outfits | 0/20 | 20 |
+| 3. Distinct hair | 0/17 | 17 |
+| 4. Remaining listed portrait layers | 26/111 | 85 |
+| 5. Skill icons | 0/54 | 54 |
+| 6. Items and relics | 0/39 | 39 |
+| 7. Worn gear | 0/78 | 78 |
+
+## Exact registered filenames
+
+### 1. Faces and eyes
+- [ ] `part/v2/f/eyes/droopy.png`
+- [ ] `part/v2/f/eyes/droopy.tint.png`
+- [ ] `part/v2/f/eyes/narrow.png`
+- [ ] `part/v2/f/eyes/narrow.tint.png`
+- [ ] `part/v2/f/eyes/round.png`
+- [ ] `part/v2/f/eyes/round.tint.png`
+- [ ] `part/v2/f/eyes/wide.png`
+- [ ] `part/v2/f/eyes/wide.tint.png`
+- [ ] `part/v2/f/face/long.png`
+- [x] `part/v2/f/face/round.png`
+- [x] `part/v2/f/face/sharp.png`
+- [ ] `part/v2/f/face/square.png`
+- [ ] `part/v2/m/eyes/droopy.png`
+- [ ] `part/v2/m/eyes/droopy.tint.png`
+- [ ] `part/v2/m/eyes/narrow.png`
+- [ ] `part/v2/m/eyes/narrow.tint.png`
+- [ ] `part/v2/m/eyes/round.png`
+- [ ] `part/v2/m/eyes/round.tint.png`
+- [ ] `part/v2/m/eyes/wide.png`
+- [ ] `part/v2/m/eyes/wide.tint.png`
+- [ ] `part/v2/m/face/long.png`
+- [x] `part/v2/m/face/round.png`
+- [x] `part/v2/m/face/sharp.png`
+- [ ] `part/v2/m/face/square.png`
+
+### 2. Everyday outfits
+- [ ] `part/v2/f/fit/cloak.png`
+- [ ] `part/v2/f/fit/cloak.tint.png`
+- [ ] `part/v2/f/fit/coat.png`
+- [ ] `part/v2/f/fit/coat.tint.png`
+- [ ] `part/v2/f/fit/gown.png`
+- [ ] `part/v2/f/fit/gown.tint.png`
+- [ ] `part/v2/f/fit/rags.png`
+- [ ] `part/v2/f/fit/rags.tint.png`
+- [ ] `part/v2/f/fit/robe.png`
+- [ ] `part/v2/f/fit/robe.tint.png`
+- [ ] `part/v2/m/fit/cloak.png`
+- [ ] `part/v2/m/fit/cloak.tint.png`
+- [ ] `part/v2/m/fit/coat.png`
+- [ ] `part/v2/m/fit/coat.tint.png`
+- [ ] `part/v2/m/fit/gown.png`
+- [ ] `part/v2/m/fit/gown.tint.png`
+- [ ] `part/v2/m/fit/rags.png`
+- [ ] `part/v2/m/fit/rags.tint.png`
+- [ ] `part/v2/m/fit/robe.png`
+- [ ] `part/v2/m/fit/robe.tint.png`
+
+### 3. Distinct hair
+- [ ] `part/v2/f/hb/bob.png`
+- [ ] `part/v2/f/hb/braid.png`
+- [ ] `part/v2/f/hb/bun.png`
+- [ ] `part/v2/f/hb/mane.png`
+- [ ] `part/v2/f/hb/ponytail.png`
+- [ ] `part/v2/f/hf/fringe.png`
+- [ ] `part/v2/f/hf/hime.png`
+- [ ] `part/v2/f/hf/sidepart.png`
+- [ ] `part/v2/m/hb/bob.png`
+- [ ] `part/v2/m/hb/braid.png`
+- [ ] `part/v2/m/hb/bun.png`
+- [ ] `part/v2/m/hb/mane.png`
+- [ ] `part/v2/m/hb/ponytail.png`
+- [ ] `part/v2/m/hf/buzz.png`
+- [ ] `part/v2/m/hf/sidepart.png`
+- [ ] `part/v2/m/hf/slick.png`
+- [ ] `part/v2/m/hf/spiky.png`
+
+### 4. Remaining listed portrait layers
+- [ ] `part/v2/f/acc/blindfold.png`
+- [ ] `part/v2/f/acc/earring.png`
+- [ ] `part/v2/f/acc/eyepatch.png`
+- [ ] `part/v2/f/acc/glasses.png`
+- [ ] `part/v2/f/acc/mask.png`
+- [ ] `part/v2/f/acc/monocle.png`
+- [ ] `part/v2/f/beard/full.png`
+- [ ] `part/v2/f/beard/goatee.png`
+- [ ] `part/v2/f/beard/mustache.png`
+- [ ] `part/v2/f/beard/stubble.png`
+- [ ] `part/v2/f/brow/arched.png`
+- [ ] `part/v2/f/brow/slashed.png`
+- [x] `part/v2/f/brow/straight.png`
+- [ ] `part/v2/f/brow/thick.png`
+- [ ] `part/v2/f/brow/thin.png`
+- [ ] `part/v2/f/ears/beast.png`
+- [ ] `part/v2/f/ears/elf.png`
+- [x] `part/v2/f/eyes/sharp.png`
+- [x] `part/v2/f/eyes/sharp.tint.png`
+- [x] `part/v2/f/face/oval.png`
+- [x] `part/v2/f/fit/armor.png`
+- [x] `part/v2/f/fit/armor.tint.png`
+- [x] `part/v2/f/fit/tunic.png`
+- [x] `part/v2/f/fit/tunic.tint.png`
+- [ ] `part/v2/f/hb/cascade.png`
+- [x] `part/v2/f/hb/long.png`
+- [ ] `part/v2/f/hb/twin.png`
+- [ ] `part/v2/f/hb/wavy.png`
+- [ ] `part/v2/f/head/circlet.png`
+- [ ] `part/v2/f/head/crown.png`
+- [ ] `part/v2/f/head/demonhorns.png`
+- [ ] `part/v2/f/head/hairpin.png`
+- [ ] `part/v2/f/head/halo.png`
+- [ ] `part/v2/f/head/hat.png`
+- [ ] `part/v2/f/head/headband.png`
+- [ ] `part/v2/f/head/hood.png`
+- [ ] `part/v2/f/head/horns.png`
+- [ ] `part/v2/f/hf/buzz.png`
+- [x] `part/v2/f/hf/curtain.png`
+- [ ] `part/v2/f/hf/messy.png`
+- [x] `part/v2/f/hf/short.png`
+- [ ] `part/v2/f/hf/slick.png`
+- [ ] `part/v2/f/hf/spiky.png`
+- [ ] `part/v2/f/hf/swept.png`
+- [x] `part/v2/f/lips/neutral.png`
+- [ ] `part/v2/f/mark/blush.png`
+- [ ] `part/v2/f/mark/cheekscar.png`
+- [ ] `part/v2/f/mark/freckles.png`
+- [ ] `part/v2/f/mark/mole.png`
+- [ ] `part/v2/f/mark/rune.png`
+- [ ] `part/v2/f/mark/scar.png`
+- [ ] `part/v2/f/mark/tattoo.png`
+- [ ] `part/v2/f/mark/warpaint.png`
+- [ ] `part/v2/f/nose/button.png`
+- [ ] `part/v2/f/nose/hook.png`
+- [x] `part/v2/f/nose/line.png`
+- [ ] `part/v2/m/acc/blindfold.png`
+- [ ] `part/v2/m/acc/earring.png`
+- [ ] `part/v2/m/acc/eyepatch.png`
+- [ ] `part/v2/m/acc/glasses.png`
+- [ ] `part/v2/m/acc/mask.png`
+- [ ] `part/v2/m/acc/monocle.png`
+- [ ] `part/v2/m/beard/full.png`
+- [ ] `part/v2/m/beard/goatee.png`
+- [ ] `part/v2/m/beard/mustache.png`
+- [ ] `part/v2/m/beard/stubble.png`
+- [ ] `part/v2/m/brow/arched.png`
+- [ ] `part/v2/m/brow/slashed.png`
+- [x] `part/v2/m/brow/straight.png`
+- [ ] `part/v2/m/brow/thick.png`
+- [ ] `part/v2/m/brow/thin.png`
+- [ ] `part/v2/m/ears/beast.png`
+- [ ] `part/v2/m/ears/elf.png`
+- [x] `part/v2/m/eyes/sharp.png`
+- [x] `part/v2/m/eyes/sharp.tint.png`
+- [x] `part/v2/m/face/oval.png`
+- [x] `part/v2/m/fit/armor.png`
+- [x] `part/v2/m/fit/armor.tint.png`
+- [x] `part/v2/m/fit/tunic.png`
+- [x] `part/v2/m/fit/tunic.tint.png`
+- [ ] `part/v2/m/hb/cascade.png`
+- [x] `part/v2/m/hb/long.png`
+- [ ] `part/v2/m/hb/twin.png`
+- [ ] `part/v2/m/hb/wavy.png`
+- [ ] `part/v2/m/head/circlet.png`
+- [ ] `part/v2/m/head/crown.png`
+- [ ] `part/v2/m/head/demonhorns.png`
+- [ ] `part/v2/m/head/hairpin.png`
+- [ ] `part/v2/m/head/halo.png`
+- [ ] `part/v2/m/head/hat.png`
+- [ ] `part/v2/m/head/headband.png`
+- [ ] `part/v2/m/head/hood.png`
+- [ ] `part/v2/m/head/horns.png`
+- [ ] `part/v2/m/hf/curtain.png`
+- [ ] `part/v2/m/hf/fringe.png`
+- [ ] `part/v2/m/hf/hime.png`
+- [ ] `part/v2/m/hf/messy.png`
+- [x] `part/v2/m/hf/short.png`
+- [x] `part/v2/m/hf/swept.png`
+- [x] `part/v2/m/lips/neutral.png`
+- [ ] `part/v2/m/mark/blush.png`
+- [ ] `part/v2/m/mark/cheekscar.png`
+- [ ] `part/v2/m/mark/freckles.png`
+- [ ] `part/v2/m/mark/mole.png`
+- [ ] `part/v2/m/mark/rune.png`
+- [ ] `part/v2/m/mark/scar.png`
+- [ ] `part/v2/m/mark/tattoo.png`
+- [ ] `part/v2/m/mark/warpaint.png`
+- [ ] `part/v2/m/nose/button.png`
+- [ ] `part/v2/m/nose/hook.png`
+- [x] `part/v2/m/nose/line.png`
+
+### 5. Skill icons
+- [ ] `skill/aegis.png`
+- [ ] `skill/antid.png`
+- [ ] `skill/blizz.png`
+- [ ] `skill/burn.png`
+- [ ] `skill/cauter.png`
+- [ ] `skill/chain.png`
+- [ ] `skill/drain.png`
+- [ ] `skill/drum.png`
+- [ ] `skill/ember.png`
+- [ ] `skill/exec.png`
+- [ ] `skill/eye.png`
+- [ ] `skill/frenzy.png`
+- [ ] `skill/frost.png`
+- [ ] `skill/gale.png`
+- [ ] `skill/glory.png`
+- [ ] `skill/grave.png`
+- [ ] `skill/hex.png`
+- [ ] `skill/iron.png`
+- [ ] `skill/judg.png`
+- [ ] `skill/kindle.png`
+- [ ] `skill/mark.png`
+- [ ] `skill/memory.png`
+- [ ] `skill/mend.png`
+- [ ] `skill/miasma.png`
+- [ ] `skill/mirror.png`
+- [ ] `skill/mist.png`
+- [ ] `skill/pact.png`
+- [ ] `skill/phoenix.png`
+- [ ] `skill/plague.png`
+- [ ] `skill/rally.png`
+- [ ] `skill/rebirth.png`
+- [ ] `skill/rime.png`
+- [ ] `skill/rlance.png`
+- [ ] `skill/slash.png`
+- [ ] `skill/smite.png`
+- [ ] `skill/smoke.png`
+- [ ] `skill/spark.png`
+- [ ] `skill/static.png`
+- [ ] `skill/step.png`
+- [ ] `skill/storm.png`
+- [ ] `skill/sun.png`
+- [ ] `skill/surge.png`
+- [ ] `skill/tempest.png`
+- [ ] `skill/thousand.png`
+- [ ] `skill/tide.png`
+- [ ] `skill/unmake.png`
+- [ ] `skill/veil.png`
+- [ ] `skill/venom.png`
+- [ ] `skill/volley.png`
+- [ ] `skill/ward.png`
+- [ ] `skill/whirl.png`
+- [ ] `skill/winter.png`
+- [ ] `skill/wrath.png`
+- [ ] `skill/zero.png`
+
+### 6. Items and relics
+- [ ] `item/amulet.png`
+- [ ] `item/ashenmantle.png`
+- [ ] `item/battlerobe.png`
+- [ ] `item/bow.png`
+- [ ] `item/bracer.png`
+- [ ] `item/calamityheart.png`
+- [ ] `item/chainmail.png`
+- [ ] `item/daggers.png`
+- [ ] `item/deeproad.png`
+- [ ] `item/earring.png`
+- [ ] `item/emptythrone.png`
+- [ ] `item/fan.png`
+- [ ] `item/firstsilence.png`
+- [ ] `item/gatefang.png`
+- [ ] `item/glaive.png`
+- [ ] `item/heartstring.png`
+- [ ] `item/hollowshroud.png`
+- [ ] `item/kingsseal.png`
+- [ ] `item/lanternheart.png`
+- [ ] `item/laststair.png`
+- [ ] `item/leathers.png`
+- [ ] `item/longsword.png`
+- [ ] `item/oathkeeper.png`
+- [ ] `item/plate.png`
+- [ ] `item/prayerspear.png`
+- [ ] `item/ring.png`
+- [ ] `item/saber.png`
+- [ ] `item/scale.png`
+- [ ] `item/seal.png`
+- [ ] `item/skysplitter.png`
+- [ ] `item/spear.png`
+- [ ] `item/staff.png`
+- [ ] `item/stairbrand.png`
+- [ ] `item/talisman.png`
+- [ ] `item/wardeneye.png`
+- [ ] `item/wardenplate.png`
+- [ ] `item/windreaver.png`
+- [ ] `item/worldsedge.png`
+- [ ] `item/wrap.png`
+
+### 7. Worn gear
+- [ ] `part/v2/f/fit/ashenmantle.png`
+- [ ] `part/v2/f/fit/battlerobe.png`
+- [ ] `part/v2/f/fit/chainmail.png`
+- [ ] `part/v2/f/fit/deeproad.png`
+- [ ] `part/v2/f/fit/firstsilence.png`
+- [ ] `part/v2/f/fit/hollowshroud.png`
+- [ ] `part/v2/f/fit/leathers.png`
+- [ ] `part/v2/f/fit/plate.png`
+- [ ] `part/v2/f/fit/scale.png`
+- [ ] `part/v2/f/fit/wardenplate.png`
+- [ ] `part/v2/f/fit/wrap.png`
+- [ ] `part/v2/f/trk/amulet.png`
+- [ ] `part/v2/f/trk/bracer.png`
+- [ ] `part/v2/f/trk/calamityheart.png`
+- [ ] `part/v2/f/trk/earring.png`
+- [ ] `part/v2/f/trk/emptythrone.png`
+- [ ] `part/v2/f/trk/kingsseal.png`
+- [ ] `part/v2/f/trk/lanternheart.png`
+- [ ] `part/v2/f/trk/laststair.png`
+- [ ] `part/v2/f/trk/ring.png`
+- [ ] `part/v2/f/trk/seal.png`
+- [ ] `part/v2/f/trk/talisman.png`
+- [ ] `part/v2/f/trk/wardeneye.png`
+- [ ] `part/v2/f/wpn/bow.png`
+- [ ] `part/v2/f/wpn/daggers.png`
+- [ ] `part/v2/f/wpn/fan.png`
+- [ ] `part/v2/f/wpn/gatefang.png`
+- [ ] `part/v2/f/wpn/glaive.png`
+- [ ] `part/v2/f/wpn/heartstring.png`
+- [ ] `part/v2/f/wpn/longsword.png`
+- [ ] `part/v2/f/wpn/oathkeeper.png`
+- [ ] `part/v2/f/wpn/prayerspear.png`
+- [ ] `part/v2/f/wpn/saber.png`
+- [ ] `part/v2/f/wpn/skysplitter.png`
+- [ ] `part/v2/f/wpn/spear.png`
+- [ ] `part/v2/f/wpn/staff.png`
+- [ ] `part/v2/f/wpn/stairbrand.png`
+- [ ] `part/v2/f/wpn/windreaver.png`
+- [ ] `part/v2/f/wpn/worldsedge.png`
+- [ ] `part/v2/m/fit/ashenmantle.png`
+- [ ] `part/v2/m/fit/battlerobe.png`
+- [ ] `part/v2/m/fit/chainmail.png`
+- [ ] `part/v2/m/fit/deeproad.png`
+- [ ] `part/v2/m/fit/firstsilence.png`
+- [ ] `part/v2/m/fit/hollowshroud.png`
+- [ ] `part/v2/m/fit/leathers.png`
+- [ ] `part/v2/m/fit/plate.png`
+- [ ] `part/v2/m/fit/scale.png`
+- [ ] `part/v2/m/fit/wardenplate.png`
+- [ ] `part/v2/m/fit/wrap.png`
+- [ ] `part/v2/m/trk/amulet.png`
+- [ ] `part/v2/m/trk/bracer.png`
+- [ ] `part/v2/m/trk/calamityheart.png`
+- [ ] `part/v2/m/trk/earring.png`
+- [ ] `part/v2/m/trk/emptythrone.png`
+- [ ] `part/v2/m/trk/kingsseal.png`
+- [ ] `part/v2/m/trk/lanternheart.png`
+- [ ] `part/v2/m/trk/laststair.png`
+- [ ] `part/v2/m/trk/ring.png`
+- [ ] `part/v2/m/trk/seal.png`
+- [ ] `part/v2/m/trk/talisman.png`
+- [ ] `part/v2/m/trk/wardeneye.png`
+- [ ] `part/v2/m/wpn/bow.png`
+- [ ] `part/v2/m/wpn/daggers.png`
+- [ ] `part/v2/m/wpn/fan.png`
+- [ ] `part/v2/m/wpn/gatefang.png`
+- [ ] `part/v2/m/wpn/glaive.png`
+- [ ] `part/v2/m/wpn/heartstring.png`
+- [ ] `part/v2/m/wpn/longsword.png`
+- [ ] `part/v2/m/wpn/oathkeeper.png`
+- [ ] `part/v2/m/wpn/prayerspear.png`
+- [ ] `part/v2/m/wpn/saber.png`
+- [ ] `part/v2/m/wpn/skysplitter.png`
+- [ ] `part/v2/m/wpn/spear.png`
+- [ ] `part/v2/m/wpn/staff.png`
+- [ ] `part/v2/m/wpn/stairbrand.png`
+- [ ] `part/v2/m/wpn/windreaver.png`
+- [ ] `part/v2/m/wpn/worldsedge.png`
+
+## Deferred or unregistered work
+- Existing title, active scenes, map icons, troop cards and battle ground: already shipped per ART.md.
+- Victory, defeat and captive banners: reserved; do not generate unless used.
+- Element and synergy icon slots are reserved, not currently shown; see Art slots.md.
+- Named cast appearance presets, guilds, settlement tiles and gate enemies: review latest handoff and renderer for registered slots before creating; not counted as production-ready. Graphics explicitly parked in HANDOFF.md; do not invent artwork locations or change gameplay.
+- Optional tint masks beyond required iris and cloth pairs depend on the chosen art and renderer.
