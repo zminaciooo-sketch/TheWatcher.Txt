@@ -52,8 +52,11 @@ function mvToken(c,p,x,y,s,col,me){const k=p?p.k:'me',im=artImg('icon/party_'+(m
   if(k!=='mon'){c.fillStyle=col;c.beginPath();c.arc(-.05*s,-.78*s,.26*s,0,7);c.fill();c.stroke();c.beginPath();c.moveTo(-.3*s,-.5*s);c.lineTo(-.3*s,-1.9*s);c.stroke();c.fillStyle=col;c.beginPath();c.moveTo(-.3*s,-1.9*s);c.lineTo(.55*s,-1.68*s);c.lineTo(-.3*s,-1.38*s);c.closePath();c.fill();c.stroke()}
   else{c.fillStyle='#c59bff';c.beginPath();c.arc(.62*s,-.6*s,.07*s,0,7);c.fill()}}
  c.restore()}
-function mvLabel(c,t,x,y,col,sz){c.font=`600 ${sz||12}px Alegreya,Georgia,serif`;c.textAlign='center';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.88)';c.strokeText(t,x,y);c.fillStyle=col||'#f1e6cc';c.fillText(t,x,y)}
-function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;if(!MV.base||MV.seed!==S.seed)mvBase();mvOwn();const cp=S.camp,pp=cp.pp,z=MV.cam.z,W=MV.W,H=MV.H,m=me();
+/* labels step down out of each other's way, so a party standing on a town does not hide its name */
+function mvLabel(c,t,x,y,col,sz){sz=Math.round((sz||12)*(TSCALE[META.set.ts]??1));c.font=`600 ${sz}px Alegreya,Georgia,serif`;c.textAlign='center';
+ if(sz<17){const w=c.measureText(t).width/2+3,h=sz*.55,L=MV.lab||(MV.lab=[]);for(let n=0;n<3&&L.some(r=>Math.abs(r[0]-x)<r[2]+w&&Math.abs(r[1]-y)<r[3]+h);n++)y+=sz+1;L.push([x,y,w,h])}
+ c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.88)';c.strokeText(t,x,y);c.fillStyle=col||'#f1e6cc';c.fillText(t,x,y)}
+function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;MV.lab=[];if(!MV.base||MV.seed!==S.seed)mvBase();mvOwn();const cp=S.camp,pp=cp.pp,z=MV.cam.z,W=MV.W,H=MV.H,m=me();
  MV.cam.x=clamp(MV.cam.x,0,MW);MV.cam.y=clamp(MV.cam.y,0,MH);c.setTransform(MV.dpr,0,0,MV.dpr,0,0);c.fillStyle='#22343a';c.fillRect(0,0,W,H);
  const[ox,oy]=mvS(0,0);c.imageSmoothingEnabled=true;c.drawImage(MV.base,ox,oy,MW*z,MH*z);c.drawImage(MV.own,ox,oy,MW*z,MH*z);
  const is=clamp(z*2.7,10,19),vis=(x,y)=>x>-40&&y>-40&&x<W+40&&y<H+40;
