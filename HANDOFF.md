@@ -312,3 +312,11 @@ D-01/D-14/D-15/D-18/D-19: four new garments: `www/art/part/v2/{m,f}/fit/{robe,co
 Actual engine comparison: `tools/art-production/batch2-robe-coat-rendered.jpg`; twelve exact selected v2 portraits render for tunic/robe/coat x masculine/feminine x two skin and cloth palettes, with tested isolated cloth recolour and neutral grayscale masks. No cyan guide chroma remains in the colourbase. Gallery visually inspected, full smoke checks pass in headless Chromium; no physical-phone test. Cache ww-19 and manifest refreshed.
 
 Batch 2: 8/20 present. Total registered backlog 58/343 files present, 285 remaining. Next: `cloak`, `rags`, `gown` base and cloth masks for both sexes, then inspect the full outfit gallery before hair. Do not remake the robe/coat pair.
+
+## Portrait artwork Batch 2 complete (29 December 2026)
+
+D-01/D-14/D-15/D-18/D-19: remaining six garments now installed in `www/art/part/v2/{m,f}/fit/`: `cloak.png`, `rags.png`, `gown.png` and their six matching `.tint.png` files. Distinct travel cloaks, patched peasant clothes and ornamented court gowns use the same compatible neckline as the existing v2 portraits. No gameplay or renderer code changed; prior art retained. The source atlas and transparent extraction tool (`batch2-cloak-rags-gown-sheet.png`, `extract-outfits-grid.py`) are in `tools/art-production/`. Pale matte background was removed during extraction; no cyan guide hue survives the base, and the grayscale cloth masks leave permanent details alone.
+
+The real renderer's six-outfit comparison across both body sets and two skin/cloth colours is `tools/art-production/batch2-outfit-rendered.jpg`; all 24 exact-match portraits and ten new outfit recolour checks passed. Reviewed this plus the actual random character gallery `batch2-random-people.jpg`; major class outfits now distinguish more people. Visually, the current front/back hair choices remain the strongest similarity, so next priority is distinct hair silhouettes, Batch 3. No physical-phone check.
+
+Batch 2: 20/20 present. Total registered backlog 70/343 files present, 273 remaining. Next: men `hf/buzz`, `slick`, `spiky`, `sidepart`; women `hf/fringe`, `hime`, `sidepart`; then both sets `hb/bob`, `ponytail`, `braid`, `bun`, `mane`. Guide is reports/Portrait art brief.md. Cache ww-20, manifest and slot inventory refreshed. Full smoke checks pass in headless Chromium.

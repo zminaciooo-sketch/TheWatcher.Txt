@@ -32,3 +32,7 @@ For the pilot, local Chromium 131 was used with the repo's real Playwright scrip
 ## Batch 2 first four outfits (29 December 2026)
 
 Source `batch2-robe-coat-sheet.png`; `extract-outfits.py` splits teal fabric into grayscale tint masks and preserves natural material trim, registers shoulder edges to the matching v2 collar reference. All four robe/coat base and tint files implemented. `verify-batch2-partial.js` validates exact renderer coverage and independent cloth recolour (12 portraits) and saves `batch2-robe-coat-rendered.jpg`. Full smoke tests and art-slot inventory processed; no gameplay or renderer code changed.
+
+## Batch 2 completed (29 December 2026)
+
+`batch2-cloak-rags-gown-sheet.png` is the second cropped garment atlas, extracted with `extract-outfits-grid.py --names cloak rags gown` (includes background removal, shoulder alignment and independent cloth-mask split). `verify-batch2.js` validates all new outfits plus baseline in both body sets and two palettes, tests isolated cloth recolour, and renders `batch2-outfit-rendered.jpg`. `batch2-random-people.jpg` is the actual game random-character gallery, reviewed before moving to Batch 3. The full original atlas is outside the shipped app; only 12 new base/tint files ship for this part. Prior robe/coat files unchanged.
