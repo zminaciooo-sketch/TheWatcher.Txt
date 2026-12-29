@@ -12,7 +12,7 @@ Newest entry first. One entry per work cycle. Written for the owner to read on a
 
 **Departed from.** Nothing.
 
-**What to try** (build from the earlier run is older than this change; a new one is noted below).
+**What to try.** A build with everything up to here was started: Actions run 52638670956 ("Android APK") on `claude/director-vision`. The debug APK is in that run's artifacts. First do the seven things listed under cycle 4, then:
 1. In a gate, press the home button in the middle of a fight, open something else, come back. You should be paused where you were.
 2. In a gate, swipe the game away entirely. Open it, tap your save. "Back to where you were" should be there and should work.
 3. Do it once while the lord is attacking.
