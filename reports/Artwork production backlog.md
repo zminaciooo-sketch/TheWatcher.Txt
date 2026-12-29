@@ -9,7 +9,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 1. Faces and eyes | 24/24 | 0 |
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
-| 4. Remaining listed portrait layers | 27/111 | 84 |
+| 4. Remaining listed portrait layers | 53/111 | 58 |
 | 5. Skill icons | 0/54 | 54 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
@@ -94,11 +94,11 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/f/beard/goatee.png`
 - [ ] `part/v2/f/beard/mustache.png`
 - [ ] `part/v2/f/beard/stubble.png`
-- [ ] `part/v2/f/brow/arched.png`
-- [ ] `part/v2/f/brow/slashed.png`
+- [x] `part/v2/f/brow/arched.png`
+- [x] `part/v2/f/brow/slashed.png`
 - [x] `part/v2/f/brow/straight.png`
-- [ ] `part/v2/f/brow/thick.png`
-- [ ] `part/v2/f/brow/thin.png`
+- [x] `part/v2/f/brow/thick.png`
+- [x] `part/v2/f/brow/thin.png`
 - [ ] `part/v2/f/ears/beast.png`
 - [ ] `part/v2/f/ears/elf.png`
 - [x] `part/v2/f/eyes/sharp.png`
@@ -108,10 +108,10 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/f/fit/armor.tint.png`
 - [x] `part/v2/f/fit/tunic.png`
 - [x] `part/v2/f/fit/tunic.tint.png`
-- [ ] `part/v2/f/hb/cascade.png`
+- [x] `part/v2/f/hb/cascade.png`
 - [x] `part/v2/f/hb/long.png`
-- [ ] `part/v2/f/hb/twin.png`
-- [ ] `part/v2/f/hb/wavy.png`
+- [x] `part/v2/f/hb/twin.png`
+- [x] `part/v2/f/hb/wavy.png`
 - [ ] `part/v2/f/head/circlet.png`
 - [ ] `part/v2/f/head/crown.png`
 - [ ] `part/v2/f/head/demonhorns.png`
@@ -121,12 +121,12 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/f/head/headband.png`
 - [ ] `part/v2/f/head/hood.png`
 - [ ] `part/v2/f/head/horns.png`
-- [ ] `part/v2/f/hf/buzz.png`
+- [x] `part/v2/f/hf/buzz.png`
 - [x] `part/v2/f/hf/curtain.png`
-- [ ] `part/v2/f/hf/messy.png`
+- [x] `part/v2/f/hf/messy.png`
 - [x] `part/v2/f/hf/short.png`
-- [ ] `part/v2/f/hf/slick.png`
-- [ ] `part/v2/f/hf/spiky.png`
+- [x] `part/v2/f/hf/slick.png`
+- [x] `part/v2/f/hf/spiky.png`
 - [x] `part/v2/f/hf/swept.png`
 - [x] `part/v2/f/lips/neutral.png`
 - [ ] `part/v2/f/mark/blush.png`
@@ -137,8 +137,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/f/mark/scar.png`
 - [ ] `part/v2/f/mark/tattoo.png`
 - [ ] `part/v2/f/mark/warpaint.png`
-- [ ] `part/v2/f/nose/button.png`
-- [ ] `part/v2/f/nose/hook.png`
+- [x] `part/v2/f/nose/button.png`
+- [x] `part/v2/f/nose/hook.png`
 - [x] `part/v2/f/nose/line.png`
 - [ ] `part/v2/m/acc/blindfold.png`
 - [ ] `part/v2/m/acc/earring.png`
@@ -150,11 +150,11 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/m/beard/goatee.png`
 - [ ] `part/v2/m/beard/mustache.png`
 - [ ] `part/v2/m/beard/stubble.png`
-- [ ] `part/v2/m/brow/arched.png`
-- [ ] `part/v2/m/brow/slashed.png`
+- [x] `part/v2/m/brow/arched.png`
+- [x] `part/v2/m/brow/slashed.png`
 - [x] `part/v2/m/brow/straight.png`
-- [ ] `part/v2/m/brow/thick.png`
-- [ ] `part/v2/m/brow/thin.png`
+- [x] `part/v2/m/brow/thick.png`
+- [x] `part/v2/m/brow/thin.png`
 - [ ] `part/v2/m/ears/beast.png`
 - [ ] `part/v2/m/ears/elf.png`
 - [x] `part/v2/m/eyes/sharp.png`
@@ -164,10 +164,10 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/m/fit/armor.tint.png`
 - [x] `part/v2/m/fit/tunic.png`
 - [x] `part/v2/m/fit/tunic.tint.png`
-- [ ] `part/v2/m/hb/cascade.png`
+- [x] `part/v2/m/hb/cascade.png`
 - [x] `part/v2/m/hb/long.png`
-- [ ] `part/v2/m/hb/twin.png`
-- [ ] `part/v2/m/hb/wavy.png`
+- [x] `part/v2/m/hb/twin.png`
+- [x] `part/v2/m/hb/wavy.png`
 - [ ] `part/v2/m/head/circlet.png`
 - [ ] `part/v2/m/head/crown.png`
 - [ ] `part/v2/m/head/demonhorns.png`
@@ -177,10 +177,10 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/m/head/headband.png`
 - [ ] `part/v2/m/head/hood.png`
 - [ ] `part/v2/m/head/horns.png`
-- [ ] `part/v2/m/hf/curtain.png`
-- [ ] `part/v2/m/hf/fringe.png`
-- [ ] `part/v2/m/hf/hime.png`
-- [ ] `part/v2/m/hf/messy.png`
+- [x] `part/v2/m/hf/curtain.png`
+- [x] `part/v2/m/hf/fringe.png`
+- [x] `part/v2/m/hf/hime.png`
+- [x] `part/v2/m/hf/messy.png`
 - [x] `part/v2/m/hf/short.png`
 - [x] `part/v2/m/hf/swept.png`
 - [x] `part/v2/m/lips/neutral.png`
@@ -192,8 +192,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/m/mark/scar.png`
 - [ ] `part/v2/m/mark/tattoo.png`
 - [ ] `part/v2/m/mark/warpaint.png`
-- [ ] `part/v2/m/nose/button.png`
-- [ ] `part/v2/m/nose/hook.png`
+- [x] `part/v2/m/nose/button.png`
+- [x] `part/v2/m/nose/hook.png`
 - [x] `part/v2/m/nose/line.png`
 
 ### 5. Skill icons

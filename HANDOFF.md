@@ -329,6 +329,24 @@ Actual game galleries: `batch3-front-rendered.jpg`, `batch3-back-rendered.jpg`, 
 
 Batch 3: 17/17 present. Overall 88/343 registered files present, 255 remaining. Next: Batch 4 remaining parts, prioritise new brows/noses and common marks/accessories for greater exact-match coverage; see current backlog, do not redo any present assets. Cache ww-21, manifest and art-slot inventory refreshed.
 
+## Portrait artwork Batch 4: eyebrow and nose details (29 December 2026)
+
+D-01/D-14/D-15/D-18/D-19: twelve new v2 files in `www/art/part/v2/{m,f}/`: `brow/{arched,thick,thin,slashed}.png`, `nose/{button,hook}.png`. The two eyebrow pairs are registered at (217,208) and (297,208), with a deliberately clear shaved notch for slashed; nose layers are small base shadows at y=277, not replacement heads. Source atlas and processing in `tools/art-production/batch4-brow-nose-sheet.png`, `extract-brow-nose.py`; galleries in `batch4-brow-rendered.jpg`, `batch4-nose-rendered.jpg`, `batch4-details-random-people.jpg`. The 32 actual exact v2 renders passed. Nose effects are intentionally subtle since the face plate still controls facial structure.
+
+Important test fix: `tools/smoke.js` previously assumed the arched brow was absent and asserted a straight fallback. It now tests the actual populated brow, then temporarily removes that slot from the in-memory manifest and verifies fallback remains correct, restoring the list afterward. No gameplay or renderer code changed. Full smoke checks pass after updating that stale fixture.
+
+New objective coverage audit: `tools/art-production/portrait-coverage.js` samples 5,000 deterministic generated looks and checks exact v2 selection using the existing renderer's partChoose. With these 12 slots added, exact v2 coverage rises from 206/5000 (4.12%) to 1565/5000 (31.3%); 18 further looks use v1 fallback. This is a synthetic fixed-seed look sample, not the user's saved world or phone telemetry. See `portrait-coverage.json` for missing-slot frequencies; highest remaining are messy front hair, male curtain, female cascade/twin/wavy back hair, male beards, earring and elf ears. Prioritise those rather than arbitrary low-use accessories. Cache ww-22 and manifest/slot inventory refreshed.
+
+Overall 100/343 registered files present, 243 remaining. Batch 4 39/111; next complete frequent missing hair and then beard/mark/ear/accessory layers.
+
+## Portrait artwork Batch 4: all remaining hair slots (29 December 2026)
+
+D-01/D-14/D-15/D-18/D-19: 14 newly filled v2 hair files. Eight independently illustrated layers from the new atlas: m/f `hf/messy.png`, m/f `hb/{wavy,twin,cascade}.png`. Six unisex designs are reused from the approved existing layers, rescaled horizontally to the matching skull width, rather than buying more generation: female-to-male `hf/{curtain,fringe,hime}.png`; male-to-female `hf/{buzz,slick,spiky}.png`. All front and rear hairstyle slots in ART.md are now present for both body sets. Source atlas `tools/art-production/batch4-remaining-hair-sheet.png`; reproducible extraction `extract-hair-completion.py` and cross-set registration `reuse-unisex-hair.py`.
+
+Actual game galleries: `batch4-full-hair-front-rendered.jpg`, `batch4-full-hair-back-rendered.jpg`, `batch4-full-hair-random-people.jpg`. All 76 controlled exact-match v2 portraits render and recolour; all inspected, full smoke passed. The brow smoke fixture now locates the cache entry for the actual rendered URL instead of assuming it is the first cache row; other UI portraits can populate the shared cache asynchronously. No gameplay or renderer changes.
+
+Coverage audit in this run's fixed sample: exact v2 2487/5000 (49.74%) versus 1588/5000 (31.76%) with just these new hair files masked out; 16 use v1 fallback. Next highest-frequency missing slots: male beard styles, elf ears and earrings for both sets, common marks. Synthetic sample, not player telemetry. Updated `portrait-coverage.json`, inventory, cache ww-23. Total 114/343 registered files present, 229 remaining. All listed head hair slots complete. Do beards and ear/accessory layers next.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
 A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.
