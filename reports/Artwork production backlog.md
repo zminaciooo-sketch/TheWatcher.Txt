@@ -9,7 +9,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 1. Faces and eyes | 24/24 | 0 |
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
-| 4. Remaining listed portrait layers | 53/111 | 58 |
+| 4. Remaining listed portrait layers | 61/111 | 50 |
 | 5. Skill icons | 0/54 | 54 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
@@ -90,10 +90,10 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/f/acc/glasses.png`
 - [ ] `part/v2/f/acc/mask.png`
 - [ ] `part/v2/f/acc/monocle.png`
-- [ ] `part/v2/f/beard/full.png`
-- [ ] `part/v2/f/beard/goatee.png`
-- [ ] `part/v2/f/beard/mustache.png`
-- [ ] `part/v2/f/beard/stubble.png`
+- [x] `part/v2/f/beard/full.png`
+- [x] `part/v2/f/beard/goatee.png`
+- [x] `part/v2/f/beard/mustache.png`
+- [x] `part/v2/f/beard/stubble.png`
 - [x] `part/v2/f/brow/arched.png`
 - [x] `part/v2/f/brow/slashed.png`
 - [x] `part/v2/f/brow/straight.png`
@@ -146,10 +146,10 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/m/acc/glasses.png`
 - [ ] `part/v2/m/acc/mask.png`
 - [ ] `part/v2/m/acc/monocle.png`
-- [ ] `part/v2/m/beard/full.png`
-- [ ] `part/v2/m/beard/goatee.png`
-- [ ] `part/v2/m/beard/mustache.png`
-- [ ] `part/v2/m/beard/stubble.png`
+- [x] `part/v2/m/beard/full.png`
+- [x] `part/v2/m/beard/goatee.png`
+- [x] `part/v2/m/beard/mustache.png`
+- [x] `part/v2/m/beard/stubble.png`
 - [x] `part/v2/m/brow/arched.png`
 - [x] `part/v2/m/brow/slashed.png`
 - [x] `part/v2/m/brow/straight.png`
