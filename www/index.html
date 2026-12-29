@@ -106,10 +106,28 @@ button.go{background:linear-gradient(#edc763,#c9982f);border-color:#f3d98a;text-
 details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
 @keyframes rise{from{transform:translateY(16px);opacity:0}}@keyframes pop{from{transform:scale(.94);opacity:0}}@keyframes float{to{transform:translateY(-46px);opacity:0}}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}@keyframes flash{0%{opacity:0}15%{opacity:1}75%{opacity:1}100%{opacity:0}}
+/* ---------- a phone held sideways: the game is played in landscape. Menus sit in a column on the left, the world fills the rest ---------- */
+@media (orientation:landscape) and (max-height:600px){
+#game{max-width:none;display:grid;grid-template-columns:minmax(196px,23%) 1fr;grid-template-rows:auto 1fr}
+#game>.title{grid-column:1/3;grid-row:1/3}
+#top{grid-column:1;grid-row:1;flex-wrap:wrap;gap:6px 8px;border-bottom:0;border-right:1px solid var(--line);padding:calc(6px + env(safe-area-inset-top)) 8px 4px calc(8px + env(safe-area-inset-left))}
+#top .av{width:40px;height:46px}#top .who{flex:1 1 100px;min-width:0;font-size:.9em}#top .ic{width:40px;min-height:40px;padding:6px}
+#bot{grid-column:1;grid-row:2;border-top:0;border-right:1px solid var(--line);overflow-y:auto;padding:0 8px calc(6px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left))}
+#mapwrap,#feed{grid-column:2;grid-row:1/3}
+.navrow{display:grid;grid-template-columns:1fr 1fr;gap:2px}.navrow button{min-height:46px;padding:4px 2px}
+.navrow #age{grid-column:1/3;grid-row:3;width:auto;border-radius:8px;margin:4px 0 0;border-width:0}.navrow #age{min-height:44px;height:auto;padding:4px}
+.bars{grid-template-columns:1fr;gap:3px}
+.sheet>header,.sheet>.body{padding-left:max(16px,calc(50% - 380px));padding-right:max(16px,calc(50% - 380px))}
+#battle{max-width:none;display:grid;grid-template-columns:1fr minmax(270px,34%);grid-template-rows:auto 1fr}
+#battle .bthead{grid-column:1;grid-row:1;padding-left:calc(10px + env(safe-area-inset-left))}#battle .btwrap{grid-column:1;grid-row:2}
+#battle .btctl{grid-column:2;grid-row:1/3;overflow-y:auto;border-top:0;border-left:1px solid var(--line);padding-right:calc(8px + env(safe-area-inset-right))}
+#battle .btctl .scroll{flex-wrap:wrap;overflow:visible}
+#toast{top:calc(10px + env(safe-area-inset-top))}#tip{bottom:10px}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#flash{display:none}}
 small,.dim,label,.chip,.pill,.bars,.stat,.btside,.bthint,.navrow button,#mvstat,#mvtick,.btctl .lbl,.seg>span,#feed time{font-family:var(--ui)}.bttitle strong,#btend h2,.navrow #age{font-family:var(--head)}
 </style></head><body>
 <div id="game"><div class="title"><div class="in"><h1>The Watched World</h1></div></div></div>
-<script src="core.js"></script><script src="art.js"></script><script src="data.js"></script><script src="portrait.js"></script><script src="sim.js"></script><script src="events.js"></script><script src="player.js"></script><script src="depth.js"></script><script src="ui.js"></script><script src="depthui.js"></script><script src="three.min.js"></script><script src="troops.js"></script><script src="camp.js"></script><script src="realm.js"></script><script src="battle.js"></script><script src="battle3d.js"></script><script src="mapview.js"></script><script src="town.js"></script><script src="skills.js"></script><script src="items.js"></script><script src="life.js"></script><script src="parts.js"></script><script src="unrest.js"></script><script src="guide.js"></script>
+<script src="core.js"></script><script src="art.js"></script><script src="data.js"></script><script src="portrait.js"></script><script src="sim.js"></script><script src="events.js"></script><script src="player.js"></script><script src="depth.js"></script><script src="ui.js"></script><script src="depthui.js"></script><script src="three.min.js"></script><script src="troops.js"></script><script src="camp.js"></script><script src="realm.js"></script><script src="battle.js"></script><script src="battle3d.js"></script><script src="mapview.js"></script><script src="town.js"></script><script src="skills.js"></script><script src="items.js"></script><script src="life.js"></script><script src="walk.js"></script><script src="surv.js"></script><script src="parts.js"></script><script src="unrest.js"></script><script src="guide.js"></script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body></html>

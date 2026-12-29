@@ -245,3 +245,28 @@ Asked for by the owner as small things before "the two next big steps" (not yet 
 **Choices made without the owner.** Starting age fifteen. Two guilds at most. Which five guilds, their gifts, gear and names. Food prices and training costs. Heirs and old saves are unchanged (no family is made for them).
 
 **Not done.** Guilds have no quests of their own, no rivalry with each other or with factions, and no emblem art (names `guild/<id>.png` are free). Family members do nothing special beyond the parcels: no home to visit, no events written for them. None of this has been played on a phone.
+
+## Landscape, walkable settlements and gates as survival arenas (branch `claude/dreamy-fermat-z4cp9o`)
+
+The owner asked for two step-ups: settlements you walk around in (inspiration: the Vampire's Fall games), and dungeons played as a Vampire-Survivors-style minigame. Graphics are deliberately placeholder shapes; only the capability was asked for. The owner's message was cut off at "And the dungeons should be in" - ask what was meant before building further on dungeons.
+
+**Landscape.** The game is now a landscape game. `index.html` has one `@media (orientation:landscape) and (max-height:600px)` block: status and menu in a left column, map on the right, battle controls in a right column, sheets centred. Portrait still works in a browser. `manifest.webmanifest` says landscape and the Android workflow locks the activity to `sensorLandscape`. Not yet checked on a real phone (notches, the 3D battle camera framing, the small-height sheets).
+
+**Walking (`www/walk.js`).** `siteOpen(id)` is now the one way into a place (mapview arrival and tap, the round Enter button). In a friendly town, castle or village it opens a walkable plan laid over the map area, so the left menu stays usable; otherwise it opens the old sheet. A second press of the round button ("Open menu") opens the old sheet over it, so everything is still reachable by menu.
+- `wkLayout(s)` builds the plan from the site id (same place, same plan every visit). Buildings are in `WKB`: id -> name, colour, and the `SH.site` tab they open (`!leave`, `!harvest` are actions). To add a building: add it to `WKB` and to the list in `wkLayout`.
+- `wkPeople(s)` puts the lord's household by the hall, the people who are really in the place, some passers-by, and your companions behind you. Walking up to a person opens their character sheet (all the usual talking is there).
+- Controls: drag anywhere (joystick), or tap a spot/building/person to walk there and use it, or WASD/arrows and E. `wkStep(dt)` is the simulation; `wkUse(near)` is the interaction.
+- Setting "Walk the streets" (`META.set.walk`, off = 0) returns to menus only.
+- Not done: interiors, shops as rooms, anything happening in the street (events, thieves, guards), the Tower and gates as walkable places.
+
+**Gates (`www/surv.js`).** `enterGate` is wrapped: a gate now opens the arena instead of the room-by-room run. The Tower is unchanged. `p.run` is the same object as before (`cur.t==='surv'`), and the run ends through the old `finishRun`, so loot, fame, stat gain, counts and the relic from the depths all work as before.
+- You move; the weapon you have equipped (`SVWPN`: arc, line, shot or bolt), your loadout skills (damage skills burst on the nearest enemy, support skills heal and shield) and your companions (they follow and shoot) all act by themselves.
+- Enemies are in `SVK` (grunt, fast, brute, spitter, charger, elite). Their strength is the gate's power over yours (`SV.q`, clamped .35-3.5) times a curve over time, so an over-ranked gate really is harder. Difficulty setting applies to damage taken.
+- Level-ups: shards -> level -> pick 1 of 3 from `SVU` (14 gifts). They live in `SV.up` and are gone when the run ends.
+- Objectives: 2-4 chests (arrows at the screen edge; stand on one 1.6s; opening calls a pack) and 2 secrets, unmarked until you come near: a rune (stand 3.5s: heal and a free level) and an altar (wakes an elite that carries an item). Finding everything adds one better item at the end.
+- At 15:00 (`SV_BOSS`) the lord arrives and the swarm stops. It cycles four moves, all shown on the floor first: three falling circles, a ring of slow shots with gaps, a charge along a drawn line, a called pack. In gates of rank A and up, killing it offers the stair: three more minutes, harder, then the Heart of the Gate, then a relic (same rule as before).
+- Dying inside does not kill the character: you wake outside at a tenth of your health with nothing from that gate. Pause -> leave keeps what you found, gate uncleared.
+- `svStep(dt)` touches no DOM and `SV.bot=true` plays by itself, so `node tools/gate-sim.js "0.7,1,1.4" 4` plays whole gates in seconds. Last numbers: gate at 0.7 of your power, the stand-in wins every time; at equal power about 2 in 3; at 1.4 about 1 in 3. A person dodges better than the stand-in, so real play is likely easier; this needs hands-on tuning, as does whether fifteen minutes is the right length on a phone.
+- Not done: more than one arena shape, walls or rooms inside, enemy kinds per gate type, sound, real art, the Tower as an arena, saving mid-run (closing the app at a gate puts you back at its mouth to start again).
+
+Checks: `tools/smoke.js` has "Walking a town" and "A gate, survived"; all pass.

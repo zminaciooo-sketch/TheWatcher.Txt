@@ -98,7 +98,7 @@ function mvFrame(now){requestAnimationFrame(mvFrame);const dt=Math.min(.1,(now-M
   else if(MV.run&&(m?(pp.path||MV.wait):true)){stop=campStep(dt/2.4*MV.speed*(m?1:2));moved=true}
   if(moved){if(m&&MV.follow&&!pp.in){MV.cam.x+=(pp.x-MV.cam.x)*Math.min(1,dt*4);MV.cam.y+=(pp.y-MV.cam.y)*Math.min(1,dt*4)}
    if(m&&!pp.path&&!MV.wait&&!cp.owe)MV.run=false;
-   if(cp.arr){const a=cp.arr;cp.arr=0;MV.wait=false;if(a===1)open({k:'site',id:pp.in});else if(a===2)openGateHere()}
+   if(cp.arr){const a=cp.arr;cp.arr=0;MV.wait=false;if(a===1)(typeof siteOpen==='function'?siteOpen:id=>open({k:'site',id}))(pp.in);else if(a===2)openGateHere()}
    else if(stop||S.over||(S.p&&busy())||S.scene){MV.wait=false;draw()}
    if(cp.d-MV.saveD>=7||cp.d<MV.saveD){MV.saveD=cp.d;saveGame()}}}
  MV.hudT-=dt;if(MV.hudT<=0||moved&&MV.hudT<.2){MV.hudT=.25;mvHud()}
@@ -117,7 +117,7 @@ function mvTap(px,py){if(!S||!S.camp||mvBlocked())return;const cp=S.camp,m=me(),
  if(S.p.jail>0)return UI.toast('You are a prisoner. Wait for your chance');
  const gi=S.p.gates.findIndex(g=>g.x!==undefined&&near(g,20)),was=cp.pp.in;MV.wait=false;MV.follow=true;
  if(p&&(!s||Math.hypot(p.x-x,p.y-y)<Math.hypot(s.x-x,s.y-y))){goParty(p.id);if(MV.run||!META.set.confirm)UI.toast((hostile(p)?'Riding to meet ':'Riding to ')+pName(p))}
- else if(s){if(cp.pp.in===s.id)return open({k:'site',id:s.id});goSite(s.id)}
+ else if(s){if(cp.pp.in===s.id)return (typeof siteOpen==='function'?siteOpen:id=>open({k:'site',id}))(s.id);goSite(s.id)}
  else if(gi>=0)goGate(gi);else{if(!isLand(x,y)&&!nearLand(x,y))return;goPoint(x,y)}
  /* the first tap shows the route and its length; the second, or the play button, sets out */
  {const key=JSON.stringify(cp.pp.dest);if(MV.run||MV.pend===key||!META.set.confirm){MV.run=true;MV.pend=null}else{MV.pend=key;UI.toast('Route marked. Tap it again, or press ▶, to set out')}}

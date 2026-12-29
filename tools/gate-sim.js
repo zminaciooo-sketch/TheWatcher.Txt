@@ -1,0 +1,11 @@
+// Plays whole gates with a stand-in player and prints how each went: node tools/gate-sim.js "0.7,1,1.4" 4   (gate power as a share of the player's, runs each)
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');const R=require('path').join(__dirname,'..'),QS=(process.argv[2]||'0.7,1,1.4').split(',').map(Number),N=+process.argv[3]||2;
+const s=http.createServer((q,r)=>{const f=path.join(R,'www',decodeURI(q.url.split('?')[0]).replace(/\/$/,'/index.html'));fs.readFile(f,(e,d)=>{r.writeHead(e?404:200,{'content-type':f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html':'application/octet-stream'});r.end(e?'':d)})}).listen(0,async()=>{
+const b=await chromium.launch();const out=await Promise.all(QS.flatMap(q=>Array.from({length:N},()=>q)).map(async q=>{const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('dialog',d=>d.accept());await p.goto('http://localhost:'+s.address().port+'/');await p.waitForTimeout(400);
+const act=async(a,x)=>{await p.evaluate(([a,x])=>[...document.querySelectorAll(`[data-a="${a}"]`)].find(e=>x===undefined||e.dataset.x===String(x))?.click(),[a,x]);await p.waitForTimeout(150)};
+await act('sheet','new');await act('born');await act('begin');await p.waitForTimeout(400);
+const r=await p.evaluate((q)=>{MV.run=false;const P=S.p,m=me();for(const k of['result','scene','boon','cpick','battle'])P[k]=null;P.evolve=false;S.camp.enc=null;SV.bot=true;
+ P.run={kind:'gate',rank:2,red:false,room:1,rooms:3,loot:[],gold:0,name:'test gate',base:power(m)*q,cur:{t:'surv',mon:['Thing','beast']},done:false};svOpen(P.run);const log=[];let lastM=-1;
+ for(let i=0;i<60*1100&&SV.phase!=='end'&&SV.phase!=='ask';i++){svStep(1/30);const mm=Math.floor(SV.t/60);if(mm!==lastM&&mm%3===0){lastM=mm;log.push(`${mm}m lv${SV.lv} hp${Math.round(SV.P.hp/SV.P.mhp*100)} e${SV.E.length} k${SV.kills}`)}}
+ return{q,phase:SV.phase,dead:SV.dead,won:SV.won,t:Math.round(SV.t),lv:SV.lv,kills:SV.kills,chests:SV.chests.filter(c=>c.open).length+'/'+SV.chests.length,sec:SV.secrets.filter(c=>c.done).length,loot:P.run.loot.length,gold:P.run.gold,up:SV.up,log:log.join(' | ')}},q);await p.close();return r}));
+for(const o of out)console.log(JSON.stringify(o));await b.close();s.close()})

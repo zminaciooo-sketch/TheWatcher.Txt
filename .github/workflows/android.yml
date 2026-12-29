@@ -18,8 +18,8 @@ jobs:
       - run: node tools/art-manifest.js
       - run: npm install
       - run: npx cap add android
-      - name: Lock the app to portrait
-        run: sed -i '0,/<activity/s//<activity android:screenOrientation="portrait"/' android/app/src/main/AndroidManifest.xml
+      - name: Lock the app to landscape
+        run: sed -i '0,/<activity/s//<activity android:screenOrientation="sensorLandscape"/' android/app/src/main/AndroidManifest.xml
       - run: npx cap sync android
       # Sign every debug build with the same key, so a new APK installs over the last one.
       - name: Use the project's debug key
