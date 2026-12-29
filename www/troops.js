@@ -42,7 +42,7 @@ function mkBand(kind,n,q){const L=[],P={forest:['b1','b1','b2','b2','b3c'],peak:
 /* ---------- the player's company ---------- */
 function coInit(){const p=S.p;if(!p)return;p.tr=p.tr||[];p.pris=p.pris||[];p.food=p.food??8;p.mor=p.mor??60;p.fh=p.fh||{};p.won=p.won||0}
 const troopN=()=>S.p?stN(S.p.tr)+S.p.party.length:0,
- partyCap=()=>{const p=S.p,m=me();return 8+p.tier*8+rankI(power(m))*3+Math.min(40,Math.floor(m.fame/12))+(hasCls('warlord')?10*clsK():0)+(p.boons.party?10:0)+(isLeader(m)?10:0)},
+ partyCap=()=>{const p=S.p,m=me();return 8+p.tier*8+rankI(power(m))*3+Math.min(40,Math.floor(m.fame/12))+(hasCls('warlord')?10*clsK():0)+(p.boons.party?10:0)+(isLeader(m)?10:0)+(typeof treeCap==='function'?treeCap():0)},
  weekWage=()=>{const p=S.p;return Math.round(p.tr.reduce((s,x)=>s+x.n*trWage(x.id),0)*(hasCls('sovereign')?.75:1))},
  foodUse=()=>.25+troopN()/12,foodDays=()=>S.p.food/foodUse(),
  leadMul=()=>1+.12*(S.p.tier-1)+(hasCls('warlord')?.2*clsK():0),
