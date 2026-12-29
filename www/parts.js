@@ -8,8 +8,9 @@
      part/<type>/<name>.png        drawn as it is, or, for skin and hair, light grey and coloured whole (partTones)
      part/<type>/<name>.tint.png   light grey, tinted by the game (irises, cloth, gems) and laid over the first
    Layers are 512 x 512 and stack in PART_ORDER, bottom first. */
-const PART_ORDER=['hb','face','ears','fit','mark','nose','lips','eyes','brow','beard','hf','acc','head'],
+const PART_ORDER=['hb','wpn','face','ears','fit','trk','mark','nose','lips','eyes','brow','beard','hf','acc','head'],
  PART_NEED=['face','eyes','hf','hb','fit'],          // without these there is no illustrated portrait
+ PART_GEAR=['wpn','trk'],                          // what the player carries: a weapon behind the shoulder, a trinket at the throat. Never needed
  PART_SUB=[...PART_NEED,'brow','nose'],               // with "everyone" on, another picture of these types may stand in
  PART_NONE={hb:'none',hf:'bald',ears:'human',mark:'none',nose:'none',beard:'none',acc:'none',head:'none'},  // names that need no picture
  PART={W:300,H:350,cache:new Map(),info:new WeakMap(),cv:{}};
@@ -19,7 +20,8 @@ const partKey=(t,n,tint,pack='')=>`part/${pack}${t}/${n}${tint?'.tint':''}`,
 /* which picture stands for this part of this look: the exact one, or, when "everyone" is on, any of that type (always the same one for the same person) */
 function partPick(t,want,seed,pack=''){if(PART_NONE[t]===want)return'';if(partHas(t,want,0,pack))return want;if(META.set.ill!==2||!PART_SUB.includes(t))return null;
  const L=partList(t,pack);return L.length?L[seed%L.length]:null}
-function partChoose(want,seed,pack){const use=[];for(const t of PART_ORDER){const n=partPick(t,want[t],seed,pack);if(n===null){if(PART_NEED.includes(t)||pack&&META.set.ill===1)return null;continue}if(n)use.push([t,n])}return use}
+function partChoose(want,seed,pack){const use=[];for(const t of PART_ORDER){const alt=want[t+'Keys']&&want[t+'Keys'].find(k=>partHas(t,k,0,pack));   // a picture of the very piece worn comes first
+  if(alt){use.push([t,alt]);continue}if(PART_GEAR.includes(t))continue;const n=partPick(t,want[t],seed,pack);if(n===null){if(PART_NEED.includes(t)||pack&&META.set.ill===1)return null;continue}if(n)use.push([t,n])}return use}
 
 /* scratch canvases, 512 square, reused for every portrait */
 function partCv(k){let c=PART.cv[k];if(!c){c=PART.cv[k]=document.createElement('canvas');c.width=c.height=512;c.g=c.getContext('2d',{willReadFrequently:true})}
@@ -78,7 +80,7 @@ function partWarp(cv,f,A){const X0=140,X1=372,Y0=150,Y1=412,w=X1-X0,h=Y1-Y0,g=cv
 
 function partFace(c){if(!META.set.ill||!ART.list||!c||!c.look||c.cal)return null;const L=c.look,seed=partSeed(c);
  const fc=(S&&S.facs[c.fac]?.color)||'#8a3345',oc=okHex(L.fitc)?L.fitc:fc;let hc=L.hair;if(c.age>58&&!L.ageless)hc=mix(hc,'#d9d9de',clamp((c.age-58)/24,0,.85));
- const want={hb:L.hf==='bald'?'none':L.hb,face:L.face,ears:L.ears,fit:L.fit,mark:L.mark,nose:L.nose,lips:'neutral',eyes:L.eyes,brow:L.brow,beard:L.beard,hf:L.hf,acc:L.acc,head:L.head},
+ const G=typeof gearLook==='function'?gearLook(c):null,want={wpnKeys:G&&G.wpn,trkKeys:G&&G.trk,fitKeys:G&&G.fitKeys,hb:L.hf==='bald'?'none':L.hb,face:L.face,ears:L.ears,fit:G&&G.fit||L.fit,mark:L.mark,nose:L.nose,lips:'neutral',eyes:L.eyes,brow:L.brow,beard:L.beard,hf:L.hf,acc:L.acc,head:L.head},
   whole={hb:[hc,'hair'],hf:[hc,'hair'],beard:[dark(hc,.12),'hair'],brow:[partBrow(hc,L.skin),'flat'],face:[L.skin,'skin'],ears:[L.skin,'skin']},
   part={eyes:partIris(L.eyeL||L.eye,L.glow),eyesR:partIris(L.eyeR||L.eyeL||L.eye,L.glow),fit:oc,head:oc,acc:oc,lips:okHex(L.lips)?L.lips:mix(L.skin,'#b0455a',.45)},
   lid=mix('#ffffff',L.skin,clamp((.75-pLum(pRgb(L.skin)))*.9,0,.45));   // whites and lids sit in the shade of darker skin

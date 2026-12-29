@@ -39,7 +39,9 @@ Read this before changing anything. `README.md` describes the game for players a
 - On hold by the owner's choice: parchment restyle of the campaign map, the three.js upgrade needed for glTF models.
 - Old `.tn` rules in `www/index.html` are unused since the tree became a diagram.
 
-**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-11`) when shipped files change.
+**Balance and art tools.** `node tools/skill-balance.js` measures every skill, build and gear set with the real battle engine and writes `reports/Skill balance.md` (about eight minutes). `node tools/art-slots.js` lists every skill and item picture slot in `reports/Art slots.md`. Run the first after changing skill, gear or battle numbers, the second after adding skills, items or pictures.
+
+**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-12`) when shipped files change.
 
 ## What the game is now
 
@@ -51,7 +53,7 @@ Plain JavaScript in `www/`, no build step, global scripts. Capacitor wraps `www/
 
 Order matters: later files reassign functions defined in earlier ones (`doAct`, `soc`, `season`, `worldTick`, `draw`, `topV`, `botV`, `modalV`, `battleV`, `become`, `step`, `genGates`, several `A.*` and `SH.*`).
 
-`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js` → `skills.js` → `parts.js` → `unrest.js` → `guide.js`
+`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js` → `skills.js` → `items.js` → `parts.js` → `unrest.js` → `guide.js`
 
 | File | Owns |
 | --- | --- |
@@ -63,6 +65,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 | `battle3d.js` | three.js field with instanced soldiers. If it throws, `battle.js` falls back to the flat field. |
 | `mapview.js` | Campaign map canvas (`mvBase`, `mvDraw`), HUD, the frame loop that advances time (`mvFrame`), map taps. |
 | `skills.js` | Extra skills, the skill tree (`ELEM`, `TNODE`, `SH.tree`), synergies, loadout, equipment effects (`IFX`), the battle skill handler (`btSkill`, `btProc`, `btDots`), skills used outside battle. Wraps `heroUnit`, `btOpen`, `btMorale`, `encV`, `SH.camp`, `SH.site`, `draw`, `campDaily`. |
+| `items.js` | Item kinds and art keys (`ITEMK`), rarities, relics (`RELIC`), legends (`LEGEND`, `A.rq`, `SH.relics`), the depths under gates, item and skill icons, worn gear on portraits (`gearLook`). Wraps `mkItem`, `itemFx`, `sell`, `heroUnit`, `btAdd`, `btDown`, `face`, `prog`, `cont`, `nextRoom`, `roomAct`, `finishRun`, `SH.site`, `SH.bag`. |
 | `parts.js` | Layered portrait renderer. Wraps `face(c)`; falls back to the drawn face when layers are missing. Setting `META.set.ill`: 0 off, 1 exact matches only, 2 everyone. |
 | `unrest.js` | Late-game strain on large realms: unrest, revolts, coalition war (`strainLim`, `coalLim`, `revolt`). Wraps `campDaily`. |
 | `guide.js` | One-time tips (`TIPS`, `tip`) and ambitions (`AMB`, `SH.amb`). Loaded last. |
@@ -177,3 +180,40 @@ Still open: the three.js upgrade needed for glTF models, the gameplay gaps liste
 - **Bald** drops the back hair in illustrated portraits.
 - **Coverage, measured on 20,000 random looks per sex before this change:** the default "exact" setting shows illustrated portraits for about 0.6% of characters; 8 of 12 classes wear an outfit that has no picture. The next art is chosen for coverage: `reports/Portrait art brief.md`.
 - `node tools/portrait-gallery.js` writes `tools/portrait-colours.jpg`, `portrait-people.jpg` and `portrait-features.jpg` with the game's own code. The older `portrait-v2-*.jpg` show the previous colouring.
+
+## Skill balance, companions' skills, items and relics (branch `claude/dreamy-fermat-z4cp9o`)
+
+Asked for by the owner on 29 December: test the skills as numbers in play, introduce items with rarities whose top tiers come from hard quests, dungeons and trials, and map artwork for skills and items (items show on characters, skills will be animated later). The owner also said companions use their skills by themselves in battle.
+
+**Skill balance.** `reports/Skill balance.md` is the measurement; read its first paragraph for the method. What was changed because of it:
+
+- Lesser strikes wait 12 seconds, not 8, and their strength is capped lower. Splash from area strikes is 45% of the main hit, not 60%.
+- Wildfire, Miasma and Venom Edge had damage over time worth several times the hit. Cut to a third or less. Heaven's Judgment lost a quarter of its strength and a second of stun. Radiant Lance waits 16 seconds.
+- Raised: Static Field and Smoke Bomb (wider, longer, and stronger for the greater one), Rallying Cry (heals more, adds a short damage boost), Kindled Blood (whole side, 14 seconds), Quickening (also speeds your hands), The Long Winter (6 seconds, and the frozen take more damage), The Pale Court (15 seconds).
+- Synergy marks on blows were each cut by about half, and the mastery bonus by more than half. Mastery with a full kit is still several times stronger than anything else. It only exists after the Calamity is dead; check the gods against it before calling it right.
+- Not changed, and worth a look: one skill is worth far more in a small early battle than in a large late one, because the hero is a bigger share of a small army. Single-target skills (Hex, Unmaking, Headsman's Stroke) are duel tools and do little in a field battle.
+
+**Companions and lords cast real skills.** `skCast(unit, id, level, mult)` in `www/skills.js` is the one place a skill happens; `btSkill` is the player's button and calls it. Every character has had one skill (`c.sid`) since the original game; in battle it was only a name over a generic role move. Now a companion or lord with a battle skill casts it when it is useful (`skWise`), waits a quarter longer than the player between casts, and uses the role move in between. Enemy lords do the same to you. Characters whose skill is passive are unchanged. Companions do not have a skill tree or a loadout.
+
+**Items.**
+
+- Common to Epic gear is random as before, but stops at Epic everywhere (`mkItem` is wrapped). Its power is a share of what a person is usually worth at the stage it was found in (`PW_STAGE`, `PW_SHARE`), and its effect scales by rarity (`RSC`). Old saves keep their old pieces.
+- Legendary and Mythic are **relics** (`RELIC`): 19 named pieces, one of each per world (`S.relics`), each with fixed gifts, sometimes marks on every blow (the same marks synergies give), and three have a special (`undying`, `bulwark`, one more ultimate carried). Their power is a share of the bearer's own (`pp`), so they are never outgrown. They cannot be sold. Heirs inherit them with the rest of the gear.
+- Where relics come from: seven **legends** (`LEGEND`), each four or five steps at named places on the map (a talk or payment, tests of a stat, a field battle against a host scaled to your strength, and single combat with a guardian scaled to your power); the **Tower** at floors 30, 50, 75 and 100; **the depths**, an optional descent offered after the lord of a gate of rank A or higher falls (three more rooms and the Heart of the Gate, 1.4 times stronger; rank SSS or higher holds a Mythic); the **Calamity**; and each of the three **gods**. The last legend needs three others finished.
+- The player reaches all this from the Bag ("Relics and legends"). The current step shows at the top of the site menu when you stand in the right place.
+- Losing a guardian duel leaves you for dead for three days; it does not kill.
+
+**Art mapping.** `reports/Art slots.md` lists 171 slots: 54 skill icons, 39 item icons, and 78 worn layers (39 pieces for each sex). None are drawn. Icons are drawn in code until then. `gearLook(c)` says what the player wears; `face` is wrapped so armour changes the outfit on the drawn portrait, and `parts.js` has two new optional layers, `wpn` and `trk`, plus per-armour `fit` pictures.
+
+**Choices made without the owner, worth confirming.**
+
+- 19 relics and where each comes from; their names and texts.
+- Legends unlock by tier (2, 2, 3, 3, 3, 4, 4) and only one can be followed at a time.
+- Only the player wears gear. Companions and lords have none.
+- Relics that were Legendary or Mythic random drops in older saves stay as they are.
+
+**Not done.**
+
+- No play on a phone. Legends were run start to finish only by the automated test, which wins the fights by decree, so the difficulty of each step is untested by hand.
+- Written story events still ignore tree skills and relics.
+- No pictures exist for any skill or item.

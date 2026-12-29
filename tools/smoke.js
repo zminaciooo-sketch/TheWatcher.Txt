@@ -81,6 +81,39 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  });
  if(!v2.skip){check(v2.n===24,'24 v2 gender-specific portrait combinations render');check(v2.hetero,'right iris color changes independently')}
 
+ console.log('Items, relics and legends');
+ const items=await page.evaluate(async()=>{const p=S.p,m=me(),wait=ms=>new Promise(r=>setTimeout(r,ms)),o={},keep={tier:p.tier,gold:m.gold,stats:clone(m.stats),tower:p.tower,inv:p.inv.slice(),eq:Object.assign({},p.eq)};
+  const winFight=async()=>{for(let i=0;i<40&&!BT.on;i++)await wait(50);if(!BT.on)return false;if(BT.phase!=='run')btBegin(true);for(const u of BT.U)if(u.team===1&&u.st<2)btDown(u);BT.rsv[1]=[];btStep(.05);await wait(60);document.querySelector('[data-bt=close]')?.click();await wait(120);return true};
+  const clear=()=>{p.result=null;p.scene=null;p.boon=null;p.evolve=false;p.cpick=null;p.battle=null;UI.sheets=[];S.camp.enc=null;m.hp=m.mhp};
+  try{MV.run=false;p.tier=4;m.gold=1e6;for(const k in m.stats)m.stats[k]=5000;m.hp=m.mhp;
+   o.cap=[5,4,9].every(r=>mkItem(r).r<=3);o.scaled=mkItem(3,'w').pw>mkItem(0,'w').pw*3;
+   const pw0=power(m);o.catalogue=Object.keys(RELIC).length===19&&Object.keys(LEGEND).every(id=>RELIC[id]);
+   open({k:'bag'});draw();o.bag=!!document.querySelector('[data-a=sheet][data-x=relics]');open({k:'relics'});draw();o.sheet=document.querySelectorAll('[data-a=rq]').length>=7;UI.sheets=[];
+   /* a whole legend, start to relic */
+   A.rq('start:oathkeeper');o.started=!!p.rq&&!!site(p.rq.site);let guard=0;
+   while(p.rq&&guard++<30){const q=p.rq,s=site(q.site),st=LEGEND[q.id].steps[q.st];S.camp.pp.in=s.id;S.camp.pp.x=s.x;S.camp.pp.y=s.y;clear();open({k:'site',id:s.id});draw();if(!document.querySelector('[data-a=rq][data-x=do]')){o.nocard=1;break}
+    A.rq('do');if(st[3]==='battle'||st[3]==='duel'){if(!await winFight()){o.nofight=1;break}}clear()}
+   o.legend=!p.rq&&relicHad('oathkeeper')&&p.inv.some(i=>i.rid==='oathkeeper');
+   if(!o.legend){o.dbg=JSON.stringify([p.rq,guard,p.result,S.camp.enc&&1,busy()]);return o}
+   const i=p.inv.findIndex(x=>x.rid==='oathkeeper'),n0=p.inv.length;sell(i);o.unsold=p.inv.length===n0;equip(i);o.power=power(m)>pw0*1.04;o.proc=heroUnit(m,0).proc.includes('cleave');o.fx=itemFx(p.eq.w).atk===.2;
+   const f1=face(m);p.eq.a=mkItem(2,'a');p.eq.a.b='Plate';p.eq.a.n='Runed Plate';m.look.fit='rags';PART.cache.clear();const g=gearLook(m);o.worn=g.fit==='armor'&&g.wpn[0]==='oathkeeper'&&g.wpn[1]==='longsword'&&g.fitKeys[0]==='plate';o.face=typeof face(m)==='string';
+   /* the Tower and the fallen */
+   p.tower=50;prog();o.tower=relicHad('stairbrand')&&relicHad('wardeneye')&&!relicHad('skysplitter');
+   /* the depths under a gate */
+   clear();p.run={kind:'gate',rank:5,red:false,room:4,rooms:4,loot:[],gold:0,name:'test gate',base:100,cur:{t:'boss',mon:['x','beast']},done:true};p.battle=null;cont();o.asked=p.run&&p.run.cur.t==='depths';p.scene=null;p.boon=null;p.evolve=false;p.cpick=null;p.result=null;draw();o.choice=!!document.querySelector('[data-a=room][data-x=descend]');
+   roomAct('descend');o.deeper=p.run.deep===1&&p.run.rooms===7&&!p.run.done;p.run.room=7;nextRoom();o.heart=!!p.run.cur.heart;p.run.done=true;const had=Object.keys(S.relics).length;cont();o.deep=!p.run&&Object.keys(S.relics).length===had+1;
+   clear();const again=JSON.parse(JSON.stringify(S));o.saves=!!again.relics.oathkeeper&&again.p.eq.w.rid==='oathkeeper';
+   return o}finally{p.tier=keep.tier;m.gold=keep.gold;m.stats=keep.stats;p.tower=keep.tower;p.inv=keep.inv;p.eq=keep.eq;p.rq=null;p.run=null;p.result=null;p.battle=null;S.relics={};UI.sheets=[];m.hp=m.mhp;draw()}});
+ if(items.dbg||!items.deep)console.log(JSON.stringify(items));check(items.cap&&items.scaled,'random gear stops at Epic and grows with the stage of the game');check(items.catalogue&&items.bag&&items.sheet,'the relic sheet lists every relic and legend');
+ check(items.started&&!items.nocard&&!items.nofight&&items.legend,'a legend can be followed from its first step to its relic');check(items.unsold&&items.power&&items.proc&&items.fx,'a relic cannot be sold, adds power, and acts in battle');
+ check(items.worn&&items.face,'worn gear changes what the portrait shows');check(items.tower,'the Tower gives its relics at the right floors');check(items.asked&&items.choice&&items.deeper&&items.heart&&items.deep,'the depths under a strong gate end in a relic');check(items.saves,'relics survive saving');
+
+ console.log('Companions');
+ const pals=await page.evaluate(()=>{const c=mk({name:'Pal Test',age:30,cls:'sword'});c.sid='chain';c.skill=[SK.chain.n,SK.chain.r];for(const k in c.stats)c.stats[k]=300;const u=heroUnit(c,0),boss=bossUnit('Dummy',2000,1);let cast=0;
+  BT.no3d=true;btOpen({title:'t',plan:false,A:{name:'a',heroes:[u],troops:[['c2',6]]},B:{name:'b',heroes:[boss],troops:[['b1',6]],fearless:true}});cancelAnimationFrame(BT.raf);BT.mute=1;BT.auto=true;if(BT.phase!=='run')btBegin(true);
+  const f0=skCast;skCast=function(a,id){if(a===u&&id==='chain')cast++;return f0.apply(this,arguments)};try{for(let i=0;i<1600&&!BT.over;i++)btStep(.05)}finally{skCast=f0;BT.on=false;BT.spec=null;BT.U=[];BT.no3d=false;document.getElementById('battle').hidden=true;delete S.chars[c.id]}return{sid:u.sid,cast}});
+ check(pals.sid==='chain'&&pals.cast>0,`a companion casts the skill they carry (${pals.cast} times)`);
+
  console.log('Riding');
  const rode=await page.evaluate(async()=>{const pp=S.camp.pp,s=campSites().filter(s=>s.id!==pp.in).sort((a,b)=>Math.hypot(a.x-pp.x,a.y-pp.y)-Math.hypot(b.x-pp.x,b.y-pp.y))[0],d0=S.camp.d;goSite(s.id);MV.run=true;MV.speed=4;
    for(let i=0;i<60&&S.camp.pp.in!==s.id&&!document.querySelector('.modal')&&!BT.on;i++)await new Promise(r=>setTimeout(r,250));return{arrived:S.camp.pp.in===s.id,days:S.camp.d-d0,stopped:!!document.querySelector('.modal')||BT.on}});

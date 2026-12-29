@@ -11,12 +11,12 @@ Object.assign(SK,{
  exec:{n:'Headsman\'s Stroke',r:'A',t:'exec',p:34,cd:4,d:'A killing blow. Far stronger against the wounded.'},
  burn:{n:'Wildfire',r:'C',t:'burn',p:18,cd:4,d:'Set the ground alight. They burn for six seconds.'},
  ward:{n:'Sanctuary',r:'A',t:'ward',p:0,cd:6,d:'A wide circle where blows land soft for eight seconds.'},
- rally:{n:'Rallying Cry',r:'C',t:'rally',p:0,cd:5,d:'Those who fled turn back, and the wounded take heart.'},
+ rally:{n:'Rallying Cry',r:'C',t:'rally',p:0,cd:5,d:'Those who fled turn back, the wounded take heart, and for a moment everyone hits harder.'},
  drum:{n:'War Drum',r:'B',t:'haste',p:0,cd:5,d:'Everyone near you strikes half again as fast for ten seconds.'},
  volley:{n:'Loose!',r:'B',t:'volley',p:20,cd:5,d:'Every archer and mage you have fires at once at your target.'},
  glory:{n:'Glorious Charge',r:'S',t:'glory',p:0,cd:7,d:'The whole company strikes faster and harder, and nobody runs.'},
  smoke:{n:'Smoke Bomb',r:'B',t:'smoke',p:0,cd:5,d:'Foes around you lose their footing. Friends slip their blows.'},
- kindle:{n:'Kindled Blood',r:'C',t:'amp',p:0,cd:5,d:'Everyone near you hits a quarter harder for ten seconds.'},
+ kindle:{n:'Kindled Blood',r:'C',t:'amp',p:0,cd:5,d:'Your side of the field hits a quarter harder for fourteen seconds.'},
  frost:{n:'Frost Lance',r:'D',t:'frost',p:20,cd:3,d:'A spear of ice. What it hits is slowed to a stop for a moment.'},
  rime:{n:'Rime Armour',r:'C',t:'guard',p:0,cd:4,d:'Ice closes over you and those beside you. Blows glance off.'},
  blizz:{n:'Whiteout',r:'B',t:'stun',p:22,cd:5,d:'A blizzard over your target. Nobody in it can act.'},
@@ -24,8 +24,8 @@ Object.assign(SK,{
  gale:{n:'Tailwind',r:'C',t:'haste',p:0,cd:5,d:'The wind is at your company\'s back. They strike half again as fast.'},
  tempest:{n:'Tempest',r:'S',t:'tempest',p:40,cd:6,d:'A storm of edges across the whole field in front of you.'},
  chain:{n:'Chain Lightning',r:'B',t:'chain',p:28,cd:4,d:'Leaps from foe to foe, six deep.'},
- spark:{n:'Quickening',r:'B',t:'quick',p:0,cd:6,d:'Your other skills are ready again almost at once.'},
- judg:{n:'Heaven\'s Judgment',r:'S',t:'judge',p:70,cd:6,d:'One bolt, for one enemy, from a clear sky.'},
+ spark:{n:'Quickening',r:'B',t:'quick',p:0,cd:6,d:'Your other skills are ready again almost at once, and your hands move faster.'},
+ judg:{n:'Heaven\'s Judgment',r:'S',t:'judge',p:52,cd:6,d:'One bolt, for one enemy, from a clear sky.'},
  miasma:{n:'Miasma',r:'B',t:'miasma',p:20,cd:5,d:'A wide cloud that eats at everything in it for nine seconds.'},
  hex:{n:'Hex',r:'C',t:'mark',p:16,cd:4,d:'Curse a foe. Everything hits it a third harder for ten seconds.'},
  frenzy:{n:'Frenzy',r:'B',t:'frenzy',p:0,cd:5,d:'You strike faster and harder for ten seconds, and feel nothing.'},
@@ -37,10 +37,10 @@ Object.assign(SK,{
  surge:{n:'Stormcaller\'s Surge',r:'S',t:'surge',p:0,cd:9,d:'Every skill you carry is ready at once, and the whole company strikes faster.'},
  veil:{n:'Wind Veil',r:'D',t:'guard',p:0,cd:4,d:'A wall of moving air. Blows slide off you and those beside you.'},
  eye:{n:'Eye of the Storm',r:'S',t:'eye',p:0,cd:8,d:'Calm falls over your side of the field. Nobody runs, and blows land soft.'},
- rlance:{n:'Radiant Lance',r:'B',t:'atk',p:34,cd:3,d:'A shaft of light through whatever stands in it.'},
+ rlance:{n:'Radiant Lance',r:'B',t:'atk',p:34,cd:4,d:'A shaft of light through whatever stands in it.'},
  wrath:{n:'Wrath of Heaven',r:'S',t:'wrath',p:44,cd:7,d:'Fire from the sky over a wide circle, and silence after.'},
  mirror:{n:'Ice Mirror',r:'B',t:'ward',p:0,cd:6,d:'A wide ring of ice that takes the blows meant for your people.'},
- winter:{n:'The Long Winter',r:'S',t:'winter',p:0,cd:9,d:'Every enemy on the field stops where they stand.'},
+ winter:{n:'The Long Winter',r:'S',t:'winter',p:0,cd:9,d:'Every enemy on the field stops where they stand, and breaks more easily while they do.'},
  antid:{n:'Leechcraft',r:'D',t:'heal',p:24,cd:4,d:'Bitter medicine. You and those beside you mend.'},
  plague:{n:'The Pale Court',r:'S',t:'weaken',p:0,cd:8,d:'Every enemy on the field sickens. Everything hits them a third harder.'},
  pact:{n:'Blood Pact',r:'B',t:'pact',p:0,cd:6,d:'Pay in your own blood. Everyone near you strikes faster and harder.'},
@@ -68,18 +68,18 @@ const TNODE={},TSIZE=820,TANG={};{let i=0;for(const el in ELEM){const E=ELEM[el]
  const def={t1:['st',E[0]+' affinity',STATS[E[2]]+' +6',{[E[2]]:6},P(74)],t2:['sk',E[3][0],0,0,P(124)],t3:['md',...E[4],P(174)],t4:['sk',E[3][1],0,0,P(224)],t5:['md',...E[5],P(274)],s1:['md',...E[6],P(158,.27)],s2:['md',...E[7],P(254,-.2)],u:['sk',E[3][2],0,0,P(338)]};
  for(const s of TSLOT){const d=def[s],id=el+'.'+s;TNODE[id]={id,el,slot:s,kind:d[0],opts:d[0]==='sk'?d[1]:null,name:d[0]==='sk'?null:d[1],desc:d[2],give:d[3],cost:TCOSTS[s],prev:TPREV[s]?el+'.'+TPREV[s]:null,x:d[4][0],y:d[4][1],lx:P(382)}}}}
 /* the first skill of a branch is a lesser one, the second a greater one, the tip an ultimate; ranks and strength follow from that */
-for(const E of Object.values(ELEM))E[3].forEach((pair,tier)=>pair.forEach(id=>{const k=SK[id];k.r=tier===2?'S':tier===1?(k.r==='A'?'A':'B'):(k.r==='D'?'D':'C');if(k.p>0&&tier<2)k.p=tier?clamp(k.p,28,36):Math.min(k.p,26)}));
+for(const E of Object.values(ELEM))E[3].forEach((pair,tier)=>pair.forEach(id=>{const k=SK[id];k.r=tier===2?'S':tier===1?(k.r==='A'?'A':'B'):(k.r==='D'?'D':'C');if(k.p>0&&tier<2)k.p=tier?clamp(k.p,28,36):Math.min(k.p,20);if(!tier&&k.p>0&&k.cd<3)k.cd=3}));
 const TIERN={t2:'lesser skill',t4:'greater skill',u:'ultimate'};
 /* Synergies sit above the ultimates and stay hidden until two ultimates are held. Each joins two elements into one lasting gift:
    both elements' boons, and both of their marks on every blow you land. An ultimate can be part of one synergy only.
    With all eight ultimates and four synergies, whichever they are, the four become mastery of every element. */
 const SYN_N={'fire+light':'Plasma','fire+wind':'Firestorm','div+fire':'Holy Flame','fire+ice':'Frostfire','fire+steel':'Forgefire','fire+poison':'Brimstone','chaos+fire':'Hellfire','light+wind':'Thunderhead','div+light':'Thunder Halo','ice+light':'White Storm','light+steel':'Lightning Rod','light+poison':'Galvanic Venom','chaos+light':'Wild Arc',
  'div+wind':'Breath of Heaven','ice+wind':'Winter Gale','steel+wind':'Dancing Blades','poison+wind':'Plague Wind','chaos+wind':'Maelstrom','div+ice':'Sacred Frost','div+steel':'Crusade','div+poison':'Bitter Mercy','chaos+div':'Twilight','ice+steel':'Cold Iron','ice+poison':'Hemlock','chaos+ice':'Entropy','poison+steel':'Envenomed Steel','chaos+steel':'Bloodlust','chaos+poison':'Corruption'};
-const synKey=(a,b)=>[a,b].sort().join('+'),MASTER={atk:.3,skp:.3,hp:.3,def:.1,cdr:.2,crit:.1,fast:.1,tatk:.15,thp:.15};
+const synKey=(a,b)=>[a,b].sort().join('+'),MASTER={atk:.12,skp:.15,hp:.12,def:.04,cdr:.1,crit:.04,fast:.04,tatk:.08,thp:.08};
 const MODN={atk:'Attack',hp:'Health',def:'Blows hurt less',crit:'Critical hits',skp:'Skill power',cdr:'Skills ready sooner',spd:'Speed',fast:'Attack speed',mor:'Company morale',tatk:'Soldiers\' attack',thp:'Soldiers\' health',cap:'Company size'};
 function treeSt(){const p=S.p;if(!p.tree)p.tree={got:[],seen:0};const t=p.tree;if(!t.pick||t.got.some(id=>!TNODE[id]||(TNODE[id].kind==='sk'&&!t.pick[id]))){t.got=[];t.pick={};t.add={};t.syn=[]}if(!t.add)t.add={};if(!t.syn)t.syn=[];return t}
 /* sixteen ultimates, two to an element. While the Calamity walks, a person can hold four elements' ultimates and carry two into battle; after it falls, all of them */
-const ULTS=Object.values(ELEM).flatMap(E=>E[3][2]),ULT_HOLD=4,ULT_CARRY=2;
+const ULTS=Object.values(ELEM).flatMap(E=>E[3][2]),ULT_HOLD=4,ULT_CARRY=2,ultCarry=()=>ULT_CARRY+(typeof relicFx==='function'&&relicFx('ult')?1:0);
 const treeHas=id=>treeSt().got.includes(id),treeFree=()=>S.p.slain>0,treeUlts=()=>treeSt().got.filter(id=>id.endsWith('.u')).length,treeSealed=()=>!treeFree()&&treeUlts()>=ULT_HOLD,
  synBound=()=>treeSt().syn.flat(),synOpen=()=>{const B=synBound(),F=Object.keys(ELEM).filter(e=>treeHas(e+'.u')&&!B.includes(e)),o=[];for(let i=0;i<F.length;i++)for(let j=i+1;j<F.length;j++)o.push([F[i],F[j]]);return o},treeMaster=()=>treeSt().syn.length>=4,
  /* enough by the late game for about four fifths of the tree; the rest comes after the Calamity */
@@ -98,53 +98,62 @@ function heroMods(){const o=treeMods();if(S.p)for(const k in S.p.eq){const f=ite
 /* ---------- the battle loadout ---------- */
 function skLoad(){const p=S.p,ok=id=>p.sk.some(x=>x.id===id)&&skCat(id);if(!Array.isArray(p.load)){p.load=[];for(const x of p.sk)skToggle(x.id,1)}p.load=p.load.filter(ok);return p.load}
 function skToggle(id,quiet){const p=S.p,c=skCat(id);if(!c)return;const L=p.load,i=L.indexOf(id);if(i>=0){L.splice(i,1);return}
- if(!treeFree()&&ULTS.includes(id)&&L.filter(x=>ULTS.includes(x)).length>=ULT_CARRY){if(!quiet)UI.toast(`Only ${ULT_CARRY} ultimates can be carried into battle while the Calamity walks`);return}
+ if(!treeFree()&&ULTS.includes(id)&&L.filter(x=>ULTS.includes(x)).length>=ultCarry()){if(!quiet)UI.toast(`Only ${ultCarry()} ultimates can be carried into battle while the Calamity walks`);return}
  if(L.filter(x=>skCat(x)===c).length>=2||L.length>=4){if(!quiet)UI.toast(c==='dmg'?'Two striking skills at most. Set one aside first':'Two support skills at most. Set one aside first');return}L.push(id)}
 const skBattle=()=>{const L=skLoad();return S.p.sk.filter(k=>L.includes(k.id))};
 /* ---------- battle ---------- */
 const btIv=u=>u.iv*(u.haste>BT.t?.66:1);
 function btDots(dt){for(const u of BT.U){if(!u.dot||u.st>=2)continue;u.dotT-=dt;if(u.dotT<=0){u.dot=0;continue}u.dotN=(u.dotN||0)+dt;if(u.dotN>=.5){u.dotN=0;btHit(null,u,u.dot*.5,{col:u.dotC,big:1,dot:1})}}}
 btSkill=function(id){const me=BT.U.find(u=>u.me),x=S.p.sk.find(k=>k.id===id),k=x&&SK[id];if(!me||me.st>=2||!k||BT.skcd[id]>0||BT.phase!=='run'||!skLoad().includes(id))return;
- const K=(hasCls('arcanist')?1+.3*clsK():1)*(me.skp||1),pw=k.p*(1+x.lv*.15)*K,E=BT.U.filter(e=>e.team===1&&e.st<2),near=(u,R)=>BT.U.filter(a=>a.team===0&&a.st<2&&Math.hypot(a.x-u.x,a.y-u.y)<R),ring=(u,R,c)=>BT.fx.push({k:'r',x:u.x,y:u.y,t:.6,c,R});
- let t=me.tgt&&me.tgt.st<2?me.tgt:E.sort((a,z)=>Math.hypot(a.x-me.x,a.y-me.y)-Math.hypot(z.x-me.x,z.y-me.y))[0];BT.skcd[id]=k.cd*4*(me.cdr||1);x.u++;if(x.lv<5&&x.u>=[4,10,20,35,55][x.lv]){x.lv++;btSay(`${k.n} is now level ${x.lv+1}`)}
- BT.fx.push({k:'t',x:me.x,y:me.y,t:1.3,s:k.n});sfx('ult');btJolt(.05,.18,18);
- const blast=(R,m,col,stun,each)=>{if(!t)return 0;let tot=0;for(const e of E){const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<R){const dm=me.atk*m*(e===t?1:.6);tot+=dm;btHit(me,e,dm,{col,big:1});if(stun)e.stun=Math.max(e.stun||0,stun);if(each)each(e)}}BT.fx.push({k:'r',x:t.x,y:t.y,t:.5,c:col,R});if(Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:col});return tot};
+ BT.skcd[id]=k.cd*4*(me.cdr||1);x.u++;if(x.lv<5&&x.u>=[4,10,20,35,55][x.lv]){x.lv++;btSay(`${k.n} is now level ${x.lv+1}`)}
+ sfx('ult');btJolt(.05,.18,18);skCast(me,id,x.lv,hasCls('arcanist')?1+.3*clsK():1);btCtl()};
+/* one skill, cast by anyone: the player, a companion, or a lord on the other side */
+function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw=k.p*(1+lv*.15)*K,E=BT.U.filter(e=>e.team!==own&&e.st<2),near=(u,R)=>BT.U.filter(a=>a.team===own&&a.st<2&&Math.hypot(a.x-u.x,a.y-u.y)<R),ring=(u,R,c)=>BT.fx.push({k:'r',x:u.x,y:u.y,t:.6,c,R}),
+  say=t=>{if(!own)btSay(t)},big=k.r==='S'?2:'AB'.includes(k.r)?1:0;
+ let t=me.tgt&&me.tgt.st<2?me.tgt:E.sort((a,z)=>Math.hypot(a.x-me.x,a.y-me.y)-Math.hypot(z.x-me.x,z.y-me.y))[0];
+ BT.fx.push({k:'t',x:me.x,y:me.y,t:1.3,s:k.n});
+ const blast=(R,m,col,stun,each)=>{if(!t)return 0;let tot=0;for(const e of E){const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<R){const dm=me.atk*m*(e===t?1:.45);tot+=dm;btHit(me,e,dm,{col,big:1});if(stun)e.stun=Math.max(e.stun||0,stun);if(each)each(e)}}BT.fx.push({k:'r',x:t.x,y:t.y,t:.5,c:col,R});if(Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:col});return tot};
  const T=k.t;
  if(T==='atk')blast(34,pw/7,'#ffd27a');else if(T==='stun')blast(60,pw/12,'#9fd0ff',2.6);else if(T==='drain'){const d=blast(30,pw/8,'#ff5f8a');me.hp=Math.min(me.mhp,me.hp+d*.5)}
  else if(T==='sweep')blast(72,pw/9,'#ffd27a');else if(T==='tempest')blast(125,pw/9,'#9fe3d0');else if(T==='frost')blast(30,pw/7,'#9fd0ff',1.4);
  else if(T==='zero'){const s=t;t=me;blast(150,pw/11,'#cfe8ff',4.5);t=s}
- else if(T==='judge'){if(t){btHit(me,t,me.atk*pw/6,{col:'#ffe27a',big:1});t.stun=Math.max(t.stun||0,3);blast(40,pw/22,'#ffe27a');btJolt(.12,.35,35)}}
+ else if(T==='judge'){if(t){btHit(me,t,me.atk*pw/6,{col:'#ffe27a',big:1});t.stun=Math.max(t.stun||0,2);blast(40,pw/22,'#ffe27a');btJolt(.12,.35,35)}}
  else if(T==='chain'){let c=t,d=pw/7;const seen=new Set();for(let i=0;i<(k.hops||6)&&c;i++){seen.add(c);btHit(me,c,me.atk*d,{col:'#ffe27a',big:1});d*=k.hops?.93:.8;const nx=E.filter(e=>!seen.has(e)&&e.st<2).sort((a,z)=>Math.hypot(a.x-c.x,a.y-c.y)-Math.hypot(z.x-c.x,z.y-c.y))[0];if(nx&&Math.hypot(nx.x-c.x,nx.y-c.y)<90){BT.fx.push({k:'b',x:c.x,y:c.y,tx:nx.x,ty:nx.y,t:.2,c:'#ffe27a'});c=nx}else c=null}if(t&&Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:'#ffe27a'})}
- else if(T==='miasma')blast(85,pw/22,'#9be36a',0,e=>{e.dot=me.atk*pw/30;e.dotT=9;e.dotC='#9be36a'});
+ else if(T==='miasma')blast(85,pw/22,'#9be36a',0,e=>{e.dot=me.atk*pw/120;e.dotT=9;e.dotC='#9be36a'});
  else if(T==='wrath')blast(115,pw/9,'#fff0b0',2);
- else if(T==='phoenix'){for(const a of BT.U)if(a.team===0&&a.st<2){a.hp=Math.min(a.mhp,a.hp+a.mhp*.45);a.amp=BT.t+10}ring(me,200,'#ff8a3c');btSay('The company burns brighter')}
- else if(T==='surge'){for(const i in BT.skcd)if(i!==id)BT.skcd[i]=0;for(const a of BT.U)if(a.team===0&&a.st<2)a.haste=BT.t+12;ring(me,200,'#ffe27a')}
- else if(T==='eye'){for(const a of BT.U)if(a.team===0&&a.st<2){if(a.st===1)a.st=0;a.sh=Math.max(a.sh||0,8)}BT.holdT=BT.t+10;ring(me,200,'#9fe3d0');btSay('Calm falls over your line')}
- else if(T==='winter'){for(const e of E)e.stun=Math.max(e.stun||0,e.hero?2.5:4);ring(me,220,'#cfe8ff');btSay('The whole field stands still')}
- else if(T==='weaken'){for(const e of E)e.mark=BT.t+12;ring(me,220,'#9be36a');btSay('They sicken where they stand')}
+ else if(T==='phoenix'){for(const a of BT.U)if(a.team===own&&a.st<2){a.hp=Math.min(a.mhp,a.hp+a.mhp*.45);a.amp=BT.t+10}ring(me,200,'#ff8a3c');say('The company burns brighter')}
+ else if(T==='surge'){if(me.me)for(const i in BT.skcd)if(i!==id)BT.skcd[i]=0;for(const a of BT.U)if(a.team===own&&a.st<2)a.haste=BT.t+12;ring(me,200,'#ffe27a')}
+ else if(T==='eye'){for(const a of BT.U)if(a.team===own&&a.st<2){if(a.st===1)a.st=0;a.sh=Math.max(a.sh||0,8)}if(!own)BT.holdT=BT.t+10;ring(me,200,'#9fe3d0');say('Calm falls over your line')}
+ else if(T==='winter'){for(const e of E){e.stun=Math.max(e.stun||0,e.hero?3.5:6);e.mark=Math.max(e.mark||0,BT.t+6)}ring(me,220,'#cfe8ff');say('The whole field stands still')}
+ else if(T==='weaken'){for(const e of E)e.mark=BT.t+15;ring(me,220,'#9be36a');say('They sicken where they stand')}
  else if(T==='pact'){me.hp=Math.max(1,me.hp-me.mhp*.15);for(const a of near(me,130)){a.haste=BT.t+8;a.amp=BT.t+8}ring(me,130,'#c08bff')}
- else if(T==='wheel'){let n=0;for(const a of BT.U)if(a.team===0&&a.st<2){if(a.st===1){a.st=0;n++}a.hp=Math.min(a.mhp,a.hp+a.mhp*.35)}BT.shock&&(BT.shock[0]=0);BT.holdT=BT.t+10;ring(me,200,'#c08bff');btSay(n?`${n} return to the line`:'The day begins again')}
- else if(T==='amp'){for(const a of near(me,120))a.amp=BT.t+10;ring(me,120,'#ff8a3c')}
- else if(T==='quick'){for(const i in BT.skcd)if(i!==id)BT.skcd[i]*=.25;ring(me,40,'#ffe27a')}
+ else if(T==='wheel'){let n=0;for(const a of BT.U)if(a.team===own&&a.st<2){if(a.st===1){a.st=0;n++}a.hp=Math.min(a.mhp,a.hp+a.mhp*.35)}BT.shock&&(BT.shock[own]=0);if(!own)BT.holdT=BT.t+10;ring(me,200,'#c08bff');say(n?`${n} return to the line`:'The day begins again')}
+ else if(T==='amp'){for(const a of near(me,200))a.amp=BT.t+14;ring(me,200,'#ff8a3c')}
+ else if(T==='quick'){if(me.me)for(const i in BT.skcd)if(i!==id)BT.skcd[i]*=.25;me.haste=Math.max(me.haste||0,BT.t+8);ring(me,40,'#ffe27a')}
  else if(T==='frenzy'){me.haste=me.amp=BT.t+10;me.sh=Math.max(me.sh||0,3);ring(me,36,'#c08bff')}
  else if(T==='mark'){if(t){t.mark=BT.t+10;blast(14,pw/9,'#ff8a5c')}}
- else if(T==='exec'){if(t){const low=t.hp<t.mhp*.45;btHit(me,t,me.atk*pw/7*(low?2.6:1),{col:'#ff5f6d',big:1});ring(t,22,'#ff5f6d');if(low)btSay('A killing stroke!')}}
- else if(T==='burn')blast(58,pw/14,'#ff8a3c',0,e=>{e.dot=me.atk*pw/26;e.dotT=6;e.dotC='#ff8a3c'});
- else if(T==='venom'){if(t){btHit(me,t,me.atk*pw/12,{col:'#9be36a',big:1});t.dot=me.atk*pw/11;t.dotT=8;t.dotC='#9be36a';ring(t,18,'#9be36a')}}
- else if(T==='volley'){const A=BT.U.filter(a=>a.team===0&&a.st===0&&!a.hero&&a.range>40);if(t)for(const a of A){const e=E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<50).sort(()=>Math.random()-.5)[0]||t;btHit(a,e,a.atk*(1.1+pw/40),{col:'#f3e7c4'});a.swing=.3;BT.fx.push({k:'b',x:a.x,y:a.y,tx:e.x,ty:e.y,t:.3,c:'#f3e7c4'})}
-  if(t)ring(t,50,'#f3e7c4');btSay(A.length?`${A.length} loose at once`:'You have nobody to loose')}
+ else if(T==='exec'){if(t){const low=t.hp<t.mhp*.55;btHit(me,t,me.atk*pw/7*(low?2.6:1),{col:'#ff5f6d',big:1});ring(t,22,'#ff5f6d');if(low)say('A killing stroke!')}}
+ else if(T==='burn')blast(58,pw/14,'#ff8a3c',0,e=>{e.dot=me.atk*pw/95;e.dotT=6;e.dotC='#ff8a3c'});
+ else if(T==='venom'){if(t){btHit(me,t,me.atk*pw/12,{col:'#9be36a',big:1});t.dot=me.atk*pw/40;t.dotT=8;t.dotC='#9be36a';ring(t,18,'#9be36a')}}
+ else if(T==='volley'){const A=BT.U.filter(a=>a.team===own&&a.st===0&&!a.hero&&a.range>40);if(t)for(const a of A){const e=E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<50).sort(()=>Math.random()-.5)[0]||t;btHit(a,e,a.atk*(1.1+pw/40),{col:'#f3e7c4'});a.swing=.3;BT.fx.push({k:'b',x:a.x,y:a.y,tx:e.x,ty:e.y,t:.3,c:'#f3e7c4'})}
+  if(t)ring(t,50,'#f3e7c4');say(A.length?`${A.length} loose at once`:'You have nobody to loose')}
  else if(T==='heal'){for(const a of near(me,90))a.hp=Math.min(a.mhp,a.hp+a.mhp*(a.hero?pw/100:.6));ring(me,90,'#7fd08a')}
  else if(T==='guard'){for(const a of near(me,70))a.sh=Math.max(a.sh||0,a===me?6:4);if(pw>0)blast(30,pw/14,'#cfe8ff');ring(me,70,'#cfe8ff')}
  else if(T==='ward'){for(const a of near(me,130))a.sh=Math.max(a.sh||0,8);ring(me,130,'#fff0b0')}
- else if(T==='rally'){let n=0;for(const a of BT.U)if(a.team===0&&a.st<2&&Math.hypot(a.x-me.x,a.y-me.y)<160){if(a.st===1){a.st=0;n++}a.hp=Math.min(a.mhp,a.hp+a.mhp*.15)}BT.shock&&(BT.shock[0]=0);BT.holdT=BT.t+8;ring(me,160,'#f2c94c');if(n)btSay(`${n} turn back to the fight`)}
+ else if(T==='rally'){let n=0;for(const a of BT.U)if(a.team===own&&a.st<2&&Math.hypot(a.x-me.x,a.y-me.y)<160){if(a.st===1){a.st=0;n++}a.hp=Math.min(a.mhp,a.hp+a.mhp*.25);a.amp=Math.max(a.amp||0,BT.t+6)}BT.shock&&(BT.shock[own]=0);if(!own)BT.holdT=BT.t+8;ring(me,160,'#f2c94c');if(n)say(`${n} turn back to the fight`)}
  else if(T==='haste'){for(const a of near(me,120))a.haste=BT.t+10;ring(me,120,'#ffb84a')}
- else if(T==='glory'){for(const a of BT.U)if(a.team===0&&a.st<2){if(a.st===1)a.st=0;a.haste=BT.t+9;a.amp=BT.t+9}BT.holdT=BT.t+9;ring(me,200,'#f2c94c');btSay('The whole line surges forward')}
- else if(T==='smoke'){for(const e of E)if(Math.hypot(e.x-me.x,e.y-me.y)<70){e.stun=Math.max(e.stun||0,2.2);e.tgt=null}for(const a of near(me,70))a.sh=Math.max(a.sh||0,3);ring(me,70,'#b8bcc8')}
- btCtl()};
+ else if(T==='glory'){for(const a of BT.U)if(a.team===own&&a.st<2){if(a.st===1)a.st=0;a.haste=BT.t+9;a.amp=BT.t+9}if(!own)BT.holdT=BT.t+9;ring(me,200,'#f2c94c');say('The whole line surges forward')}
+ else if(T==='smoke'){{const R=big?115:85;for(const e of E)if(Math.hypot(e.x-me.x,e.y-me.y)<R){e.stun=Math.max(e.stun||0,big?3.6:2.6);e.tgt=null}for(const a of near(me,R))a.sh=Math.max(a.sh||0,big?4.5:4);ring(me,R,'#b8bcc8')}}}
+/* Companions and lords carry one skill each (c.sid) and use it by themselves: strikes when a foe is in reach, mending when someone is hurt,
+   the rest once the lines have met. They wait a quarter longer between uses than the player does, and fall back on the plain move of their role in between. */
+function skWise(u,id){const k=SK[id],own=u.team,E=BT.U.filter(e=>e.team!==own&&e.st<2),A2=BT.U.filter(a=>a.team===own&&a.st<2),near=E.some(e=>Math.hypot(e.x-u.x,e.y-u.y)<(u.range>40?u.range+10:75));
+ if(!E.length)return false;if(skCat(id)==='dmg')return near;const hurt=A2.reduce((s,a)=>s+a.hp/a.mhp,0)/Math.max(1,A2.length);
+ if(['heal','phoenix'].includes(k.t))return u.hp<u.mhp*.6||hurt<.7;if(['rally','wheel'].includes(k.t))return A2.filter(a=>a.st===1).length>=3||hurt<.6;if(k.t==='quick'||k.t==='surge')return false;return near&&BT.t-BT.lastHit<1.5}
+{const c0=btCast;btCast=function(u,t){const id=u.sid;if(u.boss||u.me||!id||!skCat(id))return c0(u,t);if(BT.t<(u.skT||0)||!skWise(u,id))return c0(u,t);u.skT=BT.t+SK[id].cd*5;skCast(u,id,u.sklv||0,1)}}
 /* a rallied line does not break again for a few seconds */
 {const m0=btMorale;btMorale=function(){m0();if(BT.holdT>BT.t)for(const u of BT.U)if(u.team===0&&u.st===1)u.st=0}}
 /* the player's own figure carries the tree and the gear; the company carries what Command gives it */
-{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(u.me){const M=heroMods();u.mhp=Math.round(u.mhp*(1+(M.hp||0)));u.atk*=1+(M.atk||0);u.def=Math.min(.7,u.def+(M.def||0));u.spd*=1+(M.spd||0);u.iv*=1-Math.min(.4,M.fast||0);
+{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(!u.me&&c.sid&&SK[c.sid]&&skCat(c.sid)&&!['quick','surge'].includes(SK[c.sid].t)){u.sid=c.sid;u.sklv=clamp(Math.floor((c.age-16)/12),0,3)}if(u.me){const M=heroMods();u.mhp=Math.round(u.mhp*(1+(M.hp||0)));u.atk*=1+(M.atk||0);u.def=Math.min(.7,u.def+(M.def||0));u.spd*=1+(M.spd||0);u.iv*=1-Math.min(.4,M.fast||0);
   u.proc=treeProcs();u.master=treeMaster();u.crit=.04+(M.crit||0);u.skp=1+(M.skp||0);u.cdr=1-Math.min(.5,M.cdr||0)}return u};
  const o0=btOpen;btOpen=function(spec){const mine=S&&S.p&&me()&&!spec.watch,M=mine?heroMods():null;if(M&&M.mor&&spec.A)spec.A=Object.assign({},spec.A,{morale:(spec.A.morale||0)+M.mor});o0(spec);
   if(M&&BT.U.some(u=>u.me)){for(const u of[...BT.U,...(BT.rsv?.[0]||[])])if(u.team===0&&!u.hero){u.atk*=1+(M.tatk||0);u.mhp=Math.round(u.mhp*(1+(M.thp||0)));u.hp=u.mhp}}
@@ -191,15 +200,15 @@ A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=c
  const s0=SH.site;SH.site=function(sh){const r=s0(sh);if(r&&!sh.t){const s=site(sh.id),f=siteFac(s);r[1]+=skSite(s,f&&facHostile(f.id))}return r}}
 /* ---------- the tree sheet ---------- */
 /* what your blows carry once elements are joined */
-function btProc(u,t,d){const P=u.proc,ch=u.master?1.6:1,E=BT.U.filter(e=>e.team!==u.team&&e.st<2&&e!==t),nearE=R=>E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<R),o={proc:1,big:1};
- if(P.includes('burn')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.5);t.dotT=4;t.dotC='#ff8a3c'}
- if(P.includes('venom')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.4);t.dotT=8;t.dotC='#9be36a'}
- if(P.includes('curse'))t.mark=Math.max(t.mark||0,BT.t+4);
- if(P.includes('chill')&&Math.random()<.16*ch)t.stun=Math.max(t.stun||0,1.1);
- if(P.includes('leech'))u.hp=Math.min(u.mhp,u.hp+d*.2);
- if(P.includes('cleave'))for(const e of nearE(24))btHit(u,e,d*.4,o);
- if(P.includes('arc')&&Math.random()<.4*ch){const e=nearE(80).sort((a,z)=>Math.hypot(a.x-t.x,a.y-t.y)-Math.hypot(z.x-t.x,z.y-t.y))[0];if(e){btHit(u,e,d*.65,Object.assign({col:'#ffe27a'},o));BT.fx.push({k:'b',x:t.x,y:t.y,tx:e.x,ty:e.y,t:.18,c:'#ffe27a'})}}
- if(P.includes('twice')&&Math.random()<.25*ch&&t.st<2)btHit(u,t,d*.7,Object.assign({col:'#9fe3d0'},o))}
+function btProc(u,t,d){const P=u.proc,ch=u.master?1.25:1,E=BT.U.filter(e=>e.team!==u.team&&e.st<2&&e!==t),nearE=R=>E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<R),o={proc:1,big:1};
+ if(P.includes('burn')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.25);t.dotT=4;t.dotC='#ff8a3c'}
+ if(P.includes('venom')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.18);t.dotT=8;t.dotC='#9be36a'}
+ if(P.includes('curse'))t.mark=Math.max(t.mark||0,BT.t+2);
+ if(P.includes('chill')&&Math.random()<.1*ch)t.stun=Math.max(t.stun||0,1);
+ if(P.includes('leech'))u.hp=Math.min(u.mhp,u.hp+d*.1);
+ if(P.includes('cleave'))for(const e of nearE(24))btHit(u,e,d*.22,o);
+ if(P.includes('arc')&&Math.random()<.25*ch){const e=nearE(80).sort((a,z)=>Math.hypot(a.x-t.x,a.y-t.y)-Math.hypot(z.x-t.x,z.y-t.y))[0];if(e){btHit(u,e,d*.5,Object.assign({col:'#ffe27a'},o));BT.fx.push({k:'b',x:t.x,y:t.y,tx:e.x,ty:e.y,t:.18,c:'#ffe27a'})}}
+ if(P.includes('twice')&&Math.random()<.18*ch&&t.st<2)btHit(u,t,d*.6,Object.assign({col:'#9fe3d0'},o))}
 /* why a step cannot be taken yet, or '' if it can */
 function treeWhy(n){if(treeHas(n.id))return'Yours';if(n.prev&&!treeHas(n.prev))return'Take the step before it first';if(n.slot==='u'&&treeSealed())return`Sealed. Nobody has held more than ${ULT_HOLD} ultimates while the Calamity still walks`;if(treePts()<n.cost)return`Needs ${n.cost} points`;return''}
 function treeTake(id,which){const n=TNODE[id],m=me(),t=treeSt();if(!n||treeWhy(n))return;
@@ -236,7 +245,7 @@ function treeSvg(sel){const m=me(),C0=TSIZE/2,seal=treeSealed(),t=treeSt(),mast=
 const synText=(a,b)=>`${cap(ELEM[a][10])}, and ${ELEM[b][10]}. ${modText(Object.assign({},ELEM[a][8],Object.fromEntries(Object.entries(ELEM[b][8]).map(([k,v])=>[k,v+(ELEM[a][8][k]||0)]))))}.`;
 SH.tree=function(sh){const p=S.p,pts=treePts(),L=skLoad(),t=treeSt(),n=TNODE[sh.sel],tot=Object.keys(TNODE).length,mast=treeMaster();t.seen=treeEarned();
  let card='<p class="dim">Tap a step on the diagram to read it. Each element has a lesser skill, a greater skill and an ultimate, and each is a choice between a strike and a support. Circles are lasting gifts, and the star at each tip is that element\'s ultimate.</p>';
- const opt=(n,w)=>{const id=n.opts[w],k=SK[id],why=treeWhy(n);return`<div class="topt"><strong>${esc(k.n)}</strong> <small>${w?'support':'strike'}</small><br><small>${esc(k.d)}</small>${treeHas(n.id)?'':b(`Learn · ${n.cost} point${n.cost===1?'':'s'}`,'tree',n.id+'|'+w,'go',why?'disabled':'')}</div>`};
+ const opt=(n,w)=>{const id=n.opts[w],k=SK[id],why=treeWhy(n);return`<div class="topt">${typeof skIcon==='function'?skIcon(id,38):''}<strong>${esc(k.n)}</strong> <small>${w?'support':'strike'}</small><br><small>${esc(k.d)}</small>${treeHas(n.id)?'':b(`Learn · ${n.cost} point${n.cost===1?'':'s'}`,'tree',n.id+'|'+w,'go',why?'disabled':'')}</div>`};
  if(n){const E=ELEM[n.el],why=treeWhy(n),on=treeHas(n.id);
   if(n.kind==='sk'){const got=t.pick[n.id];card=`<div class="where here" style="border-color:${E[1]}"><strong style="color:${E[1]}">${E[0]} · ${TIERN[n.slot]}</strong> <small>${on?'You chose '+esc(SK[got].n)+'. The other road is closed unless you start over.':'Choose one. The other is closed to you unless you start over.'}</small>${on?opt(n,n.opts.indexOf(got)):opt(n,0)+opt(n,1)}${!on&&why?`<small>${esc(why)}</small>`:''}</div>`}
   else card=`<div class="where here" style="border-color:${E[1]}"><strong style="color:${E[1]}">${esc(n.name)}</strong> <small>${E[0]} · lasting gift</small><br>${esc(n.desc)}${on?'<br><small>You have this.</small>':`<div class="row" style="margin-top:8px">${b(`Learn · ${n.cost} point${n.cost===1?'':'s'}`,'tree',n.id,'go',why?'disabled':'')}${why?`<small>${esc(why)}</small>`:''}</div>`}</div>`}

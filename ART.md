@@ -154,6 +154,24 @@ Two kinds of file:
 Layers stack in the order of the table, back hair at the bottom. A portrait needs `face`, `eyes`, `hf`, `hb`
 and `fit`; the rest are left off if there is no picture. Expressions and the full-body figure are still drawn in code.
 
+## Skills and items
+
+Every battle skill, every kind of item and every relic has a picture slot. The full list, with what to draw for each and
+which are already filled, is `reports/Art slots.md`; `node tools/art-slots.js` rebuilds it from the game's tables.
+
+| Slot | Size | Shown |
+| --- | --- | --- |
+| `skill/<id>.png` | 256 × 256 | Skill tree and skill lists. Skills are not drawn on characters; they will be animated in battle later |
+| `item/<key>.png` | 256 × 256 | Pack, market and relic list, inside a frame in the rarity's colour |
+| `part/v2/<m or f>/wpn/<key>.png` | 512 × 512 layer | The player's weapon on their portrait, behind the shoulders |
+| `part/v2/<m or f>/fit/<key>.png` | 512 × 512 layer | The player's armour on their portrait, in place of the outfit |
+| `part/v2/<m or f>/trk/<key>.png` | 512 × 512 layer | The player's trinket on their portrait |
+
+`<key>` is the kind of item (`longsword`, `plate`, `amulet`, ...) or a relic's own id (`oathkeeper`). A relic uses its own
+picture when there is one and the picture of its kind otherwise. Until an armour has a layer of its own, the portrait
+shows the general outfit it resembles (plate, mail and scale show `armor`, a battle robe `robe`, a shadow wrap `cloak`,
+leathers `tunic`). In battle the 3D figure already shows the kind of weapon and armour and tints the weapon by rarity.
+
 ## Current artwork pack
 
 The manhwa-inspired campaign pack fills the title, all 14 active scene slots, 11 campaign map icons, all 67 troop IDs (including the shade), and all six battlefield ground textures. The reserved victory, defeat and captive banners retain their fallback until they are used. Map icons use transparent PNG; all troop cards are square PNG. Generated character portraits and body customisation still use the original procedural renderer.
