@@ -28,12 +28,19 @@ let AC=null,musicT=null,musicN=0;
 function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch{return null}}if(AC.state==='suspended')AC.resume().catch(()=>{});return AC}
 function tone(f,d=.12,type='sine',v=.1,when=0,slide=0){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+when;o.type=type;o.frequency.setValueAtTime(f,t);
  if(slide)o.frequency.exponentialRampToValueAtTime(Math.max(30,f*slide),t+d);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(a.destination);o.start(t);o.stop(t+d+.05)}
-const SFX={tap:()=>tone(540,.05,'triangle',.04),sys:()=>{tone(660,.14,'sine',.08);tone(990,.3,'sine',.08,.09)},hit:()=>tone(150,.16,'sawtooth',.12,0,.4),hurt:()=>tone(90,.22,'square',.09,0,.6),
+let NB=null;
+function noise(d=.12,f=1800,q=1,v=.1,when=0,type='bandpass',slide=0){const a=ac();if(!a)return;if(!NB){NB=a.createBuffer(1,a.sampleRate*.6,a.sampleRate);const D=NB.getChannelData(0);for(let i=0;i<D.length;i++)D[i]=Math.random()*2-1}
+ const s=a.createBufferSource(),fl=a.createBiquadFilter(),g=a.createGain(),t=a.currentTime+when;s.buffer=NB;s.loop=true;fl.type=type;fl.frequency.setValueAtTime(f,t);if(slide)fl.frequency.exponentialRampToValueAtTime(Math.max(40,f*slide),t+d);fl.Q.value=q;
+ g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(fl).connect(g).connect(a.destination);s.start(t,Math.random()*.4);s.stop(t+d+.05)}
+const SFX={clash:()=>{const f=2200+Math.random()*1800;noise(.07,f,6,.07);tone(f*.5,.09,'square',.012,0,.9)},thud:()=>{noise(.2,160,1,.22,0,'lowpass',.5);tone(70,.18,'sine',.14,0,.5)},maul:()=>noise(.16,300,1.2,.14,0,'lowpass',.5),
+ bow:()=>noise(.14,900+Math.random()*500,2,.035,0,'bandpass',2.4),zap:()=>{tone(700+Math.random()*300,.2,'sawtooth',.03,0,.35);noise(.12,3000,3,.02)},fall:()=>noise(.18,220,1,.08,0,'lowpass',.6),
+ step:()=>noise(.05,500,1.5,.03,0,'lowpass'),page:()=>noise(.09,2600,1.2,.022,0,'bandpass',.5),horn:()=>{tone(196,.7,'sawtooth',.05,0,1.02);tone(294,.6,'sawtooth',.035,.08,1.01)},tap:()=>tone(540,.05,'triangle',.04),sys:()=>{tone(660,.14,'sine',.08);tone(990,.3,'sine',.08,.09)},hit:()=>tone(150,.16,'sawtooth',.12,0,.4),hurt:()=>tone(90,.22,'square',.09,0,.6),
  up:()=>[523,659,784,1047].forEach((f,i)=>tone(f,.34,'triangle',.09,i*.09)),big:()=>[392,523,659,784,1047,1319].forEach((f,i)=>tone(f,.5,'triangle',.08,i*.08)),
  death:()=>{tone(196,1.4,'sine',.12,0,.5);tone(98,1.8,'sine',.1,.25)},coin:()=>{tone(1319,.07,'square',.04);tone(1760,.12,'square',.04,.06)},bad:()=>tone(180,.3,'sawtooth',.07,0,.55),
  god:()=>{tone(110,1.2,'sine',.12);tone(165,1.2,'sine',.08,.05);tone(220,1.4,'triangle',.05,.1)},ult:()=>{tone(220,.5,'sawtooth',.08,0,4);tone(880,.6,'sine',.08,.3)}};
 function sfx(n){if(META.set.sfx)try{SFX[n]?.()}catch{}}
-function buzz(ms){try{navigator.vibrate?.(ms)}catch{}}
+/* a short tap in the hand. Uses the native plugin inside the app, the browser's vibration elsewhere */
+function buzz(ms){if(META.set.hap===false)return;try{const H=window.Capacitor?.Plugins?.Haptics;if(H&&window.Capacitor.isNativePlatform?.())H.impact({style:ms>=40?'HEAVY':ms>=20?'MEDIUM':'LIGHT'}).catch(()=>{});else navigator.vibrate?.(ms)}catch{}}
 function music(on){clearInterval(musicT);musicT=null;if(!on||!ac())return;const sc=[196,220,261.6,293.7,329.6,392,440,523.3,587.3];
  const step=()=>{if(!META.set.music)return music(0);musicN++;if(musicN%8===1)tone(pick([65.4,73.4,98]),5,'sine',.045);if(rnd()<.62)tone(pick(sc),2.2,'triangle',.028);if(rnd()<.2)tone(pick(sc)*2,1.6,'sine',.014,.3)};
  step();musicT=setInterval(step,640)}
