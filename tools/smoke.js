@@ -267,6 +267,17 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(!!before,'the game can be saved');if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);
   await act('load',before.slot);await page.waitForTimeout(400);check(await page.evaluate(()=>UI.view==='game'&&!!S),'the saved world opens again')}
 
+ console.log('The opening');
+ const op=await page.evaluate(()=>{const o={};try{o.title=titleV().includes('data-a="quick"');let i=META.slots.findIndex(s=>!s);if(i<0){META.slots[2]=null;i=2}MV.run=false;if(SV.on)svClose();UI.sheets=[];A.quick();const p=S.p,m=me();
+   o.life=!!m&&m.age===15&&META.slot===i&&p.flags.first===1;const g=p.gates[0],q=p.scene,e=sceneEv(q);o.home=!!q&&q.gen==='home'&&!!e&&e.choices.length===3&&e.text.startsWith('Your ');o.gate=!!g&&g.first===1&&g.rank===0&&g.reg===m.loc&&!!g.ask&&g.ask.who===q.who&&(p.fam||[]).includes(q.who);
+   o.few=openStage()===0&&!botV().includes('data-x="bag"')&&!botV().includes('data-x="people"');A.choose(2);o.told=!!p.result;A.cont();o.chip=!!document.querySelector('#mvhud [data-a="first"]')&&!document.querySelector('#mvhud .amb');
+   A.first();o.sheet=UI.sheets.at(-1)?.k==='gate'&&!!document.querySelector('.ask');SV.bot=true;A.gate(0);o.in=SV.on&&p.run.first===1&&SV.q<=.81&&/Drag/.test(SV.msg);SV.P.inv=0;svHurt(1e9);A.surv('end');SV.bot=false;
+   o.out=p.flags.g1===1&&openStage()===1&&!!p.result;A.cont();o.wake=!!p.scene&&p.scene.gen==='wake'&&sceneEv(p.scene).text.includes('pane of light');A.choose(1);if(p.result)A.cont();o.all=botV().includes('data-x="bag"')&&botV().includes('data-x="people"')&&!!document.querySelector('#mvhud .amb');
+   /* the long way in still works, and gets the same first morning */
+   UI.newSlot=i;A.born();UI.setup.c.name='Tess';UI.setup.origin='fallen';A.begin();o.form=me().name.startsWith('Tess')&&S.p.scene&&S.p.scene.gen==='home'&&!!sceneEv(S.p.scene)&&S.p.gates[0].first===1;A.choose(0);o.straight=UI.sheets.at(-1)?.k==='gate'&&!S.p.result;UI.sheets=[];draw()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
+ if(!(op.title&&op.life&&op.home&&op.gate&&op.few&&op.told&&op.chip&&op.sheet&&op.in&&op.out&&op.wake&&op.all&&op.form&&op.straight))console.log(JSON.stringify(op));
+ check(op.title&&op.life&&op.home&&op.gate,'one tap begins a life at home, with a first gate asked by family');check(op.few&&op.told&&op.chip&&op.sheet,'the first days show only what is needed, and the gate can be refused and found again');check(op.in&&op.out&&op.wake&&op.all,'the first gate is gentle, says how to move, and the rest of the game opens after it');check(op.form&&op.straight,'the long form still works and leads to the same morning');
+
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
 

@@ -2,6 +2,31 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 7, 29 December 2026: the opening
+
+**What I did.** A new player now reaches play in three taps. "Begin a life" on the title starts one at once: no slot, no difficulty, no form. You wake at home; your mother (or father, or a sibling if that is who is left) tells you a gate tore open past the far field in the night. Go, eat first, or refuse. Going puts you in a short, gentle first gate with one line of instruction: "Drag to move. You strike by yourself." You come out to that same person's reaction, and then the awakening scene that used to open the game. Until that first gate is over, the map shows only Character, Bonds, the day, your food and one chip: "The gate near home · Liora asked". Company, Bag, morale and ambitions arrive afterwards.
+
+**Why.** Before this, a new player met a slot, a difficulty, a long form, one scene and then the whole island with fifteen systems and no first thing to do. The research is consistent that the first touch should come in seconds, teach by doing, show one new thing at a time, and never ask for decisions the player cannot yet judge (R2, R3, R14). I waited until the gate was short, readable, resumable and tied to a person (cycles 3 to 6) so that the opening leads into something worth reaching.
+
+**Kept.** "New world" still offers the slot, the difficulty, watching, and the full form with all six origins, and that path gets the same first morning. Name and looks can be changed any time from the Character page, as before.
+
+**Measured.** The stand-in wins the first gate every time at this strength (6 of 6, lowest health 49%). All automatic checks pass, with four new ones. Screens looked at on a 800 by 360 landscape phone size.
+
+**Departed from.** Nothing in DIRECTIONS. D-11 (start at fifteen, with a family) is what the opening is built on.
+
+**What to try.** A build was started on this branch; the run is noted in the next entry or in Actions under "Android APK".
+1. Clear the app's data or use a phone that has not had it, tap "Begin a life". Count the taps until you are moving in the gate.
+2. Did you know what to do in the gate without being told more?
+3. Come out. Does the family member's reaction, then the awakening, make sense in that order?
+4. Start another life and choose "Not today". Is it clear how to find the gate again?
+5. After the first gate, is it too much at once when Company, Bag and ambitions appear?
+
+**Not done or not sure.** The reveal is two steps (before and after the first gate), not one system at a time; the town, the company and the battle still explain themselves with the old tips. The scene's last choice can sit below the fold on a short phone and needs a scroll. The gate page says "An even fight" for the first gate although it is made easier than that.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 15%. Stop line is 75%. (The newest figure the session reports is from 23:39 UTC; nothing newer has been issued since, which means it has not moved a whole point.)
+
+**Next.** Item 6: the line on the map. Whenever you are on the map, one line says what you were doing and for whom, and tapping it takes you there.
+
 ## Cycle 6, 29 December 2026: a gate for someone
 
 **What I did.** Every gate now has a person behind it. Open a gate's page and, above the time and difficulty, someone has sent word: your foster mother, a companion beside you, a lord who wants it gone, a stranger who lives under it. Which person, and how they speak, comes from who lives near that gate and what they are to you. Close the gate and that person is on the result card by name, the bond between you rises, and some of them pay (food from a household, gold from a merchant, a line in the chronicle from someone proud). Fall, and they are the one who carried you out, and they remember that too. Their own page keeps count: "You have closed 2 gates for her, the last at Greywater in 813."

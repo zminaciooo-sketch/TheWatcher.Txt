@@ -402,3 +402,14 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - The gate sheet shows the ask above the time and difficulty line (`.ask`). On a clear, `finishRun` adds their line and "Name +bond" to the result card. On a fall, `svEnd('dead')` does the same with a smaller bond rise. Either way `c.gm={n,fell,at,y}` is kept on the person and their page says so, and the chronicle gets a line.
 - It wraps `SH.gate`, `enterGate`, `finishRun`, `svEnd` and `SH.char`; nothing in those files was edited.
 - Smoke: the "A gate for someone" block.
+
+### The opening (cycle 7)
+
+`www/opening.js` (loaded last) is the first ten minutes of a new life.
+
+- **One tap.** The title's first button is `A.quick`: first empty slot, the saved difficulty, origin "Born here", a random name and face. "New world" still leads to the slot, difficulty and full form. If every slot is full, the tap opens "New world".
+- **Home first.** `A.begin` is wrapped: every fresh life with living family starts on the generated scene `GEN.home` (a parent, or a sibling if there is no parent), and gets a rank E gate in the home region marked `first:1` whose asker is that same person. "Go and look at it" opens the gate sheet at once; "Sit down and eat first" shows a card and then the sheet; "Not today" leaves it on the map.
+- **The first gate** (`run.first`) is capped at 0.8 of your power (`OPEN_Q`) and shows "Drag to move. You strike by yourself."
+- **One thing at a time.** `openStage()` is 0 until the first gate is over (won, lost or left) or `OPEN_DAYS` have passed. At 0 the bar has no Company or Bag, the map has no Company, Morale or ambition chips, tips other than the map tip are held back, and a chip "The gate near home · Name asked" (`A.first`) opens the gate sheet from anywhere.
+- **The awakening** scene, which used to open every life, now follows the first gate (`GEN.wake`, the same scene with one bridging sentence). Heirs and rebirths are unchanged.
+- Smoke: "The opening" block at the end.
