@@ -1,6 +1,6 @@
 # Handoff notes
 
-Read this before changing anything. `README.md` describes the game for players and `ART.md` lists the artwork slots and the portrait layer rules.
+Read `DIRECTIONS.md` first: it holds the owner's standing indications, and every one that matches your task applies to you, whichever assistant you are. Add new ones there when the owner gives them. Then read this before changing anything. `README.md` describes the game for players and `ART.md` lists the artwork slots and the portrait layer rules.
 
 ## Start here (state on 29 December 2026)
 

@@ -1,0 +1,47 @@
+# Standing directions
+
+The owner's indications for this game, kept so that whoever is working (Claude, ChatGPT, "dot", or anyone later) follows them when they become relevant, not only on the day they were given.
+
+**How to use this file**
+
+- Read it before starting any piece of work. Apply every direction whose "When" matches what you are about to touch.
+- When the owner gives a new indication that is meant to last, add it here the same day, in their words, with the date. Put your own reading of it on a separate "Reading" line so the two are not confused.
+- Never delete a direction. If the owner changes their mind, mark the old one `Replaced by D-nn` and add the new one. If a one-off direction has been carried out, mark it `Done` with the commit.
+- If two directions conflict, or one is unclear for the case in front of you, the newer one wins; say so in your report and ask the owner.
+- In your report to the owner, name the directions you applied (for example "followed D-07").
+
+Status is one of: **Standing** (applies from now on), **Open** (to be done once, not yet done), **Done**, **Replaced**.
+
+## Direction
+
+| | When | Direction (owner's words where quoted) | Status |
+|---|---|---|---|
+| D-01 | Any work on how the game looks or handles | It should look, feel and play well on a phone. `reports/Mobile game quality study.md` is the brief. | Standing |
+| D-02 | Screen layout, new screens | "The game should be in landscape mode." | Standing |
+| D-03 | Towns, villages, cities | They "should zoom in and you should be able to move around them… you can use the menu, but you can also go physically to the places and interact with the people." Inspiration: the Vampire's Fall games, without the dark tone. | Standing |
+| D-04 | Dungeons (gates) | They are Vampire Survivors-style minigames: secrets and chests to complete, different enemies coming at the player, a boss at the 15-minute mark whose skills must be dodgeable. | Standing |
+| D-05 | Dungeon progression | A level-up system whose effects "stay active only for the duration of the dungeon". | Standing |
+| D-06 | Graphics for new features | "Don't worry about the graphics for now, just this capability." Build with placeholders; map every slot so art can drop in (`ART.md`, `reports/Art slots.md`). | Standing |
+| D-07 | Items | They have rarities. The highest "should be unlockable though hard in depth quests, dungeons, trials", never bought. Items are visible on characters; skills are not (they will be animated later). | Standing |
+| D-08 | Companions | They wear gear, have skills, and use their skills by themselves in battle. | Standing |
+| D-09 | Training, economy | Food exists "so that you cant just endlessly train". Food costs money or is the reward of small quests. | Standing |
+| D-10 | Guilds | Guilds (mage, adventurer, thieves and so on) are separate from factions, give their own passive buffs, and unlock gear as you rise in rank. | Standing |
+| D-11 | The start of a life | "We shouldn't start at 18, and we should have a family." | Standing |
+| D-12 | Characters, story, any new named person | "I want real connections, the world needs to feel alive." New characters go into the cast database (`www/cast-major.js`, `www/cast-minor.js`), with a back story and behaviour tendencies. At least 40 who matter to the over-arching stories and at least 60 more general companions. | Standing |
+| D-13 | Balance changes | Test skills and gear "in terms of numbers with the gameplay" before calling them done (`tools/skill-balance.js`, `tools/gate-sim.js`). | Standing |
+| D-14 | Artwork arriving from ChatGPT or "dot" | Art is drawn outside this repo's code sessions. Code sessions wire it in, check it against the slot list and layer rules, and report what is missing; they do not redraw it. | Standing |
+| D-15 | Git | Work lands on `claude/amazing-wozniak-0h0mwd`, which ChatGPT also pushes to: fetch first, never rewrite history. No pull request unless the owner asks. | Standing |
+| D-16 | Each build handed to the owner | "Tell me exactly what you need me to test on this build." | Standing |
+
+## Waiting for their moment
+
+Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
+
+- Skills will get artwork and, later, animation.
+- The owner described the walking and the dungeons as "the two big step ups"; what follows is "polishing and depth".
+
+## Log
+
+Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-29: File created from what the owner has said so far in the project. (Claude)
