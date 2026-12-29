@@ -52,3 +52,7 @@ Original eyebrow/nose atlas `batch4-brow-nose-sheet.png`; `extract-brow-nose.py`
 ## Batch 4 facial hair
 
 Original atlas `batch4-beard-sheet.png`; `extract-beards.py` registers four neutral-gray styles on both v2 body templates, with a tighter feminine jaw fit and a cleared mouth opening. `verify-beards.js` validates exact selection, unique images and lower-face recolour on 20 actual v2 portraits. Gallery `batch4-beards-rendered.jpg` was reviewed after source crop refinement. Coverage audit now isolates the beard contribution.
+
+## Batch 4 ears and first accessories
+
+Original six-cell atlas `batch4-ears-accessory-sheet.png`; `extract-ears-accessories.py` extracts two paired ear designs and four accessories, preserving independent transparent lens regions. The same geometry registers both v2 body templates. `verify-ears-accessories.js ears|acc` renders 32 controlled exact matches; the two galleries are visually reviewed. Beast ears are additive on the existing face template. Coverage audit isolates these additions.
