@@ -1,6 +1,44 @@
 # Handoff notes
 
-State of the project after the Mount & Blade overhaul. Read this before changing anything; `README.md` describes the game for players and `ART.md` lists the artwork slots.
+Read this before changing anything. `README.md` describes the game for players and `ART.md` lists the artwork slots and the portrait layer rules.
+
+## Start here (state on 29 December 2026)
+
+**Where the work is.** Everything is on branch `claude/amazing-wozniak-0h0mwd`. It has not been merged to `main` and no pull request is open; the owner has not asked for one. Two assistants push to this branch: Claude (code) and ChatGPT (portrait artwork and the notes in the last three sections of this file). Fetch and merge before pushing, and do not rewrite history.
+
+**What the owner asked for, in order of weight.**
+
+1. The game should look, feel and play well on a phone. The study behind the polish pass is `reports/Mobile game quality study.md`; its findings are the standing brief.
+2. Graphics are parked for now. The owner is content with low-poly battle units as long as characters are recognisable and show their equipment. Portraits are moving to layered illustrated parts that ChatGPT is drawing; the renderer (`www/parts.js`) exists and will be revisited when the full layer set arrives.
+3. Current focus is systems: equipment, stats, effects, and above all the skill tree. The owner's rules for the tree, all implemented:
+   - A diagram, not a list. The starting gift is the centre; elements grow outward by compass direction.
+   - Every branch has a lesser skill, a greater skill and an ultimate. Each of the three is a choice between a strike and a support, so six unique skills per element.
+   - Four skills are carried into battle, two strikes and two supports at most. Outside battle every known skill can be used in interactions.
+   - Skills must matter in battle and unlock options in encounters, camp and towns.
+   - Before the Calamity falls: about 80% of the tree is affordable near the endgame, four ultimates can be held and two carried.
+   - Above the ultimates sit synergies: hidden until two ultimates are held, each a strong always-on passive that joins two elements whichever version of the ultimate was taken. They are drawn on the corners of an unseen polygon around the tree, one corner per option, with no connecting lines, each filled half and half in its two elements' colours.
+   - With all eight ultimates and four synergies, whichever pairings, the character becomes Master of All Elements.
+   - Respec exists through events.
+
+**Choices made without the owner, worth confirming.**
+
+- Steel was added as the eighth element (weapon skill and leading the company). The owner named fire, ice, wind, lightning, chaos, divinity and poison.
+- The cap of four ultimates before the Calamity was kept after the owner said "scratch what I said earlier, you can unlock 4 ultimates". If they meant no cap at all, change `ULT_HOLD` in `www/skills.js`.
+- A synergy costs 6 points (`SYN_COST`); killing the Calamity grants 70 points, enough to finish the tree and four synergies.
+- Some battle skills are not on the tree (ids `mark`, `exec`, `volley`, `guard`, `mist` and others from the original game). They still exist in `SK` and come from mentors, tomes and events.
+
+**Not done, and known weak spots.**
+
+- Nothing has been played on a real phone. All checks are headless Chromium with software WebGL.
+- Skill and synergy numbers are untested by long play. A mastered character has roughly +80% attack and +90% skill power plus eight on-hit marks.
+- The tree, loadout and equipment effects apply to the player only. Companions and lords have no tree and no gear effects.
+- Written story events (`www/events.js`) do not check tree skills. Skill-gated options exist only in `skEnc`, `skCamp` and `skSite`.
+- Hero proportions in 3D are plain. Hair on the illustrated layers reads flat; ChatGPT was to add stronger light and dark.
+- `www/art/part/preview.png` is a sample, not a renderer slot, and ships in the app. It could move to `tools/`.
+- On hold by the owner's choice: parchment restyle of the campaign map, the three.js upgrade needed for glTF models.
+- Old `.tn` rules in `www/index.html` are unused since the tree became a diagram.
+
+**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-10`) when shipped files change.
 
 ## What the game is now
 
@@ -12,7 +50,7 @@ Plain JavaScript in `www/`, no build step, global scripts. Capacitor wraps `www/
 
 Order matters: later files reassign functions defined in earlier ones (`doAct`, `soc`, `season`, `worldTick`, `draw`, `topV`, `botV`, `modalV`, `battleV`, `become`, `step`, `genGates`, several `A.*` and `SH.*`).
 
-`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js`
+`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js` → `skills.js` → `parts.js` → `unrest.js` → `guide.js`
 
 | File | Owns |
 | --- | --- |
@@ -23,6 +61,10 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 | `battle.js` | `btOpen(spec)`, deployment, orders, formations, the simulation (`btStep`), morale, siege walls, enemy commander AI, flat fallback renderer, the shared overlay. |
 | `battle3d.js` | three.js field with instanced soldiers. If it throws, `battle.js` falls back to the flat field. |
 | `mapview.js` | Campaign map canvas (`mvBase`, `mvDraw`), HUD, the frame loop that advances time (`mvFrame`), map taps. |
+| `skills.js` | Extra skills, the skill tree (`ELEM`, `TNODE`, `SH.tree`), synergies, loadout, equipment effects (`IFX`), the battle skill handler (`btSkill`, `btProc`, `btDots`), skills used outside battle. Wraps `heroUnit`, `btOpen`, `btMorale`, `encV`, `SH.camp`, `SH.site`, `draw`, `campDaily`. |
+| `parts.js` | Layered portrait renderer. Wraps `face(c)`; falls back to the drawn face when layers are missing. Setting `META.set.ill`: 0 off, 1 exact matches only, 2 everyone. |
+| `unrest.js` | Late-game strain on large realms: unrest, revolts, coalition war (`strainLim`, `coalLim`, `revolt`). Wraps `campDaily`. |
+| `guide.js` | One-time tips (`TIPS`, `tip`) and ambitions (`AMB`, `SH.amb`). Loaded last. |
 | `town.js` | Main screen layout (`mainV`, top and bottom bars), site menus (`SH.site`, `siteAct`), encounters (`encV`, `A.enc`), field battles (`fieldBattle`, `spoils`, `routed`, `freed`), story fights (`fightOpen`), company and camp sheets, pit and tournament. |
 
 ## Design decisions that are not obvious from the code
@@ -49,11 +91,10 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 ## Open items
 
 - Balance is a first pass: starting gold, troop costs and wages, loot, bandit strength by tier, garrison sizes, how often wars start (`stirWar`).
-- Artwork: none supplied yet. Optional helper script to crop, resize and rename generated images into the slots was offered but not written.
+- Artwork: the dark-fantasy pack (99 pictures) is merged. Portrait layers are in progress; see the last sections.
 - Not built: joining a battle already in progress between two other parties, holding lords as long-term prisoners, giving orders to allied lords, garrisoning your own troops in a fief, trade goods.
 - The "Web app" workflow fails on every push to `main` because GitHub Pages is not enabled for this private repository. It is harmless. Enable Pages, make the repository public, or remove `pages.yml`.
-- The Android workflow warns that `setup-java@v4` and Node 20 actions are deprecated.
-- Each debug APK is signed with a fresh key, so it will not install over a previous one. A fixed signing key in the workflow would fix that.
+- The Android workflow retries the Gradle build twice, because Maven sometimes answers 429. APKs are signed with the committed debug key so each installs over the last.
 
 ## Working on it
 
@@ -87,11 +128,22 @@ What changed:
 - **Interface** (`www/index.html`, `www/ui.js`): bundled fonts in `www/fonts/` (Cinzel, Alegreya, Atkinson Hyperlegible Next, all under the Open Font License, licence files alongside), a text size setting (`--ts`), buttons at least 44px, Android back button, save when the app is hidden.
 - **Map** (`www/mapview.js`): first tap marks a route, second tap rides. Labels move out of each other's way.
 - **Guidance** (`www/guide.js`, loaded last): one-time tips and player-chosen ambitions. It wraps `draw`, `mvHud`, `btOpen`, `btBegin`, `btClose` and `spoils`.
-- **Settings** live in `META.set`: `sfx music diff hap shake slow ts confirm tips`. They are 1 or 0, so test them for truth, not `!==false`.
+- **Settings** live in `META.set`: `sfx music diff hap shake slow ts confirm tips ill`. They are 1 or 0, so test them for truth, not `!==false`.
 - **Build**: Capacitor 9 (Node 24, Java 21). `tools/debug.keystore` is a throwaway debug key kept in the repo so every APK installs over the last one. It is not a release key.
 - **Tests**: `node tools/smoke.js` plays a short game in a headless browser. It runs on every push (`.github/workflows/test.yml`).
 
-Still open: a late-game crisis and rules against snowballing, the three.js upgrade needed for glTF models, the gameplay gaps listed above, and a test on a real phone.
+- **Late-game strain** (`www/unrest.js`): realms above about a third of the map suffer unrest and revolts, and above 45% the others make common cause. See ChatGPT's stress test below for how it behaves and the coalition caveat.
+
+Skill tree internals, for whoever edits it next:
+
+- State is `S.p.tree = {got, pick, add, syn, seen, told}`. `got` is step ids like `fire.t4`; `pick` maps a skill step to the skill chosen; `add` records whether the step taught the skill or raised its level, so respec can undo it; `syn` is a list of element pairs. `treeSt()` clears the tree and returns the points if it meets ids or shapes it does not know, which is how older saves migrate.
+- `ELEM[el]` is `[name, colour, stat, [[strike, support] × 3], gift t3, gift t5, gift s1, gift s2, synergy boon, on-hit mark, mark text]`. Skill ranks and strike power are set from the tier in the loop just after `MODN`.
+- Slots: `t1` stat, `t2` lesser skill, `t3` gift, `t4` greater skill, `t5` gift, `s1` and `s2` side gifts, `u` ultimate. Costs in `TCOSTS`; 144 points for all 64 steps.
+- Support skill kinds are listed in `SK_SUP`; anything else with a battle kind is a strike. A new skill kind needs a branch in `btSkill`.
+- On-hit marks run from `btHit` in `www/battle.js` through `btProc`; hits made by marks carry `o.proc` so they cannot trigger marks or crits again.
+- `partyCap` in `www/troops.js` is a `const` arrow and cannot be wrapped; it calls `treeCap()` directly.
+
+Still open: the three.js upgrade needed for glTF models, the gameplay gaps listed above, and a test on a real phone.
 
 ## Real-art portrait pilot and realm strain stress test
 
