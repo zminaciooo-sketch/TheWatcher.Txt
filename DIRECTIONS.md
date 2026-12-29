@@ -32,6 +32,7 @@ Status is one of: **Standing** (applies from now on), **Open** (to be done once,
 | D-14 | Artwork arriving from ChatGPT or "dot" | Art is drawn outside this repo's code sessions. Code sessions wire it in, check it against the slot list and layer rules, and report what is missing; they do not redraw it. | Standing |
 | D-15 | Git | Work lands on `claude/amazing-wozniak-0h0mwd`, which ChatGPT also pushes to: fetch first, never rewrite history. No pull request unless the owner asks. | Standing |
 | D-16 | Each build handed to the owner | "Tell me exactly what you need me to test on this build." | Standing |
+| D-17 | The separate "director" agent, branch `claude/director-vision` | "A separate agent with creative liberty to take the game in the direction they see fit." It must first run a deep research into how good mobile games are developed, "focused on the gameplay not the monetization", and keep researching until expert. "They must only keep it a mobile app." Its limit is 75% of the Fable usage and 75% of the all-models usage. Reading: it works on its own branch and the owner decides what is merged; D-01 to D-16 are background for it, not limits. | Standing |
 
 ## Waiting for their moment
 
@@ -44,4 +45,5 @@ Things the owner has said that are not work yet. Move one up into the table when
 
 Newest first. One line each: date, what was added or changed, by whom.
 
+- 2026-12-29: D-17 added, the director agent. (Claude)
 - 2026-12-29: File created from what the owner has said so far in the project. (Claude)
