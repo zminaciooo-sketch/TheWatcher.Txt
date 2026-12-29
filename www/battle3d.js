@@ -10,8 +10,8 @@ function bt3Init(cv,W,H,dpr){const T=THREE,r=new T.WebGLRenderer({canvas:cv,anti
  for(let i=0;i<2600;i++){g.fillStyle=`rgba(${rs()<.5?'255,246,210':'24,30,10'},${rs()*.06})`;g.beginPath();g.arc(rs()*512,rs()*744,2+rs()*11,0,7);g.fill()}
  for(let i=0;i<60;i++){g.fillStyle=pal[1];g.globalAlpha=.25;g.beginPath();g.ellipse(rs()*512,rs()*744,20+rs()*50,10+rs()*26,rs()*3,0,7);g.fill()}g.globalAlpha=1;
  if(BT.duel){g.strokeStyle='rgba(60,40,20,.6)';g.lineWidth=5;g.beginPath();g.arc(256,372,150,0,7);g.stroke()}
- const art=artImg('battle/'+kind);if(art){g.globalAlpha=.92;g.drawImage(art,0,0,512,744);g.globalAlpha=1}
- const gt=new T.CanvasTexture(gc);gt.anisotropy=4;const gw=FW/B3K,gh=FH/B3K,geo=new T.PlaneGeometry(gw,gh,44,64);geo.rotateX(-Math.PI/2);const P=geo.attributes.position;for(let i=0;i<P.count;i++)P.setY(i,btH(P.getX(i)*B3K+FW/2,P.getZ(i)*B3K+FH/2));geo.computeVertexNormals();
+ const gt=new T.CanvasTexture(gc),paintArt=im=>{g.globalAlpha=.92;g.drawImage(im,0,0,512,744);g.globalAlpha=1;gt.needsUpdate=true};
+ const art=artImg('battle/'+kind,paintArt);if(art)paintArt(art);gt.anisotropy=4;const gw=FW/B3K,gh=FH/B3K,geo=new T.PlaneGeometry(gw,gh,44,64);geo.rotateX(-Math.PI/2);const P=geo.attributes.position;for(let i=0;i<P.count;i++)P.setY(i,btH(P.getX(i)*B3K+FW/2,P.getZ(i)*B3K+FH/2));geo.computeVertexNormals();
  const ground=new T.Mesh(geo,new T.MeshStandardMaterial({map:gt,roughness:1}));ground.receiveShadow=true;sc.add(ground);
  const apron=new T.Mesh(new T.PlaneGeometry(260,260),new T.MeshStandardMaterial({color:pal[1],roughness:1}));apron.rotation.x=-Math.PI/2;apron.position.y=-.03;sc.add(apron);
  const zone=new T.Mesh(new T.PlaneGeometry(gw,1),new T.MeshBasicMaterial({color:'#f2c94c',transparent:true,opacity:.13,depthWrite:false}));zone.rotation.x=-Math.PI/2;sc.add(zone);
