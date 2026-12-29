@@ -75,6 +75,8 @@ function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;if(!MV.base||MV.seed!
  if(m&&!pp.in){const[x,y]=mvS(pp.x,pp.y),s=clamp(z*2.5,10,19),t=performance.now()/500;c.strokeStyle=`rgba(242,201,76,${.5+Math.sin(t)*.25})`;c.lineWidth=2;c.beginPath();c.ellipse(x,y+s*.2,s*1.15,s*.45,0,0,7);c.stroke();mvToken(c,null,x,y,s,F(m.fac)?.color||'#d9b45a',true)}
  else if(m&&pp.in){const s=site(pp.in),[x,y]=mvS(s.x,s.y),t=performance.now()/500;c.strokeStyle=`rgba(242,201,76,${.6+Math.sin(t)*.3})`;c.lineWidth=2.5;c.beginPath();c.ellipse(x,y+is*.2,is*1.5,is*.6,0,0,7);c.stroke()}
  if(!m){/* the Watcher sees people it follows */alive().filter(c2=>c2.fav).slice(0,14).forEach((c2,i)=>{const s=mainOf(c2.loc),[x,y]=mvS(s.x+(i%4-1.5)*2.2,s.y-5-((i/4)|0)*2);c.fillStyle='#fff4d6';c.strokeStyle='#1c130b';c.lineWidth=1.5;c.beginPath();c.arc(x,y,4,0,7);c.fill();c.stroke()})}
+ /* realm names, when you stand far enough back */
+ if(z<4.2){c.save();c.globalAlpha=clamp((4.2-z)/1.2,0,.85);for(const f of liveFacs()){const R=S.regions.filter(r=>r.o===f.id);if(!R.length)continue;const[x,y]=mvS(R.reduce((s,r)=>s+r.cx,0)/R.length,R.reduce((s,r)=>s+r.cy,0)/R.length-9),t=f.name.replace(/^The /,'').toUpperCase().split('').join('\u200a');c.font=`700 ${clamp(z*5.2,12,20)}px Georgia,serif`;c.textAlign='center';c.lineWidth=4;c.strokeStyle='rgba(20,14,8,.8)';c.strokeText(t,x,y);c.fillStyle=f.color;c.fillText(t,x,y);if(f.war&&F(f.war)){c.font='600 11px Georgia,serif';c.strokeText('at war with '+F(f.war).name,x,y+14);c.fillStyle='#ffb3a7';c.fillText('at war with '+F(f.war).name,x,y+14)}}c.restore()}
  /* night */
  const fr=cp.t%1,night=Math.max(0,-Math.sin(fr*6.283))**1.5*.26;if(night>.01){c.fillStyle=`rgba(8,12,36,${night})`;c.fillRect(0,0,W,H)}
  if(m&&S.me){const[x,y]=mvS(pp.x,pp.y),r=sightR()*z,g=c.createRadialGradient(x,y,r*.8,x,y,r*1.6);g.addColorStop(0,'rgba(20,14,8,0)');g.addColorStop(1,'rgba(20,14,8,.22)');c.fillStyle=g;c.fillRect(0,0,W,H)}
@@ -97,7 +99,7 @@ function mvFrame(now){requestAnimationFrame(mvFrame);const dt=Math.min(.1,(now-M
    else if(stop||S.over||(S.p&&busy())||S.scene){MV.wait=false;draw()}
    if(cp.d-MV.saveD>=7||cp.d<MV.saveD){MV.saveD=cp.d;saveGame()}}}
  MV.hudT-=dt;if(MV.hudT<=0||moved&&MV.hudT<.2){MV.hudT=.25;mvHud()}
- if(moved||MV.dirty||cp.parties&&(MV.anim=!MV.anim))mvDraw()}
+ MV.idle=(MV.idle||0)+dt;if(moved||MV.dirty||MV.idle>.14){MV.idle=0;mvDraw()}}
 function openGateHere(){const pp=S.camp.pp,d=pp.dest;pp.dest=null;const i=S.p.gates.findIndex(g=>d&&Math.hypot(g.x-d.gx,g.y-d.gy)<1);if(i>=0)open({k:'gate',i})}
 /* ---------- touching the map ---------- */
 function mvInput(){const w=$('mapwrap');if(!w||w._mv)return;w._mv=1;const P=new Map;let moved=0,pinch=0;

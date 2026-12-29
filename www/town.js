@@ -127,7 +127,7 @@ Object.assign(A,{enc(a){const cp=S.camp,e=cp.enc,m=me(),p=S.p;if(!e)return draw(
  if(a==='talk')return A.open(q.lead);if(a==='cal'){cp.enc=null;startB(C(q.lead));return draw()}
  if(a==='cfood'){if(m.gold<14)return UI.toast('14 gold');m.gold-=14;p.food+=10;sfx('coin');return draw()}if(a==='cpris'){m.gold+=prisWorth();p.pris=[];sfx('coin');return draw()}},
  rideto(id){const c=C(id),q=c&&lordParty(c);if(!c)return;UI.sheets=[];if(q&&!q.in)goParty(q.id);else goSite(q&&q.in?q.in:mainOf(c.loc).id);MV.run=true;MV.follow=true;draw()},ride(id){UI.sheets=[];goSite(id);MV.run=true;MV.follow=true;draw()},
- enter(){const pp=S.camp.pp;if(pp.in)open({k:'site',id:pp.in})},camp(){open({k:'camp'})},company(){open({k:'company'})},sgo(t){const s=UI.sheets.at(-1);if(s?.k==='site'){s.t=t;UI.top=true;draw()}},
+ enter(){const pp=S.camp.pp;if(S.p.jail>0)return UI.toast('You are a prisoner');if(pp.in)open({k:'site',id:pp.in})},camp(){if(S.p.jail>0)return UI.toast('You are a prisoner. Wait for your chance');open({k:'camp'})},company(){open({k:'company'})},sgo(t){const s=UI.sheets.at(-1);if(s?.k==='site'){s.t=t;UI.top=true;draw()}},
  promote(x){const[id,to,n]=x.split(':');promote(id,to,+n||1);keepSheet()},dismiss(id){dismiss(id,1);keepSheet()},
  site(x){siteAct(x)}});
 {const m0=modalV;modalV=function(){const h=m0();if(h||!me()||!S.camp||!S.camp.enc||UI.sheets.length)return h;const c=encV();return c?`<div class="modal" role="dialog" aria-modal="true">${c}</div>`:''}}

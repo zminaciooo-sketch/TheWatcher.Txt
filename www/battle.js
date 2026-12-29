@@ -18,7 +18,7 @@ const btH=(x,y)=>{const h=BT.terr.hill;if(!h)return 0;const k=1-((x-h.x)/h.rx)**
 /* ---------- opening a battle ---------- */
 function btOpen(spec){if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!el){el=document.createElement('div');el.id='battle';document.body.appendChild(el)}
  const duel=!spec.A.troops?.length&&!spec.B.troops?.length&&spec.A.heroes.length+spec.B.heroes.length<=2;
- Object.assign(BT,{on:true,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0});
+ Object.assign(BT,{on:true,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0,stance:1,lastHit:0,nag:0,routed:null,err:0,hudT:0});
  if(spec.siege&&spec.siege.lvl>0){const def=spec.siege.def,y=def?232:FH-232;BT.wall={y,def,lvl:spec.siege.lvl,gate:{x:FW/2,w:46,hp:1,mhp:1,open:false},lad:[{x:FW*.2,w:13,up:false},{x:FW*.8,w:13,up:false}],ladT:spec.siege.ladT??9+spec.siege.lvl*4};BT.terr.trees=[];BT.terr.hill=null}
  for(const team of[0,1]){const sd=team?spec.B:spec.A,mul=sd.mul||1,L=[];for(const[id,n]of sd.troops||[])for(let i=0;i<n;i++)L.push(id);const sh=shuffle(L);
   for(const u of sd.heroes||[]){u.team=team;btAdd(u)}
@@ -75,7 +75,8 @@ function btCtl(){const c=$('btctl');if(!c||!BT.on)return;const G=BT.G[0],P=BT.ph
  if(P==='plan'){c.innerHTML=`<p class="bthint">${BT.sel==='all'?'Pick a group below, then tap the field to place it. Set each group\'s opening order, or choose a plan.':`${GRPN[BT.sel]}: tap inside your lines to move them. Their opening order is <b>${ORD[G[BT.sel].order]}</b>.`}</p>${chips}${forms}${orders}
   <div class="scroll"><span class="lbl">Plans</span>${Object.entries(PRESET).map(([k,[n]])=>bb(n,'preset',k)).join('')}${bb(BT.auto?'Captains lead: on':'Let the captains lead','auto','',BT.auto?'on':'')}</div><div class="row">${BT.spec.flee?bb('Withdraw','flee','','bad'):''}${bb('Begin the battle','begin','','go')}</div>`;return}
  const sk=me&&me.st<2?S.p.sk.filter(k=>SK[k.id]&&SK[k.id].t!=='pas').map(k=>{const cd=BT.skcd[k.id]||0;return bb(`${SK[k.id].n}<small id="sk-${k.id}">${cd>0?Math.ceil(cd)+'s':'Ready'}</small>`,'skill',k.id,'sk',cd>0?'disabled':'')}).join('')+(BT.ult?bb(`${esc(BT.ult)}<small>Once</small>`,'ult','','sk go'):''):'';
- c.innerHTML=`${chips}${orders}${forms}${sk?`<div class="scroll">${sk}</div>`:''}<div class="row tight">${bb(BT.pause?'Resume':'Pause','pause','',BT.pause?'on':'')}${bb('Speed ×'+BT.speed,'speed')}${bb('Skip to the end','skip')}${BT.spec.flee?bb('Retreat','flee','','bad'):''}</div>`}
+ const stn=me&&me.st<2?`<div class="scroll"><span class="lbl">You fight</span>${[['Recklessly','Deal and take more'],['Steadily',''],['Guardedly','Deal and take less']].map(([n],i)=>bb(n,'stance',i,BT.stance===i?'on':'')).join('')}</div>`:'';
+ c.innerHTML=`${chips}${orders}${forms}${stn}${sk?`<div class="scroll">${sk}</div>`:''}<div class="row tight">${bb(BT.pause?'Resume':'Pause','pause','',BT.pause?'on':'')}${bb('Speed ×'+BT.speed,'speed')}${bb('Skip to the end','skip')}${BT.spec.flee?bb('Retreat','flee','','bad'):''}</div>`}
 function btHud(){for(const t of[0,1]){const L=BT.U.filter(u=>u.team===t&&u.st<2&&!u.gone),n=L.length+BT.rsv[t].length,e=$('btn'+t),b=$('btb'+t);if(e)e.textContent=`${n} standing${BT.rsv[t].length?` (${BT.rsv[t].length} in reserve)`:''}`;if(b)b.style.width=clamp(BT.mor[t],0,100)+'%'}
  const s=$('btsub');if(s)s.textContent=BT.phase==='plan'?'Deployment':BT.phase==='over'?(BT.over.win?'Victory':'Defeat'):BT.pause?'Paused':BT.spec.sub||'';
  for(const k in BT.skcd){const e=$('sk-'+k);if(e){const cd=BT.skcd[k];e.textContent=cd>0?Math.ceil(cd)+'s':'Ready';e.parentElement.disabled=cd>0}}
@@ -104,7 +105,7 @@ document.addEventListener('click',e=>{const x=e.target.closest('[data-bt]');if(!
  else if(a==='pause'){BT.pause=!BT.pause;btCtl()}else if(a==='speed'){BT.speed=BT.speed===1?2:BT.speed===2?4:1;btCtl()}
  else if(a==='skip'){let n=0;BT.pause=false;while(!BT.over&&n++<9000)btStep(1/20)}
  else if(a==='flee'){if(BT.phase==='plan'||confirm('Sound the retreat? You will lose men covering it.'))btEnd(false,true)}
- else if(a==='skill')btSkill(v);else if(a==='ult')btUlt();else if(a==='close')btClose()});
+ else if(a==='stance'){BT.stance=+v;sfx('tap');btCtl()}else if(a==='skill')btSkill(v);else if(a==='ult')btUlt();else if(a==='close')btClose()});
 window.addEventListener('resize',()=>{if(BT.on)btCanvas();if(window.MV&&MV.cv)mvSize()});
 /* ---------- simulation ---------- */
 function btGoal(u,gx,gy){const W=BT.wall;if(!W||u.gone)return[gx,gy,0];const s=Math.sign(u.y-W.y)||1;if(s===(Math.sign(gy-W.y)||1))return[gx,gy,0];
@@ -122,7 +123,7 @@ function btPick(u,g){const o=g.order,rng=u.range>40,er=btRange(u),R=o==='charge'
   if(W&&!rng&&(Math.sign(e.y-W.y)||1)!==(Math.sign(u.y-W.y)||1)&&btGoal(u,e.x,e.y)[2])continue;
   let s=d*(e.st===1?(u.type==='cav'?.9:1.6):1);if(u.type==='cav'&&e.grp==='rng')s*=.62;else if(u.type==='spr'&&e.type==='cav')s*=.7;else if(u.type==='arc'&&e.type==='inf')s*=1.15;if(u.hero&&e.hero)s*=.8;if(s<bs){bs=s;best=e}}return best}
 const btRange=u=>u.range>40?u.range*(btH(u.x,u.y)>.6?1.18:1)*(BT.wall&&BT.wall.def===u.team&&Math.abs(u.y-BT.wall.y)<40?1.2:1):u.range;
-function btHit(u,t,d,o={}){BT.lastHit=BT.t;d*=1-(t.def||0);if(t.sh>0)d*=.4;if(u&&u.hero&&!t.hero)d=Math.min(d,t.mhp*(o.big?1.05:u.boss?.8:.55));else if(u&&!u.hero&&t.hero&&!t.boss){const f=clamp(.004*u.tier*Math.sqrt(u.str*6/Math.max(1,t.str/3)),.001,.03);d=Math.max(d,t.mhp*f)}t.hp-=d;t.flash=.14;if(t.hero||(u&&u.hero)||o.big)BT.fx.push({k:'n',x:t.x+(Math.random()-.5)*8,y:t.y,t:.8,s:Math.round(d),c:o.col||(t.team?'#fff':'#ff9d8f')});
+function btHit(u,t,d,o={}){BT.lastHit=BT.t;if(u&&u.me)d*=[1.3,1,.7][BT.stance];if(t.me)d*=[1.3,1,.6][BT.stance];d*=1-(t.def||0);if(t.sh>0)d*=.4;if(u&&u.hero&&!t.hero)d=Math.min(d,t.mhp*(o.big?1.05:u.boss?.8:.55));else if(u&&!u.hero&&t.hero&&!t.boss){const f=clamp(.004*u.tier*Math.sqrt(u.str*6/Math.max(1,t.str/3)),.001,.03);d=Math.max(d,t.mhp*f)}t.hp-=d;t.flash=.14;if(t.hero||(u&&u.hero)||o.big)BT.fx.push({k:'n',x:t.x+(Math.random()-.5)*8,y:t.y,t:.8,s:Math.round(d),c:o.col||(t.team?'#fff':'#ff9d8f')});
  if(t.me&&d>t.mhp*.08)BT.shake=.2;if(t.hp<=0)btDown(t,u)}
 function btDown(t,by){t.hp=0;t.st=2;t.dt=0;t.mv=0;BT.lost[t.team]+=t.str;if(by)by.kills=(by.kills||0)+1;if(t.hero){btSay(t.me?'You have fallen. Your company fights on.':`${t.name} has fallen!`);sfx(t.team?'up':'hurt');if(t.me){buzz(120);BT.ult='';btCtl()}}}
 function btStrike(u,t){const rng=u.range>40;let d=u.atk*(.85+Math.random()*.3)*(rng?.5:1);const dx=u.x-t.x,dy=u.y-t.y,dd=Math.hypot(dx,dy)||1,front=Math.cos(t.a)*dx/dd+Math.sin(t.a)*dy/dd;
