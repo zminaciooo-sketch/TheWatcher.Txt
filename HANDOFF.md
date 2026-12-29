@@ -72,3 +72,21 @@ Build the APK from any branch:
 ```bash
 gh workflow run android.yml --ref <branch>
 ```
+
+## Polish pass (branch `claude/amazing-wozniak-0h0mwd`)
+
+Built on top of the campaign overhaul, with the artwork pack (`art/dark-fantasy-pack`) merged in.
+The research behind it is in `reports/Mobile game quality study.md`.
+
+What changed:
+
+- **Battle soldiers** (`www/battle3d.js`, rewritten): units are built from parts (legs, torso, arms, head, helm, shield, weapon, horse) with gear chosen by troop type and tier in `b3Kit`. Each unit only takes slots for the parts it wears (`u.p3`). Resolution drops by itself when frames get slow (`B3Q`).
+- **Battle feel** (`www/battle.js`): sounds, hit-stop, screen shake, vibration, morale words in the header, and time slows while an order is being chosen.
+- **Interface** (`www/index.html`, `www/ui.js`): bundled fonts in `www/fonts/` (Cinzel, Alegreya, Atkinson Hyperlegible Next, all under the Open Font License, licence files alongside), a text size setting (`--ts`), buttons at least 44px, Android back button, save when the app is hidden.
+- **Map** (`www/mapview.js`): first tap marks a route, second tap rides. Labels move out of each other's way.
+- **Guidance** (`www/guide.js`, loaded last): one-time tips and player-chosen ambitions. It wraps `draw`, `mvHud`, `btOpen`, `btBegin`, `btClose` and `spoils`.
+- **Settings** live in `META.set`: `sfx music diff hap shake slow ts confirm tips`. They are 1 or 0, so test them for truth, not `!==false`.
+- **Build**: Capacitor 9 (Node 24, Java 21). `tools/debug.keystore` is a throwaway debug key kept in the repo so every APK installs over the last one. It is not a release key.
+- **Tests**: `node tools/smoke.js` plays a short game in a headless browser. It runs on every push (`.github/workflows/test.yml`).
+
+Still open: a late-game crisis and rules against snowballing, the three.js upgrade needed for glTF models, the gameplay gaps listed above, and a test on a real phone.
