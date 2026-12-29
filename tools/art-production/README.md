@@ -48,3 +48,15 @@ Original eyebrow/nose atlas `batch4-brow-nose-sheet.png`; `extract-brow-nose.py`
 ## Batch 4 remaining hair
 
 `batch4-remaining-hair-sheet.png` contains newly drawn messy/wavy/twin/cascade layers for both sets; `extract-hair-completion.py` removes the transparent matte fringe and registers them. `reuse-unisex-hair.py` transfers six existing compatible art designs with body-template width registration instead of paying for duplicate images. `verify-hair-full.js front|back` checks all 76 exact v2 combinations. Gallery review passed, and the coverage audit now measures the new hair contribution. Full smoke passed; stale brow fallback cache-row assumption fixed in smoke only.
+
+## Batch 4 facial hair
+
+Original atlas `batch4-beard-sheet.png`; `extract-beards.py` registers four neutral-gray styles on both v2 body templates, with a tighter feminine jaw fit and a cleared mouth opening. `verify-beards.js` validates exact selection, unique images and lower-face recolour on 20 actual v2 portraits. Gallery `batch4-beards-rendered.jpg` was reviewed after source crop refinement. Coverage audit now isolates the beard contribution.
+
+## Batch 4 ears and first accessories
+
+Original six-cell atlas `batch4-ears-accessory-sheet.png`; `extract-ears-accessories.py` extracts two paired ear designs and four accessories, preserving independent transparent lens regions. The same geometry registers both v2 body templates. `verify-ears-accessories.js ears|acc` renders 32 controlled exact matches; the two galleries are visually reviewed. Beast ears are additive on the existing face template. Coverage audit isolates these additions.
+
+## Batch 4 facial marks
+
+`draw-marks.py` authors eight small original FX layers at 4× resolution and reduces to 512×512 RGBA; reused on both v2 body templates. Fixed muted paint colors and alpha preserve underlying skin shading. `verify-marks.js` validates 36 controlled renders in both sets and palettes, and saves the reviewed `batch4-mark-rendered.jpg`. Coverage audit isolates the sixteen marked slots.

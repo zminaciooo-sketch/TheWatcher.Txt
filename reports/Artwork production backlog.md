@@ -9,7 +9,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 1. Faces and eyes | 24/24 | 0 |
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
-| 4. Remaining listed portrait layers | 53/111 | 58 |
+| 4. Remaining listed portrait layers | 89/111 | 22 |
 | 5. Skill icons | 0/54 | 54 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
@@ -85,22 +85,22 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 
 ### 4. Remaining listed portrait layers
 - [ ] `part/v2/f/acc/blindfold.png`
-- [ ] `part/v2/f/acc/earring.png`
-- [ ] `part/v2/f/acc/eyepatch.png`
-- [ ] `part/v2/f/acc/glasses.png`
+- [x] `part/v2/f/acc/earring.png`
+- [x] `part/v2/f/acc/eyepatch.png`
+- [x] `part/v2/f/acc/glasses.png`
 - [ ] `part/v2/f/acc/mask.png`
-- [ ] `part/v2/f/acc/monocle.png`
-- [ ] `part/v2/f/beard/full.png`
-- [ ] `part/v2/f/beard/goatee.png`
-- [ ] `part/v2/f/beard/mustache.png`
-- [ ] `part/v2/f/beard/stubble.png`
+- [x] `part/v2/f/acc/monocle.png`
+- [x] `part/v2/f/beard/full.png`
+- [x] `part/v2/f/beard/goatee.png`
+- [x] `part/v2/f/beard/mustache.png`
+- [x] `part/v2/f/beard/stubble.png`
 - [x] `part/v2/f/brow/arched.png`
 - [x] `part/v2/f/brow/slashed.png`
 - [x] `part/v2/f/brow/straight.png`
 - [x] `part/v2/f/brow/thick.png`
 - [x] `part/v2/f/brow/thin.png`
-- [ ] `part/v2/f/ears/beast.png`
-- [ ] `part/v2/f/ears/elf.png`
+- [x] `part/v2/f/ears/beast.png`
+- [x] `part/v2/f/ears/elf.png`
 - [x] `part/v2/f/eyes/sharp.png`
 - [x] `part/v2/f/eyes/sharp.tint.png`
 - [x] `part/v2/f/face/oval.png`
@@ -129,34 +129,34 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/f/hf/spiky.png`
 - [x] `part/v2/f/hf/swept.png`
 - [x] `part/v2/f/lips/neutral.png`
-- [ ] `part/v2/f/mark/blush.png`
-- [ ] `part/v2/f/mark/cheekscar.png`
-- [ ] `part/v2/f/mark/freckles.png`
-- [ ] `part/v2/f/mark/mole.png`
-- [ ] `part/v2/f/mark/rune.png`
-- [ ] `part/v2/f/mark/scar.png`
-- [ ] `part/v2/f/mark/tattoo.png`
-- [ ] `part/v2/f/mark/warpaint.png`
+- [x] `part/v2/f/mark/blush.png`
+- [x] `part/v2/f/mark/cheekscar.png`
+- [x] `part/v2/f/mark/freckles.png`
+- [x] `part/v2/f/mark/mole.png`
+- [x] `part/v2/f/mark/rune.png`
+- [x] `part/v2/f/mark/scar.png`
+- [x] `part/v2/f/mark/tattoo.png`
+- [x] `part/v2/f/mark/warpaint.png`
 - [x] `part/v2/f/nose/button.png`
 - [x] `part/v2/f/nose/hook.png`
 - [x] `part/v2/f/nose/line.png`
 - [ ] `part/v2/m/acc/blindfold.png`
-- [ ] `part/v2/m/acc/earring.png`
-- [ ] `part/v2/m/acc/eyepatch.png`
-- [ ] `part/v2/m/acc/glasses.png`
+- [x] `part/v2/m/acc/earring.png`
+- [x] `part/v2/m/acc/eyepatch.png`
+- [x] `part/v2/m/acc/glasses.png`
 - [ ] `part/v2/m/acc/mask.png`
-- [ ] `part/v2/m/acc/monocle.png`
-- [ ] `part/v2/m/beard/full.png`
-- [ ] `part/v2/m/beard/goatee.png`
-- [ ] `part/v2/m/beard/mustache.png`
-- [ ] `part/v2/m/beard/stubble.png`
+- [x] `part/v2/m/acc/monocle.png`
+- [x] `part/v2/m/beard/full.png`
+- [x] `part/v2/m/beard/goatee.png`
+- [x] `part/v2/m/beard/mustache.png`
+- [x] `part/v2/m/beard/stubble.png`
 - [x] `part/v2/m/brow/arched.png`
 - [x] `part/v2/m/brow/slashed.png`
 - [x] `part/v2/m/brow/straight.png`
 - [x] `part/v2/m/brow/thick.png`
 - [x] `part/v2/m/brow/thin.png`
-- [ ] `part/v2/m/ears/beast.png`
-- [ ] `part/v2/m/ears/elf.png`
+- [x] `part/v2/m/ears/beast.png`
+- [x] `part/v2/m/ears/elf.png`
 - [x] `part/v2/m/eyes/sharp.png`
 - [x] `part/v2/m/eyes/sharp.tint.png`
 - [x] `part/v2/m/face/oval.png`
@@ -184,14 +184,14 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/m/hf/short.png`
 - [x] `part/v2/m/hf/swept.png`
 - [x] `part/v2/m/lips/neutral.png`
-- [ ] `part/v2/m/mark/blush.png`
-- [ ] `part/v2/m/mark/cheekscar.png`
-- [ ] `part/v2/m/mark/freckles.png`
-- [ ] `part/v2/m/mark/mole.png`
-- [ ] `part/v2/m/mark/rune.png`
-- [ ] `part/v2/m/mark/scar.png`
-- [ ] `part/v2/m/mark/tattoo.png`
-- [ ] `part/v2/m/mark/warpaint.png`
+- [x] `part/v2/m/mark/blush.png`
+- [x] `part/v2/m/mark/cheekscar.png`
+- [x] `part/v2/m/mark/freckles.png`
+- [x] `part/v2/m/mark/mole.png`
+- [x] `part/v2/m/mark/rune.png`
+- [x] `part/v2/m/mark/scar.png`
+- [x] `part/v2/m/mark/tattoo.png`
+- [x] `part/v2/m/mark/warpaint.png`
 - [x] `part/v2/m/nose/button.png`
 - [x] `part/v2/m/nose/hook.png`
 - [x] `part/v2/m/nose/line.png`

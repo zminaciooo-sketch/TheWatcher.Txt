@@ -347,6 +347,24 @@ Actual game galleries: `batch4-full-hair-front-rendered.jpg`, `batch4-full-hair-
 
 Coverage audit in this run's fixed sample: exact v2 2487/5000 (49.74%) versus 1588/5000 (31.76%) with just these new hair files masked out; 16 use v1 fallback. Next highest-frequency missing slots: male beard styles, elf ears and earrings for both sets, common marks. Synthetic sample, not player telemetry. Updated `portrait-coverage.json`, inventory, cache ww-23. Total 114/343 registered files present, 229 remaining. All listed head hair slots complete. Do beards and ear/accessory layers next.
 
+## Portrait artwork Batch 4 facial hair (29 December 2026)
+
+Eight original reusable beard plates registered for both body sets: stubble, mustache, goatee, full. The full beard and goatee include distinct chin coverage and a cleared lip opening; the source atlas and Python registration script remain in `tools/art-production/`. Twenty controlled exact-match v2 portraits (five options including none, two body sets, two palettes) passed, including lower-face recolour checks. The actual rendered gallery `batch4-beards-rendered.jpg` was visually inspected after correcting clipped source crops. The 5,000 synthetic-look audit found 2,887 exact v2 matches (57.74%), compared with 2,472 (49.44%) with just these beard layers masked out in the same run.
+
+Registered inventory: 122/343 art files present; 221 remain. Cache ww-24. Next priorities: elf ears and earrings for both sets, then facial marks, accessories and remaining headwear; skills and item art remain outstanding. Use the regenerated backlog and current slot definitions rather than duplicating existing layers.
+
+## Portrait artwork Batch 4 ears and first accessories (29 December 2026)
+
+Twelve reusable v2 layers added for both body sets: elf ears, beast ears, earring, glasses, eyepatch and monocle. The source atlas and extraction/registration script are in `tools/art-production/`; pale lens paint was made translucent to retain visible eyes. Actual rendered galleries `batch4-ears-rendered.jpg` and `batch4-acc-rendered.jpg` reviewed; 32 exact controlled compositions verified across both sets and two palettes. Beast ears are the current additive fantasy design (the unchanged base face also retains human ears); a future renderer revision could optionally conceal those. The coverage audit measures 3,481/5,000 (69.62%) exact v2 matches, versus 2,909 (58.18%) with these twelve additions hidden in the same synthetic sample.
+
+134/343 registered artwork files present; 209 remain. All ear slots and four of six accessory types are present. Cache ww-25. Continue with face marks, mask/blindfold, and headwear; skill and item art follows. No gameplay or renderer modifications.
+
+## Portrait artwork Batch 4 facial marks (29 December 2026)
+
+All sixteen listed mark layers registered: scar, cheekscar, freckles, mole, tattoo, warpaint, rune and blush for both body sets. These small graphic details were authored as supersampled RGBA vector painting in `tools/art-production/draw-marks.py`, saving image-generation usage while retaining soft skin-compatible alpha and consistent alignment. Actual gallery `batch4-mark-rendered.jpg`: 36 exact v2 renders inspected across both sets and two skin palettes; scars, freckles, ink and blush remain visible over dark skin. The tattoo and rune use fixed painted colors; no renderer recolour changes. Coverage audit: 4,523/5,000 (90.46%) exact v2 portraits versus 3,478 (69.56%) with only marks removed in the same synthetic sample.
+
+150/343 registered art files present; 193 remain. Cache ww-26. All marks complete. Remaining portrait work is mask/blindfold and nine headwear types for each body set (22 files); next use a fitted atlas for these, then skill and item art. Headwear is now the main random-look coverage gap.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
 A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.
