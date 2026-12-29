@@ -101,7 +101,7 @@ function war(a,b){if(!a||!b||a===b||a.war||b.war)return false;a.war=b.id;b.war=a
 const fpow=f=>adults().filter(c=>c.fac===f.id).reduce((s,c)=>s+power(c),0)+lands(f)*60+f.gold*.2+(f.army||0)*4*(1+(C(f.off?.marshal)?.alive?Math.min(1,power(C(f.off.marshal))/600):0));
 function take(w,l){const R=S.regions,mine=R.map((r,i)=>r.o===l.id?i:-1).filter(i=>i>=0),adj=mine.filter(i=>R[i].adj.some(j=>R[j].o===w.id)),g=pick(adj.length?adj:mine);if(g===undefined)return;R[g].o=w.id;say(`The ${w.name} takes ${R[g].n} from the ${l.name}.`,1,[],'war')}
 function worldTick(){S.tick++;const sn=S.tick%4,R=S.regions;
- if(!sn)for(const c of alive()){c.age++;if(c.age===18&&!c.cal){for(const k in STATS)c.stats[k]+=ri(5,20);c.cls=pick(Object.keys(CLS).slice(0,11));for(const k in CLS[c.cls].s)c.stats[k]+=CLS[c.cls].s[k];c.look.fit=CLS[c.cls].fit;c.goal=pick(Object.keys(GOALS));say(`${c.name} comes of age and leaves home to ${GOALS[c.goal].toLowerCase()}.`,1,[c.id])}
+ if(!sn)for(const c of alive()){c.age++;if(c.age===18&&!c.cal&&c.id!==S.me){for(const k in STATS)c.stats[k]+=ri(5,20);c.cls=pick(Object.keys(CLS).slice(0,11));for(const k in CLS[c.cls].s)c.stats[k]+=CLS[c.cls].s[k];c.look.fit=CLS[c.cls].fit;c.goal=pick(Object.keys(GOALS));say(`${c.name} comes of age and leaves home to ${GOALS[c.goal].toLowerCase()}.`,1,[c.id])}
   if(c.id!==S.me&&!c.cal&&c.age>62+c.stats.mag/8+rankI(power(c))*6&&rnd()<.13)kill(c,'old age, in the end',null,true)}
  if(!sn&&alive().length<70)for(const c of adults()){const q=partner(c);if(q&&c.id<q.id&&c.id!==S.me&&q.id!==S.me&&rel(c,q).t==='spouse'&&c.age<46&&q.age<46&&rnd()<.13)child(c,q)}
  const pty=S.p?S.p.party:[];

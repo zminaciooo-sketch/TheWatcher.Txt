@@ -26,6 +26,8 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
 
  console.log('New life');await act('sheet','new');await act('born');await page.fill('input[data-s=name]','Smoke').catch(()=>{});await act('begin');await page.waitForTimeout(400);await modals();
  check(await page.evaluate(()=>UI.view==='game'&&!!S.me&&!!S.camp),'a life begins on the campaign map');
+ const fam=await page.evaluate(()=>{const m=me(),p=S.p,F=(p.fam||[]).map(C);return{age:m.age,n:F.length,par:(m.par||[]).length,kin:F.every(x=>rel(m,x).t==='kin'),name:m.name,ln:F.length&&F[0].name.split(' ').at(-1)}});
+ check(fam.age===15&&fam.n>=1&&fam.par>=1&&fam.kin,`a life begins at fifteen with a family (${fam.n} relatives)`);
 
 
  console.log('Layered portrait pilot');
@@ -80,6 +82,25 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   }finally{META.set.ill=mode}
  });
  if(!v2.skip){check(v2.n===24,'24 v2 gender-specific portrait combinations render');check(v2.hetero,'right iris color changes independently')}
+
+ console.log('Food and guilds');
+ const life=await page.evaluate(()=>{const p=S.p,m=me(),o={},keep={food:p.food,gold:m.gold,stats:clone(m.stats),hp:m.hp,gl:p.gl,inv:p.inv.slice(),tier:p.tier,n:clone(p.n),quests:p.quests},clear=()=>{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;p.evolve=false;S.camp.enc=null;UI.sheets=[]};
+  try{MV.run=false;clear();p.tier=1;m.gold=5000;
+   p.food=0;const s0=m.stats.str;doAct('str');o.hungry=m.stats.str===s0;clear();p.food=40;doAct('str');o.trained=m.stats.str>s0&&p.food<40-trainFood()+.01;clear();
+   p.food=0;p.starv=0;m.hp=m.mhp;const out=coDay();o.starve=m.hp<m.mhp&&out.some(t=>/nothing to eat/.test(t));p.food=20;coDay();o.fed=p.starv===0;m.hp=m.mhp;
+   for(const k in m.stats)m.stats[k]=9999;const f0=p.food;for(let i=0;i<6&&p.food<=f0;i++){p.quests=[{t:'Test posting',stat:'str',hard:0}];doQuest(0);clear();m.hp=m.mhp}o.questFood=p.food>f0;
+   const town=campSites().find(s=>s.kind==='town'),vil=campSites().find(s=>s.kind==='village');
+   S.camp.pp.in=town.id;open({k:'site',id:town.id});draw();o.door=!!document.querySelector('[data-a=sgo][data-x=halls]');A.sgo('halls');o.halls=document.querySelectorAll('[data-a=guild]').length===5;
+   p.gl={};A.guild('join:blade');A.guild('join:mage');A.guild('join:thief');o.two=Object.keys(p.gl).length===2&&!p.gl.thief;
+   const a0=heroMods().atk||0;p.gl.blade.st=GNEED[2];guildTick();o.rank=p.gl.blade.rk===2&&(heroMods().atk||0)>a0;
+   const n0=p.inv.length;A.guild('buy:blade:3');o.locked=p.inv.length===n0;A.guild('buy:blade:1');const it=p.inv.at(-1);o.gear=p.inv.length===n0+1&&it.g==='blade'&&itemFx(it).atk>=.06&&itemBase(it)==='Spear';
+   p.n.wins+=5;const st0=p.gl.blade.st;prog();o.deeds=p.gl.blade.st===st0+5;
+   clear();const st1=p.gl.mage.st;A.guild('work:mage');o.work=[1,3].includes(p.gl.mage.st-st1)&&!!p.result;clear();
+   S.camp.pp.in=vil.id;sst(vil.id).raid=0;open({k:'site',id:vil.id});draw();o.field=!!document.querySelector('[data-a=life][data-x=harvest]');const f1=p.food;A.life('harvest');o.harvest=p.food>f1;clear();
+   o.price=foodPrice(town)>foodPrice(vil);return o}
+  finally{clear();p.food=keep.food;m.gold=keep.gold;m.stats=keep.stats;m.hp=m.mhp;p.gl=keep.gl;p.inv=keep.inv;p.tier=keep.tier;p.n=keep.n;p.quests=keep.quests;S.camp.pp.in=null;draw()}});
+ check(life.hungry&&life.trained,'training needs food and uses it');check(life.starve&&life.fed,'an empty pack costs health until there is food again');check(life.questFood&&life.field&&life.harvest&&life.price,'simple postings and harvest work pay in food');
+ check(life.door&&life.halls&&life.two,'a town has five guilds and a person can join two');check(life.rank&&life.deeds&&life.work,'guild standing comes from work and deeds, and rank gives its gift');check(life.locked&&life.gear,'guild gear is locked by rank and carries the guild\'s own effect');
 
  console.log('Items, relics and legends');
  const items=await page.evaluate(async()=>{const p=S.p,m=me(),wait=ms=>new Promise(r=>setTimeout(r,ms)),o={},keep={tier:p.tier,gold:m.gold,stats:clone(m.stats),tower:p.tower,inv:p.inv.slice(),eq:Object.assign({},p.eq)};
@@ -145,8 +166,8 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(await page.evaluate(()=>!!S&&UI.view==='game'),`${presses} random button presses without leaving the game`);
 
  console.log('Save and reload');
- for(let i=0;i<12&&await page.evaluate(()=>BT.on);i++){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(150)}await modals();
- const before=await page.evaluate(()=>{if(BT.on)return null;UI.sheets=[];saveGame();return{name:me()?.name||'',day:S.camp.d,slot:META.slot}});
+ for(let i=0;i<60&&await page.evaluate(()=>BT.on);i++){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(150)}if(await page.evaluate(()=>BT.on))console.log('battle still open:',await page.evaluate(()=>JSON.stringify([BT.phase,BT.over,BT.pause,[...document.querySelectorAll('[data-bt]')].map(e=>e.dataset.bt+(e.disabled?'!':'')).join(',')])));await modals();
+ const before=await page.evaluate(()=>{if(BT.on)return null;MV.run=false;UI.sheets=[];saveGame();return{name:me()?.name||'',day:S.camp.d,slot:META.slot}});
  check(!!before,'the game can be saved');if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);
   await act('load',before.slot);await page.waitForTimeout(400);check(await page.evaluate(()=>UI.view==='game'&&!!S),'the saved world opens again')}
 

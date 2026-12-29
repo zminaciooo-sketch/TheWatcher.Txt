@@ -52,10 +52,10 @@ SSS={
  system:{name:'The System',desc:'A voice only you can hear. It pays a reward every season, and you can spend charges to open reward boxes.',ult:'[Emergency quest: win. Reward: victory.]'}},
 ORIG={
  summoned:{n:'Summoned from another world',d:'A failed hero ritual. You are clever, and nobody expects anything of you.',s:{wit:12},flag:'isekai'},
- native:{n:'Born here',d:'A farm, a family, a perfectly ordinary childhood until yesterday.',s:{str:5,cha:5,luck:5}},
+ native:{n:'Born here',d:'A farm, a family, and a perfectly ordinary childhood until yesterday.',s:{str:5,cha:5,luck:5}},
  fallen:{n:'Fallen noble',d:'Your house was erased overnight. You have some gold and one powerful enemy.',s:{cha:8},gold:150,enemy:1,flag:'fallen'},
  villain:{n:'Reborn as the villain',d:'You know this story. In it, everyone cheers when you die.',s:{mag:10},karma:-30,fame:12,enemy:2,flag:'villain'},
- regressor:{n:'The regressor',d:'You died at the end of the world and woke up at eighteen. You remember all of it.',s:{wit:8,luck:8},flag:'regressor'},
+ regressor:{n:'The regressor',d:'You died at the end of the world and woke up at fifteen. You remember all of it.',s:{wit:8,luck:8},flag:'regressor'},
  monster:{n:'Not quite human',d:'Horns, strange eyes, a body that heals too fast. Villages bar their doors.',s:{str:10,agi:4},karma:-10,flag:'monster'}},
 BOONS=[{id:'act',n:'Tireless',d:'One more action every season.',max:2},{id:'hp',n:'Titan Blood',d:'Max health +40.',max:9},{id:'chg',n:'Deep Well',d:'One more SSS charge every season.',max:3},
  {id:'str',n:'Mountain Frame',d:'Strength +20%.',max:9},{id:'agi',n:'Wind Step',d:'Agility +20%.',max:9},{id:'mag',n:'Open Meridians',d:'Magic +20%.',max:9},{id:'wit',n:'Clear Eye',d:'Wit +25%.',max:9},

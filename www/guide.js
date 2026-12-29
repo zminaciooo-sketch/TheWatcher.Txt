@@ -4,7 +4,7 @@
 const TIPS={
  map:'This is the island. Tap a place to mark a route, then tap it again or press ▶ to ride. Time only passes while you travel or wait.',
  village:'Villages give volunteers and food. A few soldiers at your back make the roads much safer.',
- town:'Towns have a tavern for hired swords and companions, a market, work on the guild board and an arena.',
+ town:'Towns have a tavern for hired swords and companions, a market, work on the job board, guild halls and an arena.',
  castle:'Castles belong to lords. Enter the keep to swear an oath or ask for work, or train in the yard.',
  company:'Soldiers cost wages every week and food every day. Those who survive a fight can be promoted here.',
  deploy:'Before the fight, pick a group and tap inside the yellow band to place it. Choose an opening order for each group, or take one of the plans, then begin.',

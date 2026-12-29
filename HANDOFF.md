@@ -41,7 +41,7 @@ Read this before changing anything. `README.md` describes the game for players a
 
 **Balance and art tools.** `node tools/skill-balance.js` measures every skill, build and gear set with the real battle engine and writes `reports/Skill balance.md` (about eight minutes). `node tools/art-slots.js` lists every skill and item picture slot in `reports/Art slots.md`. Run the first after changing skill, gear or battle numbers, the second after adding skills, items or pictures.
 
-**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-13`) when shipped files change.
+**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-14`) when shipped files change.
 
 ## What the game is now
 
@@ -53,7 +53,7 @@ Plain JavaScript in `www/`, no build step, global scripts. Capacitor wraps `www/
 
 Order matters: later files reassign functions defined in earlier ones (`doAct`, `soc`, `season`, `worldTick`, `draw`, `topV`, `botV`, `modalV`, `battleV`, `become`, `step`, `genGates`, several `A.*` and `SH.*`).
 
-`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js` → `skills.js` → `items.js` → `parts.js` → `unrest.js` → `guide.js`
+`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js` → `skills.js` → `items.js` → `life.js` → `parts.js` → `unrest.js` → `guide.js`
 
 | File | Owns |
 | --- | --- |
@@ -66,6 +66,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 | `mapview.js` | Campaign map canvas (`mvBase`, `mvDraw`), HUD, the frame loop that advances time (`mvFrame`), map taps. |
 | `skills.js` | Extra skills, the skill tree (`ELEM`, `TNODE`, `SH.tree`), synergies, loadout, equipment effects (`IFX`), the battle skill handler (`btSkill`, `btProc`, `btDots`), skills used outside battle. Wraps `heroUnit`, `btOpen`, `btMorale`, `encV`, `SH.camp`, `SH.site`, `draw`, `campDaily`. |
 | `items.js` | Item kinds and art keys (`ITEMK`), rarities, relics (`RELIC`), legends (`LEGEND`, `A.rq`, `SH.relics`), the depths under gates, item and skill icons, worn gear on portraits (`gearLook`). Wraps `mkItem`, `itemFx`, `sell`, `heroUnit`, `btAdd`, `btDown`, `face`, `prog`, `cont`, `nextRoom`, `roomAct`, `finishRun`, `SH.site`, `SH.bag`. |
+| `life.js` | Food rules for training and hunger, guilds (`GUILD`, `guildHalls`, `A.guild`), the starting family and age (`START_AGE`, `FAMILY`, `mkFamily`). Wraps `doAct`, `coDay`, `season`, `sell`, `itemFx`, `heroMods`, `prog`, `SH.site`. |
 | `parts.js` | Layered portrait renderer. Wraps `face(c)`; falls back to the drawn face when layers are missing. Setting `META.set.ill`: 0 off, 1 exact matches only, 2 everyone. |
 | `unrest.js` | Late-game strain on large realms: unrest, revolts, coalition war (`strainLim`, `coalLim`, `revolt`). Wraps `campDaily`. |
 | `guide.js` | One-time tips (`TIPS`, `tip`) and ambitions (`AMB`, `SH.amb`). Loaded last. |
@@ -219,3 +220,28 @@ Asked for by the owner on 29 December: test the skills as numbers in play, intro
 - No play on a phone. Legends were run start to finish only by the automated test, which wins the fights by decree, so the difficulty of each step is untested by hand.
 - Written story events still ignore tree skills and relics.
 - No pictures exist for any skill or item.
+
+## Food, guilds, family and starting age (branch `claude/dreamy-fermat-z4cp9o`)
+
+Asked for by the owner as small things before "the two next big steps" (not yet named).
+
+**Food.** The company already ate daily (`coDay`). Now food limits the player too.
+
+- Each training in a yard costs rations on top of its five days: 6, 9, 13, 18, 25 food by tier (`TRAIN_FOOD`). No food, no training.
+- With no food at all the player loses 6% of health a day (never below 1) until they eat.
+- Food costs more than before and scales with tier (`foodPrice` in `town.js`): about 1.5 gold a unit in a village and 2.2 in a town at tier 1.
+- Ways to get it without buying: simple postings on the job board pay partly in food; any village offers two days of field work for food (`A.life('harvest')`); under eighteen, family who like you send a parcel each season; Adventurers' and Merchants' guild work pays some.
+- The town "guild board" is now called the job board, to keep it apart from guilds.
+
+**Guilds.** Five, with a door in every town (town menu → "Visit the guild halls"): Adventurers' Guild, Circle of Mages, Thieves' Guild, Brotherhood of the Blade, Merchants' League. A person can belong to two (`GMAX`). State is `S.p.gl[id]={st,rk,seen}`.
+
+- Standing comes from guild work (three days, a stat test, +3 or +1) and from deeds each guild respects, counted automatically in `guildTick`: postings, gates and Tower floors; skills known and tree steps; purses lifted; fights won; goods sold.
+- Five ranks at 0, 8, 24, 60, 130 standing (`GRANK`, `GNEED`). Each rank multiplies the guild's standing gift (`mods`, added in `heroMods`; and `guildK` for job pay, market prices, food prices and sale prices).
+- Each guild sells four pieces of its own, opened at Member, Adept, Master and Grandmaster (`gear`). A guild piece is a normal Fine, Rare or Epic item of a set kind with a fixed extra effect (`it.gx`, read by `itemFx`), priced by tier. Companions can wear them.
+- Leaving a guild loses the standing.
+
+**Family and age.** A new life starts at fifteen (`START_AGE`), not eighteen, with a family set by origin (`FAMILY`): parents, zero to two siblings, shared surname, all `kin` (so never romance). Fallen nobles start with dead parents and one sibling; the summoned get a foster family; the monster has one parent. They are ordinary characters afterwards. Bonds lists them as Mother, Father, Sister and so on (`kinName`). Romance was already closed to anyone under eighteen. At eighteen the player gets a small stat rise; the world's own coming-of-age step in `sim.js` now skips the player so it cannot change their class.
+
+**Choices made without the owner.** Starting age fifteen. Two guilds at most. Which five guilds, their gifts, gear and names. Food prices and training costs. Heirs and old saves are unchanged (no family is made for them).
+
+**Not done.** Guilds have no quests of their own, no rivalry with each other or with factions, and no emblem art (names `guild/<id>.png` are free). Family members do nothing special beyond the parcels: no home to visit, no events written for them. None of this has been played on a phone.
