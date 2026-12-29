@@ -36,3 +36,7 @@ Source `batch2-robe-coat-sheet.png`; `extract-outfits.py` splits teal fabric int
 ## Batch 2 completed (29 December 2026)
 
 `batch2-cloak-rags-gown-sheet.png` is the second cropped garment atlas, extracted with `extract-outfits-grid.py --names cloak rags gown` (includes background removal, shoulder alignment and independent cloth-mask split). `verify-batch2.js` validates all new outfits plus baseline in both body sets and two palettes, tests isolated cloth recolour, and renders `batch2-outfit-rendered.jpg`. `batch2-random-people.jpg` is the actual game random-character gallery, reviewed before moving to Batch 3. The full original atlas is outside the shipped app; only 12 new base/tint files ship for this part. Prior robe/coat files unchanged.
+
+## Batch 3 completed (29 December 2026)
+
+`batch3-front-sheet.png` and `batch3-back-sheet.png` are the original neutral-gray hairstyle atlases. `extract-hair.py --mode front|back` removes the near-white matte, registers strands to v2 head landmarks and separates rear geometry so the front remains the primary silhouette. 18 newly shipped transparent grayscale files (17 requested plus feminine swept). `hair-templates.py` measures mask geometry and pairwise overlap, `verify-hair.js front|back` tests real v2 selection and colour differences. Both exact-match galleries and the 32 random portraits were inspected, full smoke test passed.

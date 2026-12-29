@@ -8,8 +8,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 |---|---:|---:|
 | 1. Faces and eyes | 24/24 | 0 |
 | 2. Everyday outfits | 20/20 | 0 |
-| 3. Distinct hair | 0/17 | 17 |
-| 4. Remaining listed portrait layers | 26/111 | 85 |
+| 3. Distinct hair | 17/17 | 0 |
+| 4. Remaining listed portrait layers | 27/111 | 84 |
 | 5. Skill icons | 0/54 | 54 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
@@ -65,23 +65,23 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/m/fit/robe.tint.png`
 
 ### 3. Distinct hair
-- [ ] `part/v2/f/hb/bob.png`
-- [ ] `part/v2/f/hb/braid.png`
-- [ ] `part/v2/f/hb/bun.png`
-- [ ] `part/v2/f/hb/mane.png`
-- [ ] `part/v2/f/hb/ponytail.png`
-- [ ] `part/v2/f/hf/fringe.png`
-- [ ] `part/v2/f/hf/hime.png`
-- [ ] `part/v2/f/hf/sidepart.png`
-- [ ] `part/v2/m/hb/bob.png`
-- [ ] `part/v2/m/hb/braid.png`
-- [ ] `part/v2/m/hb/bun.png`
-- [ ] `part/v2/m/hb/mane.png`
-- [ ] `part/v2/m/hb/ponytail.png`
-- [ ] `part/v2/m/hf/buzz.png`
-- [ ] `part/v2/m/hf/sidepart.png`
-- [ ] `part/v2/m/hf/slick.png`
-- [ ] `part/v2/m/hf/spiky.png`
+- [x] `part/v2/f/hb/bob.png`
+- [x] `part/v2/f/hb/braid.png`
+- [x] `part/v2/f/hb/bun.png`
+- [x] `part/v2/f/hb/mane.png`
+- [x] `part/v2/f/hb/ponytail.png`
+- [x] `part/v2/f/hf/fringe.png`
+- [x] `part/v2/f/hf/hime.png`
+- [x] `part/v2/f/hf/sidepart.png`
+- [x] `part/v2/m/hb/bob.png`
+- [x] `part/v2/m/hb/braid.png`
+- [x] `part/v2/m/hb/bun.png`
+- [x] `part/v2/m/hb/mane.png`
+- [x] `part/v2/m/hb/ponytail.png`
+- [x] `part/v2/m/hf/buzz.png`
+- [x] `part/v2/m/hf/sidepart.png`
+- [x] `part/v2/m/hf/slick.png`
+- [x] `part/v2/m/hf/spiky.png`
 
 ### 4. Remaining listed portrait layers
 - [ ] `part/v2/f/acc/blindfold.png`
@@ -127,7 +127,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/f/hf/short.png`
 - [ ] `part/v2/f/hf/slick.png`
 - [ ] `part/v2/f/hf/spiky.png`
-- [ ] `part/v2/f/hf/swept.png`
+- [x] `part/v2/f/hf/swept.png`
 - [x] `part/v2/f/lips/neutral.png`
 - [ ] `part/v2/f/mark/blush.png`
 - [ ] `part/v2/f/mark/cheekscar.png`
