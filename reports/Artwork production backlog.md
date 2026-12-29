@@ -9,7 +9,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 1. Faces and eyes | 24/24 | 0 |
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
-| 4. Remaining listed portrait layers | 73/111 | 38 |
+| 4. Remaining listed portrait layers | 89/111 | 22 |
 | 5. Skill icons | 0/54 | 54 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
@@ -129,14 +129,14 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/f/hf/spiky.png`
 - [x] `part/v2/f/hf/swept.png`
 - [x] `part/v2/f/lips/neutral.png`
-- [ ] `part/v2/f/mark/blush.png`
-- [ ] `part/v2/f/mark/cheekscar.png`
-- [ ] `part/v2/f/mark/freckles.png`
-- [ ] `part/v2/f/mark/mole.png`
-- [ ] `part/v2/f/mark/rune.png`
-- [ ] `part/v2/f/mark/scar.png`
-- [ ] `part/v2/f/mark/tattoo.png`
-- [ ] `part/v2/f/mark/warpaint.png`
+- [x] `part/v2/f/mark/blush.png`
+- [x] `part/v2/f/mark/cheekscar.png`
+- [x] `part/v2/f/mark/freckles.png`
+- [x] `part/v2/f/mark/mole.png`
+- [x] `part/v2/f/mark/rune.png`
+- [x] `part/v2/f/mark/scar.png`
+- [x] `part/v2/f/mark/tattoo.png`
+- [x] `part/v2/f/mark/warpaint.png`
 - [x] `part/v2/f/nose/button.png`
 - [x] `part/v2/f/nose/hook.png`
 - [x] `part/v2/f/nose/line.png`
@@ -184,14 +184,14 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/m/hf/short.png`
 - [x] `part/v2/m/hf/swept.png`
 - [x] `part/v2/m/lips/neutral.png`
-- [ ] `part/v2/m/mark/blush.png`
-- [ ] `part/v2/m/mark/cheekscar.png`
-- [ ] `part/v2/m/mark/freckles.png`
-- [ ] `part/v2/m/mark/mole.png`
-- [ ] `part/v2/m/mark/rune.png`
-- [ ] `part/v2/m/mark/scar.png`
-- [ ] `part/v2/m/mark/tattoo.png`
-- [ ] `part/v2/m/mark/warpaint.png`
+- [x] `part/v2/m/mark/blush.png`
+- [x] `part/v2/m/mark/cheekscar.png`
+- [x] `part/v2/m/mark/freckles.png`
+- [x] `part/v2/m/mark/mole.png`
+- [x] `part/v2/m/mark/rune.png`
+- [x] `part/v2/m/mark/scar.png`
+- [x] `part/v2/m/mark/tattoo.png`
+- [x] `part/v2/m/mark/warpaint.png`
 - [x] `part/v2/m/nose/button.png`
 - [x] `part/v2/m/nose/hook.png`
 - [x] `part/v2/m/nose/line.png`

@@ -1,88 +1,40 @@
 {
   "sample": 5000,
-  "exact_v2": 3481,
-  "v1_fallback": 8,
-  "before_ears_accessories_exact_v2": 2909,
+  "exact_v2": 4523,
+  "v1_fallback": 1,
+  "before_marks_exact_v2": 3478,
   "missing": [
     [
-      "part/v2/m/mark/mole.png",
-      107
-    ],
-    [
-      "part/v2/m/mark/cheekscar.png",
-      105
-    ],
-    [
-      "part/v2/f/mark/mole.png",
-      99
-    ],
-    [
-      "part/v2/f/mark/cheekscar.png",
-      96
-    ],
-    [
-      "part/v2/f/mark/blush.png",
-      94
-    ],
-    [
-      "part/v2/m/mark/blush.png",
-      91
-    ],
-    [
-      "part/v2/m/mark/freckles.png",
-      90
-    ],
-    [
-      "part/v2/f/mark/tattoo.png",
-      87
-    ],
-    [
-      "part/v2/m/mark/scar.png",
-      87
-    ],
-    [
-      "part/v2/f/mark/freckles.png",
-      85
-    ],
-    [
-      "part/v2/f/mark/scar.png",
-      85
-    ],
-    [
-      "part/v2/m/mark/tattoo.png",
-      84
+      "part/v2/m/head/circlet.png",
+      71
     ],
     [
       "part/v2/m/head/headband.png",
-      77
-    ],
-    [
-      "part/v2/f/head/hat.png",
-      76
-    ],
-    [
-      "part/v2/m/head/circlet.png",
-      75
-    ],
-    [
-      "part/v2/f/head/hairpin.png",
-      73
+      69
     ],
     [
       "part/v2/m/head/hat.png",
-      68
+      65
+    ],
+    [
+      "part/v2/f/head/hairpin.png",
+      57
+    ],
+    [
+      "part/v2/f/head/hat.png",
+      56
     ],
     [
       "part/v2/f/head/circlet.png",
-      65
+      56
+    ],
+    [
+      "part/v2/f/head/headband.png",
+      55
     ],
     [
       "part/v2/m/head/hairpin.png",
       48
-    ],
-    [
-      "part/v2/f/head/headband.png",
-      41
     ]
   ]
 }
