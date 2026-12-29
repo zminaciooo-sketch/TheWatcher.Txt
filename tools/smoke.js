@@ -1,0 +1,56 @@
+// Plays the game in a headless browser and fails on any script error.
+//   npm test            (needs Playwright: npm install --no-save playwright && npx playwright install chromium)
+// It starts a new life, rides the map, fights a battle on the 3D field and on the flat fallback,
+// presses buttons at random for a while, then saves and reloads.
+const http=require('http'),fs=require('fs'),path=require('path'),{chromium}=require('playwright');
+const ROOT=path.join(__dirname,'..','www'),TYPES={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2','.webmanifest':'application/manifest+json'};
+const server=http.createServer((q,r)=>{const f=path.join(ROOT,decodeURIComponent(q.url.split('?')[0]).replace(/\/$/,'/index.html'));if(!f.startsWith(ROOT)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':TYPES[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
+const errors=[],note=m=>console.log('  '+m);
+function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what);console.log('  FAILED: '+what)}}
+(async()=>{
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));const url=`http://127.0.0.1:${server.address().port}/`;
+ const browser=await chromium.launch({args:['--use-gl=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),page=await browser.newPage({viewport:{width:412,height:880}});
+ page.on('pageerror',e=>{errors.push('script error: '+e.message);console.log('  script error: '+e.message)});
+ page.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource|GPU|WebGL/.test(m.text())){errors.push('console error: '+m.text());console.log('  console error: '+m.text())}});
+ page.on('dialog',d=>d.accept());
+ const act=async(a,x)=>{const ok=await page.evaluate(([a,x])=>{const e=[...document.querySelectorAll(`[data-a="${a}"]`)].find(e=>x===undefined||e.dataset.x===String(x));if(!e)return false;e.click();return true},[a,x]);await page.waitForTimeout(150);return ok};
+ const modals=async()=>{for(let i=0;i<8;i++){const m=await page.$('.modal button:not([disabled])');if(!m)break;await m.click();await page.waitForTimeout(150)}};
+ const battle=async(flat)=>page.evaluate(async flat=>{BT.no3d=!!flat;let res=null;
+   btOpen({title:'Smoke test',A:{name:'Ours',troops:[['c2',10],['c1',6],['c2b',8],['c3c',6],['a2b',3]],heroes:[],color:'#3fb8ae'},B:{name:'Theirs',troops:[['c3',8],['c1',8],['c3b',6],['c4c',5]],heroes:[bossUnit('Ogre',200,1)],color:'#d9503e'},terrain:flat?'forest':'hill',siege:flat?{lvl:1,def:false,ladT:2}:null,done(r){res=r}});
+   const three=!!BT.three;document.querySelector('[data-bt=preset][data-x=charge]').click();document.querySelector('[data-bt=begin]').click();await new Promise(r=>setTimeout(r,1500));
+   document.querySelector('[data-bt=sel][data-x=inf]')?.click();document.querySelector('[data-bt=ord][data-x=hold]')?.click();await new Promise(r=>setTimeout(r,500));
+   document.querySelector('[data-bt=skip]').click();await new Promise(r=>setTimeout(r,300));const err=BT.err;document.querySelector('[data-bt=close]').click();BT.no3d=false;return{three,done:!!res,err}},flat);
+
+ console.log('Boot');await page.goto(url);await page.waitForTimeout(600);
+ check(await page.evaluate(()=>document.querySelector('h1')?.textContent.includes('Watched World')),'title screen shows');
+
+ console.log('New life');await act('sheet','new');await act('born');await page.fill('input[data-s=name]','Smoke').catch(()=>{});await act('begin');await page.waitForTimeout(400);await modals();
+ check(await page.evaluate(()=>UI.view==='game'&&!!S.me&&!!S.camp),'a life begins on the campaign map');
+
+ console.log('Riding');
+ const rode=await page.evaluate(async()=>{const pp=S.camp.pp,s=campSites().filter(s=>s.id!==pp.in).sort((a,b)=>Math.hypot(a.x-pp.x,a.y-pp.y)-Math.hypot(b.x-pp.x,b.y-pp.y))[0],d0=S.camp.d;goSite(s.id);MV.run=true;MV.speed=4;
+   for(let i=0;i<60&&S.camp.pp.in!==s.id&&!document.querySelector('.modal')&&!BT.on;i++)await new Promise(r=>setTimeout(r,250));return{arrived:S.camp.pp.in===s.id,days:S.camp.d-d0,stopped:!!document.querySelector('.modal')||BT.on}});
+ check(rode.arrived||rode.stopped||rode.days>0,`time passes while riding (${rode.days} days${rode.arrived?', arrived':rode.stopped?', met something':''})`);
+ if(await page.evaluate(()=>BT.on))await page.evaluate(()=>{document.querySelector('[data-bt=begin]')?.click();document.querySelector('[data-bt=skip]')?.click();document.querySelector('[data-bt=close]')?.click()});await modals();
+
+ console.log('Battles');
+ const b3=await battle(false);check(b3.done&&!b3.err,`a field battle runs to its end (${b3.three?'3D field':'flat field: no WebGL here'})`);
+ const b2=await battle(true);check(b2.done&&!b2.err&&!b2.three,'a siege runs to its end on the flat fallback field');await modals();
+
+ console.log('Random play');
+ const skip=new Set(['exit','csave','doload','sample','tpl','addpack','rmpack','leave','reborn','watch','born','nslot','sheet:new','sheet:load','textsize']);let presses=0;
+ for(let i=0;i<220&&!errors.length;i++){
+  if(await page.evaluate(()=>BT.on)){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(120);continue}
+  const n=await page.evaluate(skip=>{if(!S||UI.view!=='game')return-1;const top=document.querySelector('.modal')||[...document.querySelectorAll('.sheet')].pop()||document;
+    const L=[...top.querySelectorAll('button[data-a]:not([disabled])')].filter(e=>e.offsetParent&&!skip.includes(e.dataset.a)&&!skip.includes(e.dataset.a+':'+(e.dataset.x||'')));if(!L.length)return 0;
+    const pickClose=top!==document&&Math.random()<.18,e=pickClose?L.find(e=>e.dataset.a==='close')||L[0]:L[Math.floor(Math.random()*L.length)];e.click();return 1},[...skip]);
+  if(n<0)break;presses+=n;await page.waitForTimeout(60)}
+ check(await page.evaluate(()=>!!S&&UI.view==='game'),`${presses} random button presses without leaving the game`);
+
+ console.log('Save and reload');
+ const before=await page.evaluate(()=>{if(BT.on)return null;UI.sheets=[];saveGame();return{name:me()?.name||'',day:S.camp.d,slot:META.slot}});
+ if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);
+  await act('load',before.slot);await page.waitForTimeout(400);check(await page.evaluate(()=>UI.view==='game'&&!!S),'the saved world opens again')}
+
+ await browser.close();server.close();
+ if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});

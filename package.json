@@ -1,8 +1,18 @@
 {
   "name": "the-watched-world",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "scripts": {"serve": "npx serve www"},
-  "dependencies": {"@capacitor/android": "^6.1.0", "@capacitor/core": "^6.1.0"},
-  "devDependencies": {"@capacitor/cli": "^6.1.0"}
+  "scripts": {
+    "serve": "npx serve www",
+    "test": "node tools/smoke.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
 }

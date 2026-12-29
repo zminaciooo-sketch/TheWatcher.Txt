@@ -1,1 +1,7 @@
-{"appId":"com.watchedworld.game","appName":"The Watched World","webDir":"www"}
+{
+  "appId": "com.watchedworld.game",
+  "appName": "The Watched World",
+  "webDir": "www",
+  "backgroundColor": "#15100a",
+  "android": { "backgroundColor": "#15100a" }
+}
