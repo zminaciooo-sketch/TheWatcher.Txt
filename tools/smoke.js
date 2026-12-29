@@ -27,6 +27,28 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  console.log('New life');await act('sheet','new');await act('born');await page.fill('input[data-s=name]','Smoke').catch(()=>{});await act('begin');await page.waitForTimeout(400);await modals();
  check(await page.evaluate(()=>UI.view==='game'&&!!S.me&&!!S.camp),'a life begins on the campaign map');
 
+
+ console.log('Layered portrait pilot');
+ const portrait=await page.evaluate(async()=>{
+   const base=clone(me()),mode=META.set.ill,wait=ms=>new Promise(r=>setTimeout(r,ms));
+   try{
+    for(let i=0;i<80&&!ART.list;i++)await wait(50);
+    if(!ART.list?.includes('part/face/oval.png'))return {skip:true};
+    base.cal=false;base.alive=true;base.age=25;
+    Object.assign(base.look,{face:'oval',hf:'short',hb:'long',eyes:'sharp',brow:'straight',nose:'line',beard:'none',ears:'human',mark:'none',acc:'none',head:'none',fit:'tunic',hair:'#d9dbe6',skin:'#ecc3a3',eyeL:'#4b9be0',eyeR:'#4b9be0',fitc:'#8a3345'});
+    META.set.ill=1;
+    const rendered=async()=>{let s;for(let i=0;i<80&&!s;i++){s=partFace(base);if(!s)await wait(50)}return s};
+    let n=0;for(const hf of ['short','fringe','swept'])for(const hb of ['long','ponytail'])for(const eyes of ['sharp','round'])for(const fit of ['tunic','armor']){
+      Object.assign(base.look,{hf,hb,eyes,fit});if((await rendered())?.includes('data:image/'))n++;
+    }
+    const before=await rendered();base.look.eyeL='#4fae6a';base.look.fitc='#9a7fc0';const after=await rendered();
+    META.set.ill=0;const off=partFace(base)===null&&!face(base).includes('data:image/');
+    META.set.ill=1;base.look.hf='spiky';const exact=partFace(base)===null;
+    META.set.ill=2;const everyone=!!(await rendered());return{n,tint:!!before&&!!after&&before!==after,off,exact,everyone};
+   }finally{META.set.ill=mode}
+ });
+ if(!portrait.skip){check(portrait.n===24,'all 24 real-art portrait stacks render');check(portrait.tint,'iris and cloth colour changes update rendered portrait');check(portrait.off&&portrait.exact&&portrait.everyone,'off, exact match and everyone modes work')}
+
  console.log('Riding');
  const rode=await page.evaluate(async()=>{const pp=S.camp.pp,s=campSites().filter(s=>s.id!==pp.in).sort((a,b)=>Math.hypot(a.x-pp.x,a.y-pp.y)-Math.hypot(b.x-pp.x,b.y-pp.y))[0],d0=S.camp.d;goSite(s.id);MV.run=true;MV.speed=4;
    for(let i=0;i<60&&S.camp.pp.in!==s.id&&!document.querySelector('.modal')&&!BT.on;i++)await new Promise(r=>setTimeout(r,250));return{arrived:S.camp.pp.in===s.id,days:S.camp.d-d0,stopped:!!document.querySelector('.modal')||BT.on}});
@@ -55,3 +77,4 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
 
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
+
