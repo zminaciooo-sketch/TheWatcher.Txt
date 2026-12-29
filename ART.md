@@ -109,12 +109,15 @@ The menu setting "Illustrated portraits" chooses between off, only where the art
 everyone (any available hair, face, eyes and outfit stands in; useful while the set is small).
 
 Every layer is the same front-facing bust in the same pose, lit from the upper left, with only its own part on it.
-`tools/part-guide.png` shows the anchor points to trace over:
+
+**Current v1 pilot:** `tools/part-guide.png` shows the active anchor points to trace over:
 
 - eye line at y = 230, pupils at x = 206 and x = 306
 - top of the skull at y = 95, chin at y = 345
 - shoulders run off the bottom edge
 - the game shows the full height and crops the sides to x = 37…474, so nothing important goes outside that
+
+**Proposed v2 master:** `www/art/part/preview.png` is the refined standalone art-direction preview, not a layer composite. The old composite is preserved as `tools/portrait-pilot-v1.png`. See `tools/portrait-master-guide-v2.png` and `reports/Portrait art direction v2.md` for the revised, approximately measured landmarks and anatomy research. Do not change the active guide or mix part generations until v2 has been approved and extracted/tested as a coherent new set.
 
 Two kinds of file:
 
