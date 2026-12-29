@@ -4,12 +4,12 @@ Read this before changing anything. `README.md` describes the game for players a
 
 ## Start here (state on 29 December 2026)
 
-**Where the work is.** Everything is on branch `claude/amazing-wozniak-0h0mwd`. It has not been merged to `main` and no pull request is open; the owner has not asked for one. Two assistants push to this branch: Claude (code) and ChatGPT (portrait artwork and the notes in the last three sections of this file). Fetch and merge before pushing, and do not rewrite history.
+**Where the work is.** Everything is on branch `claude/amazing-wozniak-0h0mwd`. It has not been merged to `main` and no pull request is open; the owner has not asked for one. Claude's sessions work on their own `claude/...` branch and merge into this one when the owner says so; the portrait colouring and personal features were merged this way on 29 December. Two assistants push to this branch: Claude (code) and ChatGPT (portrait artwork and the notes in the last three sections of this file). Fetch and merge before pushing, and do not rewrite history.
 
 **What the owner asked for, in order of weight.**
 
 1. The game should look, feel and play well on a phone. The study behind the polish pass is `reports/Mobile game quality study.md`; its findings are the standing brief.
-2. Graphics are parked for now. The owner is content with low-poly battle units as long as characters are recognisable and show their equipment. Portraits are moving to layered illustrated parts that ChatGPT is drawing; the renderer (`www/parts.js`) exists and will be revisited when the full layer set arrives.
+2. Graphics are parked for now. The owner is content with low-poly battle units as long as characters are recognisable and show their equipment. Portraits are moving to layered illustrated parts that ChatGPT is drawing. The owner reviewed the v2 pilot and agreed the order of work: colouring and per-person features in code (done, see the last section), then new faces and eyes, then outfits, then hair. **ChatGPT: your next pictures are in `reports/Portrait art brief.md`. Do not redraw existing layers to fix dark skin, black hair or bright eyes; the code now handles those.**
 3. Current focus is systems: equipment, stats, effects, and above all the skill tree. The owner's rules for the tree, all implemented:
    - A diagram, not a list. The starting gift is the centre; elements grow outward by compass direction.
    - Every branch has a lesser skill, a greater skill and an ultimate. Each of the three is a choice between a strike and a support, so six unique skills per element.
@@ -33,7 +33,8 @@ Read this before changing anything. `README.md` describes the game for players a
 - Skill and synergy numbers are untested by long play. A mastered character has roughly +80% attack and +90% skill power plus eight on-hit marks.
 - The tree, loadout and equipment effects apply to the player only. Companions and lords have no tree and no gear effects.
 - Written story events (`www/events.js`) do not check tree skills. Skill-gated options exist only in `skEnc`, `skCamp` and `skSite`.
-- Hero proportions in 3D are plain. Hair on the illustrated layers reads flat; ChatGPT was to add stronger light and dark.
+- Hero proportions in 3D are plain.
+- Portraits: with one face plate per sex, people with the same hair and colours still look like siblings (`tools/portrait-features.jpg`). Only new face art fixes that. A portrait now takes about twice as long to build as before (roughly 40 ms on a desktop); check long character lists on a phone.
 - `www/art/part/preview.png` is a sample, not a renderer slot, and ships in the app. It could move to `tools/`.
 - On hold by the owner's choice: parchment restyle of the campaign map, the three.js upgrade needed for glTF models.
 - Old `.tn` rules in `www/index.html` are unused since the tree became a diagram.
