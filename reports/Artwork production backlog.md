@@ -6,7 +6,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 
 | Batch | Files present | Remaining |
 |---|---:|---:|
-| 1. Faces and eyes | 4/24 | 20 |
+| 1. Faces and eyes | 24/24 | 0 |
 | 2. Everyday outfits | 0/20 | 20 |
 | 3. Distinct hair | 0/17 | 17 |
 | 4. Remaining listed portrait layers | 26/111 | 85 |
@@ -17,30 +17,30 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 ## Exact registered filenames
 
 ### 1. Faces and eyes
-- [ ] `part/v2/f/eyes/droopy.png`
-- [ ] `part/v2/f/eyes/droopy.tint.png`
-- [ ] `part/v2/f/eyes/narrow.png`
-- [ ] `part/v2/f/eyes/narrow.tint.png`
-- [ ] `part/v2/f/eyes/round.png`
-- [ ] `part/v2/f/eyes/round.tint.png`
-- [ ] `part/v2/f/eyes/wide.png`
-- [ ] `part/v2/f/eyes/wide.tint.png`
-- [ ] `part/v2/f/face/long.png`
+- [x] `part/v2/f/eyes/droopy.png`
+- [x] `part/v2/f/eyes/droopy.tint.png`
+- [x] `part/v2/f/eyes/narrow.png`
+- [x] `part/v2/f/eyes/narrow.tint.png`
+- [x] `part/v2/f/eyes/round.png`
+- [x] `part/v2/f/eyes/round.tint.png`
+- [x] `part/v2/f/eyes/wide.png`
+- [x] `part/v2/f/eyes/wide.tint.png`
+- [x] `part/v2/f/face/long.png`
 - [x] `part/v2/f/face/round.png`
 - [x] `part/v2/f/face/sharp.png`
-- [ ] `part/v2/f/face/square.png`
-- [ ] `part/v2/m/eyes/droopy.png`
-- [ ] `part/v2/m/eyes/droopy.tint.png`
-- [ ] `part/v2/m/eyes/narrow.png`
-- [ ] `part/v2/m/eyes/narrow.tint.png`
-- [ ] `part/v2/m/eyes/round.png`
-- [ ] `part/v2/m/eyes/round.tint.png`
-- [ ] `part/v2/m/eyes/wide.png`
-- [ ] `part/v2/m/eyes/wide.tint.png`
-- [ ] `part/v2/m/face/long.png`
+- [x] `part/v2/f/face/square.png`
+- [x] `part/v2/m/eyes/droopy.png`
+- [x] `part/v2/m/eyes/droopy.tint.png`
+- [x] `part/v2/m/eyes/narrow.png`
+- [x] `part/v2/m/eyes/narrow.tint.png`
+- [x] `part/v2/m/eyes/round.png`
+- [x] `part/v2/m/eyes/round.tint.png`
+- [x] `part/v2/m/eyes/wide.png`
+- [x] `part/v2/m/eyes/wide.tint.png`
+- [x] `part/v2/m/face/long.png`
 - [x] `part/v2/m/face/round.png`
 - [x] `part/v2/m/face/sharp.png`
-- [ ] `part/v2/m/face/square.png`
+- [x] `part/v2/m/face/square.png`
 
 ### 2. Everyday outfits
 - [ ] `part/v2/f/fit/cloak.png`

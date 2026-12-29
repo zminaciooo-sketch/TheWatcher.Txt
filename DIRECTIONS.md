@@ -34,6 +34,11 @@ Status is one of: **Standing** (applies from now on), **Open** (to be done once,
 | D-16 | Each build handed to the owner | "Tell me exactly what you need me to test on this build." | Standing |
 | D-17 | The separate "director" agent, branch `claude/director-vision` | "A separate agent with creative liberty to take the game in the direction they see fit." It must first run a deep research into how good mobile games are developed, "focused on the gameplay not the monetization", and keep researching until expert. "They must only keep it a mobile app." Its limit is 75% of the Fable usage and 75% of the all-models usage. Reading: it works on its own branch and the owner decides what is merged; D-01 to D-16 are background for it, not limits. | Standing |
 
+| D-18 | Artwork production, all assistants | "Act as the persistent artwork production manager for my game." "And at the very least make sure it's all getting back to github and the handoff.md, so Claude can keep working on the rest with what we already have." | Standing |
+| D-19 | Artwork quotas | "But always as soon as it's available, keep generating the artwork we need." Never purchase extra credits without explicit permission. | Standing |
+
+Reading (D-18–19, 2026-12-29): generate reusable layered assets and spritesheets, verify real renders, keep the exact backlog and handoff current after each vetted batch, pause only on actual quota or intervention. No changes to gameplay, no overwriting other contributors, no duplicate generation.
+
 ## Waiting for their moment
 
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
@@ -45,5 +50,6 @@ Things the owner has said that are not work yet. Move one up into the table when
 
 Newest first. One line each: date, what was added or changed, by whom.
 
+- 2026-12-29: D-18 and D-19 added from owner’s artwork-manager instructions. (Dot)
 - 2026-12-29: D-17 added, the director agent. (Claude)
 - 2026-12-29: File created from what the owner has said so far in the project. (Claude)

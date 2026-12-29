@@ -19,3 +19,12 @@ node tools/portrait-gallery.js [gallery-directory]
 node tools/smoke.js
 ```
 For the pilot, local Chromium 131 was used with the repo's real Playwright scripts (the current browser download failed); the preview is from the actual game renderer, not an image-generation mockup. No gameplay changes, no physical-phone verification.
+
+## Batch 1 completed (29 December 2026)
+
+- Source atlases: `batch1-square-long-sheet.png`, `batch1-eyes-sheet.png`.
+- `extract-square-long.py`: per-cell painted square/long plate registration, alpha envelope from the corresponding existing template.
+- `extract-eyes.py`: crop each eye independently, identify cyan iris guide, remove residual chroma from the base, and map to v2 pupil anchors; base and grayscale tint are separately rendered.
+- `verify-batch1.js`, `verify-batch1-eyes.js`: actual renderer controlled exact-match comparisons in two skin tones for all five face and eye types, including pre-encoding pixel independence of iris tints; saved JPEGs `batch1-face-rendered.jpg`, `batch1-eyes-rendered.jpg`, `batch1-random-people.jpg`.
+- Gallery gate: inspected and passed for moving to outfits. Variation is clearly visible in eye aperture and long-face planes; some silhouettes remain similar by design because upper head, ears and neckline must stay aligned.
+- Full `tools/smoke.js` passed twice in Chromium after registration and after final mask fringe correction. No gameplay or renderer changes or physical-phone test. Keep source atlases and gallery files outside `www`.
