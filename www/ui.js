@@ -178,6 +178,9 @@ records(){const t=UI.rtab;let h=`<div class="seg">${[['feats','Feats'],['soul','
  else h+=META.legends.length?META.legends.slice().reverse().map(l=>`<div class="person" style="border:1px solid var(--line);border-radius:8px"><span class="av">${l.look?face({name:l.name,sex:l.sex,age:l.age||30,alive:true,look:l.look,emo:{},stats:{str:l.pw/3,agi:0,mag:0,wit:0,luck:0}}):''}</span><span><strong>${esc(l.name)}</strong><small>${esc(l.rib||'')} · ${TIER[l.tier||1]} · power ${num(l.pw)}<br>${esc(l.skill)} · died ${l.y}</small></span></div>`).join(''):'<p class="dim">Nobody yet. Every life you finish is remembered here.</p>';
  return['Soul and records',h]},
 menu(){const st=META.set,m=me();return['Menu',`<div class="row">${b('Sound: '+(st.sfx?'on':'off'),'toggle','sfx',st.sfx?'on':'')}${b('Music: '+(st.music?'on':'off'),'toggle','music',st.music?'on':'')}</div>
+ <div class="row">${b('Text size: '+TSNAME[st.ts??1],'textsize')}${b('Vibration: '+(st.hap?'on':'off'),'toggle','hap',st.hap?'on':'')}</div>
+ <div class="row">${b('Screen shake: '+(st.shake?'on':'off'),'toggle','shake',st.shake?'on':'')}${b('Slow time when ordering: '+(st.slow?'on':'off'),'toggle','slow',st.slow?'on':'')}</div>
+ <div class="row">${b('Confirm a route before riding: '+(st.confirm?'on':'off'),'toggle','confirm',st.confirm?'on':'')}</div>
  ${S?`<p class="dim">This world is on ${['power fantasy','balanced','brutal'][S.diff]} difficulty and saves itself after every step, in slot ${META.slot+1}.</p><div class="row">${b('Save and return to title','exit','','go')}${m?b('Leave your body and watch','leave'):b('Be born into this world','reborn')}</div><div class="row">${b('Copy save code','csave')}${b('Load a save code','sheet','load')}</div>`:''}
  <h3>Scenario packs</h3><p class="dim">Ask Claude for a new pack, then paste it here. It joins this world and every new one.</p>${META.packs.map((p,i)=>`<p><span class="pill">${esc(p.name)}</span>${b('Remove from new worlds','rmpack',i)}</p>`).join('')}
  <label for="pack">Pack text</label><textarea id="pack" rows="5" placeholder="Paste the whole pack here"></textarea><div class="row">${b('Add pack','addpack','','go')}${b('Add the sample pack','sample')}${b('Copy a template','tpl')}</div><label for="pfile">Or open a pack file</label><input type="file" id="pfile" accept=".json,.txt">
@@ -195,7 +198,7 @@ function drawMap(cv){const D=mapData(),W=MW,H=MH,off=document.createElement('can
  const dot=(g,dx,col,r=7)=>{ctx.beginPath();ctx.arc(g.cx*2+dx,g.cy*2-20,r,0,7);ctx.fillStyle=col;ctx.fill();ctx.lineWidth=2.5;ctx.strokeStyle='#14040a';ctx.stroke()};
  for(const f of liveFacs()){const l=C(f.leader),g=l&&R[l.loc];if(f.war&&f.id<f.war){const e=C(F(f.war).leader),h=e&&R[e.loc];if(g&&h){ctx.setLineDash([10,8]);ctx.strokeStyle='#ff6b57';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(g.cx*2,g.cy*2);ctx.lineTo(h.cx*2,h.cy*2);ctx.stroke();ctx.setLineDash([])}}
   if(g&&g.o===f.id){ctx.fillStyle='#fbeee2';ctx.strokeStyle='#14040a';ctx.lineWidth=2;const x=g.cx*2,y=g.cy*2+30;ctx.beginPath();for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,r=i%2?4:10;ctx.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r)}ctx.closePath();ctx.fill();ctx.stroke()}}
- const caps=new Set(liveFacs().map(f=>C(f.leader)?.loc));R.forEach((g,i)=>{if(i!==sel&&!caps.has(i))return;const n=cap(g.n.replace(/^the /,''));ctx.font='600 26px Georgia,serif';ctx.lineWidth=6;ctx.strokeStyle='rgba(20,4,10,.92)';const x=clamp(g.cx*2,90,W*2-90);ctx.strokeText(n,x,g.cy*2+8);ctx.fillStyle=i===sel?'#86ece4':'#fbeee2';ctx.fillText(n,x,g.cy*2+8)});
+ const caps=new Set(liveFacs().map(f=>C(f.leader)?.loc));R.forEach((g,i)=>{if(i!==sel&&!caps.has(i))return;const n=cap(g.n.replace(/^the /,''));ctx.font='600 26px Alegreya,Georgia,serif';ctx.lineWidth=6;ctx.strokeStyle='rgba(20,4,10,.92)';const x=clamp(g.cx*2,90,W*2-90);ctx.strokeText(n,x,g.cy*2+8);ctx.fillStyle=i===sel?'#86ece4':'#fbeee2';ctx.fillText(n,x,g.cy*2+8)});
  alive().filter(c=>c.fav).slice(0,12).forEach((c,i)=>dot(R[c.loc],-16+(i%3)*14,'#fbeee2',5));const cal=alive().find(c=>c.cal);if(cal){dot(R[cal.loc],0,'#ff2e2e',13);dot(R[cal.loc],0,'#14040a',5)}const m=me();if(m)dot(R[m.loc],18,'#86ece4',8)}
 /* ---------- render ---------- */
 function draw(){const g=$('game'),os=g.querySelector('.sheet'),key=os?.dataset.k,st=os?.querySelector('.body').scrollTop||0,oc=g.querySelector('.card'),ct=oc?.scrollTop||0,hadModal=!!oc;
@@ -265,12 +268,19 @@ const A={
  fwar(i){const f=F(i),e=liveFacs().filter(x=>x!==f&&!x.war).sort((a,z)=>(f.host[z.id]||0)-(f.host[a.id]||0))[0];if(!e||!war(f,e))UI.toast('Nobody is free to fight');keepSheet()},fpeace(i){const f=F(i),e=F(f.war);if(e){f.war=e.war=null;f.host[e.id]=e.host[f.id]=10;say(`Both armies wake having had the same dream. The ${f.name} and the ${e.name} go home.`,3,[],'god')}keepSheet()},
  fbless(i){const f=F(i);f.gold+=300;const g=freeRegion(f.id);if(g>=0)S.regions[g].o=f.id;say(`Impossible harvests bless the ${f.name}.`,2,[],'god');keepSheet()},
  regown(x){const[i,f]=x.split(':');S.regions[+i].o=f||null;if(f&&!F(f).leader)succeed(F(f));keepSheet()},meteor(i){const g=S.regions[+i];say(`A star falls on ${g.n}. The crater is still warm a year later.`,3,[],'god');g.o=null;for(const c of alive())if(c.loc===+i&&c.id!==S.me&&rnd()<.6)kill(c,`the star that fell on ${g.n}`);sfx('death');buzz(200);keepSheet()},
- god(x){godAct(x)},toggle(k){META.set[k]=META.set[k]?0:1;saveMeta();if(k==='music')music(META.set.music);keepSheet()},
+ god(x){godAct(x)},textsize(){META.set.ts=((META.set.ts??1)+1)%TSCALE.length;saveMeta();applySet();keepSheet();window.dispatchEvent(new Event('resize'))},toggle(k){META.set[k]=META.set[k]?0:1;saveMeta();if(k==='hap')buzz(20);if(k==='music')music(META.set.music);keepSheet()},
  csave(){copy(JSON.stringify(S),'Save code copied')},doload(){try{const o=JSON.parse($('code').value);if(o.v===1){fromV1(o)}else{if(o.v!==2||!o.chars||!o.regions)throw 0;S=o;MAPC=null}UI.view='game';UI.sheets=[];UI.lastRk=S.p?S.p.rk:0;draw();UI.toast('World restored')}catch{UI.toast('That save code is incomplete')}},
  addpack(){try{addPack(JSON.parse($('pack').value.trim().replace(/^```\w*|```$/g,'')))}catch(e){UI.toast(typeof e==='string'?e:'That text is not a complete pack')}},sample(){try{addPack(clone(SAMPLE))}catch(e){UI.toast(String(e))}},tpl(){copy(JSON.stringify(SAMPLE,null,1),'Template copied')},rmpack(i){META.packs.splice(+i,1);saveMeta();keepSheet()}};
 document.addEventListener('click',e=>{const cv=e.target.closest('#map');if(cv){const r=cv.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)/r.width*MW),y=Math.floor((e.clientY-r.top)/r.height*MH),g=mapData().reg[y*MW+x];UI.sel=g>=0?g:-1;if(g>=0&&UI.sheets.at(-1)?.k!=='region')return open({k:'region',i:g});if(g>=0)UI.sheets.at(-1).i=g;return keepSheet()}
  const x=e.target.closest('[data-a]');if(!x||x.disabled)return;if(META.set.sfx&&x.dataset.a!=='hit')sfx('tap');if(META.set.music&&!musicT)music(1);A[x.dataset.a]?.(x.dataset.x)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&UI.sheets.length)A.close()});
+/* a light tap in the hand for every button */
+document.addEventListener('click',e=>{const x=e.target.closest('button');if(x&&!x.disabled)buzz(6)},true);
+/* Back: close whatever is on top. Returns false when there is nothing left to close */
+function goBack(){if(typeof BT!=='undefined'&&BT.on){if(BT.phase==='over')btClose();else if(BT.phase==='run'){BT.pause=!BT.pause;btCtl();btHud()}return true}if(document.querySelector('.modal'))return true;if(UI.sheets.length){A.close();return true}return false}
+try{window.Capacitor?.Plugins?.App?.addListener('backButton',()=>{if(!goBack())window.Capacitor.Plugins.App.minimizeApp?.()})}catch{}
+/* keep the save current whenever the app is put away */
+const saveAway=()=>{try{if(S&&UI.view==='game'&&!(typeof BT!=='undefined'&&BT.on))saveGame()}catch{}};document.addEventListener('visibilitychange',()=>{if(document.hidden)saveAway()});window.addEventListener('pagehide',saveAway);
 document.addEventListener('input',e=>{const x=e.target,v=x.value;
  if(x.id==='find'){UI.filter=v;const p=x.selectionStart;keepSheet();const n=$('find');n.focus();n.setSelectionRange(p,p);return}
  if(x.dataset.s){if(x.dataset.s==='name')UI.setup.c.name=v;else UI.setup[x.dataset.s]=v;return}
@@ -288,6 +298,6 @@ document.addEventListener('input',e=>{const x=e.target,v=x.value;
  $('pv').innerHTML=face(c);if(f==='age'||f==='sex')$('pf').innerHTML=figure(c);saveGame()});
 document.addEventListener('change',e=>{const x=e.target;if(x.id==='pfile'&&x.files[0])x.files[0].text().then(t=>addPack(JSON.parse(t))).catch(z=>UI.toast(typeof z==='string'?z:'That file is not a complete pack'));
  if(x.dataset.lb||x.dataset.lk||x.dataset.fn||x.dataset.fc||['age','sex','cls','fac'].includes(x.dataset.f))keepSheet();if(x.dataset.f&&S?.p)prog()});
-function boot(d){loadMeta();try{if(d&&d.S&&d.S.v===2){S=d.S;UI.view='game';UI.lastRk=S.p?S.p.rk:0}}catch{S=null}draw()}
+function boot(d){loadMeta();applySet();try{if(d&&d.S&&d.S.v===2){S=d.S;UI.view='game';UI.lastRk=S.p?S.p.rk:0}}catch{S=null}draw()}
 {const hot=window.claude?.hot;try{hot?.snapshot?.(()=>UI.view==='game'&&S?{S}:{})}catch{}if(hot?.ready)hot.ready(boot);else boot(hot?.data)}
 window.__t={A,UI,get S(){return S},draw};

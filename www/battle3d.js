@@ -135,7 +135,7 @@ function bt3Draw(dt){const t=BT.three,{cam,M,o,p,m,ma,T}=t,C=BT.cam,W=BT.vw,H=BT
  {const now=performance.now(),ms=now-t.last;t.last=now;if(ms<200){t.ft+=(ms-t.ft)*.05;if(++t.fn>120&&t.ft>25&&B3Q>1){B3Q=Math.max(1,B3Q-.25);t.fn=0;t.ft=16;t.r.setPixelRatio(Math.min(t.dpr,B3Q))}}}
  /* camera */
  if(BT.phase==='run'&&!C.free&&!BT.duel){const L=BT.U.filter(u=>u.st===0);if(L.length){const ys=L.map(u=>u.y),cy=(Math.min(...ys)+Math.max(...ys))/2;C.ty+=(clamp(cy+30,150,FH-120)-C.ty)*Math.min(1,dt*.8);const xs=L.map(u=>u.x);C.tx+=(clamp((Math.min(...xs)+Math.max(...xs))/2,FW*.3,FW*.7)-C.tx)*Math.min(1,dt*.6)}}
- const pitch=BT.phase==='plan'?1.05:.8;C.pitch+=(pitch-C.pitch)*Math.min(1,dt*2);const need=(FW/B3K*1.02)/(2*Math.tan(.349)*cam.aspect),d=Math.min(need,62)*C.zoom,tx=(C.tx-FW/2)/B3K,tz=(C.ty-FH/2)/B3K,sk=BT.shake>0&&META.set.shake!==false?Math.min(.3,BT.shake):0,sh=sk?(Math.random()-.5)*sk*1.2:0,sv=sk?(Math.random()-.5)*sk*.8:0;
+ const pitch=BT.phase==='plan'?1.05:.8;C.pitch+=(pitch-C.pitch)*Math.min(1,dt*2);const need=(FW/B3K*1.02)/(2*Math.tan(.349)*cam.aspect),d=Math.min(need,62)*C.zoom,tx=(C.tx-FW/2)/B3K,tz=(C.ty-FH/2)/B3K,sk=BT.shake>0&&META.set.shake?Math.min(.3,BT.shake):0,sh=sk?(Math.random()-.5)*sk*1.2:0,sv=sk?(Math.random()-.5)*sk*.8:0;
  cam.position.set(tx+sh,Math.sin(C.pitch)*d+sv,tz+Math.cos(C.pitch)*d);cam.lookAt(tx+sh,0,tz);
  const[z0,z1]=btZone();t.zone.visible=BT.phase==='plan';t.zone.position.set(0,.03,((z0+z1)/2-FH/2)/B3K);t.zone.scale.set(1,(z1-z0+20)/B3K,1);
  if(t.gate){const g=BT.wall.gate;t.gate.visible=!g.open;if(g.flash>0){g.flash-=dt;t.gate.material.emissive.setRGB(.5,.4,.3)}else t.gate.material.emissive.setRGB(0,0,0);t.lad.forEach((l,i)=>l.visible=BT.wall.lad[i].up)}

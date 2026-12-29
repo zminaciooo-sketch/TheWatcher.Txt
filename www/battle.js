@@ -65,7 +65,7 @@ const PRESET={wall:['Shield wall','Infantry lock shields and hold. Archers shoot
  charge:['All-out charge','Everyone runs at the nearest enemy. Fast, loud and costly.',{inf:['charge','line'],rng:['skirmish','loose'],cav:['charge','wedge'],hero:['charge']}]};
 /* ---------- controls ---------- */
 function btSel(){return BT.sel==='all'?Object.values(BT.G[0]).filter(g=>g.n):[BT.G[0][BT.sel]].filter(g=>g&&g.n)}
-function btSlow(on){BT.slowT=on&&BT.phase==='run'&&!BT.auto&&!BT.spec.watch&&META.set.slow!==false?6:0}
+function btSlow(on){BT.slowT=on&&BT.phase==='run'&&!BT.auto&&!BT.spec.watch&&META.set.slow?6:0}
 function btOrder(o){for(const g of btSel()){if(o==='skirmish'&&g.k!=='rng')continue;g.order=o;g.wp=null;g.done=false}btSlow(0);sfx('tap');buzz(8);btCtl()}
 function btCtl(){const c=$('btctl');if(!c||!BT.on)return;const G=BT.G[0],P=BT.phase,one=BT.sel!=='all'&&G[BT.sel],cur=k=>{const L=btSel();return L.length&&L.every(g=>g.order===k)},me=BT.U.find(u=>u.me),bb=(t,a,x,cl='',d='')=>`<button class="${cl}" data-bt="${a}" data-x="${x??''}" ${d}>${t}</button>`;
  if(P==='over'){c.innerHTML=`<div class="row">${bb('Continue','close','','go')}</div>`;return}
@@ -107,7 +107,7 @@ document.addEventListener('click',e=>{const x=e.target.closest('[data-bt]');if(!
  else if(a==='skip'){let n=0;BT.pause=false;BT.mute=1;while(!BT.over&&n++<9000)btStep(1/20);BT.mute=0;BT.stop=0}
  else if(a==='flee'){if(BT.phase==='plan'||confirm('Sound the retreat? You will lose men covering it.'))btEnd(false,true)}
  else if(a==='stance'){BT.stance=+v;sfx('tap');btCtl()}else if(a==='skill')btSkill(v);else if(a==='ult')btUlt();else if(a==='close')btClose()});
-window.addEventListener('resize',()=>{if(BT.on)btCanvas();if(window.MV&&MV.cv)mvSize()});
+window.addEventListener('resize',()=>{if(BT.on)btCanvas();if(typeof MV!=='undefined'&&MV.cv)mvSize()});
 /* ---------- simulation ---------- */
 /* sounds in a battle are rate-limited per kind, and silent while skipping ahead */
 function btSnd(n,gap=.1){if(BT.mute)return;const now=performance.now(),m=BT.sn||(BT.sn={});if(now-(m[n]||0)<gap*1000)return;m[n]=now;sfx(n)}
@@ -214,9 +214,9 @@ function bt2Draw(){const c=BT.ctx,[ox,oy,s]=btProj2(0,0),A=BT.spec.A.color||'#3f
 /* labels, numbers and markers shared by both fields. proj(x,y,h) gives screen x,y */
 function btOverlay(proj){const c=BT.octx,W=BT.vw,H=BT.vh;c.clearRect(0,0,W,H);c.textAlign='center';
  if(BT.phase!=='over')for(const g of Object.values(BT.G[0])){if(!g.n)continue;const sel=BT.sel===g.k,[x,y]=proj(g.ax,g.ay,0);if(sel||BT.phase==='plan'){const L=g.units.filter(u=>u.st===0);let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const u of L){const[a,b]=proj(u.x,u.y,0);x0=Math.min(x0,a);x1=Math.max(x1,a);y0=Math.min(y0,b);y1=Math.max(y1,b)}
-   c.strokeStyle=sel?'#f2c94c':'rgba(241,230,204,.45)';c.lineWidth=sel?2:1;c.setLineDash(sel?[]:[5,4]);c.strokeRect(x0-9,y0-12,x1-x0+18,y1-y0+22);c.setLineDash([]);c.font='700 11px Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';const t=`${GRPN[g.k]} · ${ORD[g.order]}`;c.strokeText(t,(x0+x1)/2,y0-16);c.fillStyle=sel?'#f2c94c':'#f1e6cc';c.fillText(t,(x0+x1)/2,y0-16)}}
- for(const u of BT.U)if(u.hero&&u.st<2){const[x,y]=proj(u.x,u.y,u.boss?5:3.1);c.font='600 11px Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';c.strokeText(u.name,x,y-8);c.fillStyle=u.me?'#f2c94c':u.team?'#ffb3a7':'#f1e6cc';c.fillText(u.name,x,y-8);const w=u.boss?54:30;c.fillStyle='#14100a';c.fillRect(x-w/2-1,y-5,w+2,5);c.fillStyle=u.team?'#e0523f':'#6fc46a';c.fillRect(x-w/2,y-4,w*u.hp/u.mhp,3);if(u.mana>0){c.fillStyle='#f2c94c';c.fillRect(x-w/2,y,w*u.mana/100,1.6)}}
- for(const f of BT.fx){if(f.k==='n'){const[x,y]=proj(f.x,f.y,2.2+(.8-f.t)*1.8);c.globalAlpha=Math.min(1,f.t*2.5);c.font='800 13px Georgia,serif';c.lineWidth=3;c.strokeStyle='#14100a';c.strokeText(f.s,x,y);c.fillStyle=f.c;c.fillText(f.s,x,y)}
-  else if(f.k==='t'){const[x,y]=proj(f.x,f.y,4.2);c.globalAlpha=Math.min(1,f.t*2);c.font='700 14px Georgia,serif';c.lineWidth=3.5;c.strokeStyle='#14100a';const X=clamp(x,70,W-70);c.strokeText(f.s,X,y);c.fillStyle='#f2c94c';c.fillText(f.s,X,y)}
+   c.strokeStyle=sel?'#f2c94c':'rgba(241,230,204,.45)';c.lineWidth=sel?2:1;c.setLineDash(sel?[]:[5,4]);c.strokeRect(x0-9,y0-12,x1-x0+18,y1-y0+22);c.setLineDash([]);c.font='700 11px Alegreya,Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';const t=`${GRPN[g.k]} · ${ORD[g.order]}`;c.strokeText(t,(x0+x1)/2,y0-16);c.fillStyle=sel?'#f2c94c':'#f1e6cc';c.fillText(t,(x0+x1)/2,y0-16)}}
+ for(const u of BT.U)if(u.hero&&u.st<2){const[x,y]=proj(u.x,u.y,u.boss?5:3.1);c.font='600 11px Alegreya,Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';c.strokeText(u.name,x,y-8);c.fillStyle=u.me?'#f2c94c':u.team?'#ffb3a7':'#f1e6cc';c.fillText(u.name,x,y-8);const w=u.boss?54:30;c.fillStyle='#14100a';c.fillRect(x-w/2-1,y-5,w+2,5);c.fillStyle=u.team?'#e0523f':'#6fc46a';c.fillRect(x-w/2,y-4,w*u.hp/u.mhp,3);if(u.mana>0){c.fillStyle='#f2c94c';c.fillRect(x-w/2,y,w*u.mana/100,1.6)}}
+ for(const f of BT.fx){if(f.k==='n'){const[x,y]=proj(f.x,f.y,2.2+(.8-f.t)*1.8);c.globalAlpha=Math.min(1,f.t*2.5);c.font='800 13px Alegreya,Georgia,serif';c.lineWidth=3;c.strokeStyle='#14100a';c.strokeText(f.s,x,y);c.fillStyle=f.c;c.fillText(f.s,x,y)}
+  else if(f.k==='t'){const[x,y]=proj(f.x,f.y,4.2);c.globalAlpha=Math.min(1,f.t*2);c.font='700 14px Alegreya,Georgia,serif';c.lineWidth=3.5;c.strokeStyle='#14100a';const X=clamp(x,70,W-70);c.strokeText(f.s,X,y);c.fillStyle='#f2c94c';c.fillText(f.s,X,y)}
   else if(f.k==='b'){const[x,y]=proj(f.x,f.y,1.4),[x2,y2]=proj(f.tx,f.ty,1);c.globalAlpha=Math.min(1,f.t*5);c.strokeStyle=f.c;c.lineWidth=3;c.beginPath();c.moveTo(x,y);c.lineTo(x2,y2);c.stroke()}
   else if(f.k==='r'){const k=1-f.t/.6,[x,y]=proj(f.x,f.y,.05),[x2]=proj(f.x+f.R*(.3+.7*k),f.y,.05),[,y3]=proj(f.x,f.y+f.R*(.3+.7*k),.05);c.globalAlpha=Math.min(1,f.t*2.4);c.strokeStyle=f.c;c.lineWidth=2.5;c.beginPath();c.ellipse(x,y,Math.abs(x2-x),Math.max(2,Math.abs(y3-y)),0,0,7);c.stroke()}}c.globalAlpha=1}

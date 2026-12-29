@@ -52,7 +52,7 @@ function mvToken(c,p,x,y,s,col,me){const k=p?p.k:'me',im=artImg('icon/party_'+(m
   if(k!=='mon'){c.fillStyle=col;c.beginPath();c.arc(-.05*s,-.78*s,.26*s,0,7);c.fill();c.stroke();c.beginPath();c.moveTo(-.3*s,-.5*s);c.lineTo(-.3*s,-1.9*s);c.stroke();c.fillStyle=col;c.beginPath();c.moveTo(-.3*s,-1.9*s);c.lineTo(.55*s,-1.68*s);c.lineTo(-.3*s,-1.38*s);c.closePath();c.fill();c.stroke()}
   else{c.fillStyle='#c59bff';c.beginPath();c.arc(.62*s,-.6*s,.07*s,0,7);c.fill()}}
  c.restore()}
-function mvLabel(c,t,x,y,col,sz){c.font=`600 ${sz||12}px Georgia,"Times New Roman",serif`;c.textAlign='center';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.88)';c.strokeText(t,x,y);c.fillStyle=col||'#f1e6cc';c.fillText(t,x,y)}
+function mvLabel(c,t,x,y,col,sz){c.font=`600 ${sz||12}px Alegreya,Georgia,serif`;c.textAlign='center';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.88)';c.strokeText(t,x,y);c.fillStyle=col||'#f1e6cc';c.fillText(t,x,y)}
 function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;if(!MV.base||MV.seed!==S.seed)mvBase();mvOwn();const cp=S.camp,pp=cp.pp,z=MV.cam.z,W=MV.W,H=MV.H,m=me();
  MV.cam.x=clamp(MV.cam.x,0,MW);MV.cam.y=clamp(MV.cam.y,0,MH);c.setTransform(MV.dpr,0,0,MV.dpr,0,0);c.fillStyle='#22343a';c.fillRect(0,0,W,H);
  const[ox,oy]=mvS(0,0);c.imageSmoothingEnabled=true;c.drawImage(MV.base,ox,oy,MW*z,MH*z);c.drawImage(MV.own,ox,oy,MW*z,MH*z);
@@ -70,13 +70,13 @@ function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;if(!MV.base||MV.seed!
  const L=parties().filter(p=>!p.in&&canSee(p)).sort((a,b)=>a.y-b.y);
  for(const p of L){const[x,y]=mvS(p.x,p.y);if(!vis(x,y))continue;const n=pN(p),f=F(p.fac),hos=m&&hostile(p),col=p.k==='bandit'?'#6b5a4c':p.k==='mon'?'#7b4bb0':f?f.color:'#8d8474',s=clamp(z*(p.k==='cal'?3.6:2+Math.min(1,n/60)*.9),8,p.k==='cal'?34:17);
   if(hos&&p.k!=='cal'){c.strokeStyle='rgba(255,70,50,.9)';c.lineWidth=1.6;c.beginPath();c.ellipse(x,y+s*.2,s*.95,s*.36,0,0,7);c.stroke()}mvToken(c,p,x,y,s,col);
-  if(p.sg){c.fillStyle='#ffb14a';c.font='700 11px Georgia';c.fillText('⚔',x+s,y-s)}
+  if(p.sg){c.fillStyle='#ffb14a';c.font='700 11px Alegreya,Georgia,serif';c.fillText('⚔',x+s,y-s)}
   if(z>2.4||pp.dest?.id===p.id||p.chase==='me')mvLabel(c,`${pName(p)} (${n})`,x,y+s*.6+10,hos?'#ffb3a7':p.k==='caravan'?'#e8dcb6':'#f1e6cc',10.5)}
  if(m&&!pp.in){const[x,y]=mvS(pp.x,pp.y),s=clamp(z*2.5,10,19),t=performance.now()/500;c.strokeStyle=`rgba(242,201,76,${.5+Math.sin(t)*.25})`;c.lineWidth=2;c.beginPath();c.ellipse(x,y+s*.2,s*1.15,s*.45,0,0,7);c.stroke();mvToken(c,null,x,y,s,F(m.fac)?.color||'#d9b45a',true)}
  else if(m&&pp.in){const s=site(pp.in),[x,y]=mvS(s.x,s.y),t=performance.now()/500;c.strokeStyle=`rgba(242,201,76,${.6+Math.sin(t)*.3})`;c.lineWidth=2.5;c.beginPath();c.ellipse(x,y+is*.2,is*1.5,is*.6,0,0,7);c.stroke()}
  if(!m){/* the Watcher sees people it follows */alive().filter(c2=>c2.fav).slice(0,14).forEach((c2,i)=>{const s=mainOf(c2.loc),[x,y]=mvS(s.x+(i%4-1.5)*2.2,s.y-5-((i/4)|0)*2);c.fillStyle='#fff4d6';c.strokeStyle='#1c130b';c.lineWidth=1.5;c.beginPath();c.arc(x,y,4,0,7);c.fill();c.stroke()})}
  /* realm names, when you stand far enough back */
- if(z<4.2){c.save();c.globalAlpha=clamp((4.2-z)/1.2,0,.85);for(const f of liveFacs()){const R=S.regions.filter(r=>r.o===f.id);if(!R.length)continue;const[x,y]=mvS(R.reduce((s,r)=>s+r.cx,0)/R.length,R.reduce((s,r)=>s+r.cy,0)/R.length-9),t=f.name.replace(/^The /,'').toUpperCase().split('').join('\u200a');c.font=`700 ${clamp(z*5.2,12,20)}px Georgia,serif`;c.textAlign='center';c.lineWidth=4;c.strokeStyle='rgba(20,14,8,.8)';c.strokeText(t,x,y);c.fillStyle=f.color;c.fillText(t,x,y);if(f.war&&F(f.war)){c.font='600 11px Georgia,serif';c.strokeText('at war with '+F(f.war).name,x,y+14);c.fillStyle='#ffb3a7';c.fillText('at war with '+F(f.war).name,x,y+14)}}c.restore()}
+ if(z<4.2){c.save();c.globalAlpha=clamp((4.2-z)/1.2,0,.85);for(const f of liveFacs()){const R=S.regions.filter(r=>r.o===f.id);if(!R.length)continue;const[x,y]=mvS(R.reduce((s,r)=>s+r.cx,0)/R.length,R.reduce((s,r)=>s+r.cy,0)/R.length-9),t=f.name.replace(/^The /,'').toUpperCase().split('').join('\u200a');c.font=`700 ${clamp(z*5.2,12,20)}px Alegreya,Georgia,serif`;c.textAlign='center';c.lineWidth=4;c.strokeStyle='rgba(20,14,8,.8)';c.strokeText(t,x,y);c.fillStyle=f.color;c.fillText(t,x,y);if(f.war&&F(f.war)){c.font='600 11px Alegreya,Georgia,serif';c.strokeText('at war with '+F(f.war).name,x,y+14);c.fillStyle='#ffb3a7';c.fillText('at war with '+F(f.war).name,x,y+14)}}c.restore()}
  /* night */
  const fr=cp.t%1,night=Math.max(0,-Math.sin(fr*6.283))**1.5*.26;if(night>.01){c.fillStyle=`rgba(8,12,36,${night})`;c.fillRect(0,0,W,H)}
  if(m&&S.me){const[x,y]=mvS(pp.x,pp.y),r=sightR()*z,g=c.createRadialGradient(x,y,r*.8,x,y,r*1.6);g.addColorStop(0,'rgba(20,14,8,0)');g.addColorStop(1,'rgba(20,14,8,.22)');c.fillStyle=g;c.fillRect(0,0,W,H)}
@@ -113,10 +113,12 @@ function mvTap(px,py){if(!S||!S.camp||mvBlocked())return;const cp=S.camp,m=me(),
  if(!m){if(p&&p.lead)return A.open(p.lead);if(s){UI.sel=s.reg;return open({k:'region',i:s.reg})}const g=regAt(x,y);if(g>=0){UI.sel=g;open({k:'region',i:g})}return}
  if(S.p.jail>0)return UI.toast('You are a prisoner. Wait for your chance');
  const gi=S.p.gates.findIndex(g=>g.x!==undefined&&near(g,20)),was=cp.pp.in;MV.wait=false;MV.follow=true;
- if(p&&(!s||Math.hypot(p.x-x,p.y-y)<Math.hypot(s.x-x,s.y-y))){goParty(p.id);UI.toast((hostile(p)?'Riding to meet ':'Riding to ')+pName(p))}
+ if(p&&(!s||Math.hypot(p.x-x,p.y-y)<Math.hypot(s.x-x,s.y-y))){goParty(p.id);if(MV.run||!META.set.confirm)UI.toast((hostile(p)?'Riding to meet ':'Riding to ')+pName(p))}
  else if(s){if(cp.pp.in===s.id)return open({k:'site',id:s.id});goSite(s.id)}
  else if(gi>=0)goGate(gi);else{if(!isLand(x,y)&&!nearLand(x,y))return;goPoint(x,y)}
- MV.run=true;sfx('tap');if(was!==cp.pp.in)draw();mvHud();MV.dirty=true}
+ /* the first tap shows the route and its length; the second, or the play button, sets out */
+ {const key=JSON.stringify(cp.pp.dest);if(MV.run||MV.pend===key||!META.set.confirm){MV.run=true;MV.pend=null}else{MV.pend=key;UI.toast('Route marked. Tap it again, or press ▶, to set out')}}
+ sfx('tap');if(was!==cp.pp.in)draw();mvHud();MV.dirty=true}
 Object.assign(A,{mvplay(){const m=me(),pp=S.camp.pp;if(m&&!pp.path&&!MV.wait){if(pp.in)return UI.toast('Tap the map to choose where to ride');MV.wait=true;MV.run=true}else MV.run=!MV.run;if(!MV.run)MV.wait=false;mvHud()},mvspd(){MV.speed=MV.speed===1?2:MV.speed===2?4:1;mvHud()},mvwait(){MV.wait=!MV.wait;MV.run=MV.wait;if(MV.wait){S.camp.pp.path=null;S.camp.pp.dest=null}mvHud()},mvcentre(){mvCentre()},
  mvzoom(d){MV.cam.z=clamp(MV.cam.z*(+d>0?1.35:.74),MV.zmin,MV.zmax);MV.dirty=true}});
 document.addEventListener('keydown',e=>{if(!S||UI.view!=='game'||BT.on||e.target.closest('input,textarea,select'))return;if(e.key===' '){e.preventDefault();A.mvplay()}});

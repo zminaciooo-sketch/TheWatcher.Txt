@@ -15,9 +15,11 @@ function hueName(h){const[r,g,b]=hex2(h).map(v=>v/255),mx=Math.max(r,g,b),mn=Mat
  return u<15?'red':u<42?(l<.42?'brown':'copper'):u<66?(l<.4?'brown':'gold'):u<165?'green':u<200?'teal':u<255?'blue':u<292?'violet':u<340?'pink':'red'}
 /* ---------- persistent data ---------- */
 const MKEY='ww2-meta',SKEY=i=>'ww2-slot-'+i;
-let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1}};
+let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1,hap:1,shake:1,slow:1,ts:1,confirm:1}};
 function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v===2)Object.assign(META,m,{set:Object.assign(META.set,m.set)})}catch{}
  if(!META.mig){META.mig=1;try{const p=JSON.parse(localStorage.getItem('watched-world-packs'));if(Array.isArray(p))for(const x of p)if(!META.packs.some(y=>y.name===x.name))META.packs.push(x)}catch{}}}
+const TSCALE=[.9,1,1.15,1.3],TSNAME=['small','normal','large','largest'];
+function applySet(){document.documentElement.style.setProperty('--ts',TSCALE[META.set.ts]??1)}
 function saveMeta(){try{localStorage.setItem(MKEY,JSON.stringify(META))}catch{}}
 function saveGame(){if(!S)return;const m=S.me&&S.chars[S.me];META.slots[META.slot]={name:m?m.name:'The Watcher',year:S.start+Math.floor(S.tick/4),mode:m?'life':'watch'};
  try{localStorage.setItem(SKEY(META.slot),JSON.stringify(S))}catch{try{S.log=S.log.slice(-120);if(S.p)S.p.cp=null;localStorage.setItem(SKEY(META.slot),JSON.stringify(S))}catch{}}saveMeta()}
@@ -40,7 +42,7 @@ const SFX={clash:()=>{const f=2200+Math.random()*1800;noise(.07,f,6,.07);tone(f*
  god:()=>{tone(110,1.2,'sine',.12);tone(165,1.2,'sine',.08,.05);tone(220,1.4,'triangle',.05,.1)},ult:()=>{tone(220,.5,'sawtooth',.08,0,4);tone(880,.6,'sine',.08,.3)}};
 function sfx(n){if(META.set.sfx)try{SFX[n]?.()}catch{}}
 /* a short tap in the hand. Uses the native plugin inside the app, the browser's vibration elsewhere */
-function buzz(ms){if(META.set.hap===false)return;try{const H=window.Capacitor?.Plugins?.Haptics;if(H&&window.Capacitor.isNativePlatform?.())H.impact({style:ms>=40?'HEAVY':ms>=20?'MEDIUM':'LIGHT'}).catch(()=>{});else navigator.vibrate?.(ms)}catch{}}
+function buzz(ms){if(!META.set.hap)return;try{const H=window.Capacitor?.Plugins?.Haptics;if(H&&window.Capacitor.isNativePlatform?.())H.impact({style:ms>=40?'HEAVY':ms>=20?'MEDIUM':'LIGHT'}).catch(()=>{});else navigator.vibrate?.(ms)}catch{}}
 function music(on){clearInterval(musicT);musicT=null;if(!on||!ac())return;const sc=[196,220,261.6,293.7,329.6,392,440,523.3,587.3];
  const step=()=>{if(!META.set.music)return music(0);musicN++;if(musicN%8===1)tone(pick([65.4,73.4,98]),5,'sine',.045);if(rnd()<.62)tone(pick(sc),2.2,'triangle',.028);if(rnd()<.2)tone(pick(sc)*2,1.6,'sine',.014,.3)};
  step();musicT=setInterval(step,640)}
