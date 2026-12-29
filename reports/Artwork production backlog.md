@@ -6,8 +6,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 
 | Batch | Files present | Remaining |
 |---|---:|---:|
-| 1. Faces and eyes | 4/24 | 20 |
-| 2. Everyday outfits | 0/20 | 20 |
+| 1. Faces and eyes | 24/24 | 0 |
+| 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 0/17 | 17 |
 | 4. Remaining listed portrait layers | 26/111 | 85 |
 | 5. Skill icons | 0/54 | 54 |
@@ -17,52 +17,52 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 ## Exact registered filenames
 
 ### 1. Faces and eyes
-- [ ] `part/v2/f/eyes/droopy.png`
-- [ ] `part/v2/f/eyes/droopy.tint.png`
-- [ ] `part/v2/f/eyes/narrow.png`
-- [ ] `part/v2/f/eyes/narrow.tint.png`
-- [ ] `part/v2/f/eyes/round.png`
-- [ ] `part/v2/f/eyes/round.tint.png`
-- [ ] `part/v2/f/eyes/wide.png`
-- [ ] `part/v2/f/eyes/wide.tint.png`
-- [ ] `part/v2/f/face/long.png`
+- [x] `part/v2/f/eyes/droopy.png`
+- [x] `part/v2/f/eyes/droopy.tint.png`
+- [x] `part/v2/f/eyes/narrow.png`
+- [x] `part/v2/f/eyes/narrow.tint.png`
+- [x] `part/v2/f/eyes/round.png`
+- [x] `part/v2/f/eyes/round.tint.png`
+- [x] `part/v2/f/eyes/wide.png`
+- [x] `part/v2/f/eyes/wide.tint.png`
+- [x] `part/v2/f/face/long.png`
 - [x] `part/v2/f/face/round.png`
 - [x] `part/v2/f/face/sharp.png`
-- [ ] `part/v2/f/face/square.png`
-- [ ] `part/v2/m/eyes/droopy.png`
-- [ ] `part/v2/m/eyes/droopy.tint.png`
-- [ ] `part/v2/m/eyes/narrow.png`
-- [ ] `part/v2/m/eyes/narrow.tint.png`
-- [ ] `part/v2/m/eyes/round.png`
-- [ ] `part/v2/m/eyes/round.tint.png`
-- [ ] `part/v2/m/eyes/wide.png`
-- [ ] `part/v2/m/eyes/wide.tint.png`
-- [ ] `part/v2/m/face/long.png`
+- [x] `part/v2/f/face/square.png`
+- [x] `part/v2/m/eyes/droopy.png`
+- [x] `part/v2/m/eyes/droopy.tint.png`
+- [x] `part/v2/m/eyes/narrow.png`
+- [x] `part/v2/m/eyes/narrow.tint.png`
+- [x] `part/v2/m/eyes/round.png`
+- [x] `part/v2/m/eyes/round.tint.png`
+- [x] `part/v2/m/eyes/wide.png`
+- [x] `part/v2/m/eyes/wide.tint.png`
+- [x] `part/v2/m/face/long.png`
 - [x] `part/v2/m/face/round.png`
 - [x] `part/v2/m/face/sharp.png`
-- [ ] `part/v2/m/face/square.png`
+- [x] `part/v2/m/face/square.png`
 
 ### 2. Everyday outfits
-- [ ] `part/v2/f/fit/cloak.png`
-- [ ] `part/v2/f/fit/cloak.tint.png`
-- [ ] `part/v2/f/fit/coat.png`
-- [ ] `part/v2/f/fit/coat.tint.png`
-- [ ] `part/v2/f/fit/gown.png`
-- [ ] `part/v2/f/fit/gown.tint.png`
-- [ ] `part/v2/f/fit/rags.png`
-- [ ] `part/v2/f/fit/rags.tint.png`
-- [ ] `part/v2/f/fit/robe.png`
-- [ ] `part/v2/f/fit/robe.tint.png`
-- [ ] `part/v2/m/fit/cloak.png`
-- [ ] `part/v2/m/fit/cloak.tint.png`
-- [ ] `part/v2/m/fit/coat.png`
-- [ ] `part/v2/m/fit/coat.tint.png`
-- [ ] `part/v2/m/fit/gown.png`
-- [ ] `part/v2/m/fit/gown.tint.png`
-- [ ] `part/v2/m/fit/rags.png`
-- [ ] `part/v2/m/fit/rags.tint.png`
-- [ ] `part/v2/m/fit/robe.png`
-- [ ] `part/v2/m/fit/robe.tint.png`
+- [x] `part/v2/f/fit/cloak.png`
+- [x] `part/v2/f/fit/cloak.tint.png`
+- [x] `part/v2/f/fit/coat.png`
+- [x] `part/v2/f/fit/coat.tint.png`
+- [x] `part/v2/f/fit/gown.png`
+- [x] `part/v2/f/fit/gown.tint.png`
+- [x] `part/v2/f/fit/rags.png`
+- [x] `part/v2/f/fit/rags.tint.png`
+- [x] `part/v2/f/fit/robe.png`
+- [x] `part/v2/f/fit/robe.tint.png`
+- [x] `part/v2/m/fit/cloak.png`
+- [x] `part/v2/m/fit/cloak.tint.png`
+- [x] `part/v2/m/fit/coat.png`
+- [x] `part/v2/m/fit/coat.tint.png`
+- [x] `part/v2/m/fit/gown.png`
+- [x] `part/v2/m/fit/gown.tint.png`
+- [x] `part/v2/m/fit/rags.png`
+- [x] `part/v2/m/fit/rags.tint.png`
+- [x] `part/v2/m/fit/robe.png`
+- [x] `part/v2/m/fit/robe.tint.png`
 
 ### 3. Distinct hair
 - [ ] `part/v2/f/hb/bob.png`
