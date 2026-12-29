@@ -12,8 +12,9 @@ builds run it automatically, so pushing the pictures is enough for a build.
 
 ## House style (put this at the front of every prompt)
 
-> Painterly dark-fantasy illustration, muted earth palette of leather brown, parchment, iron grey and old gold,
-> low warm sunlight, medieval northern-European setting with a hint of the uncanny, no text, no borders, no UI.
+> Manhwa / anime dark-fantasy illustration, refined clean linework, soft painterly cel shading, expressive eyes,
+> muted earth palette of leather brown, parchment, iron grey and old gold with deep crimson accents,
+> medieval northern-European setting with a hint of the uncanny, no text, no borders, no UI.
 
 ## Scenes: `www/art/scene/<name>.jpg`, 1200 × 450, landscape
 
@@ -73,13 +74,14 @@ Culture notes:
 | --- | --- | --- |
 | `c1` … `c5c` | Halvern (kingdoms) | blue and white surcoats, kettle helms, longbows, heavy knights |
 | `a1` … `a5b` | Ashen (mage circles) | grey robes over mail, rune-etched blades, staff-bearing battle mages |
-| `r1` … `r4c` | Red Banner (mercenaries) | red brigandines, crossbows, pragmatic mixed gear |
+| `r1` … `r5` (including `r4c`) | Red Banner (mercenaries) | red brigandines, crossbows, pragmatic mixed gear |
 | `d1` … `d5c` | Dawn (the faith) | white and gold tabards, halberds, mounted templars |
 | `h1` … `h4b` | Hollow (thieves and cults) | dark leathers, hoods, knives, slings |
-| `f1` … `f3c` | Free folk | farm clothes, spears, hunting bows |
+| `f1` … `f4` (including `f3c`) | Free folk | farm clothes, spears, hunting bows |
 | `x2`, `x3`, `x3c` | Hired swords | mismatched veteran gear |
-| `b1` … `b4` | Bandits | rags, furs, stolen armour |
+| `b1`, `b2`, `b2m`, `b3`, `b3c`, `b4` | Bandits | rags, furs, stolen armour |
 | `m1` … `m5` | Gate-spawn | pale, wrong-jointed monsters with lantern eyes |
+| `sh` | Shade | spectral fallen warrior with ember-like eyes |
 
 ## Battlefield ground: `www/art/battle/<name>.jpg`, 1024 × 1488, portrait
 
@@ -98,3 +100,7 @@ Laid flat over the battlefield. It must be a straight top-down texture with no p
 
 Portraits and full figures are drawn by the game from each character's look (hair, eyes, marks, outfit, body),
 so every person in a generated world has a face without any files. They stay as they are.
+
+## Current artwork pack
+
+The manhwa-inspired campaign pack fills the title, all 14 active scene slots, 11 campaign map icons, all 67 troop IDs (including the shade), and all six battlefield ground textures. The reserved victory, defeat and captive banners retain their fallback until they are used. Map icons use transparent PNG; all troop cards are square PNG. Generated character portraits and body customisation still use the original procedural renderer.
