@@ -374,3 +374,13 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - Measured in a headless browser on a new world: the save is about 174,000 characters and takes 4 ms, so saving at each level-up is not felt there. A long life will be larger; not measured.
 - **Check.** New smoke line: "a gate left in the middle waits as it was, lord and all" (the state goes through JSON, as a save does, with the lord mid-charge and an altar's creature alive). Also done once by hand in the headless browser: hide the page, reload, load the slot, go back in.
 - **Not done.** A gate closed on the "The gate is yours" panel before "Walk out" is pressed comes back up to fifteen seconds before the lord died. The title screen still needs one tap on the save to continue. Closing the app without it ever being hidden (a crash) loses up to one level's worth of play.
+
+### A gate for someone (cycle 6)
+
+`www/asks.js` (loaded after `cast.js`) gives each gate one named person who wants it closed, and makes them remember how it went.
+
+- `gateAsk(g)` picks the person once and stores `g.ask={who,k,i}` (or `null`): family living in the gate's region first, then a companion, then someone you know there, then a local of the cast. A region where nobody lives has no asker and the card is not shown.
+- `ASK` is the table of kinds (`kin, pal, greed, honor, warm, bold, plain`), chosen from the person's tie to you and their nature. Each has lines for the ask, the win and the fall, a bond change, and sometimes gold, food or fame. To add a voice, add lines to a kind; to add a kind, add a row and a branch in `gateAsk`.
+- The gate sheet shows the ask above the time and difficulty line (`.ask`). On a clear, `finishRun` adds their line and "Name +bond" to the result card. On a fall, `svEnd('dead')` does the same with a smaller bond rise. Either way `c.gm={n,fell,at,y}` is kept on the person and their page says so, and the chronicle gets a line.
+- It wraps `SH.gate`, `enterGate`, `finishRun`, `svEnd` and `SH.char`; nothing in those files was edited.
+- Smoke: the "A gate for someone" block.

@@ -2,6 +2,29 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 6, 29 December 2026: a gate for someone
+
+**What I did.** Every gate now has a person behind it. Open a gate's page and, above the time and difficulty, someone has sent word: your foster mother, a companion beside you, a lord who wants it gone, a stranger who lives under it. Which person, and how they speak, comes from who lives near that gate and what they are to you. Close the gate and that person is on the result card by name, the bond between you rises, and some of them pay (food from a household, gold from a merchant, a line in the chronicle from someone proud). Fall, and they are the one who carried you out, and they remember that too. Their own page keeps count: "You have closed 2 gates for her, the last at Greywater in 813."
+
+**Why.** The research on attachment (R5, R6) says people come to care about named characters through things that happened between them, shown where the player is already looking. Before this the arena and the people were two games side by side: a gate gave loot and nothing else knew it had happened. This is the centre of the vision ("one life among people who remember you") reaching the arena for the first time.
+
+**Also.** Merged the shared branch first (portrait Batch 3, directions D-18 and D-19). Both kept; nothing of theirs was changed.
+
+**Measured.** All automatic checks pass (five runs in a row), with three new ones for this. No fight numbers changed, so no balance run. The Android build from cycle 5 (run 52638670956) succeeded.
+
+**Departed from.** Nothing.
+
+**What to try.**
+1. Start a life, find the nearest gate, open its page. Is there a name you recognise, and does the line sound like them?
+2. Close it. Read the result card. Then open that person's page and scroll to the bottom.
+3. Lose one on purpose. Who carried you out?
+
+**Not done or not sure.** The lines are few (two to four per kind of person), so they will repeat within an hour of play; more voices are cheap to add. The person does not yet act differently later because of it beyond the bond. A gate in an empty region has nobody, on purpose.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 15%. Stop line is 75%.
+
+**Next.** Item 5: the opening. One tap to a life, the family first, a first short gate asked by one of them, and the rest of the menus arriving as they are needed.
+
 ## Cycle 5, 29 December 2026: a gate waits for you
 
 **What I did.** A gate is now remembered as it stands. Take a call, switch apps, or close the game: when you come back, the save opens at the gate's mouth with "Back to where you were" as the first button, and you return paused at the same second, with the same enemies, level, gifts and the lord mid-swing if it was there. "Start it over" is still offered.
