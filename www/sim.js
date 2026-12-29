@@ -108,7 +108,7 @@ function worldTick(){S.tick++;const sn=S.tick%4,R=S.regions;
  for(const f of fs){f.gold+=lands(f)*8;if(!f.leader||!C(f.leader)?.alive)succeed(f);
   if(!f.war){const e=fs.find(x=>x!==f&&!x.war&&lands(x)&&(f.host[x.id]||0)>78);if(e&&rnd()<.5)war(f,e);else{const x=pick(fs);if(x!==f)f.host[x.id]=x.host[f.id]=clamp((f.host[x.id]||20)+ri(-3,4),0,100)}
    if(f.gold>400&&rnd()<.1){const g=freeRegion(f.id);if(g>=0&&R[g].adj.some(j=>R[j].o===f.id)){f.gold-=300;R[g].o=f.id;say(`The ${f.name} raises its banner over ${R[g].n}.`,1,[],'war')}}}
-  else if(f.id<f.war||!F(f.war)){const e=F(f.war);if(!e||!lands(e)){f.war=null;if(e)e.war=null;continue}const a=fpow(f)**1.5,b=fpow(e)**1.5,w=rnd()<a/(a+b)?f:e,l=w===f?e:f;w.gold+=20;l.gold=Math.max(0,l.gold-40);
+  else if(f.id<f.war||!F(f.war)){const e=F(f.war);if(!e||!lands(e)){f.war=null;if(e)e.war=null;continue}if(S.mapWar){if(rnd()<.1){f.war=e.war=null;f.host[e.id]=e.host[f.id]=25;say(`The ${f.name} and the ${e.name} sign an exhausted peace.`,2,[],'war')}continue}const a=fpow(f)**1.5,b=fpow(e)**1.5,w=rnd()<a/(a+b)?f:e,l=w===f?e:f;w.gold+=20;l.gold=Math.max(0,l.gold-40);
    const v=pick(adults().filter(c=>c.fac===l.id&&c.id!==S.me));if(v&&rnd()<.3)kill(v,`fell in battle against the ${w.name}`);
    if(rnd()<.4)take(w,l);
    if(!lands(l)){f.war=e.war=null;say(`The ${l.name} is broken. Its banners are burned in ${place()}.`,3,[w.leader],'war');for(const c of alive())if(c.fac===l.id)c.fac=rnd()<.5&&c.id!==S.me?w.id:null;l.leader=null}

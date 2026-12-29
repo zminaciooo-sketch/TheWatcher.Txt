@@ -1,0 +1,100 @@
+# Artwork guide
+
+Every picture in the game has a simple drawn-in-code fallback, so the game is playable with no art at all.
+To replace a fallback, save a picture with the exact file name below under `www/art/`, then run:
+
+```bash
+node tools/art-manifest.js
+```
+
+That rewrites `www/art/manifest.json`, the list the game reads to know which slots are filled. The Android and web
+builds run it automatically, so pushing the pictures is enough for a build.
+
+## House style (put this at the front of every prompt)
+
+> Painterly dark-fantasy illustration, muted earth palette of leather brown, parchment, iron grey and old gold,
+> low warm sunlight, medieval northern-European setting with a hint of the uncanny, no text, no borders, no UI.
+
+## Scenes: `www/art/scene/<name>.jpg`, 1200 × 450, landscape
+
+Shown as the banner at the top of each menu. Keep the focus in the middle third; the sides are cropped on phones.
+
+| File | Shown | Prompt after the house style |
+| --- | --- | --- |
+| `town.jpg` | Town streets | a walled market town seen from the main gate, timber houses, banners, people and carts |
+| `castle.jpg` | Castle courtyard | a grey stone keep on a rise, gatehouse and towers, soldiers on the wall walk |
+| `village.jpg` | Village green | a thatched farming village, a well, chickens, wary villagers, fields behind |
+| `tavern.jpg` | Tavern | a crowded tavern interior by firelight, mercenaries at long tables, dice and tankards |
+| `market.jpg` | Market | a busy market square, stalls of grain, weapons and cloth under awnings |
+| `arena.jpg` | Arena and training yard | a sand fighting pit ringed by a wooden stand full of spectators |
+| `temple.jpg` | Temple | a quiet stone temple interior, candles, a healer tending a wounded soldier |
+| `hall.jpg` | Lord's hall | a great hall with a high seat, hanging banners, a long table, hounds by the hearth |
+| `alley.jpg` | Back alleys | a narrow alley at night, one lantern, cloaked figures |
+| `camp.jpg` | Camp and company | a war camp at dusk, tents, a cook fire, soldiers cleaning gear, horses picketed |
+| `siege.jpg` | Sieges | a besieging army before castle walls, ladders, mantlets, smoke |
+| `field.jpg` | Meeting a party on the road | two armed companies facing each other across open grassland |
+| `gate.jpg` | Gates and the calamity | a tall glowing red tear in the air above dead grass, cold mist pouring out |
+| `tower.jpg` | The Tower of Trials | an impossibly tall black tower with teal lit windows, vanishing into cloud |
+| `victory.jpg` | Reserved | a tired company raising a banner over a won field at sunset |
+| `defeat.jpg` | Reserved | a trampled field at dawn, broken spears, a riderless horse |
+| `captive.jpg` | Reserved | a dungeon cell, a barred window, a figure in chains |
+
+## Title: `www/art/title/title.jpg`, 1200 × 540
+
+> a vast eye-shaped break in the evening clouds looking down on an island of castles and forests, a lone rider on a ridge in the foreground
+
+## Map icons: `www/art/icon/<name>.png`, 256 × 256, transparent background
+
+Drawn on the campaign map at 30 to 60 pixels, so use bold shapes and a dark outline. Seen from a high three-quarter view.
+
+| File | What |
+| --- | --- |
+| `town.png` | a cluster of red-roofed houses inside a low wall |
+| `castle.png` | a stone castle with two towers and a gate |
+| `village.png` | three thatched huts |
+| `tower.png` | a thin black tower with teal windows |
+| `gate.png` | a glowing oval rift (white, so the game can show it over any ground) |
+| `party_me.png` | a mounted knight with a gold banner |
+| `party_lord.png` | a mounted knight with a plain white banner |
+| `party_bandit.png` | a hooded rider with a club, no banner |
+| `party_mon.png` | a hunched purple beast |
+| `party_caravan.png` | a covered wagon |
+| `party_cal.png` | a towering spiked shadow with red eyes |
+
+## Troop cards: `www/art/troop/<id>.png`, 256 × 256
+
+Shown in the company screen. One per troop; the ids are in `www/troops.js`. Prompt pattern:
+
+> head-and-shoulders portrait of a `<troop name>`, `<culture notes>`, plain dark background
+
+Culture notes:
+
+| Ids | Culture | Look |
+| --- | --- | --- |
+| `c1` … `c5c` | Halvern (kingdoms) | blue and white surcoats, kettle helms, longbows, heavy knights |
+| `a1` … `a5b` | Ashen (mage circles) | grey robes over mail, rune-etched blades, staff-bearing battle mages |
+| `r1` … `r4c` | Red Banner (mercenaries) | red brigandines, crossbows, pragmatic mixed gear |
+| `d1` … `d5c` | Dawn (the faith) | white and gold tabards, halberds, mounted templars |
+| `h1` … `h4b` | Hollow (thieves and cults) | dark leathers, hoods, knives, slings |
+| `f1` … `f3c` | Free folk | farm clothes, spears, hunting bows |
+| `x2`, `x3`, `x3c` | Hired swords | mismatched veteran gear |
+| `b1` … `b4` | Bandits | rags, furs, stolen armour |
+| `m1` … `m5` | Gate-spawn | pale, wrong-jointed monsters with lantern eyes |
+
+## Battlefield ground: `www/art/battle/<name>.jpg`, 1024 × 1488, portrait
+
+Laid flat over the battlefield. It must be a straight top-down texture with no perspective and no objects that stand up.
+
+| File | Ground |
+| --- | --- |
+| `plain.jpg` | summer grass with a few dirt tracks |
+| `forest.jpg` | forest floor, moss, leaf litter |
+| `hill.jpg` | dry upland grass and stone |
+| `ruin.jpg` | cracked flagstones and weeds |
+| `siege.jpg` | churned mud and trampled grass before a wall |
+| `arena.jpg` | raked sand |
+
+## Characters
+
+Portraits and full figures are drawn by the game from each character's look (hair, eyes, marks, outfit, body),
+so every person in a generated world has a face without any files. They stay as they are.
