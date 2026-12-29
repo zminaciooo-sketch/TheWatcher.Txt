@@ -28,3 +28,7 @@ For the pilot, local Chromium 131 was used with the repo's real Playwright scrip
 - `verify-batch1.js`, `verify-batch1-eyes.js`: actual renderer controlled exact-match comparisons in two skin tones for all five face and eye types, including pre-encoding pixel independence of iris tints; saved JPEGs `batch1-face-rendered.jpg`, `batch1-eyes-rendered.jpg`, `batch1-random-people.jpg`.
 - Gallery gate: inspected and passed for moving to outfits. Variation is clearly visible in eye aperture and long-face planes; some silhouettes remain similar by design because upper head, ears and neckline must stay aligned.
 - Full `tools/smoke.js` passed twice in Chromium after registration and after final mask fringe correction. No gameplay or renderer changes or physical-phone test. Keep source atlases and gallery files outside `www`.
+
+## Batch 2 first four outfits (29 December 2026)
+
+Source `batch2-robe-coat-sheet.png`; `extract-outfits.py` splits teal fabric into grayscale tint masks and preserves natural material trim, registers shoulder edges to the matching v2 collar reference. All four robe/coat base and tint files implemented. `verify-batch2-partial.js` validates exact renderer coverage and independent cloth recolour (12 portraits) and saves `batch2-robe-coat-rendered.jpg`. Full smoke tests and art-slot inventory processed; no gameplay or renderer code changed.

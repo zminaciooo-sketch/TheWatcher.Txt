@@ -7,7 +7,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | Batch | Files present | Remaining |
 |---|---:|---:|
 | 1. Faces and eyes | 24/24 | 0 |
-| 2. Everyday outfits | 0/20 | 20 |
+| 2. Everyday outfits | 8/20 | 12 |
 | 3. Distinct hair | 0/17 | 17 |
 | 4. Remaining listed portrait layers | 26/111 | 85 |
 | 5. Skill icons | 0/54 | 54 |
@@ -45,24 +45,24 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 ### 2. Everyday outfits
 - [ ] `part/v2/f/fit/cloak.png`
 - [ ] `part/v2/f/fit/cloak.tint.png`
-- [ ] `part/v2/f/fit/coat.png`
-- [ ] `part/v2/f/fit/coat.tint.png`
+- [x] `part/v2/f/fit/coat.png`
+- [x] `part/v2/f/fit/coat.tint.png`
 - [ ] `part/v2/f/fit/gown.png`
 - [ ] `part/v2/f/fit/gown.tint.png`
 - [ ] `part/v2/f/fit/rags.png`
 - [ ] `part/v2/f/fit/rags.tint.png`
-- [ ] `part/v2/f/fit/robe.png`
-- [ ] `part/v2/f/fit/robe.tint.png`
+- [x] `part/v2/f/fit/robe.png`
+- [x] `part/v2/f/fit/robe.tint.png`
 - [ ] `part/v2/m/fit/cloak.png`
 - [ ] `part/v2/m/fit/cloak.tint.png`
-- [ ] `part/v2/m/fit/coat.png`
-- [ ] `part/v2/m/fit/coat.tint.png`
+- [x] `part/v2/m/fit/coat.png`
+- [x] `part/v2/m/fit/coat.tint.png`
 - [ ] `part/v2/m/fit/gown.png`
 - [ ] `part/v2/m/fit/gown.tint.png`
 - [ ] `part/v2/m/fit/rags.png`
 - [ ] `part/v2/m/fit/rags.tint.png`
-- [ ] `part/v2/m/fit/robe.png`
-- [ ] `part/v2/m/fit/robe.tint.png`
+- [x] `part/v2/m/fit/robe.png`
+- [x] `part/v2/m/fit/robe.tint.png`
 
 ### 3. Distinct hair
 - [ ] `part/v2/f/hb/bob.png`
