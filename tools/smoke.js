@@ -60,18 +60,19 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   const artList=ART.list;
   try{META.set.ill=2;PART.cache.clear();const a=await draw1();
    const expected=partHas('brow','arched',0,'v2/m/')?'arched':partList('brow','v2/m/')[partSeed(c)%partList('brow','v2/m/').length];
-   const actual=[...PART.cache.keys()][0]?.includes('brow:'+expected+'|');
+   const keyOf=url=>[...PART.cache.entries()].find(([k,v])=>url&&v.includes(url))?.[0]||'';
+   const actualKey=keyOf(a),actual=actualKey.includes('brow:'+expected+'|');
    ART.list=artList.filter(f=>f!=='part/v2/m/brow/arched.png');PART.cache.clear();
-   const standin=await draw1(),standinKey=[...PART.cache.keys()][0]||'';
+   const standin=await draw1(),standinKey=keyOf(standin);
    const brow=!!actual&&!!standin&&!standinKey.includes('brow:arched|')&&partList('brow','v2/m/').some(n=>standinKey.includes('brow:'+n+'|'));
    ART.list=artList;PART.cache.clear();
    c.name='B';PART.cache.clear();const b=await draw1();c.look.fs=12;const d=await draw1();
    c.look.hf='bald';const e=await draw1();c.look.hb='long';const f=await draw1();
    const kept=normLook(clone(c.look),'m').fs===12;delete c.look.fs;const old=await draw1();
-   return{same:!!a&&a===b,differ:a!==d,brow,bald:!!e&&e===f,kept,old:!!old};
+   return{same:!!a&&a===b,differ:a!==d,brow,browDebug:brow?null:{expected,actualKey,standinKey},bald:!!e&&e===f,kept,old:!!old};
   }finally{ART.list=artList;META.set.ill=mode;PART.cache.clear()}
  });
- if(!own.skip){check(own.same,'a person keeps their face, whatever they are called');check(own.differ,'two people with the same look have different faces');check(own.brow,'available brow art is selected; a temporarily missing shape gets a stand-in');check(own.bald,'no long hair behind a bald scalp');check(own.kept&&own.old,'face numbers are kept, and older saves without one still render')}
+ if(!own.skip){check(own.same,'a person keeps their face, whatever they are called');check(own.differ,'two people with the same look have different faces');check(own.brow,'available brow art is selected; a temporarily missing shape gets a stand-in');if(!own.brow)note(JSON.stringify(own.browDebug));check(own.bald,'no long hair behind a bald scalp');check(own.kept&&own.old,'face numbers are kept, and older saves without one still render')}
  console.log('V2 portrait profiles');
  const v2=await page.evaluate(async()=>{
   if(!ART.list?.includes('part/v2/m/face/oval.png'))return {skip:true};

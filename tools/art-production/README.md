@@ -44,3 +44,7 @@ Source `batch2-robe-coat-sheet.png`; `extract-outfits.py` splits teal fabric int
 ## Batch 4 initial facial details
 
 Original eyebrow/nose atlas `batch4-brow-nose-sheet.png`; `extract-brow-nose.py` registers grayscale brows and tiny nose-base paint, reinforcing the shaved notch. `verify-brow-nose.js brow|nose` checks selected v2 parts and produces the two controlled galleries. `portrait-coverage.js` measures exact v2 coverage against synthetic generated looks, with a pre-brow/nose counterfactual and missing paths in the output JSON. All smoke checks pass including a revised fallback fixture that explicitly hides the requested brow temporarily instead of holding a populated asset back. Original renderer unchanged.
+
+## Batch 4 remaining hair
+
+`batch4-remaining-hair-sheet.png` contains newly drawn messy/wavy/twin/cascade layers for both sets; `extract-hair-completion.py` removes the transparent matte fringe and registers them. `reuse-unisex-hair.py` transfers six existing compatible art designs with body-template width registration instead of paying for duplicate images. `verify-hair-full.js front|back` checks all 76 exact v2 combinations. Gallery review passed, and the coverage audit now measures the new hair contribution. Full smoke passed; stale brow fallback cache-row assumption fixed in smoke only.
