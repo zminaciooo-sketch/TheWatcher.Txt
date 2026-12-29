@@ -2,6 +2,40 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 4, 29 December 2026: how the gate feels and reads
+
+**What I did.** Still no artwork, but the circles now behave like things.
+
+- A blow turns the enemy white for an instant and knocks it back. A kill pops.
+- Shards speed up as they fly to you, with a note that climbs when you sweep up a run of them.
+- When you are hurt the edges of the screen go red, the picture jolts, time holds for a blink, and you get half a second of safety. No full-screen flash.
+- A level-up arrives with a chime and a firm tap in the hand, and the three cards slide in.
+- Each kind of enemy has its own outline: round, triangle, square, diamond, star, and a gold-ringed hexagon for the big ones. You can tell them apart without colour.
+- The stick reaches full speed with a shorter push, ignores a resting thumb, and does not stop you when you lift and re-plant.
+- The phone vibrates rarely and on purpose: never for kills, lightly for a choice, firmly for a wound, heavily for a level and the lord.
+- Shake turns itself off if the Shake setting is off or the phone is set to reduce motion.
+
+**Why.** Feedback should be local and cheap for things that happen a hundred times a minute, and the camera should move only for rare things (R7). A study of 3,018 players found that both no feedback and extreme feedback did worse than the middle (R7). Android's own guidance is that frequent vibration must be subtle or absent (R7). Shapes over colour is the standing advice for small screens and colour-blind players (R6).
+
+**Measured.** Wins for the stand-in at 0.7, 1.0, 1.4 of your power: rank E 8/8, 8/8, 5/8. Rank C at 1.0 and 1.4: 5/6, 3/6. Rank A at 1.0: 4/4.
+
+**Departed from.** Nothing new.
+
+**What to try. A build is being made from this branch (see the run noted below).**
+1. Start a new life, tap any gate marker on the map (purple teardrops), ride to it, step through. Before stepping in: does the card tell you clearly how long it is and how hard?
+2. Play one E-rank gate to the end. Was there something to hit in the first two seconds? Did it feel crowded at the three peaks and calm between? Was about six minutes right, too long, too short?
+3. Die on purpose in act two or three. Did you keep what the game said you would?
+4. Thumb: is the stick comfortable for a whole gate? Did a swipe from the screen edge ever take you out of the game?
+5. With sound on and then off: could you still tell when you were hurt and when you levelled?
+6. Is the vibration ever annoying? Is the shake too much or too little?
+7. The big question (my third prediction): with shapes this plain, is it fun to move in, or is the look in the way?
+
+**Not done or not sure.** Nobody has heard the sounds or felt the vibration; every amount is a starting value. Closing the app inside a gate still loses the gate: that is next.
+
+**Usage.** Weekly, this model: 7%. Weekly, all models: 15%. Stop line is 75%.
+
+**Next.** Item 3: the gate is saved as it stands, so a phone call or a closed app costs nothing.
+
 ## Cycle 3, 29 December 2026: the shape of a gate
 
 **What I did.** Rebuilt how a gate unfolds, without touching how it looks.
