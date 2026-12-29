@@ -1,0 +1,74 @@
+# Handoff notes
+
+State of the project after the Mount & Blade overhaul. Read this before changing anything; `README.md` describes the game for players and `ART.md` lists the artwork slots.
+
+## What the game is now
+
+The original life sim (stats, tiers, SSS skill, paths, bonds, written scenes, gates, the Tower, calamity, gods) is unchanged underneath. It now plays out on a campaign map with a company of soldiers, towns/castles/villages, lord AI, sieges, and a battle engine with a deployment phase.
+
+Plain JavaScript in `www/`, no build step, global scripts. Capacitor wraps `www/` for Android.
+
+## Load order and what each file owns
+
+Order matters: later files reassign functions defined in earlier ones (`doAct`, `soc`, `season`, `worldTick`, `draw`, `topV`, `botV`, `modalV`, `battleV`, `become`, `step`, `genGates`, several `A.*` and `SH.*`).
+
+`core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js`
+
+| File | Owns |
+| --- | --- |
+| `art.js` | `artImg(key)`, `artUrl(key)`. Reads `art/manifest.json`; only listed files are requested. Must load before `ui.js` (the title screen uses it). |
+| `troops.js` | `TR` troop table, cultures (`CULT`, `cultOf`), stack helpers (`stAdd`, `stTake`, `stLose`, `stN`, `stStr`), `mkHost`, `mkBand`, the player's company (`coInit`, `partyCap`, `weekWage`, `foodUse`, `myStr`, `recruit`, `promote`, `coDay`, `coXp`). |
+| `camp.js` | `S.camp` state, sites (`campSites`, `site`, `sst`), pathfinding (`route`), parties and their AI (`aiDay`, `clash`), sieges (`siteDay`, `capture`), the clock (`campStep`, `campDaily`, `stirWar`), player movement (`goSite`, `goParty`, `goGate`, `goPoint`). |
+| `realm.js` | Region wealth/walls/buildings (`RB`, `regInit`, `SH.region`), Watcher battle (`A.wbattle`). |
+| `battle.js` | `btOpen(spec)`, deployment, orders, formations, the simulation (`btStep`), morale, siege walls, enemy commander AI, flat fallback renderer, the shared overlay. |
+| `battle3d.js` | three.js field with instanced soldiers. If it throws, `battle.js` falls back to the flat field. |
+| `mapview.js` | Campaign map canvas (`mvBase`, `mvDraw`), HUD, the frame loop that advances time (`mvFrame`), map taps. |
+| `town.js` | Main screen layout (`mainV`, top and bottom bars), site menus (`SH.site`, `siteAct`), encounters (`encV`, `A.enc`), field battles (`fieldBattle`, `spoils`, `routed`, `freed`), story fights (`fightOpen`), company and camp sheets, pit and tournament. |
+
+## Design decisions that are not obvious from the code
+
+- **Time.** 28 days per season. `campDaily` calls `season()` (player) or `worldTick()` (Watcher) every 28 days with `S.mapWar=1`. While that flag is set, the abstract war resolution in `sim.js` is skipped, because map sieges decide wars. Watcher "Next season/year/decade" still uses the abstract logic, then `campSync()` tidies the map.
+- **Actions cost days, not a per-season budget.** `timed()` in `town.js` refills `p.acts` before each action and calls `passNow(days)` after. Costs are in `ACTD` and `SOCD`. Training is 5 days on purpose: at 2 days, stats grew about 4× faster than the tiers were balanced for.
+- **Reach.** `nearMe(c)` decides whether you can deal with a person: companions, someone in the same site, or a lord whose party you have met. `soc` refuses otherwise.
+- **All fights use one engine.** Story fights still go through `startB` and `S.p.battle`; the `draw` hook in `town.js` opens `fightOpen()` for them, and the old win card (spare/kill/devour/raise) follows. Field battles and sieges use `fieldBattle()` and never set `S.p.battle`, except to show the captured-lord card (`holdLord`).
+- **Era scaling.** Soldier strength on both sides is multiplied by `ERA[tier]` so armies stay relevant as the hero's power grows exponentially.
+- **Heroes are champions, not armies.** In `btHit`, a hero can remove at most 55% of an ordinary soldier's health per hit, and soldiers do a minimum share of a hero's health scaled by their tier. Without this, one lord killed 20 soldiers in three seconds.
+- **Battle pace.** Soldier health is `(44+P*0.7)*type` and attack intervals are about 1.4 to 3.4 seconds. This gives roughly 40 to 90 seconds per battle at ×1. Earlier values ended battles in 15 seconds.
+- **Losing in the field** means capture (`p.jail` days, then `freed()`) or being left for dead, not death, except a 20% chance against bandits or monsters on Brutal. Duels and gate fights can still kill through the old `lose()`.
+- **Player hostility.** `facHostile(fid)`: your faction is at war with them, or your personal standing `p.fh[fid]` is −40 or lower. `angerFac` lowers it and may start a war or get you expelled.
+- **Taking a place.** If you lead a faction it becomes yours; if you are sworn to one it goes to them and you become its lord (`g.lord`, rents each season); if you have no banner, a new faction is founded.
+- **Art.** Every slot has a drawn fallback. `tools/art-manifest.js` rewrites `www/art/manifest.json`; both workflows run it.
+
+## Tested, and not
+
+- Headless Chromium (Playwright, software WebGL): new game, riding, town/village/castle menus, recruiting, encounters, field battle, duel, siege and capture, gate run, save and load, Watcher mode and a watched battle. Random-play runs of up to 260 actions produced no script errors.
+- A 1,200-day unattended simulation: wars start, sieges happen, places change hands, a faction was destroyed.
+- **Not tested on a real phone.** Performance of the 3D field, touch feel, and pinch zoom are unverified.
+- Old saves load (missing fields are created lazily) but this was only checked for saves made by the new code.
+
+## Open items
+
+- Balance is a first pass: starting gold, troop costs and wages, loot, bandit strength by tier, garrison sizes, how often wars start (`stirWar`).
+- Artwork: none supplied yet. Optional helper script to crop, resize and rename generated images into the slots was offered but not written.
+- Not built: joining a battle already in progress between two other parties, holding lords as long-term prisoners, giving orders to allied lords, garrisoning your own troops in a fief, trade goods.
+- The "Web app" workflow fails on every push to `main` because GitHub Pages is not enabled for this private repository. It is harmless. Enable Pages, make the repository public, or remove `pages.yml`.
+- The Android workflow warns that `setup-java@v4` and Node 20 actions are deprecated.
+- Each debug APK is signed with a fresh key, so it will not install over a previous one. A fixed signing key in the workflow would fix that.
+
+## Working on it
+
+```bash
+npm run serve
+```
+
+Syntax check everything except three.js:
+
+```bash
+for f in www/*.js; do [ "$f" != www/three.min.js ] && node --check "$f"; done
+```
+
+Build the APK from any branch:
+
+```bash
+gh workflow run android.yml --ref <branch>
+```
