@@ -2,6 +2,30 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 3, 29 December 2026: the shape of a gate
+
+**What I did.** Rebuilt how a gate unfolds, without touching how it looks.
+
+- A gate's length now follows its rank: about five and a half minutes for E and D, nine for C and B, fifteen for A and above.
+- Every gate is three acts. Each act builds, comes to a head (a rush from all sides and something big), then lets you breathe for ten seconds. Then the lord.
+- At the end of each act, what you have found is made safe. If you fall later, you keep that much. Before, a fall returned nothing.
+- Something to hit from the first second (six of them ring you at the start), and more of them all the way through.
+- Before you step in, the gate tells you how long it is and how it stands against you in one word: within your strength, an even fight, hard, deadly.
+
+**Why.** The best phone games give you a piece of play that is sure to fit the time you have and tell you so first (R1). The mobile games in this genre cut the run into pieces with rests between (R11). Every well-regarded game studied risks part of a run on death, not all of it (R10). And before this change my stand-in player, at equal strength, won every time at full health with ten to forty enemies on screen: there was no pressure and no crowd.
+
+**Measured** (a stand-in plays whole gates; a person dodges better). Wins at 0.7, 1.0 and 1.4 times your power: rank E 6/6, 6/6, 4/6. Rank C 6/6, 4/6, 3/6. Rank A 4/4, 4/4, 1/4. A level-up every 16 to 23 seconds. The crowd now reaches 230 at the peaks. The lord lasts 40 to 100 seconds.
+
+**Departed from.** D-04, as said in cycle 2: the lord comes at fifteen minutes only in the strongest gates.
+
+**What to try in a build** (there is none yet; I will ask for one after the next cycle, when the gate also feels better in the hand).
+
+**Not done or not sure.** Nothing was played by hand. The weakest gates may be too easy. One of about ten runs of the automatic check failed at the save step after random button presses, with a battle left open; I did not find why and do not know if it predates me.
+
+**Usage.** Weekly, this model: 7%. Weekly, all models: 14% (the newest figure reported to me, from earlier this session; no newer one has been issued). Stop line is 75%.
+
+**Next.** Item 2: how the gate feels and reads. Hits that flash and push, shards that fly to you, a level-up that lands, shake only when you are hurt, enemies you can tell apart by shape, and the stick made comfortable.
+
 ## Cycle 2, 29 December 2026: research finished, direction written
 
 **What I did.** Fifteen research files are in this folder (`R1` to `R15`), about 40,000 words with sources. From them I wrote two short documents that matter more than the rest:

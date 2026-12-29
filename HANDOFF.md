@@ -320,3 +320,22 @@ D-01/D-14/D-15/D-18/D-19: remaining six garments now installed in `www/art/part/
 The real renderer's six-outfit comparison across both body sets and two skin/cloth colours is `tools/art-production/batch2-outfit-rendered.jpg`; all 24 exact-match portraits and ten new outfit recolour checks passed. Reviewed this plus the actual random character gallery `batch2-random-people.jpg`; major class outfits now distinguish more people. Visually, the current front/back hair choices remain the strongest similarity, so next priority is distinct hair silhouettes, Batch 3. No physical-phone check.
 
 Batch 2: 20/20 present. Total registered backlog 70/343 files present, 273 remaining. Next: men `hf/buzz`, `slick`, `spiky`, `sidepart`; women `hf/fringe`, `hime`, `sidepart`; then both sets `hb/bob`, `ponytail`, `braid`, `bun`, `mane`. Guide is reports/Portrait art brief.md. Cache ww-20, manifest and slot inventory refreshed. Full smoke checks pass in headless Chromium.
+
+## The director's branch (`claude/director-vision`, D-17)
+
+A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.
+
+### Gate shape (cycle 3)
+
+Changed in `www/surv.js`, with one line of text in `www/ui.js`.
+
+- **Length follows rank** (`svLen(rank)`): ranks E and D last 330 seconds, C and B 540, A and above the old 900 (`SV_BOSS`). The length is kept on the run (`run.len`) and in `SV.len`; `SV.bossAt` is set from it. This departs from D-04's "boss at the 15-minute mark" for the lower ranks; the reason is in `reports/director/Vision.md`.
+- **The same arc, faster.** Enemy health growth, enemy kinds and spawn rate now read `svM()`, minutes on a stretched clock (`SV.k`), not `SV.t/60`. A 330-second gate reaches minute 9 of the old curve by its end, a 540-second gate minute 12. Use `svM()` for anything that should scale with how far through the gate the player is.
+- **Three acts** (`SV_ACTS`, `SV.act`). Each act builds, then peaks (spawn rate times 2.2, a ring of grunts, and an elite in acts one and two), then lets go for ten seconds. Before the lord there are eight seconds with no spawns. The timed elites every 180 seconds and the ring every 150 are gone; the peaks replace them. `SV.mult` holds the current spawn multiplier.
+- **Banking.** At the start of acts two and three `run.bank={n,gold}` records what is carried, with a small heal. On a fall, `svEnd('dead')` gives back the first `bank.n` items and `bank.gold`; before, a fall returned nothing.
+- **A quicker start.** Six grunts ring the player at the first frame; the base spawn rate is 1.5 a second rising with `svM()`, up from 1.
+- **The lord's health** is scaled by length (0.4, 0.65, 1) because a short gate ends at a lower level.
+- **Seen from outside.** `SH.gate` is redefined at the end of `surv.js`: minutes, "three acts, then its lord", and a word for the ratio (`svWord`: far beneath you, within your strength, an even fight, hard, deadly). The HUD line starts with the act.
+- **Numbers** (`node tools/gate-sim.js "0.7,1,1.4" 6 "0,2,4"`; the third argument is new and lists gate ranks). Stand-in player, wins out of runs: rank E at 0.7 of your power 6/6, equal 6/6, at 1.4 4/6; rank C 6/6, 4/6, 3/6; rank A 4/4, 4/4, 1/4. A level every 16 to 23 seconds. Enemies on screen reach the cap of 230 at the peaks; before this change the stand-in rarely saw more than 40. The lord lasts 40 to 100 seconds. The weakest gates are on the easy side on purpose: they will be a new player's first.
+- **Checks.** `tools/smoke.js` has a new line: "a weak gate is short, runs in acts, and a fall keeps what an act made safe". The pause check now opens a gate that does not end by itself.
+- **Not done.** The "Save and reload" step of the smoke test failed once in about ten runs ("the game can be saved": a battle was still open after the random presses). I did not find the cause and have not seen whether it happens on the shared branch too. Nothing was played by hand or on a phone. A gate is still lost if the app is closed inside it; that is the next but one item.

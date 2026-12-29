@@ -1,7 +1,9 @@
 'use strict';
 /* Inside a gate: a survival arena.
-   You move; your weapon, your battle skills and your companions strike by themselves. Things come at you in growing
-   numbers for fifteen minutes, then the lord of the gate arrives. Its attacks are drawn on the floor before they land
+   You move; your weapon, your battle skills and your companions strike by themselves. Things come at you in three acts
+   (each builds, peaks and lets go), then the lord of the gate arrives. How long that takes follows the gate's rank (svLen):
+   about five and a half minutes for the weakest, nine in the middle, fifteen for the strongest. What you carry is made safe
+   at the end of each act (run.bank), and a fall keeps that much. Its attacks are drawn on the floor before they land
    and can all be walked out of. Kills drop shards; enough shards is a level, and each level offers three gifts that last
    only until you leave. Every gate hides chests (marked at the edge of the screen) and secrets (not marked).
    How hard it is comes from the gate's power against your own, so the character you built still decides the fight.
@@ -16,9 +18,13 @@ const SV={on:false,phase:'',raf:0,last:0,el:null,keys:{},joy:null,bot:false,rate
   keen:['Keen eye','Critical hits +8%',5],multi:['Twin stroke','Your weapon strikes once more each time',3],orbit:['Circling blades','A blade circles you and cuts what it touches. One more each level',4],
   storm:['Calling storm','Lightning falls on something near you. One more bolt each level',4],nova:['Winter ring','A ring of cold bursts from you, hurting and slowing',4],arcane:['Open channels','Your battle skills come 15% sooner',4]},
  SVWPN={Saber:['arc',.95,100,1],Longsword:['arc',1.1,112,1.2],'Twin Daggers':['arc',.5,74,.55],'Iron Fan':['arc',.7,96,.7],Spear:['line',1,170,1.05],Glaive:['line',1.15,150,1.25],'War Bow':['shot',.8,0,.9],Staff:['bolt',1.15,0,.85]};
+/* how long a gate lasts follows its rank; the same arc is played faster in a short one. Three acts: each builds, peaks and lets go,
+   and at the end of each what you carry is made safe */
+const svLen=rank=>rank<2?330:rank<4?540:SV_BOSS,SV_ACTS=3,svM=()=>SV.t*SV.k/60,svActN=()=>Math.min(SV_ACTS-1,Math.floor(SV.t/(SV.len/SV_ACTS)));
 const svRank=r=>r==='S'?2:'AB'.includes(r)?1:0,svUp=k=>SV.up[k]||0,svMight=()=>1+.2*svUp('might'),svReach=()=>1+.15*svUp('reach');
 function svOpen(run){const p=S.p,m=me(),U=heroUnit(m,0),T=p.tier-1,wb=p.eq.w?itemBase(p.eq.w):(['arcanist','saint'].includes(p.cls)?'Staff':'Longsword'),W=SVWPN[wb]||SVWPN.Longsword,q=clamp(run.base/Math.max(1,power(m)),.35,3.5);
- Object.assign(SV,{on:true,phase:'run',run,t:0,q,dif:[.8,1,1.25][S.diff]||1,bossAt:SV_BOSS,deep:false,E:[],B:[],SH:[],G:[],FX:[],TG:[],lv:1,xp:0,need:6,up:{},picks:null,kills:0,acc:0,evT:0,eliteN:0,boss:null,won:false,dead:false,queue:0,bonus:'',view:SV.view||520,msg:'',msgT:0,near:null,
+ const len=run.len||(run.len=svLen(run.rank));run.bank={n:run.loot.length,gold:run.gold};
+ Object.assign(SV,{on:true,phase:'run',run,t:0,q,dif:[.8,1,1.25][S.diff]||1,bossAt:len,len,k:(len>=SV_BOSS?15:len>=540?12:9)*60/len,act:0,peak:-1,mult:1,maxE:0,bossT:0,deep:false,E:[],B:[],SH:[],G:[],FX:[],TG:[],lv:1,xp:0,need:6,up:{},picks:null,kills:0,acc:0,evT:0,eliteN:0,boss:null,won:false,dead:false,queue:0,bonus:'',view:SV.view||520,msg:'',msgT:0,near:null,
   P:{x:SV_W/2,y:SV_H/2,r:12,mhp:U.mhp,hp:Math.max(U.mhp*.35,U.mhp*(m.hp/m.mhp)),atk:U.atk,crit:U.crit||.04,def:Math.min(.6,U.def||0),sp:165*clamp((U.spd||50)/50,.8,1.4),fx:1,fy:0,inv:0,sh:0,slowT:0},
   w:{kind:W[0],iv:W[1]*clamp((U.iv||1),.6,1.4),R:W[2],dm:W[3],t:.4,name:wb},orbA:0,stormT:1.5,novaT:3,
   sk:(typeof skLoad==='function'?skLoad():[]).filter(id=>SK[id]&&skCat(id)).map(id=>{const k=SK[id],x=p.sk.find(z=>z.id===id);return{id,n:k.n,dmg:skCat(id)==='dmg',rk:svRank(k.r),pw:(k.p||20)*(1+(x?x.lv:0)*.15)*(U.skp||1),cd:Math.max(3,k.cd*4*(U.cdr||1)*1.4),t:3+Math.random()*3,col:typeof skElem==='function'&&skElem(id)?ELEM[skElem(id)][1]:'#e8dcc0'}}),
@@ -27,15 +33,15 @@ function svOpen(run){const p=S.p,m=me(),U=heroUnit(m,0),T=p.tier-1,wb=p.eq.w?ite
  const far=(d0)=>{for(let i=0;i<60;i++){const x=140+Math.random()*(SV_W-280),y=140+Math.random()*(SV_H-280);if(Math.hypot(x-SV_W/2,y-SV_H/2)>d0&&!SV.chests.some(c=>Math.hypot(c.x-x,c.y-y)<500)&&!SV.secrets.some(c=>Math.hypot(c.x-x,c.y-y)<400))return{x,y}}return{x:300+Math.random()*(SV_W-600),y:300}};
  SV.chests=[];SV.secrets=[];for(let i=0,n=2+Math.min(2,Math.floor(run.rank/3));i<n;i++)SV.chests.push(Object.assign(far(650),{c:0,open:false}));
  SV.secrets.push(Object.assign(far(500),{k:'rune',c:0,done:false}),Object.assign(far(800),{k:'altar',c:0,done:false,woke:false}));
- svDom();SV.el.hidden=false;SV.W=0;svHud(true);svSay(`${run.name}. Survive until its lord comes.`);SV.last=performance.now();cancelAnimationFrame(SV.raf);if(!SV.bot)SV.raf=requestAnimationFrame(svFrame)}
+ svRing('grunt',6,250);svDom();SV.el.hidden=false;SV.W=0;svHud(true);svSay(`${run.name}. Three acts, then its lord.`);SV.last=performance.now();cancelAnimationFrame(SV.raf);if(!SV.bot)SV.raf=requestAnimationFrame(svFrame)}
 function svClose(){SV.on=false;SV.phase='';cancelAnimationFrame(SV.raf);if(SV.el)SV.el.hidden=true}
 const svSay=t=>{SV.msg=t;SV.msgT=3.5};
 function svFx(o){if(SV.FX.length<90)SV.FX.push(o)}
 /* ---------- the simulation ---------- */
-function svHp(k){const P=SV.P,g=1+SV.t/60*.3+(SV.t/60)**2*.02;return P.atk*1.15*SV.q*SVK[k].hp*g*(SV.deep?1.5:1)}
+function svHp(k){const P=SV.P,m=svM(),g=1+m*.3+m*m*.02;return P.atk*1.15*SV.q*SVK[k].hp*g*(SV.deep?1.5:1)}
 function svSpawn(k,x,y,o){const K=SVK[k],hp=(o&&o.hp)||svHp(k);const e=Object.assign({k,x,y,r:K.r,hp,mhp:hp,sp:K.sp*(.9+Math.random()*.2),dm:K.dm,hitT:0,oT:0,slow:0,cd:1+Math.random()*2,st:0},o||{});SV.E.push(e);return e}
 function svRing(k,n,d){const P=SV.P;for(let i=0;i<n&&SV.E.length<SV_CAP+40;i++){const a=i/n*6.283;svSpawn(k,clamp(P.x+Math.cos(a)*d,30,SV_W-30),clamp(P.y+Math.sin(a)*d,30,SV_H-30))}}
-function svKind(){const m=SV.t/60,r=Math.random();if(m>8&&r<.08)return'dash';if(m>5&&r<.2)return'spit';if(m>3&&r<.32)return'brute';if(m>1&&r<.6)return'fast';return'grunt'}
+function svKind(){const m=svM(),r=Math.random();if(m>8&&r<.08)return'dash';if(m>5&&r<.2)return'spit';if(m>3&&r<.32)return'brute';if(m>1&&r<.6)return'fast';return'grunt'}
 function svHurt(d,src){const P=SV.P;if(P.inv>0||SV.phase!=='run')return;d*=SV.dif*(1-P.def)*(1-.08*svUp('guard'))*(P.sh>0?.4:1);P.hp-=d;P.inv=.35;svFx({k:'hit',x:P.x,y:P.y,t:.25});if(P.hp<=0){P.hp=0;SV.dead=true;SV.phase='end';svHud(true)}}
 function svHit(e,d,o){if(e.hp<=0)return;const P=SV.P,crit=!(o&&o.nocrit)&&Math.random()<P.crit+.08*svUp('keen');d*=svMight()*(crit?1.8:1);e.hp-=d;if(crit||e.k==='boss'||e.k==='elite')svFx({k:'num',x:e.x,y:e.y-e.r,t:.6,v:Math.round(d),c:crit?'#ffe27a':'#fff'});
  if(e.hp<=0)svKill(e)}
@@ -57,7 +63,7 @@ function svBoom(x,y,R,dm,col,o){for(const e of SV.E)if(Math.hypot(e.x-x,e.y-y)<R
 function svSkill(s){const P=SV.P;if(s.dmg){const t=SV.near;if(!t||Math.hypot(t.x-P.x,t.y-P.y)>420)return false;svBoom(t.x,t.y,[75,115,175][s.rk]*svReach(),P.atk*s.pw/9,s.col);svFx({k:'beam',x:P.x,y:P.y,tx:t.x,ty:t.y,t:.2,c:s.col})}
  else{if(P.hp>P.mhp*.75&&SV.E.length<25)return false;P.hp=Math.min(P.mhp,P.hp+P.mhp*[.1,.16,.28][s.rk]);P.sh=Math.max(P.sh,[1.5,2.5,4][s.rk]);svFx({k:'ring',x:P.x,y:P.y,R:60,t:.5,c:s.col})}svSay(s.n);return true}
 /* the lord of the gate: everything it does is shown on the floor first */
-function svBoss(){const P=SV.P,a=Math.random()*6.283,mon=SV.run.cur&&SV.run.cur.mon||pick(MON),hp=P.atk*(SV.deep?850:620)*SV.q*(SV.run.red?1.25:1);SV.E=SV.E.filter(e=>e.k==='elite');
+function svBoss(){const P=SV.P,a=Math.random()*6.283,mon=SV.run.cur&&SV.run.cur.mon||pick(MON),hp=P.atk*(SV.deep?850:620)*SV.q*(SV.run.red?1.25:1)*(SV.deep?1:SV.len>=900?1:SV.len>=540?.65:.4);SV.bossT=SV.t;SV.E=SV.E.filter(e=>e.k==='elite');
  SV.boss=svSpawn('boss',clamp(P.x+Math.cos(a)*420,80,SV_W-80),clamp(P.y+Math.sin(a)*420,80,SV_H-80),{hp,mhp:hp,n:SV.deep?'The Heart of the Gate':'Gate Lord: '+mon[0],cd:2.5,step:0});svSay(`${SV.boss.n} has come.`);svHud(true)}
 function svBossAct(b){const P=SV.P,dm=P.mhp*(SV.deep?.3:.24),k=b.step++%4;
  if(k===0){for(let i=0;i<3;i++)SV.TG.push({k:'circ',x:P.x+(i?(Math.random()-.5)*260:0),y:P.y+(i?(Math.random()-.5)*260:0),r:92,t:1.05+i*.25,T:1.05+i*.25,d:dm})}
@@ -73,9 +79,13 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  if(vx||vy){P.x=clamp(P.x+vx*P.sp*dt,P.r,SV_W-P.r);P.y=clamp(P.y+vy*P.sp*dt,P.r,SV_H-P.r);const d=Math.hypot(vx,vy);P.fx=vx/d;P.fy=vy/d}
  if(svUp('mend'))P.hp=Math.min(P.mhp,P.hp+P.mhp*.005*svUp('mend')*dt);
  /* what comes */
- if(!SV.boss){const m=SV.t/60;SV.acc+=(1+m*.3+(SV.deep?3:0))*dt;while(SV.acc>=1){SV.acc--;if(SV.E.length<SV_CAP){const a=Math.random()*6.283,d=SV.view+60+Math.random()*120;svSpawn(svKind(),clamp(P.x+Math.cos(a)*d,20,SV_W-20),clamp(P.y+Math.sin(a)*d,20,SV_H-20))}}
-  if(SV.t>=SV.evT+150){SV.evT+=150;svRing('grunt',14+Math.floor(m*2),SV.view+40);svSay('They come from every side.')}
-  if(SV.t>=(SV.eliteN+1)*180&&SV.t<SV.bossAt-30){SV.eliteN++;const a=Math.random()*6.283;svSpawn('elite',clamp(P.x+Math.cos(a)*(SV.view+80),40,SV_W-40),clamp(P.y+Math.sin(a)*(SV.view+80),40,SV_H-40));svSay('Something larger has noticed you.')}
+ if(!SV.boss){const m=svM();let mult=1;
+  if(!SV.deep){const AL=SV.len/SV_ACTS,a=svActN(),rem=(a+1)*AL-SV.t,last=a===SV_ACTS-1,lull=last?8:10,pk=clamp(AL*.22,20,50);
+   if(a>SV.act){SV.act=a;const r=SV.run;r.bank={n:r.loot.length,gold:r.gold};P.hp=Math.min(P.mhp,P.hp+P.mhp*.1);svSay(`Act ${a+1} of ${SV_ACTS}. What you carry is safe now.`);svHud(true)}
+   if(rem<=lull)mult=last?0:.12;else if(rem<=lull+pk){mult=2.2;if(SV.peak<a){SV.peak=a;svRing('grunt',12+Math.floor(m*2),SV.view+40);
+     if(!last){SV.eliteN++;const an=Math.random()*6.283;svSpawn('elite',clamp(P.x+Math.cos(an)*(SV.view+80),40,SV_W-40),clamp(P.y+Math.sin(an)*(SV.view+80),40,SV_H-40));svSay('Something larger has noticed you.')}else svSay('They come from every side.')}}}
+  SV.mult=mult;SV.acc+=(1.5+m*.42+(SV.deep?3:0))*mult*dt;while(SV.acc>=1){SV.acc--;if(SV.E.length<SV_CAP){const a=Math.random()*6.283,d=SV.view+60+Math.random()*120;svSpawn(svKind(),clamp(P.x+Math.cos(a)*d,20,SV_W-20),clamp(P.y+Math.sin(a)*d,20,SV_H-20))}}
+  if(SV.E.length>SV.maxE)SV.maxE=SV.E.length;
   if(SV.t>=SV.bossAt)svBoss()}
  /* them */
  let near=null,nd=1e9;const cell=40,grid=new Map();
@@ -84,7 +94,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
   else if(e.k==='dash'){if(e.st===1){e.x=clamp(e.x+e.vx*dt,10,SV_W-10);e.y=clamp(e.y+e.vy*dt,10,SV_H-10);e.dt-=dt;if(e.dt<=0)e.st=0}else if(e.st===2){e.dt-=dt;if(e.dt<=0){e.st=1;e.dt=.5}}else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt;if(e.cd<=0&&d<280&&d>90){e.cd=4;e.st=2;e.dt=.7;e.vx=dx/d*430;e.vy=dy/d*430;SV.TG.push({k:'line',x:e.x,y:e.y,x2:e.x+dx/d*230,y2:e.y+dy/d*230,w:16,t:.7,T:.7,d:0})}}}
   else if(e.k==='boss'){if(!e.mv){e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}if(e.cd<=0){e.cd=e.hp<e.mhp*.4?2.3:3.1;svBossAct(e)}}
   else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}
-  if(d<e.r+P.r&&e.hitT<=0){e.hitT=.8;svHurt(P.mhp*.03*e.dm*SV.q*(1+SV.t/60*.04))}
+  if(d<e.r+P.r&&e.hitT<=0){e.hitT=.8;svHurt(P.mhp*.03*e.dm*SV.q*(1+svM()*.04))}
   const key=(e.x/cell|0)*4096+(e.y/cell|0);let L=grid.get(key);if(!L)grid.set(key,L=[]);for(const o of L){const ox=e.x-o.x,oy=e.y-o.y,od=Math.hypot(ox,oy)||.01,want=e.r+o.r;if(od<want){const k=(want-od)/od*.5;e.x+=ox*k;e.y+=oy*k;o.x-=ox*k;o.y-=oy*k}}L.push(e)}
  SV.near=near;if(SV.dead)return;
  /* your weapon, gifts, skills and companions */
@@ -118,7 +128,8 @@ function svBotMove(){const P=SV.P,melee=SV.w.kind==='arc'||SV.w.kind==='line',ke
  if(P.x<100)x+=2;if(P.x>SV_W-100)x-=2;if(P.y<100)y+=2;if(P.y>SV_H-100)y-=2;const d=Math.hypot(x,y);return d>.05?[x/d,y/d]:[0,0]}
 /* ---------- leaving ---------- */
 function svEnd(how){const r=SV.run,m=me(),P=SV.P;if(!r||S.p.run!==r){svClose();return draw()}m.hp=clamp(Math.round(m.mhp*Math.max(.1,P.hp/P.mhp)),1,m.mhp);svClose();
- if(how==='dead'){r.loot=[];r.gold=0;m.hp=Math.max(1,Math.round(m.mhp*.1));S.p.run=null;note(`You are carried out of the ${r.name}.`,'bad');res('Carried out','You wake outside, on the grass, with nothing you found in there and no memory of who carried you.','Health low · Everything from this gate is lost');prog()}
+ if(how==='dead'){const bk=r.bank||{n:0,gold:0},kept=r.loot.slice(0,bk.n);r.loot=[];for(const it of kept)addItem(it);m.gold+=bk.gold;m.hp=Math.max(1,Math.round(m.mhp*.1));S.p.run=null;note(`You are carried out of the ${r.name}.`,'bad');
+  res('Carried out',kept.length||bk.gold?'You wake outside, on the grass, holding what you had made safe before the last act and nothing after it.':'You wake outside, on the grass, with nothing you found in there and no memory of who carried you.',`Health low${kept.length||bk.gold?` · Kept: ${bk.gold} gold${kept.length?' · '+kept.map(i=>i.n).join(' · '):''}`:' · Everything from this gate is lost'}`);prog()}
  else{r.done=how==='win';finishRun(how==='win')}draw()}
 function svAct(x){if(!SV.on)return;const[a,v]=x.split(':');
  if(a==='pick'&&SV.phase==='pick')return svTake(v);if(a==='pause'&&SV.phase==='run'){SV.phase='pause';return svHud(true)}if(a==='resume'&&SV.phase==='pause'){SV.phase='run';SV.last=performance.now();return svHud(true)}
@@ -145,9 +156,9 @@ function svHud(full){if(!SV.el||SV.bot)return;const P=SV.P,top=SV.el.querySelect
   if(SV.phase==='pick')h=`<h2>Level ${SV.lv}</h2><p>Choose a gift. It lasts until you leave the gate.</p><div class="opts">${SV.picks.map((k,i)=>`<button data-a="surv" data-x="pick:${k}"><strong>${SVU[k][0]}${svUp(k)?' '+(svUp(k)+1):''}</strong><small>${SVU[k][1]}</small></button>`).join('')}</div>`;
   else if(SV.phase==='pause')h=`<h2>Paused</h2><p>${esc(r.name)}. ${ob}. ${SV.kills} killed. Found so far: ${r.loot.length} thing${r.loot.length===1?'':'s'} and ${r.gold} gold.</p><div class="opts"><button data-a="surv" data-x="resume"><strong>Go on</strong></button><button data-a="surv" data-x="leave"><strong>Leave with what you have</strong><small>The gate stays uncleared</small></button></div>`;
   else if(SV.phase==='ask')h=`<h2>The lord is dead. Something under it is not</h2><p>Where it fell, the floor has opened on a stair going down. Whatever is at the bottom is what the gate grew around, and it is far stronger than what you just killed.</p><div class="opts"><button data-a="surv" data-x="down"><strong>Go down</strong><small>Three more minutes, harder, then the Heart of the Gate. A relic, if you live</small></button><button data-a="surv" data-x="seal"><strong>Seal the gate</strong><small>Take what you have</small></button></div>`;
-  else if(SV.phase==='end')h=SV.dead?`<h2 style="color:var(--hot)">You fall</h2><p>Level ${SV.lv}, ${svClock(SV.t)} inside, ${SV.kills} killed. What you found stays in there.</p><div class="opts"><button data-a="surv" data-x="end"><strong>Wake outside</strong></button></div>`
+  else if(SV.phase==='end')h=SV.dead?`<h2 style="color:var(--hot)">You fall</h2><p>Level ${SV.lv}, ${svClock(SV.t)} inside, ${SV.kills} killed. ${r.bank&&(r.bank.n||r.bank.gold)?`You keep what was safe: ${r.bank.n} thing${r.bank.n===1?'':'s'} and ${r.bank.gold} gold. The rest stays in there.`:'What you found stays in there.'}</p><div class="opts"><button data-a="surv" data-x="end"><strong>Wake outside</strong></button></div>`
    :`<h2>The gate is yours</h2><p>Level ${SV.lv}, ${SV.kills} killed. ${ob}.${SV.bonus?` You left nothing unfound: ${esc(SV.bonus)} as well.`:' Some of it stayed hidden.'}</p><div class="opts"><button data-a="surv" data-x="end"><strong>Walk out</strong><small>${r.loot.length} thing${r.loot.length===1?'':'s'} and ${r.gold} gold</small></button></div>`;
-  pn.hidden=!h;pn.innerHTML=h?`<div class="in">${h}</div>`:'';SV.el.querySelector('#svobj').textContent=ob+' · Level '+SV.lv+(SV.sk.length?'':' · no battle skills taken')}
+  pn.hidden=!h;pn.innerHTML=h?`<div class="in">${h}</div>`:'';SV.el.querySelector('#svobj').textContent=(SV.deep?'The depths':b?'The lord':`Act ${SV.act+1}/${SV_ACTS}`)+' · '+ob+' · Level '+SV.lv}
  const q=id=>SV.el.querySelector(id);q('#svt').textContent=b?'':svClock(SV.bossAt-SV.t);q('#svhp').style.width=clamp(P.hp/P.mhp*100,0,100)+'%';q('#svxp').style.width=(b?clamp(b.hp/b.mhp*100,0,100):clamp(SV.xp/SV.need*100,0,100))+'%';
  const m=SV.el.querySelector('#svmsg');m.textContent=SV.msgT>0?SV.msg:b?b.n:''}
 function svFrame(now){if(!SV.on)return;SV.raf=requestAnimationFrame(svFrame);const dt=Math.min(.05,(now-SV.last)/1000)*SV.rate;SV.last=now;if(!S||!S.p||S.p.run!==SV.run)return svClose();
@@ -176,3 +187,9 @@ function svDraw(){const cv=SV.el.querySelector('canvas'),P=SV.P;if(!SV.W||SV.W!=
 {const e0=enterGate;enterGate=function(i){e0(i);const r=S.p&&S.p.run;if(r&&r.kind==='gate'&&!S.p.battle){r.cur={t:'surv',mon:r.cur&&r.cur.mon||pick(MON)};svOpen(r)}};
  const r0=roomAct;roomAct=function(a){const r=S.p.run;if(r&&r.cur&&r.cur.t==='surv'&&a==='again')return svOpen(r);return r0(a)}}
 Object.assign(A,{surv(x){svAct(x)}});
+/* the gate seen from outside: how long, and how it stands against you */
+const svWord=q=>q<.6?'far beneath you':q<.9?'within your strength':q<1.15?'an even fight':q<1.5?'hard':'deadly';
+SH.gate=function(s){const p=S.p,g=p.gates[s.i];if(!g)return['Gate','<p>The tear has closed.</p>'];const pw=GATEPW[g.rank]*(g.red?1.3:1),q=pw/Math.max(1,power(me())),len=svLen(g.rank);
+ return[`${g.red?'Red gate':'Gate'}, rank ${RANKS[g.rank][0]}`,`${sceneArt('gate')}<p>A wound in the air, taller than a mounted man, breathing cold. You and your companions go in; the company waits.</p>
+ <p class="where"><strong>About ${Math.round(len/60)} minutes</strong> · three acts, then its lord · <strong>${cap(svWord(q))}</strong><br><small>What you find is made safe at the end of each act. Fall, and you keep that much.</small></p>
+ <p class="dim">Things inside have about power ${num(pw)}. Yours is ${num(power(me()))}.${g.red?' Red gates do not let you leave early.':''}</p>${b('Step through<small>A day inside, by the reckoning of those who wait</small>','gate',s.i,'choice go')}${b('Not today','close','','choice')}`]};
