@@ -1,0 +1,47 @@
+'use strict';
+/* ---------- helpers ---------- */
+const $=i=>document.getElementById(i),rnd=Math.random,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),pick=a=>a[Math.floor(rnd()*a.length)],
+clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),clone=o=>JSON.parse(JSON.stringify(o)),cap=s=>s?s[0].toUpperCase()+s.slice(1):s,
+esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+function mulberry(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+/* ---------- colour ---------- */
+const okHex=h=>/^#[0-9a-f]{6}$/i.test(h||''),hex2=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),
+rgb2=a=>'#'+a.map(v=>clamp(Math.round(v),0,255).toString(16).padStart(2,'0')).join(''),
+mix=(a,b,t)=>{const x=hex2(a),y=hex2(b);return rgb2(x.map((v,i)=>v+(y[i]-v)*t))},dark=(h,t=.25)=>mix(h,'#000000',t),lite=(h,t=.25)=>mix(h,'#ffffff',t);
+function hueName(h){const[r,g,b]=hex2(h).map(v=>v/255),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn,s=d?d/(1-Math.abs(2*l-1)):0;
+ if(l<.16)return'black';if(s<.14)return l>.82?'white':l>.55?'silver':'grey';
+ let u=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;u=(u*60+360)%360;
+ return u<15?'red':u<42?(l<.42?'brown':'copper'):u<66?(l<.4?'brown':'gold'):u<165?'green':u<200?'teal':u<255?'blue':u<292?'violet':u<340?'pink':'red'}
+/* ---------- persistent data ---------- */
+const MKEY='ww2-meta',SKEY=i=>'ww2-slot-'+i;
+let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1}};
+function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v===2)Object.assign(META,m,{set:Object.assign(META.set,m.set)})}catch{}
+ if(!META.mig){META.mig=1;try{const p=JSON.parse(localStorage.getItem('watched-world-packs'));if(Array.isArray(p))for(const x of p)if(!META.packs.some(y=>y.name===x.name))META.packs.push(x)}catch{}}}
+function saveMeta(){try{localStorage.setItem(MKEY,JSON.stringify(META))}catch{}}
+function saveGame(){if(!S)return;const m=S.me&&S.chars[S.me];META.slots[META.slot]={name:m?m.name:'The Watcher',year:S.start+Math.floor(S.tick/4),mode:m?'life':'watch'};
+ try{localStorage.setItem(SKEY(META.slot),JSON.stringify(S))}catch{try{S.log=S.log.slice(-120);if(S.p)S.p.cp=null;localStorage.setItem(SKEY(META.slot),JSON.stringify(S))}catch{}}saveMeta()}
+function readSlot(i){try{const o=JSON.parse(localStorage.getItem(SKEY(i)));if(o&&o.v===2)return o}catch{}return null}
+function oldSave(){try{const o=JSON.parse(localStorage.getItem('watched-world-1'));if(o&&o.v===1&&o.chars)return o}catch{}return null}
+/* ---------- sound ---------- */
+let AC=null,musicT=null,musicN=0;
+function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch{return null}}if(AC.state==='suspended')AC.resume().catch(()=>{});return AC}
+function tone(f,d=.12,type='sine',v=.1,when=0,slide=0){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+when;o.type=type;o.frequency.setValueAtTime(f,t);
+ if(slide)o.frequency.exponentialRampToValueAtTime(Math.max(30,f*slide),t+d);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(a.destination);o.start(t);o.stop(t+d+.05)}
+const SFX={tap:()=>tone(540,.05,'triangle',.04),sys:()=>{tone(660,.14,'sine',.08);tone(990,.3,'sine',.08,.09)},hit:()=>tone(150,.16,'sawtooth',.12,0,.4),hurt:()=>tone(90,.22,'square',.09,0,.6),
+ up:()=>[523,659,784,1047].forEach((f,i)=>tone(f,.34,'triangle',.09,i*.09)),big:()=>[392,523,659,784,1047,1319].forEach((f,i)=>tone(f,.5,'triangle',.08,i*.08)),
+ death:()=>{tone(196,1.4,'sine',.12,0,.5);tone(98,1.8,'sine',.1,.25)},coin:()=>{tone(1319,.07,'square',.04);tone(1760,.12,'square',.04,.06)},bad:()=>tone(180,.3,'sawtooth',.07,0,.55),
+ god:()=>{tone(110,1.2,'sine',.12);tone(165,1.2,'sine',.08,.05);tone(220,1.4,'triangle',.05,.1)},ult:()=>{tone(220,.5,'sawtooth',.08,0,4);tone(880,.6,'sine',.08,.3)}};
+function sfx(n){if(META.set.sfx)try{SFX[n]?.()}catch{}}
+function buzz(ms){try{navigator.vibrate?.(ms)}catch{}}
+function music(on){clearInterval(musicT);musicT=null;if(!on||!ac())return;const sc=[196,220,261.6,293.7,329.6,392,440,523.3,587.3];
+ const step=()=>{if(!META.set.music)return music(0);musicN++;if(musicN%8===1)tone(pick([65.4,73.4,98]),5,'sine',.045);if(rnd()<.62)tone(pick(sc),2.2,'triangle',.028);if(rnd()<.2)tone(pick(sc)*2,1.6,'sine',.014,.3)};
+ step();musicT=setInterval(step,640)}
+/* ---------- text ---------- */
+const PRON={f:['she','her','her','herself'],m:['he','him','his','himself'],n:['they','them','their','themself']},sub=c=>PRON[c?.sex]||PRON.n;
+const KEEPV=/ed$|^(will|would|could|should|can|might|must|did|had|only|finally|never|always|already|just|still|almost|simply|also|then|once|not|took|left|said|went|came|gave|knew|saw|made|kept|told|let|put)$/;
+function conj(v){const ir={are:'is',have:'has',do:'does',were:'was'};if(ir[v])return ir[v];if(KEEPV.test(v))return v;return/(ch|sh|s|x|z|o)$/.test(v)?v+'es':/[^aeiou]y$/.test(v)?v.slice(0,-1)+'ies':v+'s'}
+function fillRaw(t,w,x={}){const p=sub(w);let s=String(t);
+ if(w&&w.sex!=='n')s=s.replace(/\{(T|t)hey\} ([a-z]+)/g,(m,T,v)=>(T==='T'?cap(p[0]):p[0])+' '+conj(v));
+ return s.replace(/\{who\}/gi,w?.name||'someone').replace(/\{(they|them|their|themself)\}/gi,(m,k)=>{const r=p[['they','them','their','themself'].indexOf(k.toLowerCase())];return k[0]==='T'?cap(r):r})
+  .replace(/\{(\w+)\}/g,(m,k)=>x[k]??m)}
