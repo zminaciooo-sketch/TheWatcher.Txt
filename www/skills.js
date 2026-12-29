@@ -54,14 +54,14 @@ const SK_SUP=['heal','guard','ward','rally','haste','glory','smoke','amp','quick
    Every skill step, the ultimate included, is a choice between a strike and a support; only one can be taken.
    [name, colour, stat, [[strike, support] for t2, t4, u], gifts t3, t5, s1, s2, synergy: mods, proc, what the proc does] */
 const ELEM={
- fire:['Fire','#ff8a3c','str',[['ember','cauter'],['burn','kindle'],['sun','phoenix']],['Hot blood','Attack +6%',{atk:.06}],['Forge heart','Attack +10%',{atk:.1}],['Searing','Critical hits +6%',{crit:.06}],['Embers','Skills hit 6% harder',{skp:.06}],{atk:.15},'burn','your blows set them alight'],
- light:['Lightning','#ffe27a','mag',[['storm','static'],['chain','spark'],['judg','surge']],['Charged','Skills hit 10% harder',{skp:.1}],['Live wire','Skills are ready 10% sooner',{cdr:.1}],['Overload','Skills hit 8% harder',{skp:.08}],['Crackle','Critical hits +6%',{crit:.06}],{skp:.2},'arc','your blows leap to a second foe'],
- wind:['Wind','#9fe3d0','agi',[['slash','veil'],['step','gale'],['tempest','eye']],['Fleet','You move 8% faster in battle',{spd:.08}],['Gale hands','You attack 8% faster',{fast:.08}],['Sharp air','Critical hits +6%',{crit:.06}],['Featherstep','You move 6% faster in battle',{spd:.06}],{fast:.12},'twice','you often strike twice'],
- div:['Divinity','#fff0b0','cha',[['smite','mend'],['rlance','ward'],['wrath','aegis']],['Blessed','Health +10%',{hp:.1}],['Anointed','Blows hurt 5% less',{def:.05}],['Shepherd','Your side starts every battle with better morale',{mor:6}],['Vigil','Your soldiers have 8% more health',{thp:.08}],{hp:.2},'leech','your blows heal you'],
- ice:['Ice','#9fd0ff','wit',[['frost','rime'],['blizz','mirror'],['zero','winter']],['Cold skin','Blows hurt 5% less',{def:.05}],['Glacier','Blows hurt 8% less',{def:.08}],['Winter heart','Health +8%',{hp:.08}],['Clear head','Skills are ready 8% sooner',{cdr:.08}],{def:.1},'chill','your blows freeze them in place'],
- steel:['Steel','#c9ced6','str',[['memory','rally'],['whirl','drum'],['thousand','glory']],['Drilled','Your soldiers hit 6% harder',{tatk:.06}],['Veterans','Your soldiers have 10% more health',{thp:.1}],['Quartermaster','Room for 6 more in the company',{cap:6}],['Whetstone','Attack +6%',{atk:.06}],{tatk:.1,thp:.1},'cleave','your blows cut through to those nearby'],
- poison:['Poison','#9be36a','luck',[['venom','antid'],['miasma','smoke'],['tide','plague']],['Patient','Critical hits +6%',{crit:.06}],['Virulent','Skills hit 8% harder',{skp:.08}],['Bitter','Attack +5%',{atk:.05}],['Mithridate','Blows hurt 4% less',{def:.04}],{crit:.1},'venom','your blows poison'],
- chaos:['Chaos','#c08bff','mag',[['drain','frenzy'],['hex','pact'],['unmake','rebirth']],['Unbound','Skills hit 8% harder',{skp:.08}],['Ruinous','Attack +8%',{atk:.08}],['Wild','Critical hits +8%',{crit:.08}],['Thick blood','Health +8%',{hp:.08}],{cdr:.15},'curse','your blows curse them, so everything hits harder']};
+ fire:['Fire','#ff8a3c','str',[['ember','cauter'],['burn','kindle'],['sun','phoenix']],['Hot blood','Attack +6%',{atk:.06}],['Forge heart','Attack +10%',{atk:.1}],['Searing','Critical hits +6%',{crit:.06}],['Embers','Skills hit 6% harder',{skp:.06}],{atk:.1},'burn','your blows set them alight'],
+ light:['Lightning','#ffe27a','mag',[['storm','static'],['chain','spark'],['judg','surge']],['Charged','Skills hit 10% harder',{skp:.1}],['Live wire','Skills are ready 10% sooner',{cdr:.1}],['Overload','Skills hit 8% harder',{skp:.08}],['Crackle','Critical hits +6%',{crit:.06}],{skp:.1},'arc','your blows leap to a second foe'],
+ wind:['Wind','#9fe3d0','agi',[['slash','veil'],['step','gale'],['tempest','eye']],['Fleet','You move 8% faster in battle',{spd:.08}],['Gale hands','You attack 8% faster',{fast:.08}],['Sharp air','Critical hits +6%',{crit:.06}],['Featherstep','You move 6% faster in battle',{spd:.06}],{fast:.08},'twice','you often strike twice'],
+ div:['Divinity','#fff0b0','cha',[['smite','mend'],['rlance','ward'],['wrath','aegis']],['Blessed','Health +10%',{hp:.1}],['Anointed','Blows hurt 5% less',{def:.05}],['Shepherd','Your side starts every battle with better morale',{mor:6}],['Vigil','Your soldiers have 8% more health',{thp:.08}],{hp:.12},'leech','your blows heal you'],
+ ice:['Ice','#9fd0ff','wit',[['frost','rime'],['blizz','mirror'],['zero','winter']],['Cold skin','Blows hurt 5% less',{def:.05}],['Glacier','Blows hurt 8% less',{def:.08}],['Winter heart','Health +8%',{hp:.08}],['Clear head','Skills are ready 8% sooner',{cdr:.08}],{def:.06},'chill','your blows freeze them in place'],
+ steel:['Steel','#c9ced6','str',[['memory','rally'],['whirl','drum'],['thousand','glory']],['Drilled','Your soldiers hit 6% harder',{tatk:.06}],['Veterans','Your soldiers have 10% more health',{thp:.1}],['Quartermaster','Room for 6 more in the company',{cap:6}],['Whetstone','Attack +6%',{atk:.06}],{tatk:.08,thp:.08},'cleave','your blows cut through to those nearby'],
+ poison:['Poison','#9be36a','luck',[['venom','antid'],['miasma','smoke'],['tide','plague']],['Patient','Critical hits +6%',{crit:.06}],['Virulent','Skills hit 8% harder',{skp:.08}],['Bitter','Attack +5%',{atk:.05}],['Mithridate','Blows hurt 4% less',{def:.04}],{crit:.06},'venom','your blows poison'],
+ chaos:['Chaos','#c08bff','mag',[['drain','frenzy'],['hex','pact'],['unmake','rebirth']],['Unbound','Skills hit 8% harder',{skp:.08}],['Ruinous','Attack +8%',{atk:.08}],['Wild','Critical hits +8%',{crit:.08}],['Thick blood','Health +8%',{hp:.08}],{cdr:.08},'curse','your blows curse them, so everything hits harder']};
 const TSLOT=['t1','t2','t3','t4','t5','s1','s2','u'],TCOSTS={t1:1,t2:1,t3:2,t4:2,t5:3,s1:2,s2:2,u:5},TPREV={t1:null,t2:'t1',t3:'t2',t4:'t3',t5:'t4',s1:'t2',s2:'t4',u:'t5'},SYN_COST=6;
 /* every step as {id, el, slot, kind 'st'|'md'|'sk', opts [strike, support], name, desc, give, cost, prev, x, y} on an 820 square */
 const TNODE={},TSIZE=820,TANG={};{let i=0;for(const el in ELEM){const E=ELEM[el],a=TANG[el]=(-90+i++*45)*Math.PI/180,P=(r,off=0)=>[TSIZE/2+Math.cos(a+off)*r,TSIZE/2+Math.sin(a+off)*r];
@@ -75,11 +75,13 @@ const TIERN={t2:'lesser skill',t4:'greater skill',u:'ultimate'};
    With all eight ultimates and four synergies, whichever they are, the four become mastery of every element. */
 const SYN_N={'fire+light':'Plasma','fire+wind':'Firestorm','div+fire':'Holy Flame','fire+ice':'Frostfire','fire+steel':'Forgefire','fire+poison':'Brimstone','chaos+fire':'Hellfire','light+wind':'Thunderhead','div+light':'Thunder Halo','ice+light':'White Storm','light+steel':'Lightning Rod','light+poison':'Galvanic Venom','chaos+light':'Wild Arc',
  'div+wind':'Breath of Heaven','ice+wind':'Winter Gale','steel+wind':'Dancing Blades','poison+wind':'Plague Wind','chaos+wind':'Maelstrom','div+ice':'Sacred Frost','div+steel':'Crusade','div+poison':'Bitter Mercy','chaos+div':'Twilight','ice+steel':'Cold Iron','ice+poison':'Hemlock','chaos+ice':'Entropy','poison+steel':'Envenomed Steel','chaos+steel':'Bloodlust','chaos+poison':'Corruption'};
-const synKey=(a,b)=>[a,b].sort().join('+'),MASTER={atk:.12,skp:.15,hp:.12,def:.04,cdr:.1,crit:.04,fast:.04,tatk:.08,thp:.08};
+const synKey=(a,b)=>[a,b].sort().join('+'),MASTER={atk:.06,hp:.06,tatk:.06,thp:.06},
+ /* skill power and shorter waits feed each other, so past a point each further share counts half */
+ soft=(v,at)=>v>at?at+(v-at)/2:v;
 const MODN={atk:'Attack',hp:'Health',def:'Blows hurt less',crit:'Critical hits',skp:'Skill power',cdr:'Skills ready sooner',spd:'Speed',fast:'Attack speed',mor:'Company morale',tatk:'Soldiers\' attack',thp:'Soldiers\' health',cap:'Company size'};
 function treeSt(){const p=S.p;if(!p.tree)p.tree={got:[],seen:0};const t=p.tree;if(!t.pick||t.got.some(id=>!TNODE[id]||(TNODE[id].kind==='sk'&&!t.pick[id]))){t.got=[];t.pick={};t.add={};t.syn=[]}if(!t.add)t.add={};if(!t.syn)t.syn=[];return t}
 /* sixteen ultimates, two to an element. While the Calamity walks, a person can hold four elements' ultimates and carry two into battle; after it falls, all of them */
-const ULTS=Object.values(ELEM).flatMap(E=>E[3][2]),ULT_HOLD=4,ULT_CARRY=2,ultCarry=()=>ULT_CARRY+(typeof relicFx==='function'&&relicFx('ult')?1:0);
+const ULTS=Object.values(ELEM).flatMap(E=>E[3][2]),ULT_HOLD=4,ULT_CARRY=2,ULT_GAP=10,ultCarry=()=>ULT_CARRY+(typeof relicFx==='function'&&relicFx('ult')?1:0);
 const treeHas=id=>treeSt().got.includes(id),treeFree=()=>S.p.slain>0,treeUlts=()=>treeSt().got.filter(id=>id.endsWith('.u')).length,treeSealed=()=>!treeFree()&&treeUlts()>=ULT_HOLD,
  synBound=()=>treeSt().syn.flat(),synOpen=()=>{const B=synBound(),F=Object.keys(ELEM).filter(e=>treeHas(e+'.u')&&!B.includes(e)),o=[];for(let i=0;i<F.length;i++)for(let j=i+1;j<F.length;j++)o.push([F[i],F[j]]);return o},treeMaster=()=>treeSt().syn.length>=4,
  /* enough by the late game for about four fifths of the tree; the rest comes after the Calamity */
@@ -106,7 +108,9 @@ const btIv=u=>u.iv*(u.haste>BT.t?.66:1);
 function btDots(dt){for(const u of BT.U){if(!u.dot||u.st>=2)continue;u.dotT-=dt;if(u.dotT<=0){u.dot=0;continue}u.dotN=(u.dotN||0)+dt;if(u.dotN>=.5){u.dotN=0;btHit(null,u,u.dot*.5,{col:u.dotC,big:1,dot:1})}}}
 btSkill=function(id){const me=BT.U.find(u=>u.me),x=S.p.sk.find(k=>k.id===id),k=x&&SK[id];if(!me||me.st>=2||!k||BT.skcd[id]>0||BT.phase!=='run'||!skLoad().includes(id))return;
  BT.skcd[id]=k.cd*4*(me.cdr||1);x.u++;if(x.lv<5&&x.u>=[4,10,20,35,55][x.lv]){x.lv++;btSay(`${k.n} is now level ${x.lv+1}`)}
- sfx('ult');btJolt(.05,.18,18);skCast(me,id,x.lv,hasCls('arcanist')?1+.3*clsK():1);btCtl()};
+ sfx('ult');btJolt(.05,.18,18);skCast(me,id,x.lv,hasCls('arcanist')?1+.3*clsK():1);
+ /* ultimates share a breath: after one, the others must wait */
+ if(ULTS.includes(id))for(const o of skLoad())if(o!==id&&ULTS.includes(o))BT.skcd[o]=Math.max(BT.skcd[o]||0,ULT_GAP);btCtl()};
 /* one skill, cast by anyone: the player, a companion, or a lord on the other side */
 function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw=k.p*(1+lv*.15)*K,E=BT.U.filter(e=>e.team!==own&&e.st<2),near=(u,R)=>BT.U.filter(a=>a.team===own&&a.st<2&&Math.hypot(a.x-u.x,a.y-u.y)<R),ring=(u,R,c)=>BT.fx.push({k:'r',x:u.x,y:u.y,t:.6,c,R}),
   say=t=>{if(!own)btSay(t)},big=k.r==='S'?2:'AB'.includes(k.r)?1:0;
@@ -149,12 +153,12 @@ function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw
 function skWise(u,id){const k=SK[id],own=u.team,E=BT.U.filter(e=>e.team!==own&&e.st<2),A2=BT.U.filter(a=>a.team===own&&a.st<2),near=E.some(e=>Math.hypot(e.x-u.x,e.y-u.y)<(u.range>40?u.range+10:75));
  if(!E.length)return false;if(skCat(id)==='dmg')return near;const hurt=A2.reduce((s,a)=>s+a.hp/a.mhp,0)/Math.max(1,A2.length);
  if(['heal','phoenix'].includes(k.t))return u.hp<u.mhp*.6||hurt<.7;if(['rally','wheel'].includes(k.t))return A2.filter(a=>a.st===1).length>=3||hurt<.6;if(k.t==='quick'||k.t==='surge')return false;return near&&BT.t-BT.lastHit<1.5}
-{const c0=btCast;btCast=function(u,t){const id=u.sid;if(u.boss||u.me||!id||!skCat(id))return c0(u,t);if(BT.t<(u.skT||0)||!skWise(u,id))return c0(u,t);u.skT=BT.t+SK[id].cd*5;skCast(u,id,u.sklv||0,1)}}
+{const c0=btCast;btCast=function(u,t){const id=u.sid;if(u.boss||u.me||!id||!skCat(id))return c0(u,t);if(BT.t<(u.skT||0)||!skWise(u,id))return c0(u,t);u.skT=BT.t+SK[id].cd*5*(u.cdr||1);skCast(u,id,u.sklv||0,1)}}
 /* a rallied line does not break again for a few seconds */
 {const m0=btMorale;btMorale=function(){m0();if(BT.holdT>BT.t)for(const u of BT.U)if(u.team===0&&u.st===1)u.st=0}}
 /* the player's own figure carries the tree and the gear; the company carries what Command gives it */
 {const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(!u.me&&c.sid&&SK[c.sid]&&skCat(c.sid)&&!['quick','surge'].includes(SK[c.sid].t)){u.sid=c.sid;u.sklv=clamp(Math.floor((c.age-16)/12),0,3)}if(u.me){const M=heroMods();u.mhp=Math.round(u.mhp*(1+(M.hp||0)));u.atk*=1+(M.atk||0);u.def=Math.min(.7,u.def+(M.def||0));u.spd*=1+(M.spd||0);u.iv*=1-Math.min(.4,M.fast||0);
-  u.proc=treeProcs();u.master=treeMaster();u.crit=.04+(M.crit||0);u.skp=1+(M.skp||0);u.cdr=1-Math.min(.5,M.cdr||0)}return u};
+  u.proc=treeProcs();u.master=treeMaster();u.crit=.04+(M.crit||0);u.skp=1+soft(M.skp||0,.4);u.cdr=1-Math.min(.4,soft(M.cdr||0,.2))}return u};
  const o0=btOpen;btOpen=function(spec){const mine=S&&S.p&&me()&&!spec.watch,M=mine?heroMods():null;if(M&&M.mor&&spec.A)spec.A=Object.assign({},spec.A,{morale:(spec.A.morale||0)+M.mor});o0(spec);
   if(M&&BT.U.some(u=>u.me)){for(const u of[...BT.U,...(BT.rsv?.[0]||[])])if(u.team===0&&!u.hero){u.atk*=1+(M.tatk||0);u.mhp=Math.round(u.mhp*(1+(M.thp||0)));u.hp=u.mhp}}
   if(spec.ambush){for(const u of BT.U)if(u.team===1)u.hp=Math.round(u.mhp*.75);btSay('They never saw you coming')}}}
@@ -200,13 +204,14 @@ A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=c
  const s0=SH.site;SH.site=function(sh){const r=s0(sh);if(r&&!sh.t){const s=site(sh.id),f=siteFac(s);r[1]+=skSite(s,f&&facHostile(f.id))}return r}}
 /* ---------- the tree sheet ---------- */
 /* what your blows carry once elements are joined */
-function btProc(u,t,d){const P=u.proc,ch=u.master?1.25:1,E=BT.U.filter(e=>e.team!==u.team&&e.st<2&&e!==t),nearE=R=>E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<R),o={proc:1,big:1};
- if(P.includes('burn')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.25);t.dotT=4;t.dotC='#ff8a3c'}
- if(P.includes('venom')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.18);t.dotT=8;t.dotC='#9be36a'}
- if(P.includes('curse'))t.mark=Math.max(t.mark||0,BT.t+2);
+/* the marks a blow carries. Four at full strength; someone carrying more spreads the same strength across them all */
+function btProc(u,t,d){const P=u.proc,ch=Math.min(1,4/new Set(P).size),E=BT.U.filter(e=>e.team!==u.team&&e.st<2&&e!==t),nearE=R=>E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<R),o={proc:1,big:1};
+ if(P.includes('burn')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.25*ch);t.dotT=4;t.dotC='#ff8a3c'}
+ if(P.includes('venom')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.18*ch);t.dotT=8;t.dotC='#9be36a'}
+ if(P.includes('curse'))t.mark=Math.max(t.mark||0,BT.t+2*ch);
  if(P.includes('chill')&&Math.random()<.1*ch)t.stun=Math.max(t.stun||0,1);
- if(P.includes('leech'))u.hp=Math.min(u.mhp,u.hp+d*.1);
- if(P.includes('cleave'))for(const e of nearE(24))btHit(u,e,d*.22,o);
+ if(P.includes('leech'))u.hp=Math.min(u.mhp,u.hp+d*.1*ch);
+ if(P.includes('cleave'))for(const e of nearE(24))btHit(u,e,d*.22*ch,o);
  if(P.includes('arc')&&Math.random()<.25*ch){const e=nearE(80).sort((a,z)=>Math.hypot(a.x-t.x,a.y-t.y)-Math.hypot(z.x-t.x,z.y-t.y))[0];if(e){btHit(u,e,d*.5,Object.assign({col:'#ffe27a'},o));BT.fx.push({k:'b',x:t.x,y:t.y,tx:e.x,ty:e.y,t:.18,c:'#ffe27a'})}}
  if(P.includes('twice')&&Math.random()<.18*ch&&t.st<2)btHit(u,t,d*.6,Object.assign({col:'#9fe3d0'},o))}
 /* why a step cannot be taken yet, or '' if it can */
@@ -251,7 +256,7 @@ SH.tree=function(sh){const p=S.p,pts=treePts(),L=skLoad(),t=treeSt(),n=TNODE[sh.
   else card=`<div class="where here" style="border-color:${E[1]}"><strong style="color:${E[1]}">${esc(n.name)}</strong> <small>${E[0]} · lasting gift</small><br>${esc(n.desc)}${on?'<br><small>You have this.</small>':`<div class="row" style="margin-top:8px">${b(`Learn · ${n.cost} point${n.cost===1?'':'s'}`,'tree',n.id,'go',why?'disabled':'')}${why?`<small>${esc(why)}</small>`:''}</div>`}</div>`}
  else if(String(sh.sel).startsWith('syn:')){const[a,b_]=sh.sel.slice(4).split('+'),on=t.syn.some(q=>synKey(...q)===synKey(a,b_)),open=synOpen().some(q=>synKey(...q)===synKey(a,b_));
   if(on||open)card=`<div class="where here" style="border-image:linear-gradient(${ELEM[a][1]},${ELEM[b_][1]}) 1"><strong>${esc(SYN_N[synKey(a,b_)])}</strong> <small>synergy of ${ELEM[a][0]} and ${ELEM[b_][0]} · always on</small><br>${esc(synText(a,b_))}${on?'<br><small>You have this.</small>':`<div class="row" style="margin-top:8px">${b(`Join them · ${SYN_COST} points`,'tree',sh.sel,'go',pts>=SYN_COST?'':'disabled')}<small>Each ultimate can be joined once. Choose its partner with care.</small></div>`}</div>`}
- else if(sh.sel==='centre')card=`<div class="where here"><strong>${esc(me().sss?.name||'Your gift')}</strong> <small>where you began</small><br>${mast?`<strong style="color:var(--gold)">Master of All Elements.</strong> ${modText(MASTER)}. Every mark your blows carry strikes more often.`:'Every element grows out from this. It is said that someone who joined all eight would become something else.'}</div>`;
+ else if(sh.sel==='centre')card=`<div class="where here"><strong>${esc(me().sss?.name||'Your gift')}</strong> <small>where you began</small><br>${mast?`<strong style="color:var(--gold)">Master of All Elements.</strong> ${modText(MASTER)}. Your blows carry every mark at once, each a little lighter for the company it keeps.`:'Every element grows out from this. It is said that someone who joined all eight would become something else.'}</div>`;
  const act=p.sk.filter(k=>skCat(k.id)),so=synOpen().length;
  return['Skills',`<p><strong style="color:var(--gold)">${pts}</strong> point${pts===1?'':'s'} to spend · ${t.got.length}/${tot} steps taken${t.syn.length?` · ${t.syn.length} synerg${t.syn.length===1?'y':'ies'}`:''}.</p>
  <div id="treebox" class="${TV.zoom?'zoom':''}">${treeSvg(sh.sel)}</div><div class="row">${b(TV.zoom?'Show the whole tree':'Zoom in','treezoom')}<small class="dim">${treeFree()?'The Calamity has fallen. Nothing is sealed.':`Ultimates held: ${treeUlts()} of ${ULT_HOLD} while the Calamity walks.`}${so?' A synergy is waiting at the edge of the tree.':''}</small></div>${card}

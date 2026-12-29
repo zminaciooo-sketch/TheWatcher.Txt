@@ -114,6 +114,16 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   const f0=skCast;skCast=function(a,id){if(a===u&&id==='chain')cast++;return f0.apply(this,arguments)};try{for(let i=0;i<1600&&!BT.over;i++)btStep(.05)}finally{skCast=f0;BT.on=false;BT.spec=null;BT.U=[];BT.no3d=false;document.getElementById('battle').hidden=true;delete S.chars[c.id]}return{sid:u.sid,cast}});
  check(pals.sid==='chain'&&pals.cast>0,`a companion casts the skill they carry (${pals.cast} times)`);
 
+ const dress=await page.evaluate(()=>{const p=S.p,m=me(),o={},keep={inv:p.inv.slice(),party:p.party.slice(),eq:Object.assign({},p.eq),tier:p.tier},c=mk({name:'Gear Test',age:30,cls:'sword'});for(const k in c.stats)c.stats[k]=200;
+  try{p.tier=3;p.party=[c.id];p.result=null;p.scene=null;const pw0=power(c),h0=heroUnit(c,0),sw=mkItem(3,'w');sw.b='Longsword';sw.n='x Longsword';const ar=mkRelic('wardenplate');p.inv=[sw,ar];
+   UI.sheets=[];UI.btab='gear';open({k:'bag'});draw();o.tabs=!!document.querySelector(`[data-a=gearwho][data-x="${c.id}"]`);A.gearwho(c.id);o.who=gearWho()===c;
+   equip(p.inv.indexOf(sw));equip(p.inv.indexOf(ar));o.worn=c.eq.w===sw&&c.eq.a===ar&&!p.eq.w&&p.inv.length===0;o.power=power(c)>pw0+sw.pw;
+   const h1=heroUnit(c,0);o.unit=h1.atk>h0.atk*1.05&&h1.mhp>h0.mhp*1.05;o.look=gearLook(c).fit==='armor'&&typeof face(c)==='string';
+   draw();o.shown=!!document.querySelector('[data-a=unequip][data-x=w]');A.unequip('w');o.off=!c.eq.w&&p.inv.includes(sw);
+   p.party=[];prog();o.back=!c.eq&&p.inv.includes(ar)&&gearWho()===m&&power(c)===pw0;return o}
+  finally{p.inv=keep.inv;p.party=keep.party;p.eq=keep.eq;p.tier=keep.tier;p.result=null;UI.gearWho=null;UI.sheets=[];delete S.chars[c.id];draw()}});
+ check(dress.tabs&&dress.who&&dress.worn&&dress.shown&&dress.off,'a companion can be dressed and undressed from the pack');check(dress.power&&dress.unit&&dress.look,'gear makes a companion stronger in battle and shows on them');check(dress.back,'gear comes back when a companion leaves');
+
  console.log('Riding');
  const rode=await page.evaluate(async()=>{const pp=S.camp.pp,s=campSites().filter(s=>s.id!==pp.in).sort((a,b)=>Math.hypot(a.x-pp.x,a.y-pp.y)-Math.hypot(b.x-pp.x,b.y-pp.y))[0],d0=S.camp.d;goSite(s.id);MV.run=true;MV.speed=4;
    for(let i=0;i<60&&S.camp.pp.in!==s.id&&!document.querySelector('.modal')&&!BT.on;i++)await new Promise(r=>setTimeout(r,250));return{arrived:S.camp.pp.in===s.id,days:S.camp.d-d0,stopped:!!document.querySelector('.modal')||BT.on}});

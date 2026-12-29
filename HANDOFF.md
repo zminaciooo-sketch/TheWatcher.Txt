@@ -41,7 +41,7 @@ Read this before changing anything. `README.md` describes the game for players a
 
 **Balance and art tools.** `node tools/skill-balance.js` measures every skill, build and gear set with the real battle engine and writes `reports/Skill balance.md` (about eight minutes). `node tools/art-slots.js` lists every skill and item picture slot in `reports/Art slots.md`. Run the first after changing skill, gear or battle numbers, the second after adding skills, items or pictures.
 
-**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-12`) when shipped files change.
+**How to check work.** `node tools/smoke.js` plays a short game headless and must print "All checks passed". It also runs on every push. `node tools/art-manifest.js` must be run after adding or removing pictures. Bump the cache name in `www/sw.js` (now `ww-13`) when shipped files change.
 
 ## What the game is now
 
@@ -190,10 +190,13 @@ Asked for by the owner on 29 December: test the skills as numbers in play, intro
 - Lesser strikes wait 12 seconds, not 8, and their strength is capped lower. Splash from area strikes is 45% of the main hit, not 60%.
 - Wildfire, Miasma and Venom Edge had damage over time worth several times the hit. Cut to a third or less. Heaven's Judgment lost a quarter of its strength and a second of stun. Radiant Lance waits 16 seconds.
 - Raised: Static Field and Smoke Bomb (wider, longer, and stronger for the greater one), Rallying Cry (heals more, adds a short damage boost), Kindled Blood (whole side, 14 seconds), Quickening (also speeds your hands), The Long Winter (6 seconds, and the frozen take more damage), The Pale Court (15 seconds).
-- Synergy marks on blows were each cut by about half, and the mastery bonus by more than half. Mastery with a full kit is still several times stronger than anything else. It only exists after the Calamity is dead; check the gods against it before calling it right.
+- Synergy marks on blows were each cut by about half.
+- **Mastery, second pass (owner asked for it fixed).** Measured apart, the excess was mostly not the mastery bonus: four ultimates cast back to back were worth about +300% with no tree at all, and that multiplied with the tree. Changes: ultimates share a wait (`ULT_GAP`, 10 seconds after one before another can be cast); a blow carries four marks at full strength, and more than four share that strength (`btProc`); each synergy's stat gift was cut by about a third; the mastery bonus itself is now small (`MASTER`) and no longer raises mark chances; skill power past +40% and shorter waits past 20% count half (`soft`). Result in single combat: the whole tree with mastery and nothing cast went from about +300% to about +190%; with four ultimates cast, from beyond +1,200% to about +550%. The last god is 2.6 times a late hero, so mastery alone now makes that fight roughly even and a full kit makes it comfortable. If it should be harder, raise the gods (`GODS` in `data.js`) rather than cutting mastery again.
 - Not changed, and worth a look: one skill is worth far more in a small early battle than in a large late one, because the hero is a bigger share of a small army. Single-target skills (Hex, Unmaking, Headsman's Stroke) are duel tools and do little in a field battle.
 
 **Companions and lords cast real skills.** `skCast(unit, id, level, mult)` in `www/skills.js` is the one place a skill happens; `btSkill` is the player's button and calls it. Every character has had one skill (`c.sid`) since the original game; in battle it was only a name over a generic role move. Now a companion or lord with a battle skill casts it when it is useful (`skWise`), waits a quarter longer than the player between casts, and uses the role move in between. Enemy lords do the same to you. Characters whose skill is passive are unchanged. Companions do not have a skill tree or a loadout.
+
+**Companions wear gear (owner asked).** Each of the three party members has the same three slots (`c.eq`, read through `eqOf(c)` in `sim.js`). The pack's Gear tab has a row of names; whoever is chosen is who Equip dresses (`gearWho`, `gearEq`, `gearTabs`, `A.gearwho` in `items.js`). A piece gives a companion its power, its gifts to the bearer, and a relic's marks and specials, and shows on their portrait and battle figure. Gifts to the whole company (soldiers, morale, company size) and the extra ultimate only work on the player. Gear comes back to the pack when a companion leaves or dies (`gearHome`, run from `prog`). Lords and everyone else still have none.
 
 **Items.**
 
@@ -209,7 +212,6 @@ Asked for by the owner on 29 December: test the skills as numbers in play, intro
 
 - 19 relics and where each comes from; their names and texts.
 - Legends unlock by tier (2, 2, 3, 3, 3, 4, 4) and only one can be followed at a time.
-- Only the player wears gear. Companions and lords have none.
 - Relics that were Legendary or Mythic random drops in older saves stay as they are.
 
 **Not done.**

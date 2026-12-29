@@ -120,7 +120,7 @@ function bt3Size(W,H,dpr){const t=BT.three;t.dpr=dpr;t.r.setPixelRatio(Math.min(
 /* what a unit wears and carries, decided once */
 /* a named character is dressed from who they are: their hair, skin, build and outfit, and for the player what is equipped */
 const B3ARM={Plate:['#c4cad2','#aab0b8',1],'Scale Coat':['#8d939b','#6e7379',1],Chainmail:['#8d939b','#6e7379',0],Leathers:['#7a5636','#4e4034',0],'Shadow Wrap':['#2e2a36','#24212b',0]};
-function b3Hero(u,c){const L=c.look,k={},eq=(c.id===S.me&&S.p&&S.p.eq)||{},wn=eq.w?eq.w.b||eq.w.n:'',an=eq.a?eq.a.b||eq.a.n:'',ty=u.type,H=u.h3={};
+function b3Hero(u,c){const L=c.look,k={},eq=eqOf(c)||{},wn=eq.w?eq.w.b||eq.w.n:'',an=eq.a?eq.a.b||eq.a.n:'',ty=u.type,H=u.h3={};
  let hc=okHex(L.hair)?L.hair:'#4a3626';if(c.age>58&&!L.ageless)hc=mix(hc,'#d9d9de',clamp((c.age-58)/24,0,.85));H.hair=hc;H.skin=okHex(L.skin)?L.skin:'#dba77e';
  H.fit=okHex(L.fitc)?L.fitc:(S.facs[c.fac]?.color||null);H.wr=eq.w?eq.w.r:-1;
  /* what is in the hand: a ranged fighter keeps bow or staff, anyone else shows the blade they carry */

@@ -4,9 +4,12 @@ const MW=360,MH=270;let MAPC=null;
 const C=i=>S.chars[i],F=i=>S&&S.facs[i],me=()=>S&&S.me?S.chars[S.me]:null,all=()=>Object.values(S.chars),alive=()=>all().filter(c=>c.alive),adults=()=>alive().filter(c=>c.age>=18&&!c.cal),
 year=()=>S.start+Math.floor(S.tick/4),facs=()=>Object.values(S.facs),lands=f=>f?S.regions.filter(r=>r.o===f.id).length:0,liveFacs=()=>facs().filter(f=>lands(f)>0),
 place=()=>pick(S.regions).n,kidsOf=c=>all().filter(x=>x.par&&x.par.includes(c.id)),isLeader=c=>facs().some(f=>f.leader===c.id&&lands(f)>0);
+/* whose gear: the player's own, or what a companion has been given. Nobody else wears any */
+const eqOf=c=>!S||!S.p||!c?null:c.id===S.me?S.p.eq:(S.p.party||[]).includes(c.id)?(c.eq||(c.eq={w:null,a:null,t:null})):null;
 const basePower=c=>{const s=c.stats;return s.str+s.agi+s.mag+s.wit*.5+s.luck*.25+(c.sss?10+c.sss.lv*15:RANKB[c.skill?.[1]]||0)};
 function power(c){const s=c.stats;let p=s.str+s.agi+s.mag+s.wit*.5+s.luck*.25+(c.sss?10+c.sss.lv*15:RANKB[c.skill?.[1]]||0);
- if(S&&S.p&&c.id===S.me){const e=S.p.eq,p0=p;for(const k in e)if(e[k])p+=e[k].pp?p0*e[k].pp:e[k].pw;for(const x of S.p.sk)p+=SKR[skOf(x).r]*(1+x.lv*.25)*.5;p+=Math.min(S.p.shades*.4,p*.3)}
+ const e=eqOf(c);if(e){const p0=p;for(const k in e)if(e[k])p+=e[k].pp?p0*e[k].pp:e[k].pw}
+ if(S&&S.p&&c.id===S.me){for(const x of S.p.sk)p+=SKR[skOf(x).r]*(1+x.lv*.25)*.5;p+=Math.min(S.p.shades*.4,p*.3)}
  return Math.round(p)}
 function noise2(seed){const r=mulberry(seed),g=new Float32Array(256);for(let i=0;i<256;i++)g[i]=r();const h=(x,y)=>g[(x*73+y*151)&255],s=t=>t*t*(3-2*t);
  return(x,y)=>{const xi=Math.floor(x),yi=Math.floor(y),xf=s(x-xi),yf=s(y-yi),a=h(xi,yi),b=h(xi+1,yi),c=h(xi,yi+1),d=h(xi+1,yi+1);return a+(b-a)*xf+(c-a)*yf+(a-b-c+d)*xf*yf}}

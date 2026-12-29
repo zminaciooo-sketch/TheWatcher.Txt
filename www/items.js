@@ -44,7 +44,7 @@ const RELIC={
   skysplitter:'The Tower gives it only to those who no longer need it.',laststair:'There is no floor above the hundredth. This is what is there instead.',deeproad:'Forged by the gate itself, for the one who walked all the way down.',
   calamityheart:'It beats once a day. You have learned not to count.',firstsilence:'A god wore this before there were words to pray with.',prayerspear:'Every prayer ever aimed at heaven, sharpened.',emptythrone:'A seal for a seat nobody is left to fill.'},
  PROCN={burn:'your blows set them alight',arc:'your blows leap to a second foe',twice:'you often strike twice',leech:'your blows heal you',chill:'your blows freeze them in place',cleave:'your blows cut through to those nearby',venom:'your blows poison',curse:'your blows curse them'};
-const relicOf=it=>it&&it.rid&&RELIC[it.rid]?RELIC[it.rid]:null,relicsWorn=()=>S&&S.p?Object.values(S.p.eq).map(relicOf).filter(Boolean):[],relicFx=k=>relicsWorn().some(R=>R[7]===k),
+const relicOf=it=>it&&it.rid&&RELIC[it.rid]?RELIC[it.rid]:null,relicsWorn=()=>S&&S.p?Object.values(S.p.eq).map(relicOf).filter(Boolean):[],relicsOn=c=>Object.values(eqOf(c)||{}).map(relicOf).filter(Boolean),relicFx=k=>relicsWorn().some(R=>R[7]===k),
  relicHad=id=>!!(S.relics||(S.relics={}))[id],mkRelic=id=>{const R=RELIC[id];return{k:'eq',slot:R[1],r:R[3],n:R[0],b:R[2],rid:id,pw:0,pp:R[4],v:0}};
 function relicText(id){const R=RELIC[id],t=[modText(R[5])];if(R[6].length)t.push(cap(R[6].map(p=>PROCN[p]).join(', and ')));if(R[8])t.push(R[8]);return t.join('. ')}
 /* hand a relic to the player; a second copy can never exist, so an Epic piece of the same kind stands in */
@@ -53,13 +53,24 @@ function grantRelic(id,why){const R=RELIC[id];if(!R||!S.p)return null;if(relicHa
 /* ---------- numbers ---------- */
 {const m0=mkItem;mkItem=function(r,slot){const it=m0(Math.min(Math.round(r),RARE_MAX),slot),T=S&&S.p?S.p.tier-1:0;it.b=itemBase(it);it.pw=Math.max(1,Math.round(PW_STAGE[T]*PW_SHARE[it.r]*(.85+rnd()*.3)));it.v=Math.round(it.v*GM[T]);return it}}
 itemFx=function(it){const o={};if(!it||it.k!=='eq')return o;const R=relicOf(it);if(R)return Object.assign(o,R[5]);const f=IFX[itemBase(it)];if(!f)return o;const s=RSC[Math.min(it.r||0,RARE_MAX)];for(const k in f)o[k]=f[k]*(f[k]<0?1:s);return o};
-const itemPw=it=>it.pp?Math.round(basePower(me())*it.pp):it.pw,
+const itemPw=it=>it.pp?Math.round(basePower(gearWho())*it.pp):it.pw,
  itemLine=it=>{const R=relicOf(it),fx=R?relicText(it.rid):itemFxText(it);return`${RAR[it.r]} ${SLOT[it.slot].toLowerCase()}${R?' · relic':''}, power +${num(itemPw(it))}${fx?'. '+fx:''}`};
 {const s0=sell;sell=function(i){const it=S.p.inv[i];if(it&&it.rid)return UI.toast('Nobody alive could pay what this is worth');s0(i)}}
-/* relics act in battle through the player's own figure */
-{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(u.me){const W=relicsWorn();u.proc=[...new Set([...(u.proc||[]),...W.flatMap(R=>R[6])])];u.undying=W.some(R=>R[7]==='undying');u.bulwark=W.some(R=>R[7]==='bulwark')}return u};
- const a0=btAdd;btAdd=function(u){const r=a0(u);if(u.me&&u.bulwark)u.sh=5;return r};
- const d0=btDown;btDown=function(t,by){if(t.me&&t.undying&&!t.undid){t.undid=1;t.hp=t.mhp*.4;t.sh=Math.max(t.sh||0,3);btSay('The Heart beats once. You are still standing.');BT.fx.push({k:'r',x:t.x,y:t.y,t:.7,c:'#ff5f6d',R:60});return}d0(t,by)}}
+/* ---------- companions wear gear too ----------
+   Each of the three in your party has the same three slots. A piece does for them what it does for you: its power, its
+   gifts to the bearer, and a relic's marks and specials. Gifts to the whole company (soldiers, morale, company size) and
+   the extra ultimate only work on you. When someone leaves the party, or dies, their gear comes back to the pack. */
+const gearWho=()=>{const p=S.p,c=p&&UI.gearWho&&p.party.includes(UI.gearWho)?C(UI.gearWho):null;return c&&c.alive?c:me()},gearEq=()=>eqOf(gearWho())||S.p.eq,
+ gearTabs=()=>{const p=S.p,P=p.party.map(C).filter(c=>c&&c.alive),w=gearWho();return P.length?`<div class="seg" style="margin-top:6px">${[me(),...P].map(c=>b(c===me()?'You':esc(c.name.split(' ')[0]),'gearwho',c===me()?'':c.id,c===w?'on':'')).join('')}</div><p class="dim" style="margin:4px 0 0">${w===me()?'Choose a companion to dress them from your pack.':`${esc(w.name)}, power ${num(power(w))}. What they wear comes back to you if they leave or fall.`}</p>`:''};
+function pieceMods(c){const o={},e=eqOf(c);if(e)for(const k in e){const f=itemFx(e[k]);for(const j in f)o[j]=(o[j]||0)+f[j]}return o}
+function gearHome(){const p=S.p;if(!p||!S.chars)return;for(const id in S.chars){const c=S.chars[id];if(!c.eq||c.id===S.me)continue;if(c.alive&&p.party.includes(c.id))continue;const back=Object.values(c.eq).filter(Boolean);delete c.eq;if(back.length){p.inv.push(...back);note(`You take back what ${c.name} carried.`)}}}
+equip=function(i){const p=S.p,it=p.inv[i];if(!it||it.k!=='eq')return;const e=gearEq(),old=e[it.slot];e[it.slot]=it;p.inv.splice(i,1);if(old)p.inv.push(old);sfx('tap');PART.cache.clear();prog()};
+A.unequip=function(s){const e=gearEq();if(e[s]){S.p.inv.push(e[s]);e[s]=null;PART.cache.clear()}keepSheet()};A.gearwho=function(id){UI.gearWho=id||null;keepSheet()};
+/* gear and relics act in battle through the figure of whoever wears them */
+{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(!u.me&&c.eq&&eqOf(c)){const M=pieceMods(c);u.mhp=Math.round(u.mhp*(1+(M.hp||0)));u.hp=u.mhp;u.atk*=1+(M.atk||0);u.def=Math.min(.7,(u.def||0)+(M.def||0));u.spd*=1+(M.spd||0);u.iv*=1-Math.min(.4,M.fast||0);u.crit=(u.crit||0)+(M.crit||0);u.skp=1+(M.skp||0);u.cdr=1-Math.min(.4,M.cdr||0)}
+  if(u.me||c.eq){const W=relicsOn(c);u.proc=[...new Set([...(u.proc||[]),...W.flatMap(R=>R[6])])];u.undying=W.some(R=>R[7]==='undying');u.bulwark=W.some(R=>R[7]==='bulwark')}return u};
+ const a0=btAdd;btAdd=function(u){const r=a0(u);if(u.bulwark)u.sh=5;return r};
+ const d0=btDown;btDown=function(t,by){if(t.undying&&!t.undid){t.undid=1;t.hp=t.mhp*.4;t.sh=Math.max(t.sh||0,3);btSay(t.me?'The Heart beats once. You are still standing.':`The Heart beats once. ${t.name||'Your companion'} is still standing.`);BT.fx.push({k:'r',x:t.x,y:t.y,t:.7,c:'#ff5f6d',R:60});return}d0(t,by)}}
 /* ---------- pictures: an icon for every item and skill, drawn in code until a file exists ---------- */
 const ICO_W='M5 19l2 0 9-9 1-5-5 1-9 9zM4 20l3-3',ICO_A='M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z',ICO_T='M12 8a6 6 0 1 0 .01 0zM9 5l3-3 3 3-3 3z';
 function icoBox(url,svg,col,sz){return`<span class="tico" style="float:left;margin:2px 9px 2px 0;width:${sz||40}px;height:${sz||40}px;border-color:${col};${url?`background-image:url(${url})`:'background:#241a10'}">${url?'':svg}</span>`}
@@ -69,14 +80,14 @@ const skElem=id=>Object.keys(ELEM).find(e=>ELEM[e][3].flat().includes(id))||'';
 function skIcon(id,sz){const k=SK[id];if(!k)return'';const el=skElem(id),col=el?ELEM[el][1]:'#b9b0a8',sup=skCat(id)==='sup';
  return icoBox(artUrl('skill/'+id),`<svg viewBox="0 0 24 24" width="100%" height="100%">${sup?`<circle cx="12" cy="12" r="7" fill="none" stroke="${col}" stroke-width="1.6"/><path d="M12 8v8M8 12h8" stroke="${col}" stroke-width="1.6"/>`:`<path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z" fill="none" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/>`}</svg>`,col,sz)}
 /* what the player's gear looks like when worn: the outfit an armour stands in for, and the art keys of each piece, most particular first */
-function gearLook(c){if(!S||!S.p||!c||c.id!==S.me)return null;const e=S.p.eq,keys=it=>it?[...new Set([it.rid,ITEMK[itemBase(it)]].filter(Boolean))]:null,a=e.a&&itemBase(e.a);
+function gearLook(c){const e=eqOf(c);if(!e||c.id!==S.me&&!c.eq)return null;const keys=it=>it?[...new Set([it.rid,ITEMK[itemBase(it)]].filter(Boolean))]:null,a=e.a&&itemBase(e.a);
  return e.w||e.a||e.t?{fit:a&&ARMFIT[a]||null,fitKeys:keys(e.a),wpn:keys(e.w),trk:keys(e.t)}:null}
 {const f0=face;face=function(c){const G=gearLook(c);if(!G||!G.fit||G.fit===c.look.fit)return f0(c);const L=c.look;try{c.look=Object.assign({},L,{fit:G.fit});return f0(c)}finally{c.look=L}}}
 /* ---------- where relics are: the Tower, the Calamity, the gods ---------- */
 function relicSweep(){const p=S.p;if(!p||!me())return;const due=[];for(const id in RELIC){const[k,n]=RELIC[id][9].split(':');if(relicHad(id))continue;
   if((k==='tower'&&(p.tower||0)>=+n)||(k==='cal'&&p.slain>0)||(k==='god'&&(p.gods||0)>=+n))due.push([id,k==='tower'?`The Tower lays it on the landing of floor ${n}.`:k==='cal'?'It was still beating when you cut it out.':'It lies where the god fell.'])}
  for(const[id,why]of due)grantRelic(id,why)}
-{const p0=prog;prog=function(){p0();try{if(S&&S.p&&me()&&!S.p.battle)relicSweep()}catch(e){console.warn(e)}}}
+{const p0=prog;prog=function(){p0();try{if(S&&S.p&&me()){gearHome();if(!S.p.battle)relicSweep()}}catch(e){console.warn(e)}}}
 /* ---------- the depths: below the lord of a strong gate ---------- */
 const DEEP_RANK=4,deepPool=r=>Object.keys(RELIC).filter(id=>{const[k,n]=RELIC[id][9].split(':');return k==='deep'&&r.rank>=+n&&!relicHad(id)}).sort((a,z)=>RELIC[z][3]-RELIC[a][3]);
 {const c0=cont;cont=function(){const p=S.p,r=p.run;if(r&&r.kind==='gate'&&r.done&&!p.battle&&r.rank>=DEEP_RANK&&!r.asked){r.asked=1;p.result=null;r.cur={t:'depths',mon:['the dark','beast']};return prog()}c0()};
