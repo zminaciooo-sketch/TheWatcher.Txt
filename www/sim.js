@@ -42,11 +42,11 @@ function newWorld(){const seed=ri(1,2e9),r=mulberry(seed);S={v:2,seed,diff:META.
  const reg=mapData().reg,sum=S.regions.map(()=>[0,0,0]);
  for(let y=0;y<MH-1;y++)for(let x=0;x<MW-1;x++){const a=reg[y*MW+x];if(a<0)continue;sum[a][0]+=x;sum[a][1]+=y;sum[a][2]++;for(const b of[reg[y*MW+x+1],reg[(y+1)*MW+x]])if(b>=0&&b!==a&&!S.regions[a].adj.includes(b)){S.regions[a].adj.push(b);S.regions[b].adj.push(a)}}
  S.regions.forEach((g,i)=>{if(sum[i][2]){g.cx=sum[i][0]/sum[i][2];g.cy=sum[i][1]/sum[i][2]}else{g.cx=g.x;g.cy=g.y}});
- const caps=shuffle(S.regions.map((g,i)=>i)).slice(0,FAC.length);
+ const caps=typeof castCaps==='function'?castCaps():shuffle(S.regions.map((g,i)=>i)).slice(0,FAC.length);
  FAC.forEach((f,i)=>{const x=mkFac(...f);S.regions[caps[i]].o=x.id;const e=freeRegion(x.id);if(e>=0)S.regions[e].o=x.id});
- for(const x of facs()){const l=mk({fac:x.id,age:ri(32,58),cls:x.kind==='kingdom'?'noble':x.kind==='church'?'priest':x.kind==='mage order'?'mage':undefined});for(const s in STATS)l.stats[s]+=ri(18,45);
+ if(typeof castSeed==='function')castSeed();else{for(const x of facs()){const l=mk({fac:x.id,age:ri(32,58),cls:x.kind==='kingdom'?'noble':x.kind==='church'?'priest':x.kind==='mage order'?'mage':undefined});for(const s in STATS)l.stats[s]+=ri(18,45);
   l.sid=pick(skPool(pick(['A','S'])));l.skill=[SK[l.sid].n,SK[l.sid].r];l.fame=60;x.leader=l.id;if(x.kind==='kingdom')l.look.head='crown';for(let i=0;i<4;i++){const m=mk({fac:x.id});bond(m,l,ri(-30,50))}}
- for(let i=0;i<7;i++)mk();const a=all();for(let i=0;i<50;i++){const x=pick(a),y=pick(a);if(x!==y)bond(x,y,ri(-55,60))}
+ for(let i=0;i<7;i++)mk();const a=all();for(let i=0;i<50;i++){const x=pick(a),y=pick(a);if(x!==y)bond(x,y,ri(-55,60))}}
  for(const p of META.packs)applyPack(p);
  say('The world opens its eyes. Five powers share one island, and none of them is content with its share.',3,[],'god')}
 function applyPack(p){if(S.packs.some(x=>x.name===p.name))return;const m={};for(const f of p.factions||[]){const x=m[f.name]=mkFac(f.name,f.color,f.kind);let g=freeRegion();if(g<0){const big=liveFacs().sort((a,b)=>lands(b)-lands(a))[0];g=S.regions.findIndex(r=>r.o===big?.id)}if(g>=0)S.regions[g].o=x.id}

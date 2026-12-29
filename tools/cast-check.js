@@ -1,0 +1,22 @@
+// Checks the cast database for mistakes: node tools/cast-check.js
+const fs=require('fs'),path=require('path'),vm=require('vm'),W=path.join(__dirname,'..','www');
+const ctx={};vm.createContext(ctx);vm.runInContext(['data.js','cast-major.js','cast-minor.js'].map(f=>fs.readFileSync(path.join(W,f),'utf8').replace("'use strict';",'')).join('\n')+';this.X={TRAITS,GOALS,CLS,REG,CAST_MAJOR,CAST_MINOR,CAST_BEATS,CAST_THREADS}',ctx);
+const {TRAITS,GOALS,CLS,REG,CAST_MAJOR,CAST_MINOR,CAST_BEATS,CAST_THREADS}=ctx.X,all=[...CAST_MAJOR,...CAST_MINOR],ids=new Set(),regs=REG.map(r=>r[0]),bad=[],E=(e,m)=>bad.push(`${e.id||'?'}: ${m}`);
+const TAGS=['encourage','tease','ask','news','flirt','gift','help','spar','chat'],TT=['child','kin','spouse','lover','friend','mentor','rival','enemy','debt'],FK=['crown','circle','banner','choir','court',''],SPOT=['hall','tavern','market','board','alley','arena','halls','inn','temple','keep','yard','barracks','green','granary','fields'],OPS=['bond','bondme','host','goal','flag','know','threat','die','fac','lead','tie'];
+for(const e of all){if(ids.has(e.id))E(e,'id used twice');ids.add(e.id)}
+const refs=(e,t)=>{for(const x of String(t).matchAll(/\[(\w+)\]/g))if(!ids.has(x[1]))E(e,'unknown [ '+x[1]+' ] in text')},ops=(e,L)=>{for(const o of L||[]){if(!OPS.includes(o[0]))E(e,'unknown deed '+o[0]);if(['bond','tie'].includes(o[0])&&(!ids.has(o[1])||!ids.has(o[2])))E(e,'deed names a stranger: '+o);if(['bondme','goal','know','die','fac','lead'].includes(o[0])&&!ids.has(o[1]))E(e,'deed names a stranger: '+o);if(o[0]==='host'&&(!FK.includes(o[1])||!FK.includes(o[2])))E(e,'bad faction in '+o);if(o[0]==='goal'&&!GOALS[o[2]])E(e,'bad goal in deed');if(o[0]==='tie'&&!TT.includes(o[3]))E(e,'bad tie type in deed')}};
+for(const e of all){const major=CAST_MAJOR.includes(e);
+ if(!e.n||!['f','m','n'].includes(e.sex)||!(e.age>0))E(e,'name, sex or age');if(!CLS[e.cls])E(e,'class '+e.cls);if(!FK.includes(e.fac||''))E(e,'faction '+e.fac);if(!regs.includes(e.home))E(e,'home '+e.home);if(!SPOT.includes(e.spot))E(e,'spot '+e.spot);
+ if(!'EDCBAS'.includes(e.rank))E(e,'rank');if(!Array.isArray(e.traits)||e.traits.some(t=>!TRAITS.includes(t)))E(e,'traits');if(!GOALS[e.goal])E(e,'goal');if(!/^\d{6}$/.test(e.t))E(e,'tendencies must be six digits');
+ for(const k of['like','hate'])for(const t of(e[k]||'').split(' ').filter(Boolean))if(!TAGS.includes(t))E(e,k+' '+t);if(!e.first||!e.past)E(e,'first and past are needed');
+ for(const s of e.ties||[]){const p=s.split(':');if(p.length!==5)E(e,'tie needs five parts: '+s);if(!ids.has(p[0].replace('!','')))E(e,'tie to a stranger: '+p[0]);if(!TT.includes(p[1]))E(e,'tie type '+p[1]);if(isNaN(+p[2]))E(e,'tie value')}
+ if(major){if(!CAST_THREADS[e.th])E(e,'story '+e.th);if(!e.role||!e.secret)E(e,'role and secret');if(!Array.isArray(e.say)||e.say.length!==3)E(e,'three lines of speech');if(!e.q||!e.q.t||!Array.isArray(e.q.c)||e.q.c.length<2)E(e,'request');
+  else{refs(e,e.q.t);for(const c of e.q.c){refs(e,c[0]);refs(e,c[1]);ops(e,c[3])}if(!e.q.c.some(c=>!/\[/.test(c[0]+c[1])))E(e,'needs one choice that depends on nobody else')}}
+ else if(typeof e.say!=='string')E(e,'one line of speech')}
+for(const b of CAST_BEATS){const e={id:'beat "'+b.t.slice(0,30)+'"'};if(!CAST_THREADS[b.th])E(e,'story');refs(e,b.t);ops(e,b.ops);for(const i of[...(b.need||[]),...(b.dead||[])])if(!ids.has(i))E(e,'needs a stranger '+i)}
+const pairs=new Set();for(const e of all)for(const s of e.ties||[]){const k=[e.id,s.split(':')[0].replace('!','')].sort().join('+');if(pairs.has(k))E(e,'tie written twice: '+k);pairs.add(k)}
+const tied=new Set();for(const e of all)for(const s of e.ties||[]){tied.add(e.id);tied.add(s.split(':')[0].replace('!',''))}const lone=all.filter(e=>!tied.has(e.id)).map(e=>e.id);
+const words=all.reduce((n,e)=>n+[e.first,e.past,e.secret,...[].concat(e.say||[]),e.q?e.q.t+e.q.c.map(c=>c[0]+' '+c[1]).join(' '):''].join(' ').split(/\s+/).length,0);
+console.log(`${CAST_MAJOR.length} great, ${CAST_MINOR.length} company (${CAST_MINOR.filter(e=>e.late).length} arrive later), ${all.reduce((n,e)=>n+(e.ties||[]).length,0)} ties, ${CAST_BEATS.length} story beats, about ${words} words.`);
+for(const r of regs)console.log(' '+r.padEnd(20)+all.filter(e=>e.home===r).map(e=>e.id).join(' '));
+if(lone.length)console.log('Tied to nobody: '+lone.join(', '));console.log(bad.length?bad.join('\n'):'No mistakes found.');process.exit(bad.length?1:0);

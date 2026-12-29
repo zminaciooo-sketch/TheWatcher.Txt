@@ -14,7 +14,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  page.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource|GPU|WebGL/.test(m.text())){errors.push('console error: '+m.text());console.log('  console error: '+m.text())}});
  page.on('dialog',d=>d.accept());
  const act=async(a,x)=>{const ok=await page.evaluate(([a,x])=>{const e=[...document.querySelectorAll(`[data-a="${a}"]`)].find(e=>x===undefined||e.dataset.x===String(x));if(!e)return false;e.click();return true},[a,x]);await page.waitForTimeout(150);return ok};
- const modals=async()=>{for(let i=0;i<8;i++){const m=await page.$('.modal button:not([disabled])');if(!m)break;await m.click();await page.waitForTimeout(150)}};
+ const modals=async()=>{for(let i=0;i<8;i++){const m=await page.$('.modal button:not([disabled])');if(!m)break;await m.click({timeout:2000}).catch(()=>{});await page.waitForTimeout(150)}};
  const battle=async(flat)=>page.evaluate(async flat=>{BT.no3d=!!flat;let res=null;
    btOpen({title:'Smoke test',A:{name:'Ours',troops:[['c2',10],['c1',6],['c2b',8],['c3c',6],['a2b',3]],heroes:[],color:'#3fb8ae'},B:{name:'Theirs',troops:[['c3',8],['c1',8],['c3b',6],['c4c',5]],heroes:[bossUnit('Ogre',200,1)],color:'#d9503e'},terrain:flat?'forest':'hill',siege:flat?{lvl:1,def:false,ladT:2}:null,done(r){res=r}});
    const three=!!BT.three;document.querySelector('[data-bt=preset][data-x=charge]').click();document.querySelector('[data-bt=begin]').click();await new Promise(r=>setTimeout(r,1500));
@@ -111,6 +111,35 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   finally{SV.bot=false;if(SV.on)svClose();clear();p.run=null;p.inv=keep.inv;m.gold=keep.gold;p.gates=keep.gates;p.n=keep.n;m.stats=keep.stats;S.relics=keep.relics;m.hp=m.mhp;draw()}});
  check(gate&&gate.open,'entering a gate opens the arena, with chests and secrets in it');check(gate.levels&&gate.found,'kills give levels and gifts, and chests can be opened');check(gate.boss&&gate.out,'the lord comes at its hour, and killing it clears the gate and brings the loot home');
  check(gate.dead&&gate.lost,'falling inside loses what was found, not the life');check(gate.ask&&gate.down&&gate.heart&&gate.relic,'a strong gate offers the stair down, and the Heart gives a relic');check(gate.pause&&gate.leave,'a gate can be paused and left');
+
+ console.log('The cast');
+ const cast=await page.evaluate(()=>{const p=S.p,m=me(),o={},clear=()=>{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;p.evolve=false;S.camp.enc=null;UI.sheets=[]},keep=JSON.stringify(S),pp0={...S.camp.pp};
+  try{MV.run=false;clear();const G=id=>castC(id);
+   o.all=CAST_MAJOR.every(e=>G(e.id))&&CAST_MINOR.filter(e=>!e.late).every(e=>G(e.id))&&CAST_MAJOR.length>=40&&CAST_MINOR.length>=60;
+   o.seats=Object.entries(FACSEAT).every(([f,r])=>{const x=facs().find(y=>y.name===f),g=S.regions.find(y=>y.n===r);return x&&g&&(S.tick>40||g.o===x.id)});
+   const al=G('aldric'),ys=G('ysolde'),ru=G('rurik'),ga=G('garrick'),gw=G('gwen');o.rank=rank(power(G('bastien')))==='S'||S.tick>8;
+   o.ties=S.cast.ties.length>150&&(!al.alive||!ys.alive||(rel(al,ys).t==='kin'&&(ys.par||[]).includes(al.id)));
+   const c=CAST_MAJOR.map(e=>G(e.id)).find(x=>x.alive&&!p.party.includes(x.id)&&castLikes(x,'ask')>=0&&castLikes(x,'gift')<0)||ys,e=castOf(c);c.know=0;c.asked=0;c.rel[m.id]={v:0,t:''};m.rel[c.id]={v:0,t:''};
+   let h=SH.char({id:c.id})[1];o.hidden=h.includes(esc(e.first))&&!h.includes(esc(e.past).slice(0,40))&&!h.includes(esc(e.secret).slice(0,40));
+   bond(m,c,30);let sc=GEN.talk({who:c.id,k:1});o.voice=sc.text.includes(e.say[1].slice(0,20));sc.choices[2].ok.run();o.told=c.know===1&&sc.choices[2].ok.text.includes(e.past.slice(0,30));
+   bond(m,c,40);sc=GEN.talk({who:c.id,k:4});sc.choices[2].ok.run();o.confided=c.know===2;h=SH.char({id:c.id})[1];o.shown=h.includes(esc(e.secret).slice(0,40))&&h.includes(esc(e.role))&&h.includes('The people in');
+   const tease=CAST_MAJOR.map(x=>G(x.id)).find(x=>x.alive&&castLikes(x,'tease')<0),lk=CAST_MAJOR.map(x=>G(x.id)).find(x=>x.alive&&castLikes(x,'tease')>0);o.taste=GEN.talk({who:tease.id,k:1}).choices[1].ok.fx.bond<0&&GEN.talk({who:lk.id,k:1}).choices[1].ok.fx.bond>0;
+   /* every request can be asked and every answer given */
+   let bad=[];for(const x of CAST_MAJOR){const w=G(x.id);if(!w.alive)continue;const q=sceneEv({gen:'castq',who:w.id});if(!q||q.choices.length<2){bad.push(x.id);continue}for(const ch of q.choices){try{fillRaw(ch.ok.text,w);fx(ch.ok.fx,w);ch.ok.run();clear()}catch(err){bad.push(x.id+': '+err.message)}}}o.asks=bad.length?bad.join(' | '):true;
+   S=JSON.parse(keep);return o}
+  finally{S=JSON.parse(keep);Object.assign(S.camp.pp,pp0);for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];draw()}});
+ if(!(cast.all&&cast.seats&&cast.ties&&cast.rank))console.log(JSON.stringify(cast));check(cast.all&&cast.seats&&cast.ties&&cast.rank,'the world is peopled by the cast, in their seats, with their ties');check(cast.hidden&&cast.voice&&cast.told&&cast.confided&&cast.shown,'a past is told to a friend and a secret to a confidant');
+ check(cast.taste,'what lands with one person falls flat with another');check(cast.asks===true,'every one of the great has a request that can be asked and answered'+(cast.asks===true?'':': '+cast.asks));
+ const cast2=await page.evaluate(()=>{const p=S.p,m=me(),o={},keep=JSON.stringify(S),G=id=>castC(id),clear=()=>{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[]};
+  try{MV.run=false;clear();const pp=S.camp.pp,gw=G('gwen');if(gw.alive&&!lordParty(gw)){gw.loc=gw.home;const v=site('v'+gw.home+'a');pp.in='m'+gw.home;o.village=!v||(!nearMe(gw)&&(pp.in=v.id,nearMe(gw)))}else o.village=true;
+   const pair=S.cast.ties.map(t=>[t,G(t.a),G(t.b)]).find(([t,a,b])=>a.alive&&b.alive&&['kin','child','friend'].includes(t.type)&&t.v>=40&&!t.hid&&a.id!==S.me&&b.id!==S.me&&!p.party.includes(a.id)&&!p.party.includes(b.id));
+   if(pair){const[t,a,b]=pair;b.rel[m.id]={v:20,t:''};m.rel[b.id]={v:20,t:''};kill(a,'a test',m,true);o.grief=!a.alive&&rel(b,m).v<=-30&&b.emo.grief>30}else o.grief=true;
+   const sp=CAST.map(e=>G(e.id)).find(c=>c&&c.alive&&tend(c,'honor')>=6&&tend(c,'bold')>=5),v=adults().find(x=>x!==sp&&x.id!==S.me&&!x.cid);let spared=0;if(sp&&v){for(let i=0;i<40;i++){v.alive=true;if(!kill(v,'x',sp))spared++}v.alive=true}o.mercy=!sp||spared>20;
+   const n0=S.log.length,e0=[];const on=e=>e0.push(e.message);addEventListener('error',on);m.safe=true;for(let i=0;i<24;i++){worldTick();clear();S.p.queue=[]}removeEventListener('error',on);o.err=e0.join(';');
+   o.beats=Object.values(S.cast.log).reduce((n,L)=>n+L.length,0);o.story=castStories().includes('The Empty Chair');o.lines=S.log.length-n0;return o}
+  finally{S=JSON.parse(keep);for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];draw()}});
+ check(cast2.village,'a villager is found in the village, not the castle');check(cast2.grief&&cast2.mercy,'a death is felt by those who were close, and the honourable spare the beaten');
+ check(!cast2.err&&cast2.beats>=6&&cast2.story,'six years of seasons move every story forward'+(cast2.err?': '+cast2.err:` (${cast2.beats} beats)`));
 
  console.log('Food and guilds');
  const life=await page.evaluate(()=>{const p=S.p,m=me(),o={},keep={food:p.food,gold:m.gold,stats:clone(m.stats),hp:m.hp,gl:p.gl,inv:p.inv.slice(),tier:p.tier,n:clone(p.n),quests:p.quests},clear=()=>{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;p.evolve=false;S.camp.enc=null;UI.sheets=[]};

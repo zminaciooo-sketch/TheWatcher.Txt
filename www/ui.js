@@ -131,7 +131,7 @@ do(){const m=me(),p=S.p,d=p.acts<1?'disabled':'',f=F(m.fac),lead=f&&f.leader===m
   :`<p class="dim">Join a faction from the Realm page${p.tier>=2?', or raise your own':''}.</p>`}${!lead&&p.tier>=2?a('Raise your own banner','300 gold and a patch of free land','found'):''}
  <h3>In the dark</h3>${a('Pick a pocket','Agility. Gold if it works, bruises if not','pick')}${a('Take a contract','Gold up front to kill a stranger','contract','bad')}
  ${cal||p.tier>=5?`<h3>Destiny</h3>${cal?a(`Face ${esc(cal.name)}`,`Power ${num(power(cal))}, at ${esc(S.regions[cal.loc].n)}`,'cal','bad'):''}${p.tier>=5&&p.gods<3?a('Challenge heaven',`${GODS[p.gods][0]}, power ${num(GODS[p.gods][1])}`,'god','bad'):''}`:''}`]},
-world(){const t=UI.wtab,m=me(),tabs=`<div class="seg">${[['people','People'],['realm','Realm'],['ten','The Ten'],['log','Chronicle']].map(([k,n])=>b(n,'wtab',k,t===k?'on':'')).join('')}</div>`;let h=tabs;
+world(){const t=UI.wtab,m=me(),tabs=`<div class="seg">${[['people','People'],['realm','Realm'],['ten','The Ten'],['stories','Stories'],['log','Chronicle']].map(([k,n])=>b(n,'wtab',k,t===k?'on':'')).join('')}</div>`;let h=tabs;
  if(t==='people'){const q=UI.filter.toLowerCase(),L=all().filter(c=>c.name.toLowerCase().includes(q)||(F(c.fac)?.name||'').toLowerCase().includes(q)||(CLS[c.cls]?.n||'').toLowerCase().includes(q)).sort((a,z)=>z.alive-a.alive||z.fav-a.fav||power(z)-power(a));
   h+=`<div class="row" style="flex-wrap:nowrap"><input id="find" placeholder="Search name, class or faction" aria-label="Search people" value="${esc(UI.filter)}">${m?'':b('Create','create','','go','style="flex:none"')}</div><p class="dim">${alive().length} living, ${all().length-alive().length} remembered dead.</p><div id="plist">${L.slice(0,60).map(c=>person(c)).join('')||'<p>Nobody by that name.</p>'}</div>`}
  else if(t==='realm'){const mine=m&&F(m.fac)?.leader===m.id?F(m.fac):null,g=S.regions[UI.sel];
@@ -143,6 +143,7 @@ world(){const t=UI.wtab,m=me(),tabs=`<div class="seg">${[['people','People'],['r
    ${m?'':`<div class="row" style="flex-wrap:nowrap"><input data-fn="${f.id}" value="${esc(f.name)}" aria-label="Faction name"><input type="color" data-fc="${f.id}" value="${f.color}" aria-label="Faction colour"></div>`}</details>`).join('')}`}
  else if(t==='ten'){const L=adults().sort((a,z)=>power(z)-power(a)).slice(0,10);h+=`<h3 style="margin-top:6px">The Heavenly Ten</h3><p class="dim">The ten strongest people alive, as the taverns rank them.</p>${L.map((c,i)=>person(c,`Seat ${i+1} · power ${num(power(c))} · ${esc(c.skill[0])}`)).join('')}
   <h3>Lost to history</h3>${all().filter(c=>!c.alive&&!c.cal).sort((a,z)=>power(z)-power(a)).slice(0,5).map(c=>person(c,`Died ${c.died}: ${esc(c.cause||'')}`)).join('')||'<p class="dim">Nobody of note has died yet.</p>'}`}
+ else if(t==='stories'&&typeof castStories==='function')h+=castStories();
  else{h+=`<p class="dim">The great events of this world.</p>`+(S.annals.slice(-80).reverse().map(e=>`<p><small>${SEASON[e.s]} ${e.y}</small><br>${esc(e.t)}</p>`).join('')||'<p>History has not started yet.</p>')}
  return['The world',h]},
 char(s){const c=C(s.id);if(!c)return['Gone','<p>Nobody remembers this person.</p>'];const m=me(),p=S.p,self=m===c,R=Object.keys(c.rel).map(i=>[C(i),c.rel[i]]).filter(x=>x[0]&&(Math.abs(x[1].v)>24||x[1].t)).sort((a,z)=>Math.abs(z[1].v)-Math.abs(a[1].v)).slice(0,10),

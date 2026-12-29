@@ -270,3 +270,23 @@ The owner asked for two step-ups: settlements you walk around in (inspiration: t
 - Not done: more than one arena shape, walls or rooms inside, enemy kinds per gate type, sound, real art, the Tower as an arena, saving mid-run (closing the app at a gate puts you back at its mouth to start again).
 
 Checks: `tools/smoke.js` has "Walking a town" and "A gate, survived"; all pass.
+
+## The cast: a database of people, their ties, tendencies and stories (branch `claude/dreamy-fermat-z4cp9o`)
+
+The owner asked for depth: "real connections, the world needs to feel alive", a database of back stories and behaviour tendencies for at least 40 characters who matter to the over-arching stories and at least 60 more general companions, which is also where new characters will be added from now on.
+
+**Where it lives.** `www/cast-major.js` (40 people, the six stories, the story beats) and `www/cast-minor.js` (61 people) are data only; the field list is in the comment at the top of the first. `www/cast.js` is the engine. `node tools/cast-check.js` validates the data (unknown names, bad ties, a request nobody can answer); run it after every edit. `node tools/cast-book.js` writes `reports/Cast.md`, the whole cast as a readable book; regenerate it rather than editing it.
+
+**The six stories** (`CAST_THREADS`): The Empty Chair (the Crown's succession), What the Ninth Gate Was (the Circle opened the first gate), The Unpaid Contract (the Red Banner and Redwater Ford), The Second Dawn (the Choir's silence and the drowned abbey), The Ledger (the Hollow Court's book), The Door (what the gates and the Tower are for). They cross on purpose: the king's hidden son is a Banner lieutenant whose name is on a stolen Ledger page; the looting behind the torn contract was seen by a sergeant who is now the Choir's gatekeeper; the hermit who was strongest under heaven was the ninth of the nine.
+
+**What the engine does.**
+- A new world is peopled by the cast (`castSeed`, called from `newWorld`), plus eight strangers. The five powers now start in the seats their names imply (`castCaps`). Strength is set to the middle of each person's rank. Ten people marked `late` arrive in later seasons, asking after someone. A save from before the cast gets them as arrivals (`castEnsure`).
+- **Ties** (207) are set both ways at the start, drift back toward what was written, and produce small events each season (`TIEBEAT`), shown in the chronicle more often when you are close to either person. Hidden ties (`!`) show only after one of the pair confides in you.
+- **Knowing someone.** Their page shows what anyone can see. Asking about their life in Talk tells you their past at bond 25 and their secret at bond 60 (`c.know` 0, 1, 2). Tendencies and their role in a story appear as you learn. The page also remembers how you met and what you have done together (`c.pm`).
+- **Tendencies** (six digits: bold, warm, honour, greed, roam, grudge) and likes/dislikes change: how much each kind of attention is worth to them, in Talk and in Help, Gift, Spar and idle talk; who will join you (the honourable refuse a cruel master and leave one; nobody follows someone far weaker than themselves; the company join at bond 22); how they fight beside you; whether they start or accept duels; whether they kill someone they have beaten; how often they leave home; how long a wrong lasts.
+- **Requests.** Each of the 40 asks one thing of you once they have told you their past and trust you (bond 45, in person). The choices change the stories through `castOps` (bonds between other people, hostility between powers, flags the beats read).
+- **Stories move without you.** `CAST_BEATS` play in order, a year or two apart, unless a choice of yours set the flag that prevents one. World > Stories shows each story, what has happened in it, and the people in it you have met.
+- **Death.** The cast are hard to kill by accident; two people in the same unfinished story cannot kill each other. When one dies, the people close to them grieve, and if someone did it, some of them come for the killer.
+- **Place.** People stay in their own town or village when at home, stand at their own door in the walking view, and companions speak up when you bring them home or near someone they are tied to.
+
+**Not done, in rough order of value.** Looks are still random (a `look` field is read if given; nobody has one yet). Requests are one per person and do not chain. The stories have no endings of their own: beats stop and the world carries on. Nothing in a gate arena refers to the cast yet (Kestrel's brother, Ivo's heart). The company have no requests. Children and marriages of cast members are left to the old simulation.

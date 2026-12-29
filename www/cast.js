@@ -1,0 +1,169 @@
+'use strict';
+/* The cast, alive. Reads cast-major.js and cast-minor.js and makes those people real in a world:
+   seeds them with their homes, factions and ties; makes their tendencies matter (in the world and toward you);
+   lets you learn their past by growing close; gives each great one a request; and moves the six stories forward.
+   Everything a save needs is in S.cast and on the characters themselves (c.cid, c.know, c.asked, c.pm). */
+const CAST=[...CAST_MAJOR.map(e=>(e.major=1,e)),...CAST_MINOR],CASTI=Object.fromEntries(CAST.map(e=>[e.id,e])),
+ FACK={crown:'Crown of Halvern',circle:'Ashen Circle',banner:'Red Banner',choir:'Choir of Dawn',court:'Hollow Court'},
+ FACSEAT={'Crown of Halvern':'Halvern Keep','Ashen Circle':'Ashen Spire','Red Banner':'Redwater Ford','Choir of Dawn':'Dawn Chapel','Hollow Court':'Cinder Row'},
+ CRANK={E:50,D:110,C:200,B:340,A:580,S:1050},CFAME={E:0,D:2,C:8,B:20,A:45,S:80},
+ TEND=['bold','warm','honor','greed','roam','grudge'],TIEW={child:'kin',kin:'kin',spouse:'spouse',lover:'lover'},
+ TIEN={child:['child','parent'],kin:['kin','kin'],spouse:['spouse','spouse'],lover:['lover','lover'],friend:['friend','friend'],mentor:['teacher','student'],rival:['rival','rival'],enemy:['enemy','enemy'],debt:['creditor','debtor']};
+const castOf=c=>c&&c.cid?CASTI[c.cid]:null,castC=id=>S&&S.cast&&S.cast.ids[id]?C(S.cast.ids[id]):null,castName=id=>castC(id)?.name||CASTI[id]?.n||'someone',
+ tend=(c,k)=>{const e=castOf(c);return e?+e.t[TEND.indexOf(k)]:5},castFac=k=>facs().find(f=>f.name===FACK[k]),regByName=n=>Math.max(0,S.regions.findIndex(r=>r.n===n)),
+ castFill=t=>String(t).replace(/\[(\w+)\]/g,(m,id)=>CASTI[id]?castName(id):m),castRefs=t=>[...String(t).matchAll(/\[(\w+)\]/g)].map(x=>x[1]).filter(id=>CASTI[id]);
+/* the five seats of power sit where their names say. Called by newWorld */
+function castCaps(){return FAC.map(f=>regByName(FACSEAT[f[0]]))}
+function castMk(e){const f=e.fac?castFac(e.fac):null,c=mk({name:e.n,sex:e.sex,age:e.age,cls:e.cls,fac:f?.id,traits:e.traits,goal:e.goal});
+ const pool=skPool(e.rank==='E'?'D':e.rank);if(pool.length){c.sid=pick(pool);c.skill=[SK[c.sid].n,SK[c.sid].r]}
+ /* strength is set to the middle of their rank, keeping the shape their class gave them */
+ const want=(CRANK[e.rank]||110)*(e.age<16?.5:1)*(.97+rnd()*.12),k0=Math.max(.2,(want-(RANKB[c.skill[1]]||0))/Math.max(1,basePower(c)-(RANKB[c.skill[1]]||0)));for(const k in c.stats)c.stats[k]=Math.max(3,Math.round(c.stats[k]*k0));
+ if(e.look)c.look=normLook({...c.look,...e.look},c.sex,c.cls);else if(e.age>=56)c.look.hair=e.age>=66?'#e6e2da':'#a59f98';
+ c.cid=e.id;c.fac0=c.fac;c.home=c.loc=regByName(e.home);c.fame=CFAME[e.rank]||0;c.know=0;c.gold+=tend(c,'greed')*15;S.cast.ids[e.id]=c.id;if(e.lead&&f&&!S.cast.late){f.leader=c.id;if(f.kind==='kingdom')c.look.head='crown'}return c}
+/* ties: written once, held both ways */
+function castTies(only){for(const e of CAST)for(const s of e.ties||[]){let[b,type,v,la,lb]=s.split(':');const hid=b[0]==='!';if(hid)b=b.slice(1);if(only&&e.id!==only&&b!==only)continue;
+  const A=castC(e.id),B=castC(b);if(!A||!B||S.cast.ties.some(t=>t.a===e.id&&t.b===b))continue;S.cast.ties.push({a:e.id,b,type,v:+v,la,lb,hid:hid?1:0});
+  A.rel[B.id]={v:+v,t:hid?'':TIEW[type]||''};B.rel[A.id]={v:+v,t:hid?'':TIEW[type]||''};if(type==='child'&&!hid)B.par=[...(B.par||[]),A.id].slice(0,2)}}
+const tiesOf=id=>S.cast.ties.filter(t=>t.a===id||t.b===id).map(t=>t.a===id?{o:t.b,l:t.la,r:t.lb,t}:{o:t.a,l:t.lb,r:t.la,t});
+function castInit(){S.cast={ids:{},ties:[],flags:{},beat:{},next:{},log:{},said:{}};for(const th in CAST_THREADS){S.cast.beat[th]=0;S.cast.next[th]=S.tick+ri(3,9)}}
+/* a new world: the cast is its people. A handful of strangers are added so that not everyone has a file */
+function castSeed(){castInit();for(const e of CAST)if(!e.late)castMk(e);castTies();for(const f of facs())if(!f.leader)succeed(f);
+ for(let i=0;i<8;i++)mk();const a=all();for(let i=0;i<60;i++){const x=pick(a),y=pick(a);if(x!==y&&!rel(x,y).v)bond(x,y,ri(-30,35))}}
+/* a world from before the cast existed: they arrive */
+function castEnsure(){if(!S||S.cast)return;castInit();S.cast.late=1;for(const e of CAST)if(!e.late)castMk(e);castTies();say('Word spreads of people nobody had thought to mention before. The island is more crowded than it looked.',2,[],'god')}
+/* ---------- deeds: what choices and story beats can do ---------- */
+function castOps(L){for(const[op,a,b,d,x]of L||[]){const A=castC(a),B=castC(b);
+  if(op==='bond'&&A&&B){bond(A,B,d);const t=S.cast.ties.find(t=>(t.a===a&&t.b===b)||(t.a===b&&t.b===a));if(t)t.v=clamp(t.v+d,-100,100)}
+  else if(op==='bondme'&&A&&me())bond(me(),A,b)
+  else if(op==='host'){const f=castFac(a),g=castFac(b);if(f&&g)f.host[g.id]=g.host[f.id]=clamp((f.host[g.id]||20)+d,0,100)}
+  else if(op==='goal'&&A&&GOALS[b]){A.goal=b;A.goal0=b}
+  else if(op==='flag')S.cast.flags[a]=b
+  else if(op==='know'&&A)A.know=Math.max(A.know||0,b)
+  else if(op==='threat')S.threat=clamp(S.threat+a,0,99)
+  else if(op==='die'&&A&&A.alive)kill(A,b,null,true)
+  else if(op==='fac'&&A)A.fac=A.fac0=b?castFac(b)?.id||null:null
+  else if(op==='lead'&&A){const f=castFac(b);if(f&&lands(f)&&A.alive){A.fac=A.fac0=f.id;f.leader=A.id}}
+  else if(op==='tie'&&A&&B){let t=S.cast.ties.find(t=>(t.a===a&&t.b===b)||(t.a===b&&t.b===a));if(!t){t={a,b,la:TIEN[d][0],lb:TIEN[d][1]};S.cast.ties.push(t)}else if(t.type!==d){t.la=TIEN[d][0];t.lb=TIEN[d][1]}t.type=d;t.v=x;t.hid=0;A.rel[B.id]={v:x,t:TIEW[d]||''};B.rel[A.id]={v:x,t:TIEW[d]||''}}}}
+/* ---------- who they are, in words ---------- */
+function tendText(c){const e=castOf(c),T=k=>tend(c,k),L=[];if(!e)return'';
+ L.push(T('warm')>=7?'Warms to people quickly':T('warm')<=3?'Slow to let anyone close':'');L.push(T('bold')>=8?'Would rather fight than wait':T('bold')<=2?'Avoids a fight when there is any other way':'');
+ L.push(T('honor')>=7?'Judges you by what you have done to others':T('honor')<=2?'Does not much care how you came by it':'');L.push(T('greed')>=7?'Notices what a thing cost':T('greed')<=1?'Cannot be bought':'');
+ L.push(T('roam')>=6?'Seldom in one place for long':T('roam')<=1?'Almost never leaves home':'');L.push(T('grudge')>=7?'Does not forget a wrong':T('grudge')<=2?'Forgives easily':'');
+ const W={encourage:'being encouraged',tease:'being teased',ask:'being asked about themselves',news:'trading news',flirt:'being flirted with',gift:'gifts',help:'being helped',spar:'a bout in the yard',chat:'idle talk'},list=s=>(s||'').split(' ').filter(Boolean).map(k=>W[k]).filter(Boolean);
+ const li=list(e.like),ha=list(e.hate);return L.filter(Boolean).join('. ')+'.'+(li.length?` Likes ${li.join(', ')}.`:'')+(ha.length?` Has no patience for ${ha.join(' or ')}.`:'')}
+const castLikes=(c,k)=>{const e=castOf(c);return e?(' '+(e.like||'')+' ').includes(' '+k+' ')?1:(' '+(e.hate||'')+' ').includes(' '+k+' ')?-1:0:0};
+function tieVisible(t){if(!t.hid)return true;const a=castC(t.a),b=castC(t.b);return(a?.know||0)>=2||(b?.know||0)>=2}
+function castBlock(c){const e=castOf(c),m=me();if(!e)return'';const k=m?c.know||0:2,P=sub(c),pm=c.pm,th=e.th&&CAST_THREADS[e.th];
+ const ties=tiesOf(e.id).filter(x=>tieVisible(x.t)&&castC(x.o)).map(x=>{const o=castC(x.o);return b(`${esc(o.name)}<small>${esc(cap(x.l))}${o.alive?'':' · dead'}</small>`,'open',o.id)}).join('');
+ return`<div class="card castcard">${e.major&&k>=2?`<p><span class="pill">${esc(e.role)}</span>${th?` ${b(esc(th.n),'stories','','link')}`:''}</p>`:''}<p>${esc(e.first)}</p>
+ ${k>=1?`<p>${esc(e.past)}</p>`:m?`<p class="dim">You do not know ${P[1]} well enough to have heard more. Ask about ${P[2]} life when you are closer.</p>`:''}
+ ${e.secret?k>=2?`<p><em>${esc(e.secret)}</em></p>`:k>=1?`<p class="dim">There is something ${P[0]} ${P[0]==='they'?'are':'is'} not saying.</p>`:'':''}
+ ${k>=1?`<p class="dim">${esc(tendText(c))}</p>`:''}${ties?`<h3>The people in ${P[2]} life</h3><div class="grid">${ties}</div>`:''}
+ ${m&&pm?`<p class="dim">You met in ${SEASON[pm.s]} ${pm.y} at ${esc(pm.at)}.${pm.talk?` You have talked ${pm.talk} time${pm.talk>1?'s':''}.`:''}${pm.trav?` You have travelled together for ${pm.trav} season${pm.trav>1?'s':''}.`:''}${pm.spar?` You have crossed blades ${pm.spar} time${pm.spar>1?'s':''}, as friends.`:''}${pm.gift?` You have brought ${P[1]} ${pm.gift} gift${pm.gift>1?'s':''}.`:''}</p>`:''}</div>`}
+function castMet(c){if(!c||c.pm||!S.p)return;const pp=S.camp?.pp;c.pm={y:year(),s:S.tick%4,at:pp&&pp.in&&site(pp.in)?site(pp.in).n:S.regions[c.loc]?.n||'the road'}}
+{const c0=SH.char;SH.char=function(s){const r=c0(s),c=C(s.id);if(!S.cast||!c||!c.cid||c===me())return r;if(me()&&c.alive&&nearMe(c))castMet(c);const i=r[1].indexOf('<p>Wants to ');r[1]=i>=0?r[1].slice(0,i)+castBlock(c)+r[1].slice(i):r[1]+castBlock(c);return r}}
+/* ---------- the stories page ---------- */
+function castStories(){if(!S.cast)return'<p class="dim">This world has no stories of its own yet.</p>';let h='<p class="dim">What the island is quietly about. You learn more of each by knowing the people in it.</p>';
+ for(const th in CAST_THREADS){const T=CAST_THREADS[th],M=CAST_MAJOR.filter(e=>e.th===th).map(e=>[e,castC(e.id)]).filter(x=>x[1]),deep=!me()||M.some(x=>(x[1].know||0)>=2),met=M.filter(x=>!me()||x[1].pm||(x[1].know||0)>0),L=S.cast.log[th]||[];
+  h+=`<details ${L.length||met.length?'open':''}><summary><strong>${esc(T.n)}</strong></summary><p>${deep?esc(T.d):'<span class="dim">You have only heard the surface of this.</span>'}</p>
+  ${L.slice(-6).map(x=>`<p><small>${SEASON[x[1]]} ${x[0]}</small><br>${esc(x[2])}</p>`).join('')}${met.length?`<div class="grid">${met.map(([e,c])=>b(`${esc(c.name)}<small>${(c.know||0)>=2||!me()?esc(e.role):c.alive?'Someone in it':'Dead'}</small>`,'open',c.id)).join('')}</div>`:'<p class="dim">You have met nobody who is part of it.</p>'}</details>`}return h}
+/* ---------- talking: their voice, their past, what lands and what does not ---------- */
+{const t0=GEN.talk;GEN.talk=function(q){const sc=t0(q),c=C(q.who),e=castOf(c),m=me();if(!e||!sc)return sc;const v=rel(m,c).v,P=sub(c),tier=v>=60?2:v>=25?1:0,line=Array.isArray(e.say)?e.say[Math.min(tier,e.say.length-1)]:e.say;
+  if(line&&q.k%3!==0)sc.text=sc.text.replace(/"[^"]*"$/,'"'+line+'"');const tags=['encourage','tease','ask','news','flirt'];
+  sc.choices.forEach((ch,i)=>{const tag=tags[i],lk=castLikes(c,tag),f=ch.ok.fx||(ch.ok.fx={});
+   if(lk>0)f.bond=Math.round((f.bond||5)*1.6)+2;else if(lk<0){f.bond=-Math.abs(Math.round((f.bond||6)*.6))-2;ch.ok.text=tag==='ask'?`{Who} looks at you for a moment. "I would rather not." The subject is closed, and so, a little, are {they}.`:tag==='tease'?`{Who} does not find it funny, and lets you see that.`:tag==='encourage'?`"I did not ask to be handled," {they} say.`:tag==='flirt'?`{Who} lets the silence answer for {them}. It is a thorough answer.`:`{Who} has no interest in gossip and says so.`;delete ch.check;delete ch.bad}
+   if(f.bond>0)f.bond=Math.max(1,Math.round(f.bond*(.6+tend(c,'warm')*.08)))});
+  const ask=sc.choices[2];if(ask&&castLikes(c,'ask')>=0){const k=c.know||0,after=v+(ask.ok.fx?.bond||0);
+   if(k<1&&after>=25){ask.ok.text=`{Who} is quiet for a while, and then, without being pressed, tells you. ${e.past}`;ask.ok.fx={bond:12,wit:1};ask.ok.run=()=>{c.know=1;return'You know '+P[1]+' better now'}}
+   else if(k===1&&e.secret&&after>=60){ask.ok.text=`{Who} makes sure the door is shut. "I have not said this to anyone." ${e.secret}`;ask.ok.fx={bond:15,wit:2};ask.ok.run=()=>{c.know=2;return P[0]==='they'?'They have confided in you':cap(P[0])+' has confided in you'}}
+   else if(k<1)ask.ok.text=`"${e.major?'That is a long story, and I do not know you':'Not much to tell. Not yet, anyway'}," {they} say, not unkindly.`;
+   else if(k===1&&e.secret)ask.ok.text=`{They} tell you a little more about the old days. There is a place in the story {they} step around, every time.`}
+  else if(ask&&castLikes(c,'ask')<0&&v>=(c.know?70:35)&&(c.know||0)<(e.secret?2:1)){const k=c.know||0;ask.ok.text=k?`{Who} is silent so long you think {they} will not answer. Then: ${e.secret}`:`"You keep asking," {they} say. "Fine." ${e.past}`;ask.ok.fx={bond:6};ask.ok.run=()=>{c.know=k+1;return''}}
+  return sc}}
+/* the one thing each of the great will ask of you */
+GEN.castq=function(q){const c=C(q.who),e=castOf(c);if(!c||!e||!e.q)return null;const ok=t=>castRefs(t).every(id=>castC(id)?.alive);
+ const ch=e.q.c.filter(x=>ok(x[0])&&ok(x[1])&&(x[3]||[]).every(o=>o[0]!=='bond'&&o[0]!=='tie'||(castC(o[1])&&castC(o[2])))).map(x=>({t:castFill(x[0]),ok:{text:castFill(x[1]),fx:{...(x[2]||{})},run(){castOps(x[3]);return''}}}));
+ return{id:'castq',title:c.name,text:castFill(e.q.t),choices:ch}};
+function castAsk(){const m=me(),p=S.p;if(!S.cast||!m||S.tick<(S.cast.askT||0))return null;const L=alive().filter(c=>c.cid&&!c.asked&&CASTI[c.cid]?.q&&(c.know||0)>=1&&rel(m,c).v>=45&&nearMe(c));if(!L.length)return null;const c=L.sort((a,z)=>rel(m,z).v-rel(m,a).v)[0];c.asked=1;S.cast.askT=S.tick+2;return{gen:'castq',who:c.id}}
+{const n0=nextScene;nextScene=function(){castEnsure();const q=castAsk();if(q&&sceneEv(q)){S.p.scene=q;return}return n0()}}
+/* ---------- dealing with them: what lands, what they remember, who will travel with you ---------- */
+{const s0=soc;soc=function(a,id){const c=C(id),e=castOf(c),m=me(),p=S.p;if(!e||!c||busy()||p.acts<1)return s0(a,id);castMet(c);const tag={talk0:'chat',gift:'gift',help:'help',spar:'spar'}[a],v0=rel(m,c).v,pm=c.pm;
+  if(a==='party'&&!p.party.includes(id)){if(power(c)>power(m)*2.5&&v0<70)return UI.toast(`${c.name.split(' ')[0]} is not ready to follow someone ${sub(c)[0]} would have to carry`);if(tend(c,'honor')>=7&&m.karma<-25)return UI.toast(`${c.name.split(' ')[0]} will not travel with someone of your reputation`);
+   if(!e.major&&v0>=22&&v0<40&&p.party.length<3&&c.age>=16&&!isLeader(c)){p.acts--;p.party.push(id);bond(m,c,8);const t=`${c.name} looks you over. "${e.say}" ${cap(sub(c)[0])} ${sub(c)[0]==='they'?'fetch':'fetches'} ${sub(c)[2]} things.`;note(t);res(c.name,t,'Joined your party');return prog()}}
+  s0(a,id);if(a==='talk'||a==='talk0')pm.talk=(pm.talk||0)+1;if(a==='gift')pm.gift=(pm.gift||0)+1;if(a==='spar')pm.spar=(pm.spar||0)+1;
+  const d=rel(m,c).v-v0,r=p.result;if(!tag||!c.alive)return;let x=0,why='';const lk=castLikes(c,tag),first=c.name.split(' ')[0];
+  if(a==='spar'&&!d){x=lk>0?8:lk<0?-6:tend(c,'bold')>=7?4:0;why=x>0?`${first} enjoyed that`:x<0?`${first} did not want to fight you`:''}
+  else if(d>0){if(lk>0){x=Math.round(d*.6);why=`${first} is glad of it`}else if(lk<0){x=-Math.round(d*1.4);why=a==='gift'?`${first} does not care for presents`:a==='help'?`${first} did not want help`:`${first} has no patience for small talk`}
+   else{x=Math.round(d*(.6+tend(c,'warm')*.08))-d;if(a==='gift'||a==='help')x+=Math.round(d*(tend(c,'greed')-4)*.06);why=x>2?`${first} warms to you easily`:x<-2?`${first} is slow to warm`:''}}
+  if(x){bond(m,c,x);if(r&&why)r.n=(r.n?r.n+' · ':'')+`${why} (${x>0?'+':''}${x})`}}}
+/* in your party the bold hit harder and the careful last longer */
+{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(c&&c.cid&&c.id!==S.me){const B=tend(c,'bold');if(B>=7)u.atk*=1+(B-6)*.03;else if(B<=3){u.mhp=Math.round(u.mhp*(1+(4-B)*.04));u.hp=Math.min(u.mhp,Math.round(u.hp*(1+(4-B)*.04)))}}return u}}
+/* where they are: at home they keep to their own place in it, and stand at their own door */
+const castSiteId=c=>{const e=castOf(c);if(!e||c.loc!==c.home)return null;const v=e.vil&&site('v'+c.home+'a');return v?v.id:'m'+c.home};
+{const n0=nearMe;nearMe=function(c){const r=n0(c);if(!r||!c||!c.cid||!S.cast||!S.p||c.id===S.me||S.p.party.includes(c.id)||c.id===S.p.held)return r;if(typeof lordParty==='function'&&lordParty(c))return r;if(['spouse','lover'].includes(rel(me(),c).t))return r;const s=castSiteId(c),pp=S.camp.pp;return!s||!pp.in||pp.in===s}}
+{const w0=whereIs;whereIs=function(c){const s=c&&c.cid&&!(typeof lordParty==='function'&&lordParty(c))?castSiteId(c):null;return s&&site(s)?site(s).n:w0(c)}}
+{const r0=A.rideto;A.rideto=function(id){const c=C(id),s=c&&c.cid&&!lordParty(c)?castSiteId(c):null;if(s&&site(s)){UI.sheets=[];goSite(s);MV.run=true;MV.follow=true;return draw()}return r0.call(A,id)}}
+if(typeof wkPeople==='function'){const w0=wkPeople;wkPeople=function(s){w0(s);const r=mulberry(wkHash(s.id+'c')||1);for(const n of WK.N){const c=C(n.id),e=castOf(c);if(!e||n.lord||c.loc!==c.home)continue;const B=WK.L.B.find(b=>b.id===e.spot);if(!B||!B.door)continue;
+   n.hx=n.x=n.tx=clamp(B.door.x+(r()-.5)*(B.id==='keep'||B.id==='hall'?170:80),40,WK.L.W-40);n.hy=n.y=n.ty=clamp(B.door.y+16+r()*(B.id==='keep'||B.id==='hall'?70:30),40,WK.L.H-40);n.stay=1}}}
+/* companions notice where they are */
+const HOMELINE=['I know every stone of this place.','Home. It is smaller every time.','Mind the third step by the well. Nobody ever fixes it.','If anyone here asks, I have been behaving.','I did not think I would see this place again so soon.'];
+if(typeof siteOpen==='function'){const o0=siteOpen;siteOpen=function(id){o0(id);const s=site(id),p=S.p;if(!s||!p||!S.cast)return;for(const c of p.party.map(C)){const e=castOf(c);if(!e||!c.alive)continue;const key=c.cid+':'+id;if((S.cast.said[key]||-99)>S.tick-8)continue;
+   const here=tiesOf(e.id).map(x=>[x,castC(x.o)]).find(([x,o])=>o&&o.alive&&o.id!==S.me&&!p.party.includes(o.id)&&tieVisible(x.t)&&castSiteId(o)===id),first=c.name.split(' ')[0];
+   if(here){S.cast.said[key]=S.tick;const[x,o]=here,v=rel(c,o).v;UI.toast(`${first}: "${o.name.split(' ')[0]} is here. ${v>=30?'I should like to see '+sub(o)[1]+'.':v<=-30?'Keep me away from '+sub(o)[1]+'.':'We have things to say to each other.'}"`)}
+   else if(s.reg===c.home&&castSiteId({...c,loc:c.home})===id){S.cast.said[key]=S.tick;UI.toast(`${first}: "${HOMELINE[(wkHash?wkHash(key):0)%HOMELINE.length]}"`)}}}}
+/* ---------- death: the great are hard to kill by accident, and nobody dies unnoticed ---------- */
+/* who will fight, and who will not: the careful do not start duels, the meek decline them */
+{const d0=duel;duel=function(a,b,why){if(S.cast&&a.id!==S.me&&b.id!==S.me&&!a.cal&&!b.cal){if(a.cid&&tend(a,'bold')<=4)return;if(b.cid&&tend(b,'bold')<=2){if(rnd()<.3)say(`${b.name} declines a challenge from ${a.name}, and does not seem to mind what is said about it.`,1,[b.id,a.id]);bond(a,b,-5);return}}return d0(a,b,why)}}
+const castStoryOpen=e=>e&&e.major&&S.cast&&(S.cast.beat[e.th]||0)<CAST_BEATS.filter(x=>x.th===e.th).length;
+{const k0=kill;kill=function(c,why,by,force){const e=castOf(c);
+  if(c&&c.alive&&!force&&S.cast&&by&&by.cid&&by.id!==S.me&&!c.cal){const tied=e&&tiesOf(e.id).some(x=>x.o===by.cid);
+   if((tied&&(castStoryOpen(e)||castStoryOpen(castOf(by))))||(tend(by,'honor')>=6&&rnd()<.85)){c.hp=20;emo(c,{anger:25,pride:-20});say(tend(by,'honor')>=6?`${by.name} has ${c.name} at sword-point at ${S.regions[c.loc].n}, and steps back.`:`${by.name} leaves ${c.name} bleeding at ${S.regions[c.loc].n}. It is not finished between them.`,e&&e.major?2:1,[by.id,c.id],'war');return false}}
+  if(e&&c.alive&&!force&&S.cast&&(!by||by.id!==S.me)&&rnd()<(e.major?.75:.4)){c.hp=20;emo(c,{fear:20,anger:15});if(rnd()<.5)say(`${c.name} is carried home from ${S.regions[c.loc].n}, badly hurt, and lives.`,1,[c.id]);return false}
+  const was=c&&c.alive,r=k0(c,why,by,force);if(!r||!was||!e||!S.cast)return r;const m=me();
+  for(const x of tiesOf(e.id)){const o=castC(x.o);if(!o||!o.alive)continue;const close=['child','kin','spouse','lover','friend','mentor'].includes(x.t.type)&&x.t.v>=20,foe=['rival','enemy'].includes(x.t.type)||x.t.v<=-30;
+   if(close){emo(o,{grief:45,anger:by?25:5,joy:-20});if(by&&by.alive&&by!==o){bond(o,by,-55);if(tend(o,'grudge')>=6||tend(o,'bold')>=7){o.goal='revenge';o.goal0=o.goal0||CASTI[o.cid].goal}
+     if(by.id===S.me)note(`${o.name} will not forgive you for ${c.name}.`,'bad');else if(tieVisible(x.t))say(`${o.name} swears to find ${by.name}, for ${c.name}.`,2,[o.id,by.id],'war')}
+    else if(tieVisible(x.t)&&rnd()<.6)say(`${o.name} buries ${c.name}, ${x.r}.`,m&&rel(m,o).v>=25?2:1,[o.id])}
+   else if(foe){emo(o,{pride:10});if(by&&by.id===S.me)bond(o,by,12)}}
+  if(c.cid==='aldric'){const h=S.cast.flags.heir&&castC(S.cast.flags.heir),f=castFac('crown');if(h&&h.alive&&f&&lands(f)&&f.leader!==h.id){f.leader=h.id;h.fac=f.id;say(`A letter in the dead king's hand is read in the hall. ${h.name} is crowned.`,3,[h.id],'power')}}
+  return r}}
+/* ---------- each season ---------- */
+const TIEBEAT={kin:[['{a} and {b} are seen walking together at {p}, saying little.',6],['{a} sends {b} a letter that takes three days to answer.',4],['{a} and {b} quarrel at {p}, as family does.',-8]],
+ child:[['{a} sends for {b}. They talk until the candles need changing.',7],['{a} and {b} disagree, at length, about what {b} should be doing with a life.',-7],['{b} goes home to see {a} and stays longer than planned.',8]],
+ spouse:[['{a} and {b} are seen laughing at something nobody else heard.',6],['{a} and {b} sit up late over an old argument.',-5]],lover:[['{a} and {b} find an hour nobody else knows about.',8],['A letter passes between {a} and {b}. It is read more than once.',6]],
+ friend:[['{a} and {b} share a table at {p} until it is the only one lit.',6],['{a} turns up at {b}\'s door with a bottle and no reason.',7],['{a} does {b} a favour and refuses to hear about it.',8]],
+ mentor:[['{a} goes to {b} with a question, and comes away with three.',6],['{b} watches {a} work for an hour and corrects one thing.',5],['{a} finally does it the way {b} taught, and is annoyed that it works.',7]],
+ rival:[['{a} and {b} meet at {p}. Each is carefully polite. Everyone else leaves the room.',-5],['{a} hears what {b} has done lately, and trains until dark.',-3],['{a} and {b} cross blades at {p}. It is called a friendly bout.',-6],['{a} is heard to say something almost generous about {b}.',8]],
+ enemy:[['{a} and {b} pass on the road at {p}. Hands rest on hilts until they are out of sight.',-6],['{a} learns that {b} has been asking after them, and doubles the watch.',-5],['Someone in {b}\'s household is found to be in {a}\'s pay.',-9]],
+ debt:[['{a} pays {b} a little of what is owed. It is not much. It is noticed.',6],['{b} reminds {a}, gently, of what is owed.',-5]]};
+function castTieBeat(){const L=S.cast.ties.filter(t=>castC(t.a)?.alive&&castC(t.b)?.alive);if(!L.length)return;const t=pick(L),a=castC(t.a),b=castC(t.b),m=me(),bt=pick(TIEBEAT[t.type]||TIEBEAT.friend);let d=bt[1];
+ if(d<0&&t.type==='rival'&&tend(a,'bold')+tend(b,'bold')>=14&&rnd()<.25){const w=power(a)*rnd()>power(b)*rnd()?a:b,l=w===a?b:a;w.fame+=3;l.stats[pick(['str','agi','mag'])]+=2;emo(l,{anger:15,pride:-10});bond(a,b,-8);t.v=clamp(t.v-4,-100,100);if(!t.hid)say(`${w.name} beats ${l.name} in front of witnesses at ${S.regions[w.loc].n}. ${l.name} will remember it.`,1,[w.id,l.id]);return}
+ if(d<0)d=Math.round(d*(.6+(tend(a,'grudge')+tend(b,'grudge'))*.05));else d=Math.round(d*(.6+(tend(a,'warm')+tend(b,'warm'))*.05));bond(a,b,d);t.v=clamp(t.v+Math.sign(d),-100,100);
+ const near=m&&(rel(m,a).v>=25||rel(m,b).v>=25);if(!tieVisible(t)||rnd()>(near?.9:.45))return;say(bt[0].replace(/\{a\}/g,a.name).replace(/\{b\}/g,b.name).replace('{p}',S.regions[rnd()<.5?a.loc:b.loc].n),near?2:1,[a.id,b.id])}
+function castBeat(th){const C0=S.cast,B=CAST_BEATS.filter(x=>x.th===th);let i=C0.beat[th]||0;while(i<B.length){const x=B[i];
+  if(x.unless&&C0.flags[x.unless]){i++;continue}if(!(x.need||[]).every(id=>castC(id)?.alive)){i++;continue}
+  if(x.dead&&!x.dead.every(id=>{const c=castC(id);return!c||!c.alive})){C0.beat[th]=i;C0.next[th]=S.tick+2;return}
+  if(x.spend&&C0.flags[x.spend]){delete C0.flags[x.spend];C0.beat[th]=i;C0.next[th]=S.tick+4;return}
+  const ids=castRefs(x.t).map(id=>castC(id)?.id),t=castFill(x.t);(C0.log[th]=C0.log[th]||[]).push([year(),S.tick%4,t]);say(t,(x.ops||[]).some(o=>o[0]==='die'||o[0]==='lead')?3:2,ids,'power');castOps(x.ops);C0.beat[th]=i+1;C0.next[th]=S.tick+ri(5,9);return}
+ C0.beat[th]=i;C0.next[th]=1e9}
+function castArrive(){const L=CAST.filter(e=>!S.cast.ids[e.id]);if(!L.length||adults().length>150)return;const e=pick(L),c=castMk(e);castTies(e.id);const t=tiesOf(e.id).filter(x=>tieVisible(x.t)&&castC(x.o)?.alive)[0];
+ say(`${c.name} arrives at ${S.regions[c.loc].n}${t?', asking after '+castC(t.o).name:''}.`,2,[c.id])}
+function castTick(){castEnsure();const m=me(),p=S.p,R=S.regions;
+ for(const c of alive()){const e=castOf(c);if(!e)continue;const inParty=p&&p.party.includes(c.id);
+  if(c.age>=18&&!c.grown&&e.age<18){c.grown=1;c.cls=e.cls;c.look.fit=CLS[e.cls].fit;c.goal=e.goal}
+  if(c.goal!==(c.goal0||e.goal)&&c.goal!=='revenge'&&rnd()<.6)c.goal=c.goal0||e.goal;else if(c.goal==='revenge'&&tend(c,'grudge')<=4&&rnd()<.3)c.goal=c.goal0||e.goal;
+  /* they belong where they belong: a schemer thrown out drifts, and may be let back, but does not turn up running someone else's church */
+  if(c.fac!==c.fac0&&!(m&&c.fac&&c.fac===m.fac)){const f0=F(c.fac0);if(c.fac&&!isLeader(c))c.fac=f0&&lands(f0)?c.fac0:null;else if(!c.fac&&f0&&lands(f0)&&rnd()<.15){c.fac=c.fac0;say(`${c.name} is quietly allowed back into the ${f0.name}.`,1,[c.id])}}
+  if(inParty){if(c.pm)c.pm.trav=(c.pm.trav||0)+1;continue}
+  if(!(typeof lordParty==='function'&&S.camp&&lordParty(c))){const ro=tend(c,'roam');if(c.loc!==c.home){if(rnd()<.55-ro*.05)c.loc=c.home}else if(rnd()<ro*.035&&R[c.loc].adj.length)c.loc=pick(R[c.loc].adj)}
+  if(!m||c===m)continue;const r=c.rel[m.id];if(!r)continue;const H=tend(c,'honor'),G=tend(c,'grudge');
+  if(H>=7&&m.karma<-20&&r.v>-40){bond(m,c,-3);if(r.v>=20&&!c.warned){c.warned=1;note(`${c.name} has heard what you have been doing, and looks at you differently.`,'bad')}}else if(H>=7&&m.karma>30&&r.v>0&&r.v<70)bond(m,c,1);else if(H<=2&&m.karma<-20&&r.v>0&&r.v<60)bond(m,c,1);
+  if(r.v<0&&G<=3)bond(m,c,2);
+  if(r.v>=40&&!nearMe(c)&&rnd()<.07){const line=Array.isArray(e.say)?e.say[Math.min(r.v>=60?2:1,e.say.length-1)]:e.say;note(`A letter from ${c.name}, from ${R[c.loc].n}: "${line}"`,'up');bond(m,c,2);if(tend(c,'warm')>=7&&rnd()<.35&&typeof mkUse==='function'){addItem(mkUse('potion'));note(`${c.name.split(' ')[0]} has sent something with it, wrapped in cloth.`,'up')}}}
+ if(p&&m)for(const id of[...p.party]){const c=C(id);if(c&&c.cid&&tend(c,'honor')>=7&&m.karma<-40){p.party=p.party.filter(i=>i!==id);bond(m,c,-20);note(`${c.name} leaves your company. "I will not be part of this."`,'bad')}}
+ const n=1+Math.floor(S.cast.ties.length/45);for(let i=0;i<n+1;i++)castTieBeat();
+ for(const th in CAST_THREADS)if(S.tick>=(S.cast.next[th]||0))castBeat(th);
+ if(rnd()<.2)castArrive();
+ for(const t of S.cast.ties){const a=castC(t.a),b=castC(t.b);if(!a||!b||!a.alive||!b.alive)continue;const v=rel(a,b).v,d=Math.sign(t.v-v)*Math.min(3,Math.abs(t.v-v));if(d)bond(a,b,d)}}
+{const w0=worldTick;worldTick=function(){w0();if(S)castTick()}}
+Object.assign(A,{stories(){UI.wtab='stories';open({k:'world'})}});
