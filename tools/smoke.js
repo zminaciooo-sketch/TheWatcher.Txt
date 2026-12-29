@@ -38,7 +38,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  const b2=await battle(true);check(b2.done&&!b2.err&&!b2.three,'a siege runs to its end on the flat fallback field');await modals();
 
  console.log('Random play');
- const skip=new Set(['exit','csave','doload','sample','tpl','addpack','rmpack','leave','reborn','watch','born','nslot','sheet:new','sheet:load','textsize']);let presses=0;
+ const skip=new Set(['tipsagain','exit','csave','doload','sample','tpl','addpack','rmpack','leave','reborn','watch','born','nslot','sheet:new','sheet:load','textsize']);let presses=0;
  for(let i=0;i<220&&!errors.length;i++){
   if(await page.evaluate(()=>BT.on)){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(120);continue}
   const n=await page.evaluate(skip=>{if(!S||UI.view!=='game')return-1;const top=document.querySelector('.modal')||[...document.querySelectorAll('.sheet')].pop()||document;
@@ -48,8 +48,9 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(await page.evaluate(()=>!!S&&UI.view==='game'),`${presses} random button presses without leaving the game`);
 
  console.log('Save and reload');
+ for(let i=0;i<12&&await page.evaluate(()=>BT.on);i++){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(150)}await modals();
  const before=await page.evaluate(()=>{if(BT.on)return null;UI.sheets=[];saveGame();return{name:me()?.name||'',day:S.camp.d,slot:META.slot}});
- if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);
+ check(!!before,'the game can be saved');if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);
   await act('load',before.slot);await page.waitForTimeout(400);check(await page.evaluate(()=>UI.view==='game'&&!!S),'the saved world opens again')}
 
  await browser.close();server.close();
