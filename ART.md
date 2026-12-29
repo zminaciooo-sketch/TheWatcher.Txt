@@ -117,7 +117,7 @@ Every layer is the same front-facing bust in the same pose, lit from the upper l
 - shoulders run off the bottom edge
 - the game shows the full height and crops the sides to x = 37…474, so nothing important goes outside that
 
-**Proposed v2 master:** `www/art/part/preview.png` is the refined standalone art-direction preview, not a layer composite. The old composite is preserved as `tools/portrait-pilot-v1.png`. See `tools/portrait-master-guide-v2.png` and `reports/Portrait art direction v2.md` for the revised, approximately measured landmarks and anatomy research. Do not change the active guide or mix part generations until v2 has been approved and extracted/tested as a coherent new set.
+**Approved v2 master:** `www/art/part/preview.png` is the refined standalone art-direction preview, not a layer composite. The old composite is preserved as `tools/portrait-pilot-v1.png`. See `tools/portrait-master-guide-v2.png` and `reports/Portrait art direction v2.md` for the revised, approximately measured landmarks and anatomy research. The feminine master is `tools/portrait-master-female.png`. The refined editable pilot is deployed in `www/art/part/v2/m/<type>/<name>.png` and `www/art/part/v2/f/<type>/<name>.png`; files use the same type/name rules below. The renderer selects a whole v2 profile, otherwise falls back to the whole v1 set and then the original procedural face. Do not mix the two generations. See `tools/portrait-v2-combinations.jpg` for actual rendered combinations. The older v1 guide and layer files remain valid for v1. The v2 master landmarks are approximate: pupils (218,224) and (297,224), nose base y274, mouth y298, chin y345. Two independent iris colors share the same grayscale iris mask, divided at canvas center.
 
 Two kinds of file:
 

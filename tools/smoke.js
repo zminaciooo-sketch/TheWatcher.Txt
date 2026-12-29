@@ -49,6 +49,25 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  });
  if(!portrait.skip){check(portrait.n===24,'all 24 real-art portrait stacks render');check(portrait.tint,'iris and cloth colour changes update rendered portrait');check(portrait.off&&portrait.exact&&portrait.everyone,'off, exact match and everyone modes work')}
 
+
+ console.log('V2 portrait profiles');
+ const v2=await page.evaluate(async()=>{
+  if(!ART.list?.includes('part/v2/m/face/oval.png'))return {skip:true};
+  const base=clone(me()),mode=META.set.ill,wait=ms=>new Promise(r=>setTimeout(r,ms));
+  try{
+   Object.assign(base.look,{face:'oval',eyes:'sharp',brow:'straight',nose:'line',beard:'none',ears:'human',mark:'none',acc:'none',head:'none',hair:'#d9dbe6',skin:'#ecc3a3',eyeL:'#4b9be0',eyeR:'#4b9be0',fitc:'#8a3345'});
+   base.cal=false;base.alive=true;base.age=25;META.set.ill=1;
+   let n=0;const render=async()=>{let s;for(let i=0;i<80&&!s;i++){s=partFace(base);if(!s)await wait(50)}return s};
+   for(const sex of ['m','f'])for(const hb of ['long','none'])for(const hf of [sex==='m'?'swept':'curtain','short','bald'])for(const fit of ['tunic','armor']){
+    base.sex=sex;Object.assign(base.look,{hb,hf,fit});PART.cache.clear();
+    if((await render())?.includes('data:image/')&&[...PART.cache.keys()].some(k=>k.startsWith('v2/'+sex+'/')))n++;
+   }
+   const before=await render();base.look.eyeR='#e0382f';const after=await render();
+   return {n,hetero:!!before&&!!after&&before!==after};
+  }finally{META.set.ill=mode}
+ });
+ if(!v2.skip){check(v2.n===24,'24 v2 gender-specific portrait combinations render');check(v2.hetero,'right iris color changes independently')}
+
  console.log('Riding');
  const rode=await page.evaluate(async()=>{const pp=S.camp.pp,s=campSites().filter(s=>s.id!==pp.in).sort((a,b)=>Math.hypot(a.x-pp.x,a.y-pp.y)-Math.hypot(b.x-pp.x,b.y-pp.y))[0],d0=S.camp.d;goSite(s.id);MV.run=true;MV.speed=4;
    for(let i=0;i<60&&S.camp.pp.in!==s.id&&!document.querySelector('.modal')&&!BT.on;i++)await new Promise(r=>setTimeout(r,250));return{arrived:S.camp.pp.in===s.id,days:S.camp.d-d0,stopped:!!document.querySelector('.modal')||BT.on}});
@@ -77,4 +96,5 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
 
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
+
 
