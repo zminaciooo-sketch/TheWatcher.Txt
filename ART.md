@@ -216,3 +216,6 @@ Use the canonical `scene/village-<kind>.jpg` and `scene/castle-<kind>.jpg` paths
 | hops | brewhouse and hop vines | | |
 
 Source sheets and extraction layout: `tools/art-production/settlement-scenes/`.
+
+### Short landscape scene focus (director cycles 81 and 85)
+The 52px modal and 84px page strips use the per-key subject focus in `SCENE_FOCUS` (`www/town.js`), applied only at viewport heights ≤430px. All 40 existing scene images remain unchanged, and upright banners retain the original centered 118px presentation. New scene images should have their focus reviewed at both compact heights; the shared `scenePicture` helper handles both native and optional settlement art. See `tools/art-production/banner-focus/`.
