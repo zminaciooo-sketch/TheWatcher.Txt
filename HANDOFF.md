@@ -472,3 +472,15 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - `tidKnown(c)`: 3 for family and companions, 2 for a bond of 40 or more either way, 1 for 15 or more or a cast member you have met, else 0. `tidList(unread)` returns chronicle lines about such people that the player was not part of (`ids` without the player), newest first, at most forty.
 - The map HUD gets a chip "Word of Name +n" (`.tid`) when there is unread news; it opens the sheet `SH.tidings`, and opening it marks everything read (`S.p.tidN`). The player's chronicle sheet gets a button to the same page. Hidden during the opening (`openStage()===0`).
 - Smoke: the "Tidings" block at the end.
+
+### Gifts in a gate: slots, pairings, re-offers (cycle 11)
+
+All in `www/surv.js`.
+
+- **Slots.** A run holds `SV_SLOTS` (7) kinds of gift. Once that many are held, `svOffer` only offers ranks of held gifts. The card shows "n/7 kinds of gift held".
+- **Pairings.** `SVE` lists them as `[gift, gift, name, text]`: Tempest (storm + keen), Great wheel (orbit + reach), Deep winter (nova + mend), Reaping (might + multi), Bulwark (guard + vigor). When both gifts are at rank `SV_PAIR` (3) the pairing is the first card offered, once. Taken pairings live in `SV.evo` and are read with `svEvo(id)`; each changes a rule where the gift takes effect (search `svEvo(`). To add one: a row in `SVE` and one `svEvo` test at the effect. A normal gift's card says which pairing it leads to and how far along both halves are, as soon as either half is held.
+- **Re-offers.** `SV.rr` (starts at `SV_RR`, 2) and the card's "Offer others" button (`svAct('reroll')`), which draws three gifts not in the current offer where it can.
+- `evo` and `rr` are in the resume snapshot (`SV_SNAPK`).
+- The stand-in takes a pairing whenever one is offered; `window.SV_BOTPREF` replaces its order of preference.
+- `tools/gift-table.js` plays gates favouring each gift in turn and prints wins, lowest health, how long the lord lasted and kills. `tools/gate-sim.js` now prints pairings taken after the gifts.
+- Smoke: the "Gifts in a gate" block.

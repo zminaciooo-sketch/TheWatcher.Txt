@@ -2,6 +2,32 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 11, 30 December 2026: builds in a gate
+
+**What I did.** Three changes to the gifts you choose from at each level in a gate.
+
+- **Seven kinds, then depth.** A gate used to hand out a little of all fourteen gifts. Now you hold seven kinds at most; after that every offer deepens something you already have. The first few choices decide what this run is.
+- **Pairings.** Two particular gifts at rank three open a third thing that changes a rule, not a number: Calling storm with Keen eye becomes Tempest (every bolt leaps to a second enemy); Circling blades with Long reach, Great wheel; Winter ring with Second breath, Deep winter; Might with Twin stroke, Reaping; Thick hide with Vigour, Bulwark (being hurt bursts back at everything near). The card tells you in advance: "With Twin stroke: Reaping (2/3 and 3/3)".
+- **Offer others.** Twice per gate you may ask for three different gifts.
+
+**Why.** I measured first (new tool, `tools/gift-table.js`). On a hard short gate, favouring any one gift moved the result very little: every gift won 4 to 6 of 8 except Second breath (8 of 8), and Calling storm killed the lord about three times faster than the rest. So most choices were not really choices. The research on run builds (R12) says a choice is worth offering when it is visible, explainable in one line, and better in some runs than others; that builds become recognisable when the pool a run can hold is small; that combinations should be something the player can see coming; and that a little control over the offers removes bad luck without removing the decision.
+
+**Measured.** Ten gates each, stand-in player, rank C at equal power: before 10 of 10 won; with six kinds 7 of 10; with seven kinds 9 of 10, so I chose seven. Rank E at 1.4 times your power: 4 of 10 (it was 5 of 8 before; inside the noise). The stand-in picks by a fixed list and never asks for other gifts, so a person should do better than it. All automatic checks pass, four new.
+
+**Departed from.** Nothing. D-13 (test with numbers) applied.
+
+**What to try.**
+1. In a gate, read the small gold line under a gift. Did you change your pick because of it?
+2. Get one pairing. Could you see it working on screen?
+3. Did seven kinds feel like a limit you noticed? Did you use "Offer others"?
+4. Is any gift one you never take?
+
+**Not done or not sure.** I have not yet re-measured each gift with the pairings in; Second breath is probably still the safest single pick. The pairings' strengths are first guesses. Companions and gear do not yet feed the offers (R12 suggests the pool follow what the character brings); that is a later cycle.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** Item 10: a local play log (which gifts are offered and taken, how gates end, how long sessions last), kept on the phone only and readable from Settings, so that the owner's own play can replace the stand-in's numbers.
+
 ## Cycle 10, 30 December 2026: tidings
 
 **What I did.** The island has always gone on living while you play: people marry, feud, join orders, die. All of that was written to a chronicle that only the Watcher could read. Now, when something happens to someone you know (family, a companion, a friend, an enemy, anyone of the cast you have met), the map shows a chip, "Word of Elowen +2". It opens a page of that news, newest first, each line marked with what they are to you; tap one to open the person. Reading it clears the chip. In a test life, two years in, the page read: my mother had killed a man in a duel over reputation, my father had joined the Choir of Dawn, my brother was carrying letters between two proud houses.
