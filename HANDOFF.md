@@ -597,3 +597,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `towns.js`: `trOrders(site)` (seeded per town and season; a good the town does not make; `n`, `prem`, `left`, `key`), `trRank()` from `S.p.n.orders` (3/8), `TR_RANK`, `trHave(id)`, `trFace(site)` (Ottilie in Cinder Row, Mirae in Greywater), `A.twn('order:i')`, `sst(id).sup` (+5% sell). `S.p.trDone`. `guide.js`: ambition `orders`.
 - **D-39 (owner):** offers must come out of the cast database and say who and why. Cycle 133's guild jobs do not (they can target the Hollow Court's own people); to be rebuilt next cycle around the Hollow Court.
 
+### Cycle 135 (D-39: the Hollow Court's work)
+
+- Replaces cycle 133's generic jobs. `towns.js`: `TH_JOBS` (authored rows: `k`, `ask`, `who`, `hold`, `fac`, `bribe`, `why`, `win`, `fail`, `gain`, `op`, `owe`, `know`; add a row to add work), `thJobs()` (global per season, 3 +1 at two jobs +1 at seven), `thCard(job,site)`, `thDo(key,how)`, `thPlace(reg)`; site rules `siteCourtWork` (root page of the place where a job is done) and `siteBackRoom`. State: `S.p.thOnce{id}`, `S.p.thDone{season:id}`, `S.p.thJob`; a prisoner has `c.held={site,by,sn}` (cast.js: held people do not move; ui.js: person page says where).
+- `cast-minor.js`: three new people at the end: `halward`, `maud`, `silas`. `node tools/cast-check.js`: no mistakes.
+

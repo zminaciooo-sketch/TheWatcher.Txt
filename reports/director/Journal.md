@@ -32,6 +32,48 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 135, 30 December 2026: the thieves' work, rebuilt out of the people (D-39)
+
+Owner: "The gameplay needs to be supported by a world that has the depth for it, for example: 'who is the merchant? why should we free this prisoner from the keep? What do we gain? Who is he?' ... if the characters have their stories, the world is connected, it feels alive. That's why adding characters and story lines is important. If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct that they'd have high value prisoners from the thieves guild".
+
+All automatic runs for the last version were green.
+
+**I read the cast database in full for this** (101 people, their ties and secrets), not by keyword. The map it gave:
+- **Who the thieves are.** The Hollow Court: Ravenna Rook (the Hollow Queen, who has never used her ledger), Cassian Voss (the heir who already has, in secret), Ash, Dahlia Han the fence, Ottilie Winterhall the banker, Lucan Moyong, and in the company Yerin Cheon the cutpurse, Plum the match-seller, Grit Rook the Queen's nephew.
+- **Who would hold them.** Dorian Graves the inquisitor (cruel, never leaves Dawn Chapel, never forgets). Jaeho Kwon, the Red Banner's debt collector. Kael Dokgo, the Ashen Hand. The Crown had nobody of the kind the owner describes, a lord who patrols. So I wrote one.
+- **Who is worth robbing, and why.** Osric Sterling, who gambled away an estate and owes the banker. Rook, a mainland bank's agent "touring your debts". The chancellor Odile Sterling, whose secret loan is the Court's hold on the treasury.
+
+**Three people added to the cast**, in the database's own format, each tied to people already there:
+- **Halward Pryce, warden of the king's road** (Crown). "He rides the same forty miles every week with twelve men and a book of cart-marks." A carter's son whose father was killed for a load of salt; in nine years no cart has gone missing in daylight, and the Court "calls him the most expensive man on the island". Tied to the marshal princess who gave him the road, and to Yerin, on whom he carries a warrant. His nature in numbers: he roams the most of anyone (9 of 9) and holds to honour (8).
+- **Maud Tarn, keeper of the penitents' cells** (Choir). The inquisitor fills her cells and never asks what becomes of people. "She has found that some families are grateful, and that gratitude can be weighed." She can be paid.
+- **Silas Venn, the chancellor's carter** (Crown). Twice a season he drives the interest on the Crown's secret debt to "an old lady in Cinder Row who knits". "Flour. Heavy flour."
+
+**The work, rewritten.** The guild is now the Hollow Court by name. Nine jobs, each written from the stories, each saying who asks, why, and what is gained. Three are offered a season to a new member, more with standing. For example:
+- *Ottilie Winterhall asks:* Osric Sterling pledged his signet against his credit nine years ago and still wears it. "She would like it in her knitting bag by morning, so that he wakes owing her a ring he cannot find."
+- *Ash asks:* the road warden has Yerin Cheon at last, in the gatehouse at Halvern Keep. "Ash would go tonight, and Ash is the one person the Queen has forbidden to."
+- *Dahlia Han asks:* the inquisitor took a dock child, Nim, to learn what the saint of Greywater says in private. "The cells are Maud Tarn's, and Maud Tarn can be reasoned with": 150 gold, certain, or the lock, by chance.
+- *Ravenna Rook does not quite ask:* her nephew Grit is held by the Banner's debt collector. "She would not mind if someone simply went and fetched him."
+- *Cassian Voss asks:* that Silas Venn's wagon not arrive, so the chancellor "will need a friend by morning. Cassian Voss intends to be the friend."
+
+**What changed in how it plays.**
+- A job is done where the person is. The back room lists the work; the button works only in the mark's town or at the holder's seat, where a block "The Court's work here" appears.
+- A prisoner is really held: moved to the holder's seat, does not wander, and their page says "Held at Redwater Ford by Jaeho Kwon". Freed, they go home and owe you. Unfreed, they are let out when the season turns.
+- The chance is against a person now: the mark's Wit, or the holder's.
+- Gains are ties: the asker thinks better of you, the freed owe you, and two jobs let you learn someone's past.
+- A theft or a rescue is done once in a life. The two caravan jobs can recur.
+
+**Seen.** By taps in a fresh life: the back room in Salt Market, reading well, with Ottilie's request and the note that Osric "is to be found in Cinder Row: go there". Rode to Redwater Ford: the block appeared with Ravenna's request; took it: "He is chained to a ring in the stable and bored... 'She sent you,' he says. 'No. She let you. That is more like her.'" 150 gold, Grit home and owing.
+
+**Chances** (new hero, five times, twenty-five times the stats): the signet 43 / 63 / 79%. Grit, held by a rank S man, 15 / 28 / 47%.
+
+**Doubts.**
+- Nine jobs is a start, not a living world. Seven can be done once, so a busy thief runs out within two years. The table is built so that adding a job is adding one row; more rows are needed, and ideally jobs that arise from what happens in the world, not only from what was written.
+- A held person can still be talked to as if free.
+- Paying Maud Tarn was not tried by taps. The caravan jobs were not tried at all this cycle.
+- Halward Pryce patrols in words only. No patrol of his rides the map.
+- Cassian's caravan job says the chancellor grows more afraid; nothing in the game changes for her yet.
+- Joining is still a 120-gold fee, not an introduction by a person.
+
 ## Cycle 134, 30 December 2026: town orders; and the owner on why the world must carry the work
 
 **The owner wrote during this cycle** (recorded as D-39): "The proposals are all good, they add depth specific to gameplay which is important, still in the end it's important to add to the world. The gameplay needs to be supported by a world that has the depth for it, for example: 'who is the merchant? why should we free this prisoner from the keep? What do we gain? Who is he?' ... the depth is exactly why i asked you to build a database, if the characters have their stories, the world is connected, it feels alive. That's why adding characters and story lines is important. If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct that they'd have high value prisoners from the thieves guild, for example."

@@ -153,7 +153,7 @@ function castTick(){castEnsure();const m=me(),p=S.p,R=S.regions;
   /* they belong where they belong: a schemer thrown out drifts, and may be let back, but does not turn up running someone else's church */
   if(c.fac!==c.fac0&&!(m&&c.fac&&c.fac===m.fac)){const f0=F(c.fac0);if(c.fac&&!isLeader(c))c.fac=f0&&lands(f0)?c.fac0:null;else if(!c.fac&&f0&&lands(f0)&&rnd()<.15){c.fac=c.fac0;say(`${c.name} is quietly allowed back into the ${f0.name}.`,1,[c.id])}}
   if(inParty){if(c.pm)c.pm.trav=(c.pm.trav||0)+1;continue}
-  if(!(typeof lordParty==='function'&&S.camp&&lordParty(c))){const ro=tend(c,'roam');if(c.loc!==c.home){if(rnd()<.55-ro*.05)c.loc=c.home}else if(rnd()<ro*.035&&R[c.loc].adj.length)c.loc=pick(R[c.loc].adj)}
+  if(c.held){}else if(!(typeof lordParty==='function'&&S.camp&&lordParty(c))){const ro=tend(c,'roam');if(c.loc!==c.home){if(rnd()<.55-ro*.05)c.loc=c.home}else if(rnd()<ro*.035&&R[c.loc].adj.length)c.loc=pick(R[c.loc].adj)}
   if(!m||c===m)continue;const r=c.rel[m.id];if(!r)continue;const H=tend(c,'honor'),G=tend(c,'grudge');
   if(H>=7&&m.karma<-20&&r.v>-40){bond(m,c,-3);if(r.v>=20&&!c.warned){c.warned=1;note(`${c.name} has heard what you have been doing, and looks at you differently.`,'bad')}}else if(H>=7&&m.karma>30&&r.v>0&&r.v<70)bond(m,c,1);else if(H<=2&&m.karma<-20&&r.v>0&&r.v<60)bond(m,c,1);
   if(r.v<0&&G<=3)bond(m,c,2);
