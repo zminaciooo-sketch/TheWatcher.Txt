@@ -525,3 +525,7 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `town.js`: `rideAway(q)` = clamp(35+150×(mySpd/pSpd−1), 10, 80). Caught: option `outrun` (chance, fails into `fightParty`); `leave` is free only when not caught. Lone hero's Attack line reworded.
 - `smoke.js`: "A gate for someone" now answers gift picks mid-run (CI failure on main for 80aa475); new check for the outrun chance.
 
+### Cycle 123 (play test only)
+
+- `smoke.js`: trade check asserts the comparison only (a plenty year makes untrained gear arbitrage gain); deep-gate check answers gift picks. The `run` helper at line ~101 still stops at a pick by design. Four local runs passed in sequence.
+

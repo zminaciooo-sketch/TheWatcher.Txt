@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 123, 30 December 2026: three chance failures in the automatic test, each explained
+
+No game code changed this cycle; only the play test.
+
+**A third failure**, on my branch for the newest version (c2fb49a); main passed and Android built. This one was my own check from cycle 117: "carrying goods between towns loses money untrained". The log printed a gain of 20 gold. The claim was wrong, not the game: in a "year of plenty" everything costs a quarter less to buy, so even an untrained hero can gain on a piece of gear. The check now asserts only what is always true: the Trade way pays better than no way, and nothing sells for as much as the same town asks.
+
+**The three failures in four versions, side by side.**
+
+| Version | Where | Check | Cause | Whose fault |
+|---|---|---|---|---|
+| db7fcb5 | branch | first morning: tapping the map's "asked" line | something else was on top in that world | not yet known; the test now prints what it was |
+| 80aa475 | main | a gate closed for someone | the test stopped at a gift choice mid-run | the test |
+| c2fb49a | branch | carrying gear loses money untrained | a year of plenty makes buying cheap | my check's premise |
+
+**Also fixed.** The deep-gate check ("the Heart of the Gate") had the same stop-at-a-gift-choice fault as the second failure; it now answers the choice. One more helper in the gate checks (line 101, `run`) also stops at a choice; its callers read the phase on purpose in places, so I left it and note it here.
+
+**Four full runs here, one after another: four passes.** That is evidence, not proof: each failure above showed up about once in six or seven runs.
+
+**For the owner's earlier question ("we have been failing the smoke tests, is this bad?").** A red run has so far meant a fault in a check, not in the game, every time I have traced one. But a suite that fails by chance teaches everyone to ignore red. Each one I trace gets fixed at the cause, and the log now says more when it happens.
+
+**Not done.** A gate with six companions (owed since cycle 114).
+
 ## Cycle 122, 30 December 2026: no more free escape once caught; another chance failure in the automatic test
 
 **The automatic run failed on main** for the last version (80aa475); the same version passed on my branch and built for Android. A different check from last time: "A gate for someone… closing it changes that person". The log showed the test's stand-in player did not finish the gate. The test only stepped the fight itself; when a gift choice came up mid-run it stopped and called that a loss. Chance again, in the test and not the game. The test now answers those choices and, if it still fails, prints the state it ended in. Two chance failures in three versions: the test suite has more of these than I had found, and each one costs a cycle's trust in a green run.
