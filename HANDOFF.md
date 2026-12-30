@@ -365,6 +365,18 @@ All sixteen listed mark layers registered: scar, cheekscar, freckles, mole, tatt
 
 150/343 registered art files present; 193 remain. Cache ww-26. All marks complete. Remaining portrait work is mask/blindfold and nine headwear types for each body set (22 files); next use a fitted atlas for these, then skill and item art. Headwear is now the main random-look coverage gap.
 
+## Portrait artwork Batch 4 everyday headwear and last accessories (30 December 2026)
+
+Twelve reusable v2 transparent layers installed in both `www/art/part/v2/{m,f}/head/` (circlet, headband, hairpin, hat) and `acc/` (mask, blindfold). Original six-cell atlas, extractor and verification script saved in `tools/art-production/`. Actual game galleries `batch4-head-a-rendered.jpg` and `batch4-acc-a-rendered.jpg` reviewed; 32 controlled exact renders pass. The cap allows a little natural hair to show at sides; the face mask and blindfold cover only their intended features. The synthetic random-look audit reached 5,000/5,000 exact v2 portraits, compared with 4,532 without these additions in the same sample. This is coverage of generated random looks, not every custom choice; five special headwear designs remain.
+
+162/343 registered art files present; 181 remain. Cache ww-27. All accessories now complete. Next: crown, horns, demonhorns, halo, hood in both body sets (10 files); then skill icons and items/worn gear.
+
+## Portrait illustration backlog complete (30 December 2026)
+
+All ten remaining custom headwear layers installed in `www/art/part/v2/{m,f}/head/{crown,horns,demonhorns,halo,hood}.png`. Second original atlas and extractor registration are in `tools/art-production/`; the hood has a transparent face aperture, horns have distinct silhouettes, and the sacred halo floats above the hair. Twenty-four controlled exact v2 compositions passed; visually reviewed `batch4-head-b-rendered.jpg`, plus the complete random, color and feature galleries from the actual game. The 5,000 generated-look audit remains 100% exact v2; special headwear is not sampled by ordinary random looks but is covered by controlled tests. All registered portrait files (172/172) are present; exact portrait coverage does not include worn gear, which is still pending. Some color variants are deliberately bright; anatomy changes remain subtle for aligned plates. No physical-phone playtest.
+
+Overall 172/343 registered artwork files present; 171 remain: 54 skill icons, 39 inventory item/relic icons, 78 worn gear layers. Cache ww-28. Start skill icons in thematic element atlases following `reports/Art slots.md`; bold 256×256 square icons on dark backgrounds readable at 40px, element colors and distinct action/support motifs. No gameplay or renderer changes.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
 A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.
