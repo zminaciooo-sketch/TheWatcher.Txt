@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 104, 30 December 2026: the first duel, with figures for the owner
+
+All automatic runs for the last version (bf55ef7) were green. No game code changed this cycle.
+
+**Why.** Last cycle a beginner who only held the right distance fell twelve times of twelve. Before putting the question to the owner I wanted the fairest test player and a view of what power does.
+
+**Measured** (new lives, one world each run):
+
+| Where | How the hero plays | Power | Outcome | Time | Foe's health left |
+|---|---|---|---|---|---|
+| Tower floor 1 | holds the band, walks away from the red 0.35 s after it appears | about 80 | fell 3 of 3 | 16 to 21 s | 39% to 52% |
+| Pit | the same | about 80 | fell 3 of 3 | 16 to 22 s | 19% to 59% |
+| Tower floor 1 | holds the band, never steps away | about 120 | won 2 of 3 | 22 to 25 s | hero left with 1 and 12 health; the loss left the foe at 4% |
+| Tower floor 1 | holds the band and walks away from the red | about 126 | won 1 of 1 | 23 s | hero left with 51 of 209 |
+
+**What this says.**
+- Power matters a great deal. Half again the power turns certain defeat into a narrow win for the same clumsy play.
+- At even power, which is what the Tower's card offers a new life ("78 against your 77"), only near-perfect play wins. Every imperfect player I could script fell, eighteen fights of eighteen over two cycles.
+- So "even power" on the card does not mean an even fight. It means a fight a practised hand wins and a learner loses.
+
+**Seen in two pictures.** The foe's first red lane is already on the ground a third of a second into the fight, pointing at the hero, while the first hint is still on screen.
+
+**Recommendation for the owner, not acted on.** Keep the ring as sharp as it is in general; it is the one place where skill alone decides. But make a life's first floor and first pit fight gentler, the way the first gate already is (the first gate runs at 0.8 strength). The smallest change: the Tower's floor 1 guardian and the pit's fighter at about 0.7 of the hero's power for a first-rank hero, and no attack in the first two seconds of any duel. Both are one number each.
+
+**Doubts.**
+- My dodging player walks straight away from the foe, which does not leave a lane pointed along that line. A person would step sideways. So the first two rows are harsher than a person who has understood the hint.
+- One to three runs per row.
+- The slip is still unseen: my script's signal fires at the very start of the fight for a reason I have not found, and the pictures show no "slips" word. Dropped; the code says it is drawn.
+
 ## Cycle 103, 30 December 2026: the first duel is unforgiving
 
 All automatic runs for the last version (a262ae6) were green.
