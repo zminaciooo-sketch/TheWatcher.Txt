@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 95, 30 December 2026: the first gate is about as hard as it should be
+
+All automatic runs for the last version (4e8049b) were green. No game file changed this cycle.
+
+**The question.** Last cycle a stand-in that circles without looking fell two minutes into a first gate. Is the first gate too hard for a beginner?
+
+**Measured** with the game's own gate tool and its practised stand-in, which steps out of the marks on the floor. Six gates each:
+
+| Gate strength | Cleared | Lowest health in the runs that cleared |
+|---|---|---|
+| 0.8 of the hero's (a new life's first gate) | 5 of 6 | 7%, 30%, 32%, 62%, 65% |
+| 1.0 (any later even gate) | 6 of 6 | 6% to 66% |
+
+- The one fall came at 385 seconds, 55 seconds into the fight with the lord, after both chests and with three things already made safe.
+- Every run reached the lord at level 19 to 24, about one level every 16 seconds.
+- A careless circle falls in the second act; a practised hand usually clears it with a scare. That is the intent, so the easing number stays.
+
+**Also looked at.** A town page after the art worker's change to keep each picture's subject in the short banner: the salt workers and pans of a harbour town sit well in the 84-point strip, and the run-on paragraph under it reads properly with its spaces.
+
+**Doubts.**
+- Six runs each. One fall in six could be one in three with more runs.
+- A real beginner is somewhere between the two stand-ins, and I have nothing between them to measure with.
+- Still not seen as pictures: the act's end, the lord's arrival and a won result. The tool plays without drawing.
+
 ## Cycle 94, 30 December 2026: the gate says what it wants
 
 Automatic runs for the last version (a73c2c9) were green.
