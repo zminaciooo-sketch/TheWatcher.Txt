@@ -268,7 +268,7 @@ function fightRate(q){if(!q||q.k==='cal')return myStr()/Math.max(1,pStr(q));retu
 /* a beaten company is not all dead: of those who would have been lost in a defeat, some scatter and find their way back within the week */
 {const c0=coLosses;coLosses=function(lost,share){const p=S.p,beaten=BT.res&&!BT.res.win&&!BT.res.fled&&!BT.wall,before=beaten?p.tr.map(x=>[x.id,x.n]):null,r=c0(lost,share);
   if(beaten){const S2=p.strag||(p.strag={d:0,L:{}});let n=0;for(const[id,n0]of before){const h=p.tr.find(x=>x.id===id),gone=n0-(h?h.n:0);for(let i=0;i<gone;i++)if(rnd()<.4){S2.L[id]=(S2.L[id]||0)+1;n++}}if(n){S2.d=S.camp.d+3+ri(0,3);r[0]-=n;p.stragN=n}}return r};
- const d0=campDaily;campDaily=function(){d0();const p=S.p;if(!p||!S.me||!p.strag||S.camp.d<p.strag.d)return;let n=0;for(const id in p.strag.L){if(!TR[id])continue;const k=Math.max(0,Math.min(p.strag.L[id],partyCap()-troopN()));if(k>0){stAdd(p.tr,id,k);const h=p.tr.find(x=>x.id===id);h.w=Math.min(h.n,(h.w||0)+Math.ceil(k/2));n+=k}}p.strag=null;if(n){note(`${n} of your people, scattered in the rout, find their way back to the company. Half of them are hurt.`,'up');UI.toast(`${n} stragglers rejoin you`)}}}
+ dayRule(function dayStragglers(){const p=S.p;if(!p||!S.me||!p.strag||S.camp.d<p.strag.d)return;let n=0;for(const id in p.strag.L){if(!TR[id])continue;const k=Math.max(0,Math.min(p.strag.L[id],partyCap()-troopN()));if(k>0){stAdd(p.tr,id,k);const h=p.tr.find(x=>x.id===id);h.w=Math.min(h.n,(h.w||0)+Math.ceil(k/2));n+=k}}p.strag=null;if(n){note(`${n} of your people, scattered in the rout, find their way back to the company. Half of them are hurt.`,'up');UI.toast(`${n} stragglers rejoin you`)}})}
 
 
 /* a way back (cycle 51). Striking a faction's lord or caravan shut every one of its gates to you for good, with no road back but saving one of its towns from a siege.
@@ -278,7 +278,7 @@ const peaceCost=f=>Math.max(150,Math.round(-((S.p.fh||{})[f.id]||0)*8*GM[S.p.tie
  peaceWhy=f=>{const p=S.p,mine=myFac(),d=S.camp.d-((p.fhT||{})[f.id]??-99);return mine&&mine.war===f.id?`Your own ${mine.name} is at war with them`:d<7?`Too soon: you struck them ${d<1?'today':d+' day'+(d>1?'s':'')+' ago'}`:me().gold<peaceCost(f)?'You cannot afford it':''},
  peaceLine=f=>{if(!f||((S.p.fh||{})[f.id]||0)>-40)return'';const w=peaceWhy(f);return b(`Send a gift and ask for peace<small>${w||`${peaceCost(f)} gold. They stop hunting you and open their gates; they will not be warm`}</small>`,'site','peace','choice',w?'disabled':'')};
 {const a0=angerFac;angerFac=function(fid,n){const p=S.p;(p.fhT=p.fhT||{})[fid]=S.camp?S.camp.d:0;return a0(fid,n)};
- const d0=campDaily;campDaily=function(){const r=d0.apply(this,arguments),p=S.p;if(p&&p.fh){const mine=myFac();for(const id in p.fh){const v=p.fh[id];if(v<0&&!(mine&&mine.war===id)&&S.camp.d-((p.fhT||{})[id]??-99)>=20){p.fh[id]=v+1;if(v===-40&&F(id))note(`The ${F(id).name} has stopped looking for you. Its gates are open to you again.`,'up')}}}return r}}
+ dayRule(function dayCooling(){const p=S.p;if(p&&p.fh){const mine=myFac();for(const id in p.fh){const v=p.fh[id];if(v<0&&!(mine&&mine.war===id)&&S.camp.d-((p.fhT||{})[id]??-99)>=20){p.fh[id]=v+1;if(v===-40&&F(id))note(`The ${F(id).name} has stopped looking for you. Its gates are open to you again.`,'up')}}}})}
 
 /* a faction you struck sends someone (cycle 52). Hostile lords already ran you down if you came within a day's ride; from far off nobody ever came.
    Once a week, for each faction you struck in the last thirty days, its nearest lord afield within 120 who rates you a clear win rides for you for twelve days,
@@ -287,4 +287,4 @@ function sendHunters(){const p=S.p,cp=S.camp;if(!p||!p.fh||p.jail>0)return;
  for(const fid in p.fh){if(p.fh[fid]>-40||cp.d-((p.fhT||{})[fid]??-99)>30)continue;const L=parties().filter(q=>q.k==='lord'&&q.fac===fid&&C(q.lead)&&C(q.lead).alive);if(L.some(q=>q.hunt>cp.d))continue;
   const q=L.filter(q=>!q.in&&!q.sg&&dist(q,cp.pp)<120&&fightRate(q)<.87).sort((a,b)=>dist(a,cp.pp)-dist(b,cp.pp))[0];if(!q)continue;q.hunt=cp.d+12;q.chase='me';q.goal=null;q.rest=0;
   note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}}
-{const d0=campDaily;campDaily=function(){const r=d0.apply(this,arguments);if(S.p&&S.camp.d%7===5)sendHunters();return r}}
+dayRule(function dayHunters(){if(S.p&&S.camp.d%7===5)sendHunters()})

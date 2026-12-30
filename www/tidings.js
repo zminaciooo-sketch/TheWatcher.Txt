@@ -52,6 +52,6 @@ function callDaily(){const p=S.p,m=me();if(!p||!m||!m.alive||!p.calls||!p.calls.
 function callGo(n){const p=S.p,k=(p.calls||[]).find(x=>x.n===+n)||(p.calls||[])[0];if(!k||busy())return;const pp=S.camp.pp,L=campSites().filter(s=>regAt(s.x,s.y)===k.reg);if(callHere()===k.reg)return callDaily();if(!L.length)return;const s=L.sort((a,z)=>Math.hypot(a.x-pp.x,a.y-pp.y)-Math.hypot(z.x-pp.x,z.y-pp.y))[0];UI.sheets=[];goSite(s.id);MV.run=true;MV.follow=true}
 A.call=function(n){callGo(n);draw()};
 {const s1=say;say=function(t,i,ids,k){s1(t,i,ids,k);try{const e=S.log.at(-1);if(e&&S.p&&S.me)callMaybe(e)}catch(e){console.warn(e)}};
- const d0=campDaily;campDaily=function(){d0();try{callDaily()}catch(e){console.warn(e)}};
+ dayRule(function dayCalls(){callDaily()});
  const h1=mvHud;mvHud=function(){h1();const e=$('mvhud'),p=S.p;if(!e||!me()||!p||!p.calls||!p.calls.length)return;const k=p.calls[0],c=C(k.who);if(!c)return;const left=k.until-S.tick;
   e.insertAdjacentHTML('beforeend',`<button class="chip warn call" data-a="call" data-x="${k.n}">${esc(callName(c))}'s ${CALL_WORD[k.kind]} · ${esc(S.regions[k.reg]?.n||'')} · ${left<=0?'this season':'by next season'}</button>`)}}

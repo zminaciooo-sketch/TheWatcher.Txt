@@ -109,8 +109,8 @@ A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=t
    The thieves' guild (S.p.thief) adds fifteen to the last two. Confessing is offered when the lord's host would crush you */
 /* square roots, so a beginner facing a great lord has a poor chance and not none */
 const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x=>Math.round(clamp(x,5,90)),
- outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit')*1.2)+clamp(rel(m,c).v/4,-10,10))},
- outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a)*1.1)-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
+ outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10))},
+ outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
  outNight=q=>{const m=me(),S6=['str','agi','mag','wit','cha'].reduce((s,k)=>s+outStat(m,k),0)/5;return outPct(42*outStat(m,'agi')/S6-stN(q.tr)*.8+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
  outFine=()=>Math.round(me().gold*.25),outCrush=q=>fightRate(q)<=.5;
 {const v0=encV;encV=function(){let h=v0();const cp=S.camp,e=cp.enc,q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!h)return h;const lead=q.k==='lord'&&C(q.lead),ch=(t,s,a,c='')=>b(`${t}<small>${s}</small>`,'enc',a,'choice '+c);let add='';

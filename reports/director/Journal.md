@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 56, 30 December 2026: the caught card looked at; a day passing made one list
+
+**Looked at.** The card when a lord runs you down, scrolled to its end at phone size; the confession result; the tavern back room. All read cleanly and the chances are on the buttons. No errors.
+
+**Chances by stat.** A lord's Wit and Agility are far above a beginner's (a middling lord: 160 and 190; a new character: about 15). I had weighted the lord's side on top of that. I took the weight off, so equal stats give 50%.
+
+| Your stat | Talk, middling lord | Talk, great lord | Slip, middling | Night robbery, 12 guards |
+|---|---|---|---|---|
+| 5 | 17% | 13% | 9% | 20% |
+| 15 | 26% | 20% | 17% | 32% |
+| 40 | 36% | 30% | 26% | 45% |
+| 80 | 44% | 37% | 34% | 54% |
+
+**Code.** The passing of a day was six layers in four files. It is now one function and a list of seven named rules. Play test passed before and after; a two-year played life and the hunter test behave as before. The automatic runs for the last version (3286df4) were green, play test and Android.
+
+**Doubts.** A specialist only passes 60% once their stat is above the lord's, which a first-year character's will not be. That fits "this is fair", but if talking should be a beginner's real way out, the curve wants to be flatter still. Five other functions are still four or five layers deep.
+
+**Not done.** The longer soak and save reload from cycle 53's list; the illustrated combat look. Trimming the handoff and retiring the doubled screens wait for the owner.
+
 ## Cycle 55, 30 December 2026: the code, assessed
 
 **Why.** The owner asked for an assessment of the whole code and to make sure all is in order, and asked whether the failing smoke tests are bad.

@@ -274,5 +274,5 @@ SH.tree=function(sh){const p=S.p,pts=treePts(),L=skLoad(),t=treeSt(),n=TNODE[sh.
    /* draughts of forgetting: one from the Tower every tenth floor, one when the Calamity falls */
    const due=Math.floor((S.p.tower||0)/10)+(S.p.slain>0?1:0);if(due>(t.dr||0)){S.p.respec=(S.p.respec||0)+due-(t.dr||0);t.dr=due;if(S.p.tower||S.p.slain)UI.toast('You find a draught of forgetting')}}}catch(e){console.warn(e)}}}
 /* a hermit on the road, now and then, with the same draught */
-{const c0=campDaily;campDaily=function(){c0();try{const p=S.p;if(p&&me()&&S.camp.d%DAYS===7&&(p.respec||0)<2&&treeSt().got.length>=6&&rnd()<.3){p.respec=(p.respec||0)+1;note('A hermit shares your fire and leaves a small clay bottle behind. "For when you are tired of who you became."','up');UI.toast('A hermit leaves you a draught of forgetting')}}catch(e){console.warn(e)}}}
+dayRule(function dayHermit(){try{const p=S.p;if(p&&me()&&S.camp.d%DAYS===7&&(p.respec||0)<2&&treeSt().got.length>=6&&rnd()<.3){p.respec=(p.respec||0)+1;note('A hermit shares your fire and leaves a small clay bottle behind. "For when you are tired of who you became."','up');UI.toast('A hermit leaves you a draught of forgetting')}}catch(e){console.warn(e)}})
 

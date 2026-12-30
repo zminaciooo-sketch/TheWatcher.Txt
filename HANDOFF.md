@@ -51,6 +51,8 @@ Plain JavaScript in `www/`, no build step, global scripts. Capacitor wraps `www/
 
 ## Load order and what each file owns
 
+**The passing of a day is no longer wrapped (30 Dec, cycle 56).** `campDaily()` in `camp.js` runs `campDay0()` and then every rule registered with `dayRule(function name(){...})`, in load order: `dayStragglers`, `dayCooling`, `dayHunters` (`town.js`), `dayHermit` (`skills.js`), `dayStrain` (`unrest.js`), `dayCalls` (`tidings.js`). To add something that happens each day, register a rule; do not wrap `campDaily`.
+
 Order matters: later files reassign functions defined in earlier ones (`doAct`, `soc`, `season`, `worldTick`, `draw`, `topV`, `botV`, `modalV`, `battleV`, `become`, `step`, `genGates`, several `A.*` and `SH.*`).
 
 `core.js` → `art.js` → `data.js` → `portrait.js` → `sim.js` → `events.js` → `player.js` → `depth.js` → `ui.js` → `depthui.js` → `three.min.js` → `troops.js` → `camp.js` → `realm.js` → `battle.js` → `battle3d.js` → `mapview.js` → `town.js` → `skills.js` → `items.js` → `life.js` → `parts.js` → `unrest.js` → `guide.js`
@@ -952,4 +954,10 @@ Final combined director cycle-54 smoke suite passed, including exact/parent/shar
 - `node tools/code-check.js` (one second, no browser) fails on: a script not in `index.html` or `sw.js`, a top-level name defined in two files, a syntax error, a broken art or sound manifest. CI runs it before the smoke test; `CLAUDE.md` step 4 names it.
 - Removed: the dead `hit(a)` in `www/player.js` (shadowed by `depth.js`) and `passTime` in `www/camp.js` (never called).
 - `www/sound.js` loads last and wraps `sfx`; map in `SOUND.md`.
+
+### The day flattened; chances eased (cycle 56)
+
+- `campDaily` had six wrappers; now one function and a list (`DAY_RULES`, `dayRule`) in `www/camp.js`. Same order, same behaviour, except that a rule that throws is logged and the others still run. See the note under "Load order".
+- `outCharm`, `outSlip` in `www/towns.js`: the lord's stat is no longer weighted 1.2 and 1.1. At equal stats the chance is 50%.
+- Still wrapped deep, for whoever has a quiet cycle: `enterGate` (5), `SH.site` (5), `SH.char`, `btOpen`, `svEnd`, `mvHud` (4 each). Same recipe.
 

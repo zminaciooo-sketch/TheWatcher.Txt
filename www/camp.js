@@ -121,7 +121,11 @@ function warband(){const cp=S.camp,p=S.p;if(!p||!S.me||cp.d%7!==3)return null;co
  while(pFight(q)<want&&stN(q.tr)<90&&g++<60)for(const x of mkBand(q.bk||'forest',3,qq))stAdd(q.tr,x.id,x.n);q.war=1;q.name=String(q.name).replace(/ warband$/,'')+' warband';q.gold=Math.round(stN(q.tr)*(10+qq*20));
  if(typeof UI!=='undefined')UI.toast(`A warband is gathering: ${stN(q.tr)} strong`);if(typeof note==='function')note(`Word on the road: the ${q.name.toLowerCase()} are gathering, ${stN(q.tr)} strong.`,'bad');return q}
 /* ---------- time ---------- */
-function campDaily(){const cp=S.camp;cp.d++;ensureLords();
+/* Rules other files add to the passing of a day. They run after campDay0, in the order registered (which is load order).
+   Add one with dayRule(function myName(){...}); do not wrap campDaily. A rule that throws is logged and the rest still run */
+const DAY_RULES=[];function dayRule(f){DAY_RULES.push(f)}
+function campDaily(){campDay0();for(const f of DAY_RULES)try{f()}catch(e){console.warn('day rule '+f.name,e)}}
+function campDay0(){const cp=S.camp;cp.d++;ensureLords();
  const R=parties().filter(p=>p.k==='bandit'||p.k==='mon').length;if(R<8+Math.round(S.threat/20)&&rnd()<.5)spawnRover();if(parties().filter(p=>p.k==='caravan').length<3&&rnd()<.3)spawnCaravan();warband();
  for(const p of parties())if(cp.parties[p.id])aiDay(p);
  const L=parties().filter(p=>!p.in);for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const a=L[i],b=L[j];if(cp.parties[a.id]&&cp.parties[b.id]&&!a.sg&&!b.sg&&dist(a,b)<5&&pvp(a,b)&&a.chase!=='me'&&b.chase!=='me')clash(a,b)}

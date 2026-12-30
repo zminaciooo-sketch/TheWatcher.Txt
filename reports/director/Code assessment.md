@@ -56,3 +56,7 @@ It is not dangerous yet. It becomes so past about eight layers on one function, 
 ## On the failed checks the owner saw
 
 Out of the last 100 automatic runs, 7 failed. Failing is the check doing its job: it runs on every push and a red mark means "something in this version needs a look", not that the game on the phone broke. The Android build is separate and has stayed green. The most recent failure (the version before this one) was a check I had written badly: it assumed which lord would ride out, and on the test machine's world a nearer one did. The game was right and the check was wrong; it is corrected. The older failures were versions pushed mid-work that the next push fixed. I should not push a version whose check I have not seen pass on a fresh world, and the hunting check now does not depend on the world at all.
+
+## Since then
+
+- Cycle 56: `campDaily` flattened from six layers to one function and a list of named rules. Play test passed before and after.

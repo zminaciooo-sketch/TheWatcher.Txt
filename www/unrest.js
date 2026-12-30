@@ -23,4 +23,4 @@ function strainSeason(){if(!S||!S.regions||!S.camp)return;const m=me(),hot=new S
   for(const f of rest){const e=F(f.war);if(e&&e!==top){f.war=e.war=null;f.host[e.id]=e.host[f.id]=10}}
   if(!top.war&&rest.length){const foe=rest.sort((a,b)=>lands(b)-lands(a))[0];if(war(foe,top)&&cp.coal!==top.id)say(`The lesser realms set their quarrels aside. None of them will live long beside the ${top.name}.`,3,[foe.leader,top.leader],'war')}
   cp.coal=top.id}else cp.coal=null}
-{const d0=campDaily;campDaily=function(){d0();if(S.camp.d%DAYS===0)try{strainSeason()}catch(e){console.warn(e)}}}
+dayRule(function dayStrain(){if(S.camp.d%DAYS===0)strainSeason()})
