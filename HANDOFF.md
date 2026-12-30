@@ -446,3 +446,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 - `ui.js` `SH.char`: ends with `<div class="pin pinonly">` (Talk, Invite to party, Give a gift when carried) when the hero can act. `index.html`: `.pinonly{display:none}` by default; the compact-landscape `.sheet .pin` rule shows it, sticky at the bottom.
 
+### Cycle 106
+
+- `ui.js` person page: disabled gift button reads "Give a gift / You carry none".
+- Found, not changed: `soc('spar')` still calls `startB(c,{spar:1})`, the old card fight, not the duel ring. "Edit everything" (`SH.edit`) is offered on every person's page while playing a life.
+

@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 106, 30 December 2026: a first companion, sparring, and "Edit everything"
+
+All automatic runs for the last version (c65c551) were green.
+
+**Why.** Last cycle left open whether a new life can have a companion on day 1, and what Help and Spar give back.
+
+**A first companion** (three worlds):
+- An invitation needs a bond of 40, a party of fewer than three, and someone who leads no faction. Each refusal has its own line.
+- Every new life starts with three kin nearby at bond 56 to 70, power 73 to 178. In all three worlds the first one asked joined at once: "Mirae Graves shoulders a pack. 'Where are we going?' Joined your party."
+- Strangers start at bond 0. Help gives +18 (for 30 gold), a good talk +8, a spar +12, so a stranger is about three actions from joining, one day's worth.
+So a companion on day 1 is easy and the game says what happened at every step.
+
+**Help.** "You solve a problem Gwen Ashdown was too proud to mention. Bond +18 · Owes you 1 · Karma +4."
+
+**Spar.** It opens the old turn-by-turn card fight (Strike, Guard, Feint, "Your opponent raises a careful guard"), not the ring. It reads clearly and ends kindly ("A good bout. Strength +4 · Bond +12", or "helps you up and tells you, in detail, what you did wrong"). But the owner's direction was that single combat uses the ring, and that old screens be retired. Sparring is the one place I have found where the old fight is still what the player gets.
+
+**"Edit everything".** It is on every person's page while playing a life, beside "Follow", and opens a form of number boxes and sliders for that person. I did not press save. For the Watcher this is the point of the game; for a player living one life it is a rewrite of anyone, one tap from every page. Whether it should show while playing a life is the owner's call.
+
+**Fixed.** The greyed "Give a gift" now says "You carry none".
+
+**Doubts.**
+- Three worlds, the first kin asked each time. I did not try a stranger to the end.
+- I read the edit form's code only as far as its fields.
+
 ## Cycle 105, 30 December 2026: a person's page
 
 Both automatic runs for the last version (a6c73eb, journal only) were green.
