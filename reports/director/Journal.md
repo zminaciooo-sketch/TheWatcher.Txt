@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 133, 30 December 2026: work from the thieves' back room (D-34, Shadow)
+
+Owner: "make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background, etc."
+
+All automatic runs for the last version were green.
+
+**Before.** The thieves' guild was a 120-gold fee for fifteen in a hundred on two rolls. Nothing to do once inside.
+
+**Now the back room has work**, for members, in any town's tavern. Jobs change each season and differ by town.
+- **Lift a strongbox.** Against one of the richest people living in that town, by name. "Agility against her Wit: 35% you are in and out. 61 gold. If not, she knows your face and the watch fines you." Success takes the gold from that person. Failure: a 30-gold fine and that person thinks less of you.
+- **Get someone out of a keep.** A named person, a named keep of another realm. Agility and Wit against its garrison. Success: guild pay, and the freed person owes you and likes you. Failure: a night in the gatehouse, 40 gold bail, and that realm is angered.
+- **A caravan that should not arrive.** The guild marks a realm; rob one of its caravans by night on the road before the season turns and a bounty is paid on top of the box. This one sends the player out onto the map with a purpose.
+- **Standing in the guild:** a new hand (one job a town), a known hand after two jobs (two jobs a town), a knife of the guild after five, a shadow of the guild after ten (three jobs, a larger bounty). Each step adds five in a hundred to the guild's jobs.
+
+**Seen.** By taps in a fresh life: joined the guild in Salt Market; the back room showed one job, "Lift the strongbox of Dahlia Han", 35%; took it, failed ("A dog, a lamp, and Dahlia Han at the head of the stairs"), paid 30. Picture of the back room: reads well.
+
+**Chances by strength** (lift; get-out was made harder after this reading): a new hero 35%, five times the stats 55%, twenty-five times 73%.
+
+**Assumed, not checked.**
+- The get-out and the marked-caravan jobs were run only by the play test, not by taps.
+- I did not check what a year of guild work earns against a year of trade or fighting.
+- The freed prisoner is "in a keep" only in the words: the person is not actually held anywhere in the world before the job.
+- Jobs take no time and no action. A player could do every town's job in a day's ride.
+
+**Not done.** None of the four shadow-leaning named people (the thief with the wrong page, the fence, the quiet hand, the one at the lock) speaks for the guild yet. That is the "characters" part and is still owed.
+
 ## Cycle 132, 30 December 2026: an audit of the five ways, and goals for the three that had none (D-34)
 
 Owner: "the five ways are the correct ones (make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background, etc."

@@ -588,3 +588,7 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `guide.js`: nine new `AMB` rows with a sixth field (way: trade, shadow, fellow); `AMB_WAY` tags the old twelve; `ambWay(x)`; `ambOpen()` returns the next undone ambition of each way (up to six). `towns.js`: `S.p.n.night` counts unseen night robberies.
 - Journal cycle 132 holds the audit table of the five ways and one proposal per way.
 
+### Cycle 133 (D-34, Shadow)
+
+- `towns.js`: `thJobs(site)` (seeded by world, town and season; kinds lift/spring/vanish; `pc`, `pay`, `key`), `thDo(site,i)`, `thRank()` from `S.p.n.jobs` (2/5/10), `TH_RANK`. State: `S.p.thDone{key:1 done|2 failed|3 taken}`, `S.p.thJob{fac,until,pay,key}` (paid in the `onight` success branch). Site action `tjob:<i>`; the back room block lists jobs for members.
+
