@@ -282,6 +282,13 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  if(!(op.title&&op.life&&op.home&&op.gate&&op.few&&op.told&&op.chip&&op.sheet&&op.in&&op.out&&op.wake&&op.all&&op.form&&op.straight&&op.thread&&op.tag))console.log(JSON.stringify(op));
  check(op.title&&op.life&&op.home&&op.gate,'one tap begins a life at home, with a first gate asked by family');check(op.few&&op.told&&op.chip&&op.sheet,'the first days show only what is needed, and the gate can be refused and found again');check(op.in&&op.out&&op.wake&&op.all,'the first gate is gentle, says how to move, and the rest of the game opens after it');check(op.form&&op.straight,'the long form still works and leads to the same morning');check(op.thread&&op.tag,'the map says which gate someone close to you is waiting on, and takes you to it');
 
+ console.log('Tidings');
+ const td=await page.evaluate(()=>{const o={};try{const p=S.p,m=me();p.flags.g1=1;p.scene=null;p.result=null;UI.sheets=[];const kin=C(p.fam.find(x=>C(x).alive)),far=alive().find(c=>c!==m&&!m.rel[c.id]&&!p.fam.includes(c.id)&&!c.pm&&!p.party.includes(c.id));
+   p.tidN=S.logN||0;say(`${far.name} buys a goat.`,1,[far.id]);o.quiet=tidList(true).length===0;say(`${kin.name} mends the barn roof alone.`,1,[kin.id]);say(`${m.name} and ${kin.name} argue.`,1,[m.id,kin.id]);const L=tidList(true);o.one=L.length===1&&L[0][1]===kin&&tidKnown(kin)===3&&tidKnown(far)===0;
+   draw();const c=document.querySelector('#mvhud .tid');o.chip=!!c&&c.textContent.includes(kin.name.split(' ')[0]);A.sheet('tidings');const h=document.querySelector('.sheet .body')?.textContent||document.body.textContent;o.page=UI.sheets.at(-1)?.k==='tidings'&&h.includes('mends the barn roof')&&h.includes('New')&&!h.includes('buys a goat');
+   UI.sheets=[];draw();o.read=tidList(true).length===0&&!document.querySelector('#mvhud .tid')&&tidList(false).length>=1;o.log=SH.log({})[1].includes('data-x="tidings"')}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
+ if(!(td.quiet&&td.one&&td.chip&&td.page&&td.read&&td.log))console.log(JSON.stringify(td));check(td.quiet&&td.one,'news is kept only of people you know, and not of what you did yourself');check(td.chip&&td.page&&td.read&&td.log,'the map says there is word of someone, the page shows it, and reading it clears the chip');
+
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
 

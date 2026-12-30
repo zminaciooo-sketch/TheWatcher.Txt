@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 10, 30 December 2026: tidings
+
+**What I did.** The island has always gone on living while you play: people marry, feud, join orders, die. All of that was written to a chronicle that only the Watcher could read. Now, when something happens to someone you know (family, a companion, a friend, an enemy, anyone of the cast you have met), the map shows a chip, "Word of Elowen +2". It opens a page of that news, newest first, each line marked with what they are to you; tap one to open the person. Reading it clears the chip. In a test life, two years in, the page read: my mother had killed a man in a duel over reputation, my father had joined the Choir of Dawn, my brother was carrying letters between two proud houses.
+
+**Why.** The owner's direction D-12 is "real connections, the world needs to feel alive." The world was alive but the player could not see it. The research on attachment (R5, R6) says the simulation only matters if it is surfaced to the player about people they already care for, at the moment they look. This uses what was already there; nothing new is simulated.
+
+**Measured.** All automatic checks pass, two new. In the test life there were between one and five unread lines after each season, which is enough to notice and not enough to become a feed.
+
+**Departed from.** Nothing.
+
+**What to try.** Play a year or two of one life. When "Word of ..." appears, open it. Is it about people you recognise? Did any line make you want to go and see them?
+
+**Not done or not sure.** News only arrives; you cannot yet answer it (ride home for a funeral, be asked why you were not there). The lines are written for the Watcher's chronicle, so they use full names and a distant voice. The Android build of cycle 9 (run 52642857777) succeeded.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 15%. Stop line is 75%. (Newest figure issued: 23:39 UTC, 29 December; none newer.)
+
+**Next.** Item 9: run builds in the gate. Before changing anything I will measure which gifts the stand-in takes and which win, since that item changes numbers.
+
 ## Cycle 9, 30 December 2026: the battle on a landscape phone
 
 **What I did.** Held sideways, the battle used to show a close slice of your own line; the enemy was off the top of the screen and "Begin the battle" was under the fold. Now the field is seen from the side. Your line is on the left, theirs on the right, and the view pulls back just far enough to keep everyone in sight: the whole field while you deploy, then closer as the lines meet. Drag and pinch still work and take the camera off automatic. "Begin the battle" is pinned at the bottom of the panel. The band you may deploy in is easier to see.

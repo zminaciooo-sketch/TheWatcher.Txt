@@ -457,3 +457,12 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - Taps need no change: they are ray casts on the ground.
 - In landscape the last row of the battle panel (Begin the battle; Pause, Speed, Skip) is pinned to the bottom of the panel (`index.html`, landscape block). The deployment band is drawn stronger (opacity .24).
 - Smoke: one battle is run at 800 by 360 and checks that every unit of both sides is inside the view during deployment with your line on the left; another checks the upright view is unchanged.
+
+### Tidings (cycle 10)
+
+`www/tidings.js` (loaded after `opening.js`) shows the player what the world did to people they know.
+
+- `say` is wrapped to number every chronicle line (`e.n`, counter `S.logN`). Lines from older saves have no number and are never counted as news.
+- `tidKnown(c)`: 3 for family and companions, 2 for a bond of 40 or more either way, 1 for 15 or more or a cast member you have met, else 0. `tidList(unread)` returns chronicle lines about such people that the player was not part of (`ids` without the player), newest first, at most forty.
+- The map HUD gets a chip "Word of Name +n" (`.tid`) when there is unread news; it opens the sheet `SH.tidings`, and opening it marks everything read (`S.p.tidN`). The player's chronicle sheet gets a button to the same page. Hidden during the opening (`openStage()===0`).
+- Smoke: the "Tidings" block at the end.
