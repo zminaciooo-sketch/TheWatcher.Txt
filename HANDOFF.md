@@ -709,5 +709,12 @@ D-22/D-23: main is now the sole active version, work immediately on every availa
 
 - `btDeploy`: the far side's squad order runs the other way (see the note in cycle 27 above). All battle numbers written before this cycle were measured on the uneven field.
 - `sigIcon(id,sz)` in `www/sigs.js` shows `skill/sig-<id>.png` through `icoBox`/`artUrl`; the person page uses it beside the signature line. Not yet shown inside a gate or duel.
-- **Open design problem: the reserve does not win battles.** On the even field, both sides attacking: no reserve 7 of 10, reserve sent in as the lines meet 5 of 10, sent in eighteen seconds later 0 of 10. Every soldier on the field can reach an enemy, so a side that holds a fifth back simply fights outnumbered. Making the reserve worth holding needs a limit on how many can fight at one place at once (crowding), which changes every battle and has not been tried.
+- **The reserve did not win battles as of cycle 28; see cycle 29 below for what changed.** On the even field, both sides attacking: no reserve 7 of 10, reserve sent in as the lines meet 5 of 10, sent in eighteen seconds later 0 of 10.
+
+### The reserve is a matter of timing (cycle 29)
+
+- Tried and removed: "room to fight" (weakening the second and later attackers on one soldier). Two versions, neither helped the reserve, both lengthened battles. Not in the code.
+- Kept: what fresh troops are worth now depends on how long the fight has run. `BT.contact` is the time of the first melee blow. `btWorn()` runs 0 to 1 over `RES_T` (20) seconds after it. In `btFresh` the committed units get `u.edge = 1 + RES_E (2) x worn` for 22 seconds: they strike that many times as hard and take that fraction of damage; the shift of heart (up to 26) is scaled by the same figure. Before contact a committed reserve gets nothing extra.
+- The commit button carries a line that says where that stands (`btRipe()`), refreshed once a second from `btFrame`.
+- Measured, even armies, both sides attacking, sixteen battles a line, two best foot squads held: no reserve 8; committed 3 seconds after first contact 11; 12 seconds 14; 20 seconds 14; 28 seconds 3. The enemy's careful and slippery captains use the same rule for their own reserve.
 

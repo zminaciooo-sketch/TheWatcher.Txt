@@ -22,6 +22,32 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 29, 30 December 2026: the reserve becomes a question of when
+
+**Why.** Last cycle ended with the reserve never helping. I had set myself two tries at "room to fight" (only so many can strike one soldier at once) before giving that up.
+
+**Two tries, both failed.** Limiting clean blows to two per soldier, then to one. Neither helped: no reserve 5 and 4 of 10, early reserve 2 and 2, late 0 and 0. Battles got a minute longer. Removed.
+
+**What worked.** Fresh soldiers are now worth more the longer the others have been fighting. Sent in at the first clash they are just more soldiers. After about twenty seconds of fighting they hit three times as hard for a short while and shift heart from the other side to yours. Wait much longer and the line they were meant to save is gone.
+
+**Measured** (even armies, both sides attacking, sixteen battles a line, two best squads of foot held back):
+- No reserve: 8 won.
+- Sent in 3 seconds after the lines meet: 11.
+- 12 seconds: 14.
+- 20 seconds: 14.
+- 28 seconds: 3.
+Own dead fall from 83 to about 70 in the good window.
+
+**On screen.** The commit button now carries a line: "the lines have not met", "they are not tired yet", "nearly time", "now, while there is a line".
+
+**The captains** still have three different answers after this change (bold: hold 8 of 8; careful: skirmish 6 of 8; slippery: attack 8 of 8).
+
+**Doubts.** Holding a reserve and sending it at the right moment is now simply better than not holding one, in this one match-up. If that is true everywhere, it stops being a choice and becomes a routine. I have not measured it while holding a line or skirmishing, or with small armies. The button telling you "now" may also make it too easy; a player may prefer to judge it by eye. The cliff after 20 seconds is steep and I do not know how it feels with real fingers.
+
+**What to try.** Hold your best squad or two back, watch the line under the commit button, and send them in at "now". Then try waiting ten seconds longer, to feel the cliff.
+
+**Not done.** Signature pictures in the gate and duel warning. Signature skills for leaders in field battles.
+
 ## Cycle 28, 30 December 2026: the uneven field was my own mistake, and what that does to the reserve
 
 **The cause.** In cycle 26 I placed both sides' squads left to right in the same order. So the far side was the near side reflected, while the horse of each side stood on opposite wings. One side's horse rode into spears, the other's into swords. It was the player who got the spears. Turned the far side round instead.
