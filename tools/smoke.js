@@ -431,7 +431,10 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    p.tr=[{id:'f1',n:20}];p.strag=null;BT.res={win:false,fled:false};const r=coLosses({f1:16});o.strag=!!p.strag&&Object.values(p.strag.L).reduce((x,y)=>x+y,0)>0&&r[0]>=0;const n1=stN(p.tr),k=p.strag?p.strag.L.f1:0;cp.d=p.strag.d-1;const dd=cp.d;campDaily();o.back=stN(p.tr)===n1+k&&p.strag===null;BT.res={win:true};p.tr=[{id:'f1',n:40}];coLosses({f1:10});o.won=!p.strag}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{p.tr=JSON.parse(keep);p.strag=st;cp.d=d0;BT.res=res;p.result=null}return o});
   if(Object.values(fr).some(v=>v!==true))console.log(JSON.stringify(fr));check(fr.spear&&fr.fewer&&fr.same&&fr.rank&&fr.lord&&fr.words,'the odds you are told follow how soldiers really fight: spearmen below swordsmen, ten sergeants above forty recruits, a strong lord alone above forty militia');check(fr.strag&&fr.back&&fr.won,'after a defeat some of the lost scatter and come back within the week; not after a victory')}
 
- console.log('Even squads')
+ console.log('Heroes weigh less on the field')
+  const hw=await page.evaluate(()=>{const L=alive().filter(c=>c!==me()&&c.age>=16).sort((a,b)=>power(b)-power(a))[0],u=heroUnit(L,1),P=power(L);return{P,full:Math.round((70+P*1.1)*ROLE[u.role][0]),hp:u.mhp,low:heroP(80)===80,str:u.str<P*1.5}})
+  check(hw.P<200||(hw.hp<hw.full*.85&&hw.hp>hw.full*.6&&hw.low&&hw.str),'on the field a strong leader has somewhat less health than their power alone would give, and a new one is untouched')
+  console.log('Even squads')
   const ev=await page.evaluate(()=>{BT.no3d=true;S.p.result=null;btOpen({title:'t',A:{name:'A',color:'#3fb8ae',heroes:[],troops:[['f1',9]],mul:1},B:{name:'B',color:'#d9503e',heroes:[],troops:[['b1',9]],mul:1},terrain:'plain',done(){}});const n=Object.values(BT.G[0]).filter(g=>g.k==='inf').map(g=>g.n);btClose();S.p.result=null;return{n,line:itemLine({k:'eq',slot:'w',n:'x',b:'Saber',r:0,v:1,pw:5,tmp:1})}})
   check(Math.min(...ev.n)>=3&&/tempered/.test(ev.line),'nine soldiers make even squads, and a tempered weapon says so')
   console.log('Towns that differ');

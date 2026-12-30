@@ -254,7 +254,7 @@ for(const k of['act','quest','soc','sss'])if(A[k]){const f0=A[k];A[k]=function(x
    About 1.05 is a coin flip, 1.2 a clear win, 0.9 a clear loss. It is what the encounter card says, what makes a band chase you or run,
    and what sizes a warband. The world's own wars still use the old one */
 const FQ={},fightQ=(id,team,mul)=>{const k=id+'|'+team+'|'+mul.toFixed(3);if(FQ[k])return FQ[k];const u=soldier(id,team,mul);return FQ[k]=Math.pow(u.mhp*u.atk/(u.iv*(1-u.def)),.85)*(u.type==='arc'||u.type==='mag'||u.type==='cav'?.8:1)},
- heroQ=u=>u.mhp*u.atk/((u.iv||1.4)*(1-(u.def||0)))*.5;
+ heroQ=u=>u.mhp*u.atk/((u.iv||1.4)*(1-(u.def||0)))*.5*(u.role==='caster'?2:u.role==='archer'?1.3:1);/* a leader who strikes from range is not reached until the line in front of them is gone */
 function myFight(){const p=S.p,m=me(),mul=leadMul()*eraMul();let s=0;for(const x of p.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,0,mul);const H=myUnits();H.forEach((u,i)=>s+=heroQ(u)*(i?1:clamp(m.hp/m.mhp,.2,1)));return s+Math.min(p.shades||0,2000)*.4}
 function pFight(q){const mul=foeMul();let s=0;for(const x of q.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,1,mul);const c=q.lead&&C(q.lead);if(c&&c.alive)s+=heroQ(heroUnit(c,1));return s}
 function fightRate(q){if(!q||q.k==='cal')return myStr()/Math.max(1,pStr(q));return myFight()/Math.max(1,pFight(q))}

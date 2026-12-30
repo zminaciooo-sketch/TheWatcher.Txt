@@ -1,11 +1,14 @@
 'use strict';
 /* ---------- field battles: deploy, give orders, then watch and command ---------- */
 const BT={on:false},FW=440,FH=640;
-const ROLE={tank:[1.5,.85,11,44,1],striker:[1,1.15,11,62,.75],archer:[.8,1,170,38,1.05],caster:[.7,1.1,150,34,1.5],healer:[.8,.6,140,36,1.3]},ROLEN={tank:'Vanguard',striker:'Striker',archer:'Archer',caster:'Caster',healer:'Healer'};
+const ROLE={tank:[1.5,.85,11,44,1],striker:[1,1.15,11,62,.75],archer:[.8,1,170,38,1.05],caster:[.7,.85,150,34,1.5],healer:[.8,.6,140,36,1.3]},ROLEN={tank:'Vanguard',striker:'Striker',archer:'Archer',caster:'Caster',healer:'Healer'};
 const roleOf=c=>['mage','scholar'].includes(c.cls)?'caster':c.cls==='priest'?'healer':['hunter','bard','merchant'].includes(c.cls)?'archer':['rogue','monk'].includes(c.cls)?'striker':'tank';
 const ORD={hold:'Hold',advance:'Advance',charge:'Charge',flankL:'Flank left',flankR:'Flank right',skirmish:'Skirmish',fallback:'Fall back'},FORM={line:'Line',wall:'Shield wall',loose:'Loose',wedge:'Wedge'};
-function heroUnit(c,team){const P=power(c),isMe=c.id===S.me,role=isMe?(['arcanist','saint'].includes(S.p.cls)?'caster':S.p.cls==='shadow'?'striker':S.p.cls?'tank':'striker'):roleOf(c),R=ROLE[role];
- return{id:c.id,name:c.name.split(' ')[0],team,role,hero:1,grp:'hero',type:role==='archer'?'arc':role==='caster'||role==='healer'?'mag':'inf',tier:9,mhp:Math.round((70+P*1.1)*R[0]),atk:Math.max(2,P*.1*R[1]),def:role==='tank'?.3:.12,range:R[2],spd:R[3],iv:R[4],svg:face(c),skill:c.sss?c.sss.name:c.skill[0],r:8,me:isMe,str:P*3}}
+/* the owner, 30 Dec 2026: heroes "should be slightly scaled down, so the battles have weight to them". On the field, power above 120 counts for seven tenths;
+   a new leader is untouched, a lord of 600 has about three quarters of the health and blow he had. Gates and duels do not use this */
+const heroP=P=>P>120?120+(P-120)*.7:P;
+function heroUnit(c,team){const P=heroP(power(c)),isMe=c.id===S.me,role=isMe?(['arcanist','saint'].includes(S.p.cls)?'caster':S.p.cls==='shadow'?'striker':S.p.cls?'tank':'striker'):roleOf(c),R=ROLE[role];
+ return{id:c.id,name:c.name.split(' ')[0],team,role,hero:1,grp:'hero',type:role==='archer'?'arc':role==='caster'||role==='healer'?'mag':'inf',tier:9,mhp:Math.round((70+P*1.1)*R[0]),atk:Math.max(2,P*.1*R[1]),def:role==='tank'?.3:.12,range:R[2],spd:R[3],iv:R[4],svg:face(c),skill:c.sss?c.sss.name:c.skill[0],r:8,me:isMe,str:P*1.2}}
 function bossUnit(name,pw,team,art){return{name,team,role:'tank',hero:1,boss:1,grp:'hero',type:'mon',tier:9,mhp:Math.round(140+pw*2.4),atk:Math.max(2,pw*.14),def:.15,range:20,spd:32,iv:1.2,svg:monArt(art||'beast',name),r:17,skill:'Wrath',str:pw*8}}
 function soldier(tid,team,mul){const t=TR[tid],P=TP[t.r]*(mul||1),ty=t.t,B={inf:[1.15,1,.22,33,9,1.4],spr:[1,.9,.12,32,13,1.6],arc:[.7,.8,0,34,165,2.3],cav:[1.5,1.25,.15,78,11,1.5],mag:[.6,1.15,0,30,140,3.4],mon:[1.3,1.15,.1,46,10,1.3]}[ty];
  return{tid,team,type:ty,grp:GRPOF[ty],tier:t.r,name:t.n,mhp:Math.round((44+P*.7)*B[0]),atk:(2+P*.035)*B[1],def:B[2],spd:B[3]*(t.c==='hollow'?1.15:1),range:B[4],iv:B[5],r:ty==='cav'?5.6:ty==='mon'?5:4.4,str:P*({cav:1.35,mag:1.15,arc:.95}[ty]||1),fear:t.c==='gate'||tid==='sh'?0:[0,38,32,26,20,14][t.r]+(t.c==='bandit'?6:0)}}
@@ -206,7 +209,7 @@ function btLand(p){const u=p.u,W=BT.wall;if(p.mag){for(const e of BT.U)if(e.team
 function btCast(u,t){const E=BT.U.filter(e=>e.st<2&&e.team!==u.team),F2=BT.U.filter(e=>e.st<2&&e.team===u.team);BT.fx.push({k:'t',x:u.x,y:u.y,t:1.2,s:u.skill});
  if(u.boss){for(const e of E)if(Math.hypot(e.x-u.x,e.y-u.y)<70)btHit(u,e,u.atk*1.5,{col:'#ff5f6d'});BT.fx.push({k:'r',x:u.x,y:u.y,t:.5,c:'#ff5f6d',R:70})}
  else if(u.role==='tank'){u.sh=4;for(const a of F2)if(!a.hero&&Math.hypot(a.x-u.x,a.y-u.y)<50)a.sh=Math.max(a.sh,2.5)}else if(u.role==='striker')btHit(u,t,u.atk*3.2,{col:'#f2c94c'});else if(u.role==='archer')for(const e of shuffle(E).slice(0,4))btHit(u,e,u.atk*1.3);
- else if(u.role==='caster'){for(const e of E)if(Math.hypot(e.x-t.x,e.y-t.y)<52)btHit(u,e,u.atk*1.7,{col:'#c59bff'});BT.fx.push({k:'r',x:t.x,y:t.y,t:.5,c:'#c59bff',R:52})}
+ else if(u.role==='caster'){for(const e of E)if(Math.hypot(e.x-t.x,e.y-t.y)<52)btHit(u,e,u.atk*1.3,{col:'#c59bff'});BT.fx.push({k:'r',x:t.x,y:t.y,t:.5,c:'#c59bff',R:52})}
  else{const L=F2.filter(a=>a.hero).sort((a,z)=>a.hp/a.mhp-z.hp/z.mhp),a=L[0]||u;a.hp=Math.min(a.mhp,a.hp+a.mhp*.3);for(const s of F2)if(!s.hero&&Math.hypot(s.x-a.x,s.y-a.y)<60)s.hp=Math.min(s.mhp,s.hp+s.mhp*.4);BT.fx.push({k:'r',x:a.x,y:a.y,t:.5,c:'#7fd08a',R:60})}}
 function btSkill(id){const me=BT.U.find(u=>u.me),x=S.p.sk.find(k=>k.id===id),k=x&&SK[id];if(!me||me.st>=2||!k||BT.skcd[id]>0||BT.phase!=='run')return;const K=hasCls('arcanist')?1+.3*clsK():1,pw=k.p*(1+x.lv*.15)*K,E=BT.U.filter(e=>e.team===1&&e.st<2);
  let t=me.tgt&&me.tgt.st<2?me.tgt:E.sort((a,z)=>Math.hypot(a.x-me.x,a.y-me.y)-Math.hypot(z.x-me.x,z.y-me.y))[0];BT.skcd[id]=k.cd*4;x.u++;if(x.lv<5&&x.u>=[4,10,20,35,55][x.lv]){x.lv++;btSay(`${k.n} is now level ${x.lv+1}`)}

@@ -876,3 +876,12 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 Follow-through on director cycles 34–35, merged against cycle 42. The illustrated lords and named duellists now face their observed travel while circling/retreating, stand idle when stationary, animate attack over the native `oa` deadline and show a short step/echo for observed native `dgI` slips. Actual opening windows use a restrained recovery pose; moving duellists still walk. Quick/heavy/gifted/steady have different step cadence without inventing different gear or skills. All native attack geometry, damage, telegraphs, pips, bands, open rings and gameplay snapshots remain unchanged; default-off fallback retained. No new art, paid credits or duplicated atlases. Actual Glass Serpent both strafing directions, actual slip, eight radius-66 one-second signature circles, stationary opening and all four real named duel styles passed, with repeat draw-only state+pose checks; all 15 prior boss regressions and named duel regression also passed. See tools/combat-visual-pilot/LORD-MOTION-CUES.md and proof JSON/screens. 472/472 registered art files, 44/44 arena logical rows, 974 pictures in manifest unchanged; cache ww-81. Physical hands-on Android review remains outstanding.
 
 Full game smoke passed on the final P18/cycle-42 build (including new duelling styles, warbands, town services, even squads and save safety).
+
+### Heroes scaled down in field battles (cycle 46, on the owner's word)
+
+Owner: "They should be slightly scaled down, so the battles have weight to them" (in `DIRECTIONS.md`).
+- `www/battle.js`: `heroP(P)` (power above 120 counts .7) feeds `heroUnit`; hero `str` (used for morale) is `P*1.2`, was `P*3`; `ROLE.caster` blow 1.1 to .85; caster cast 1.7 to 1.3.
+- `www/sigs.js` field signatures: area 2.2 to 1.4 of a blow, radius 64 to 52; mend 25% to 15%.
+- `www/town.js` `heroQ`: x2 for casters, x1.3 for archers. The rating needs a refit against lords.
+- Gates and duels (`surv.js`, `duel.js`) do not use `heroUnit` for strength and are unchanged. Dot: nothing visual changes except the signature circle being a little smaller (`R:52`).
+

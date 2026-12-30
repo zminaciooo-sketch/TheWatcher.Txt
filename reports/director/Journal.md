@@ -24,11 +24,47 @@ One version of the game, on `main`; the art worker pushes there too. Entries bel
 Then Menu, Play log, Copy, and send it.
 
 **The biggest open questions.**
-- **A lord is a one-man army.** The weakest lord on the island, alone, kills a company of forty rank-2 and rank-3 soldiers every time; your own leader at the start is nowhere near that. So for the first years no lord can be fought, whatever you command. If this world is meant to be one where the strong walk through armies, that is right and the game now says so ("they would crush you"). If field battles against lords are meant to be the heart of it, heroes need to count for less on the field. This is the owner's call; I have not changed it. Cycle 41 adds: casters are worth four or five times a hand-to-hand fighter of the same power, and a new life starts at power 80 in a world whose median adult is 217.
+- **Lords on the field** were one-man armies; the owner asked for them to be scaled down slightly (cycle 46). Lesser lords can now be beaten with 40 to 60 soldiers, middling ones need about 90, great ones are still out of reach. The odds on the card are rougher against lords than against bands until refitted.
 - Nothing here has been held in a hand. Every number is the game playing itself on a simulated 800 by 360 screen.
 - A lost battle still costs about half the company even after stragglers return.
 - No horse in two years.
 - Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
+
+## Cycle 46, 30 December 2026: heroes scaled down on the field
+
+**Why.** The owner answered the question from cycles 40 and 41: "They should be slightly scaled down, so the battles have weight to them."
+
+**What I found first.** A lord decided every battle for three reasons, not one:
+1. *Raw strength.* Health and blow grow straight with power.
+2. *Skills that hit a crowd.* A caster's spell and most signature skills struck everyone in a wide circle for about twice the leader's blow, enough to kill ordinary soldiers outright.
+3. *Fear.* An army's courage is worked out from the strength of both sides, and a leader counted as three times their power, so a lord alone made sixty soldiers feel outnumbered before a blow was struck.
+With the lord taken out of an otherwise identical fight, sixty soldiers beat his host 8 times in 8; with him in, 0 in 8.
+
+**What changed** (field battles only; gates and duels are untouched):
+- On the field, power above 120 counts for seven tenths. A new leader is unchanged; a lord of 600 has about three quarters of his health and blow.
+- Casters hit a little less hard (blow down about a fifth, the spell from 1.7 to 1.3 of a blow).
+- Signature skills that strike an area: from 2.2 to 1.4 of a blow, over a slightly smaller circle. The mending one heals 15% instead of 25%.
+- A leader weighs 1.2 times their power in the courage sum instead of 3.
+The same rules apply to your own leader and companions.
+
+**Measured after** (your company of rank 2 and 3 soldiers with a tenth horse, against real lords with their real hosts, eight battles each, three worlds):
+
+| lord | his host | you bring 40 | 60 | 90 |
+|---|---|---|---|---|
+| power 158, hand to hand | 24 | 7 of 8 | 8 | 8 |
+| power 343, caster | 21 | 0 | 7 | 8 |
+| power 600, shield | 32 to 42 | 0 | 0 to 1 | 2 to 8 |
+| power 1,030 to 1,130 | 36 | 0 | 0 | 0 |
+
+So there is now a ladder: the lesser lords can be beaten by a company you can have in your first two years, the middling ones need ninety, and the great ones are still beyond an ordinary company. Before, all four rows were zeros.
+
+**Doubts.**
+- "Slightly" was the owner's word. The strength cut alone is slight; the skill and courage changes are what moved the results. If this is more than was meant, the dials are three numbers in `heroUnit`, `btCast` and `sigs.js`.
+- Each test builds a new world, so rows are different lords each time; eight battles a cell.
+- A caster lord still kills about 40 of 60 even when he loses.
+- The odds on the card were fitted before this change. I nudged the leader term for ranged leaders, but the card is now rougher against lords than against bands; one fight rated 1.6 was lost 0 in 8 and one rated 0.56 was won 8 in 8. Next cycle refits it.
+
+**Not done.** Refit of the odds against lords; a played life that goes after a lesser lord.
 
 ## Cycle 42, 30 December 2026: a soak test, and where things stand
 

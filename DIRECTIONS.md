@@ -69,9 +69,13 @@ Things the owner has said that are not work yet. Move one up into the table when
 - 2026-12-30, same, on duels: "it depends on where I stand meaning I can't just run far away and they die off screen, there needs to be a sweet spot. (if we find it too repetitive we can switch the places of the sweet spots, however once everyone has their unique skills, and different weapons also should give diff attacks I doubt it'll be repetitive)"
 - The owner described the walking and the dungeons as "the two big step ups"; what follows is "polishing and depth".
 
+- 2026-12-30, to the director, answering whether lords and casters should stay one-man armies on the field: "They should be slightly scaled down, so the battles have weight to them"
+
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: The owner's answer on heroes in field battles added (scaled down slightly, so battles have weight). (Director)
 
 - 2026-12-30: D-23 replaces D-20's cadence interpretation: work until queue empty; only then wait two hours. (Dot)
 
