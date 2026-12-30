@@ -10,7 +10,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 36/54 | 18 |
+| 5. Skill icons | 48/54 | 6 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
 
@@ -204,21 +204,21 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/cauter.png`
 - [x] `skill/chain.png`
 - [x] `skill/drain.png`
-- [ ] `skill/drum.png`
+- [x] `skill/drum.png`
 - [x] `skill/ember.png`
 - [ ] `skill/exec.png`
-- [ ] `skill/eye.png`
+- [x] `skill/eye.png`
 - [x] `skill/frenzy.png`
 - [x] `skill/frost.png`
-- [ ] `skill/gale.png`
-- [ ] `skill/glory.png`
+- [x] `skill/gale.png`
+- [x] `skill/glory.png`
 - [ ] `skill/grave.png`
 - [x] `skill/hex.png`
 - [ ] `skill/iron.png`
 - [x] `skill/judg.png`
 - [x] `skill/kindle.png`
 - [ ] `skill/mark.png`
-- [ ] `skill/memory.png`
+- [x] `skill/memory.png`
 - [x] `skill/mend.png`
 - [x] `skill/miasma.png`
 - [x] `skill/mirror.png`
@@ -226,28 +226,28 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/pact.png`
 - [x] `skill/phoenix.png`
 - [x] `skill/plague.png`
-- [ ] `skill/rally.png`
+- [x] `skill/rally.png`
 - [x] `skill/rebirth.png`
 - [x] `skill/rime.png`
 - [x] `skill/rlance.png`
-- [ ] `skill/slash.png`
+- [x] `skill/slash.png`
 - [x] `skill/smite.png`
 - [x] `skill/smoke.png`
 - [x] `skill/spark.png`
 - [x] `skill/static.png`
-- [ ] `skill/step.png`
+- [x] `skill/step.png`
 - [x] `skill/storm.png`
 - [x] `skill/sun.png`
 - [x] `skill/surge.png`
-- [ ] `skill/tempest.png`
-- [ ] `skill/thousand.png`
+- [x] `skill/tempest.png`
+- [x] `skill/thousand.png`
 - [x] `skill/tide.png`
 - [x] `skill/unmake.png`
-- [ ] `skill/veil.png`
+- [x] `skill/veil.png`
 - [x] `skill/venom.png`
 - [ ] `skill/volley.png`
 - [x] `skill/ward.png`
-- [ ] `skill/whirl.png`
+- [x] `skill/whirl.png`
 - [x] `skill/winter.png`
 - [x] `skill/wrath.png`
 - [x] `skill/zero.png`

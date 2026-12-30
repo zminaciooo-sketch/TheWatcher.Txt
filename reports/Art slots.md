@@ -46,18 +46,18 @@ Shown on the skill tree and wherever a skill is listed. Square, one bold shape o
 | `skill/miasma.png` | Miasma | Poison #9be36a | greater strike | A wide cloud that eats at everything in it for nine seconds. | yes |
 | `skill/tide.png` | Black Tide | Poison #9be36a | ultimate strike | Drown them. Drink the tide. | yes |
 | `skill/plague.png` | The Pale Court | Poison #9be36a | ultimate support | Every enemy on the field sickens. Everything hits them a third harder. | yes |
-| `skill/memory.png` | Blade Memory | Steel #c9ced6 | lesser strike | Every duel you have seen, at once. |  |
-| `skill/rally.png` | Rallying Cry | Steel #c9ced6 | lesser support | Those who fled turn back, the wounded take heart, and for a moment everyone hits harder. |  |
-| `skill/whirl.png` | Whirlwind | Steel #c9ced6 | greater strike | Cut down everything around your target. |  |
-| `skill/drum.png` | War Drum | Steel #c9ced6 | greater support | Everyone near you strikes half again as fast for ten seconds. |  |
-| `skill/glory.png` | Glorious Charge | Steel #c9ced6 | ultimate support | The whole company strikes faster and harder, and nobody runs. |  |
-| `skill/thousand.png` | Thousand Cuts | Steel #c9ced6 | ultimate strike | One strike that does not stop until it has visited twelve of them. |  |
-| `skill/slash.png` | Crescent Slash | Wind #9fe3d0 | lesser strike | A fast arc of steel. |  |
-| `skill/veil.png` | Wind Veil | Wind #9fe3d0 | lesser support | A wall of moving air. Blows slide off you and those beside you. |  |
-| `skill/step.png` | Quickstep | Wind #9fe3d0 | greater strike | Slip behind them. They lose their turn. |  |
-| `skill/gale.png` | Tailwind | Wind #9fe3d0 | greater support | The wind is at your company's back. They strike half again as fast. |  |
-| `skill/tempest.png` | Tempest | Wind #9fe3d0 | ultimate strike | A storm of edges across the whole field in front of you. |  |
-| `skill/eye.png` | Eye of the Storm | Wind #9fe3d0 | ultimate support | Calm falls over your side of the field. Nobody runs, and blows land soft. |  |
+| `skill/memory.png` | Blade Memory | Steel #c9ced6 | lesser strike | Every duel you have seen, at once. | yes |
+| `skill/rally.png` | Rallying Cry | Steel #c9ced6 | lesser support | Those who fled turn back, the wounded take heart, and for a moment everyone hits harder. | yes |
+| `skill/whirl.png` | Whirlwind | Steel #c9ced6 | greater strike | Cut down everything around your target. | yes |
+| `skill/drum.png` | War Drum | Steel #c9ced6 | greater support | Everyone near you strikes half again as fast for ten seconds. | yes |
+| `skill/glory.png` | Glorious Charge | Steel #c9ced6 | ultimate support | The whole company strikes faster and harder, and nobody runs. | yes |
+| `skill/thousand.png` | Thousand Cuts | Steel #c9ced6 | ultimate strike | One strike that does not stop until it has visited twelve of them. | yes |
+| `skill/slash.png` | Crescent Slash | Wind #9fe3d0 | lesser strike | A fast arc of steel. | yes |
+| `skill/veil.png` | Wind Veil | Wind #9fe3d0 | lesser support | A wall of moving air. Blows slide off you and those beside you. | yes |
+| `skill/step.png` | Quickstep | Wind #9fe3d0 | greater strike | Slip behind them. They lose their turn. | yes |
+| `skill/gale.png` | Tailwind | Wind #9fe3d0 | greater support | The wind is at your company's back. They strike half again as fast. | yes |
+| `skill/tempest.png` | Tempest | Wind #9fe3d0 | ultimate strike | A storm of edges across the whole field in front of you. | yes |
+| `skill/eye.png` | Eye of the Storm | Wind #9fe3d0 | ultimate support | Calm falls over your side of the field. Nobody runs, and blows land soft. | yes |
 | `skill/iron.png` | Iron Skin | none (grey) | lesser support | Shrug off most of the next blow. |  |
 | `skill/mark.png` | Hunter's Mark | none (grey) | lesser strike | Mark a foe. Everything hits it a third harder for ten seconds. |  |
 | `skill/mist.png` | Mist Veil | none (grey) | greater support | Vanish, then cut from the fog. |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**36 of 171 slots drawn.**
+**48 of 171 slots drawn.**

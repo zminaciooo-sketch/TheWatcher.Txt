@@ -394,3 +394,9 @@ Twelve illustrated 256×256 icons installed at `www/art/skill/{ember,cauter,burn
 Twelve illustrated 256×256 icons installed at `www/art/skill/{static,storm,chain,spark,judg,surge,antid,venom,smoke,miasma,tide,plague}.png`. Lightning uses yellow-gold electricity; Poison uses lime/olive vapors and venom. Original atlas `tools/art-production/batch5-lightning-poison-sheet.png`, shared extractor and actual UI gallery `batch5-lightning-poison-rendered.jpg`; all 12 exact loads, no fallback, distinct images and 40px/80px renders passed and were visually reviewed. Some diffuse magical haze remains but motifs are legible at the actual size. Cache ww-31.
 
 208/343 artwork files present; 135 remain. Skill icon progress 36/54. Next Steel/Wind, then the six grey skills. No gameplay changes.
+
+## Skill icon batch 5D: Steel and Wind (30 December 2026)
+
+Twelve illustrated 256×256 icons installed at `www/art/skill/{memory,rally,whirl,drum,glory,thousand,slash,veil,step,gale,tempest,eye}.png`. Steel uses silver iron with recognizable sword, horn, drum and rider silhouettes, Wind uses luminous mint curves, shield, boots, pennant and vortices. Original atlas `tools/art-production/batch5-steel-wind-sheet.png`, shared extractor and actual UI gallery `batch5-steel-wind-rendered.jpg`; all 12 exact loads, no fallback, unique images and 40px/80px renders passed and were visually reviewed. Cache ww-32.
+
+220/343 artwork files present; 123 remain. Skills 48/54. All eight elemental schools complete. Next six grey skills, then item inventory and worn gear. No gameplay changes.
