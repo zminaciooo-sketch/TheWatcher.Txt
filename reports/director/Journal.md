@@ -32,6 +32,21 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 90, 30 December 2026: the second week
+
+Automatic runs for the last version (1cb2ef2) were green.
+
+**The quick start that "did nothing" was my test.** With three lives saved, "Begin a new life" opens the New world page and asks which slot to replace. That is right; my test only looked for a new life. No bug.
+
+**The second week, walked.** Five militia, one wounded, two ready for promotion, two prisoners, 250 gold, in a town.
+- **Ransom.** The tavern lists "The ransom broker, 29 gold for your 2 prisoners". Pressing it paid the gold, played a coin sound, and the row vanished. Nothing said it had happened. **Fixed:** a line appears, "The broker counts out 29 gold for your 2 prisoners", and it goes in the chronicle.
+- **Promotion.** The Company page offers "Promote 2 to Pikeman, 45 gold each". Pressing it changes the list in place: two pikemen, three militia, wages 15 to 19, strength 501 to 621. Clear enough without a message.
+- **"5 Militias".** The plural rule added an s. **Fixed:** militia, cavalry and infantry keep their name in the plural.
+
+**Not done.** Hiring up to the cap and taking a second job; both were walked in earlier cycles as first-week steps.
+
+**Doubt.** Two prisoners fetch 29 gold and one promotion costs 45. Ransom is small change at this size; it is the fight's loot that pays. That may be right, but a player reading "A ransom would cover it" in the wage warning would be misled when the company is small.
+
 ## Cycle 89, 30 December 2026: two questions closed, nothing changed
 
 All automatic runs for the last version (04dd232) were green. No game file changed this cycle.

@@ -388,3 +388,7 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 
 `battle.js` end banner: with none of yours down it reads "None of your N went down." in place of "Yours down: 0 of N; some may only be wounded."
 
+### Cycle 90
+
+`town.js`: `trPl` leaves Militia, Cavalry and Infantry unchanged in the plural; the tavern's ransom broker (`a==='pris'`) now shows a toast and writes a chronicle note with the sum paid.
+
