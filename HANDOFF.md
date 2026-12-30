@@ -529,3 +529,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 - `smoke.js`: trade check asserts the comparison only (a plenty year makes untrained gear arbitrage gain); deep-gate check answers gift picks. The `run` helper at line ~101 still stops at a pick by design. Four local runs passed in sequence.
 
+### Cycle 124
+
+- `skills.js` WAY wording: chances read "+N%"; tip card explains the four-heights limit. `ART.md` way rows updated to match.
+- Harness note: a gate entered from `page.evaluate` does not advance by itself in headless (black canvas, `SV.t` 0); step it with `svStep`.
+

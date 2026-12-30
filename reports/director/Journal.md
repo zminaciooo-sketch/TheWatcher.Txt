@@ -32,6 +32,29 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 124, 30 December 2026: a gate with six companions; plainer words on the ways page
+
+All automatic runs for the last version (b914ded) were green on both branches.
+
+**A gate with six companions** (owed since cycle 114). A first-rank gate, cleared by the stand-in player, three runs each. Hero power 81; the companions were the six weakest adults in the world (power 50 to 99).
+
+| Companions | Time to clear | Hero's health at the end |
+|---|---|---|
+| None | 383 to 399 s | 32%, 56%, 92% |
+| Three | 354 to 375 s | 68%, 85%, 91% |
+| Six | 365 to 377 s | 97%, 99%, 100% |
+
+- Six do not shorten the gate; its length is set by the gate, not by how fast things die.
+- Six make it safe: the hero ends unhurt. That is a real reward for the whole Fellowship way and not a broken one, since the gate still takes six minutes of play. No remedy proposed.
+- **No picture.** In this harness the gate drew a black screen and its clock stayed at zero when left to run by itself, with six companions and with none alike. So it is my harness, not the companions. I cannot say whether the hero can be found among seven figures.
+
+**Ways of life page, wording only.**
+- "Slipping away is 8 points likelier" now reads "Chance to slip away +8%". The same for talking.
+- A tip's card said "counts as an ultimate", which means nothing to someone who has not met ultimates. It now says: "the height of this way. You may hold four such heights, elements and ways together, while the Calamity walks".
+- The art guide's list for the 40 way steps carries the new words.
+
+**Doubt.** I changed words I could not look at afterwards (no picture of the tree page this cycle). The text is the same length or a little longer; a card could now wrap to one more line on a phone.
+
 ## Cycle 123, 30 December 2026: three chance failures in the automatic test, each explained
 
 No game code changed this cycle; only the play test.
