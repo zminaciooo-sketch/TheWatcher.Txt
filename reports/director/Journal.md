@@ -4,14 +4,14 @@ Newest entry first. One entry per work cycle. Written for the owner to read on a
 
 ## State of the game, 30 December 2026 (read this first)
 
-Everything here is on the branch `claude/director-vision`; nothing is merged anywhere else. The research is in `reports/director/`, the plan and its reasons in `Vision.md`, and each change has an entry below, newest first. Both of my lists are now through one pass, except keeping saves as files on the phone, which needs a real device.
+Since the owner's word on 30 December this is the main version: `main` is kept equal to `claude/director-vision`. The research is in `reports/director/`, the plan and its reasons in `Vision.md`, and each change has an entry below, newest first. Both of my lists are now through one pass, except keeping saves as files on the phone, which needs a real device.
 
 **What exists that did not before.**
 - A first five minutes: one tap starts a life, a scene at home, one gentle gate that a relative asks you to close, then the rest of the game arrives a piece at a time.
 - Gates that are asked for by people you know, and remembered by them afterwards.
 - Inside a gate: seven kinds of gift at most, five pairings that turn two gifts into one stronger thing, a limited "offer others", companions who bring a gift of their own, a lord that breaks after seventy seconds, a gentler pace and a flashes switch in the menu.
 - "Word of" your family and friends: news about people you know, and births, deaths and weddings you can travel to or miss.
-- Field battles seen from the side when the phone is held sideways, with a badge on each group and a Follow button.
+- Field battles of up to a hundred a side in squads of ten, with a reserve you commit yourself, an enemy captain whose temperament you are told beforehand, and the choice to offer single combat instead. Seen from the side when the phone is held sideways.
 - A play log in the menu, kept only on the phone, and a second copy of every save.
 
 **What to test first, in this order.** (1) Start a new life with the one-tap button and play ten minutes without reading anything here. Where did you not know what to do? (2) Two or three gates at "Hard": do the gifts feel like choices, does the lord's end feel sharp? (3) Answer one piece of news and ignore another. (4) One field battle held sideways. Then open Menu, Play log, Copy, and send me the text: it replaces most of my guessing.
@@ -21,6 +21,36 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 **Where I stopped.** All three lists are through one pass (23 cycles). I have scheduled nothing further: the next thing worth doing depends on what a person finds when playing, and on the play log. Saves as files on the phone is the one listed item not built.
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
+
+## Cycle 26, 30 December 2026: battles in squads, with a reserve and a captain to read
+
+**What the owner asked.** Bigger battles (a hundred troops as ten squads of ten), a strategy phase to place them, simple buttons for when and how they attack, a way to save the best troops, an enemy that has a way of fighting (aggressive, cautious, kite), and single combat between leaders as an option instead of the battle. Also: mind the art worker's tests, and spend nothing on graphics.
+
+**What changed.**
+- Up to a hundred soldiers a side stand on the field at once (it was 38, with the rest trickling in). They are in squads of ten, best troops in the first squads. Each squad has its own chip, place, formation and order.
+- In deployment you can hold any squad in reserve. It waits at the back and ignores everything until you press "Commit the reserve".
+- Four orders for everyone: Hold, Advance, Charge, Fall back. Skirmish shows only for bows, the two flank orders only for horse.
+- The enemy captain is bold, careful, slippery or wild, and the deployment screen says which and what that means. A careful or slippery captain keeps a squad back and sends it when their line is failing.
+- "Offer single combat" in deployment. A bold captain accepts unless clearly weaker; a careful one only if stronger and not already winning on numbers; a slippery one rarely; beasts never. If accepted the fight is the arena duel from cycle 24, and nobody else on either side is lost.
+- A shield wall hit from behind now suffers for it.
+
+**What I measured.** Even armies, a hundred a side, no leaders, each line eight battles.
+- Before any change to pace, with everyone on the field at once: battles lasted 50 to 60 seconds. Too short to command. I scaled blows by the size of the battle; now 120 to 200 seconds.
+- A mirror test (both sides run by the same plan): 13 won, 11 lost of 24. No built-in tilt toward either side.
+- Against a bold captain: holding a line won 8 of 8; attacking 4 of 8; skirmishing 4 of 8. Against a slippery one: attacking won 8 of 8; holding 7 of 8. Against a careful one: holding and making them come won 6 of 8; attacking 1 of 8; skirmishing 0 of 8.
+- I first had a bug where every soldier obeyed the first squad of its kind; the numbers above are after fixing it.
+- Speed in a headless browser at phone size with 202 on the field: the flat field 60 frames a second, the 3D field about 22. The headless browser draws 3D without a graphics chip, so a phone will differ, but I cannot say by how much.
+
+**Doubts, plainly.**
+- "Hold and let them come" is the best or near-best answer to all three captains. Against the careful one that is right (their advice says so), but against the slippery one it should not be: seven of eight is too good. The temperaments are told apart more by what loses than by what wins. This needs another pass.
+- The careful captain is the hardest by a clear margin. Skirmishing against them never worked, though the screen says "shoot them". I softened nothing there yet; the advice line may be promising more than is true.
+- All of this is two armies of the same troops. Real armies in a life are uneven and smaller; most players will not see a hundred a side for a long while. With forty a side battles last about a minute.
+- The reserve is measured only as "it works", not as "it wins battles". I have no number yet for whether committing late beats committing early.
+- Eleven chips for a full army is a lot on a phone. It scrolls, but it is busy.
+
+**What to try.** A field battle with as many troops as you have. Read the line about their captain, hold your best squad in reserve, and see whether committing it feels like a decision. Then offer single combat once.
+
+**Not done.** Signature skills in field battles; a duel for marriage having consequences; any drawing.
 
 ## Cycle 25, 30 December 2026: signature skills, more items, and where the pictures go
 

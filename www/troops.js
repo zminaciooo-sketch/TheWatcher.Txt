@@ -1,6 +1,6 @@
 'use strict';
 /* ---------- troops, cultures, and everything a warband has to count ---------- */
-const DAYS=28,WEEK=7,TP=[0,40,90,170,300,520,900],FIELD=38;
+const DAYS=28,WEEK=7,TP=[0,40,90,170,300,520,900],FIELD=100,SQ=10;
 const TTYPE={inf:'Infantry',spr:'Spearmen',arc:'Archers',cav:'Cavalry',mag:'Battle mages',mon:'Beasts'},
  GRPOF={inf:'inf',spr:'inf',mon:'inf',arc:'rng',mag:'rng',cav:'cav'},
  GRPN={inf:'Infantry',rng:'Ranged',cav:'Cavalry',hero:'Companions'},

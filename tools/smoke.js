@@ -379,6 +379,24 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(sg.patterns,'every signature pattern runs');check(sg.hurts,'a duellist you do not avoid hurts you');
  check(sg.items&&sg.found,'the new kinds of item are complete: an effect, an arena shape for weapons, an outfit for armour, and they turn up');
 
+ console.log('Battles: squads, a reserve, their captain, single combat');
+ const bq=await page.evaluate(()=>{const p=S.p,m=me(),o={};try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;UI.sheets=[];m.hp=m.mhp;BT.no3d=true;let res=null;
+   const T=[['c2',40],['c1',30],['c2b',20],['c3c',10]],open=(tm,heroes)=>btOpen({title:'t',flee:true,A:{name:'A',troops:T,heroes:[heroUnit(m,0)],color:'#3fb8ae'},B:{name:'B',troops:T,heroes:heroes||[],color:'#d9503e',temper:tm},terrain:'plain',done(r){res=r}});
+   open('cautious');const G=BT.G[0],sq=Object.values(G).filter(g=>g.k!=='hero');o.squads=FIELD===100&&BT.U.filter(u=>u.team===0&&!u.hero).length===100&&sq.length===10&&sq.every(g=>g.units.length===10&&g.units.every(u=>u.sq===g.id&&u.grp===g.k));
+   o.temper=BT.temper==='cautious'&&document.querySelector('#btctl .temper')?.textContent.includes('careful')&&BT.ai[1].mode==='defend'&&Object.values(BT.G[1]).filter(g=>g.res).length===1;
+   const I=sq.filter(g=>g.k==='inf'),r=I[I.length-1];BT.sel=r.id;btCtl();document.querySelector('[data-bt=res]').click();o.held=r.res&&r.ay>FH-60&&!btSel().length===false;BT.sel='all';btOrder('charge');o.kept=r.order==='hold'&&I[0].order==='charge';
+   const four=[...document.querySelectorAll('#btctl [data-bt=ord]')].map(b=>b.dataset.x).join();o.four=four==='hold,advance,charge';
+   btBegin(true);btCtl();const four2=[...document.querySelectorAll('#btctl [data-bt=ord]')].map(b=>b.dataset.x).join();o.four=o.four&&four2==='hold,advance,charge,fallback';
+   I[0].order='hold';I[1].order='fallback';for(let i=0;i<40;i++)btStep(1/20);const y1=I[1].units.reduce((s,u)=>s+u.y,0)/10,y0=I[0].units.reduce((s,u)=>s+u.y,0)/10;o.own=y1>y0+20;
+   document.querySelector('[data-bt=commit]').click();o.commit=!r.res&&r.order==='advance'&&!document.querySelector('[data-bt=commit]');BT.mute=1;let n=0;while(!BT.over&&n++<12000)btStep(1/20);BT.mute=0;o.ends=!!BT.over&&BT.t>40;btClose();
+   open('reckless',[bossUnit('Thing',100,1)]);BT.temper='reckless';btCtl();o.offer=!!document.querySelector('[data-bt=offer]');btOffer();o.refused=BT.on&&BT.offered===1&&!document.querySelector('[data-bt=offer]');BT.mute=1;btEnd(true);btClose();BT.mute=0;
+   res=null;SV.bot=true;open('aggressive',[bossUnit('Captain',power(m)*.5,1)]);btOffer();o.taken=!BT.on&&SV.on&&!!SV.duel&&SV.boss.n==='Captain';SV.won=true;dlFinish('win');o.settled=!!res&&res.win&&res.single===1&&res.A.dead===0&&res.A.n===100}
+  catch(e){o.err=String(e&&e.stack||e).slice(0,400)}finally{SV.bot=false;SV.duel=null;if(SV.on)svClose();if(BT.on){BT.mute=1;if(!BT.over)btEnd(false);btClose();BT.mute=0}BT.no3d=false;p.run=null;p.result=null;p.battle=null;m.hp=m.mhp;draw()}return o});
+ if(Object.values(bq).some(v=>v!==true))console.log(JSON.stringify(bq));
+ check(bq.squads,'a hundred soldiers take the field as ten squads of ten');check(bq.temper,'their captain has a temperament, it is shown before the fight, and a careful one keeps a squad back');
+ check(bq.held&&bq.kept&&bq.commit,'a squad held in reserve ignores orders given to everyone until it is committed');check(bq.four&&bq.own,'four orders, and each squad follows its own');
+ check(bq.ends,'a hundred a side still ends');check(bq.offer&&bq.refused&&bq.taken&&bq.settled,'single combat can be offered in place of the battle: refused by some, and when taken it settles the day with nobody else lost');
+
  console.log('Save safety');
  const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;
    localStorage.setItem(SKEY(i),'{"v":2,"brok');const x=readSlot(i);o.mend=!!x&&x.chars[x.me].name===nm&&localStorage.getItem(SKEY(i)).length>1000;o.slot=i;o.name=nm;S=null;localStorage.clear()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});

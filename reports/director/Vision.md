@@ -104,3 +104,12 @@ The second list is through one pass except saves as files. What is left is what 
 2. **Second breath, reshaped.** Mending that pauses for a few seconds after being hit, so it rewards not being hit, measured against the gift table.
 3. **Battle badges that do not overlap, and a tap on an enemy group that says what it is.**
 4. Wait for the owner's play log before anything larger.
+
+## Battles (cycle 26, on the owner's order)
+
+The owner's words: position troops in a strategy phase, simple buttons for when and how they attack, be able to save your best troops, a hundred troops as ten squads of ten, an enemy captain with modes like aggressive, cautious and kite, and single combat as an option between leaders instead of the battle.
+
+What I built toward: a battle should be two or three decisions that matter, each visible. Before it starts: where the squads stand, who is held back, and what kind of captain is across the field. During it: when the reserve goes in. Everything else can run itself. So the enemy's temperament is told to the player before the fight, each temperament has an answer, and the reserve is one large button.
+
+Not done, and why: no new drawing of any kind (the art style is changing and the art worker owns the field's look); no change to ranges, speeds or sizes (their brief asks for that); sieges keep their old shape apart from squads.
+
