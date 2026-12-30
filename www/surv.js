@@ -15,11 +15,13 @@ const SV={on:false,phase:'',raf:0,last:0,el:null,keys:{},joy:null,bot:false,rate
  /* gifts of a level. They end when you leave the gate */
  SVU={might:['Might','Your blows and skills hit 20% harder',5],haste:['Quick hands','You strike 12% more often',5],reach:['Long reach','Everything you do reaches 15% further',5],swift:['Fleet','You move 10% faster',4],
   vigor:['Vigour','Health +20%, and you are healed that much',5],mend:['Second breath','You mend a little every second',4],magnet:['Gathering','Shards come to you from further away',3],guard:['Thick hide','Blows hurt 8% less',5],
-  keen:['Keen eye','Critical hits +8%',5],multi:['Twin stroke','Your weapon strikes once more each time',3],orbit:['Circling blades','A blade circles you and cuts what it touches. One more each level',4],
+  keen:['Keen eye','Critical hits +10%, and they hit harder',5],multi:['Twin stroke','Your weapon strikes once more each time',3],orbit:['Circling blades','A blade circles you and cuts what it touches. One more each level',4],
   storm:['Calling storm','Lightning falls on something near you. One more bolt each level',4],nova:['Winter ring','A ring of cold bursts from you, hurting and slowing',4],arcane:['Open channels','Your battle skills come 15% sooner',4]},
  /* a run holds six kinds of gift. Two held gifts at rank three open a pairing, which changes a rule instead of a number
     (director's branch, Vision item 9). [first gift, second gift, name, what it does] */
- SV_PACE=[1,.85,.7],SV_SLOTS=7,SV_PAIR=3,SV_RR=2,
+ SV_PACE=[1,.85,.7],
+ /* a lord that is not dead after SV_RAGE seconds starts to break: it takes more from every blow and strikes faster, so the fight ends */
+ SV_RAGE=70,svRage=()=>SV.boss&&SV.bossT?Math.max(0,SV.t-SV.bossT-SV_RAGE):0,SV_SLOTS=7,SV_PAIR=3,SV_RR=2,
  SVE={tempest:['storm','keen','Tempest','Every bolt leaps on to a second enemy'],wheel:['orbit','reach','Great wheel','Your blades turn twice as fast and cut twice as deep'],
   winter:['nova','mend','Deep winter','The ring comes twice as often, and each one mends you'],reaper:['might','multi','Reaping','Blows hit twice as hard against anything under a third of its health'],
   bulwark:['guard','vigor','Bulwark','When you are hurt, the blow bursts back at everything near you']},
@@ -64,7 +66,7 @@ function svSpawn(k,x,y,o){const K=SVK[k],hp=(o&&o.hp)||svHp(k);const e=Object.as
 function svRing(k,n,d){const P=SV.P;for(let i=0;i<n&&SV.E.length<SV_CAP+40;i++){const a=i/n*6.283;svSpawn(k,clamp(P.x+Math.cos(a)*d,30,SV_W-30),clamp(P.y+Math.sin(a)*d,30,SV_H-30))}}
 function svKind(){const m=svM(),r=Math.random();if(m>8&&r<.08)return'dash';if(m>5&&r<.2)return'spit';if(m>3&&r<.32)return'brute';if(m>1&&r<.6)return'fast';return'grunt'}
 function svHurt(d,src){const P=SV.P;if(P.inv>0||SV.phase!=='run')return;d*=SV.dif*(1-P.def)*(1-.08*svUp('guard'))*(P.sh>0?.4:1);P.hp-=d;P.inv=.5;if(svEvo('bulwark'))svBoom(P.x,P.y,140*svReach(),P.atk*2.5,'#e8dcc0',{nocrit:1});svFx({k:'hit',x:P.x,y:P.y,t:.25});svJolt(.4);SV.hurtT=.45;SV.stop=.06;svSnd('hurt');svBuzz(25);if(P.hp<=0){P.hp=0;SV.dead=true;SV.phase='end';svSnd('death');svHud(true)}}
-function svHit(e,d,o){if(e.hp<=0)return;const P=SV.P,crit=!(o&&o.nocrit)&&Math.random()<P.crit+.08*svUp('keen');d*=svMight()*(crit?1.8:1)*(svEvo('reaper')&&e.mhp&&e.hp<e.mhp/3?2:1);e.hp-=d;e.fl=.09;if(e.k!=='boss'&&e.k!=='elite'){const dx=e.x-P.x,dy=e.y-P.y,dd=Math.hypot(dx,dy)||1,kb=Math.min(14,90/e.r);e.x+=dx/dd*kb;e.y+=dy/dd*kb}if(crit||e.k==='boss'||e.k==='elite')svFx({k:'num',x:e.x,y:e.y-e.r,t:.6,v:Math.round(d),c:crit?'#ffe27a':'#fff'});
+function svHit(e,d,o){if(e.hp<=0)return;const P=SV.P,crit=!(o&&o.nocrit)&&Math.random()<P.crit+.1*svUp('keen');d*=svMight()*(crit?1.8+.1*svUp('keen'):1)*(svEvo('reaper')&&e.mhp&&e.hp<e.mhp/3?2:1)*(e.k==='boss'?1+svRage()/30:1);e.hp-=d;e.fl=.09;if(e.k!=='boss'&&e.k!=='elite'){const dx=e.x-P.x,dy=e.y-P.y,dd=Math.hypot(dx,dy)||1,kb=Math.min(14,90/e.r);e.x+=dx/dd*kb;e.y+=dy/dd*kb}if(crit||e.k==='boss'||e.k==='elite')svFx({k:'num',x:e.x,y:e.y-e.r,t:.6,v:Math.round(d),c:crit?'#ffe27a':'#fff'});
  if(e.hp<=0)svKill(e)}
 function svKill(e){SV.kills++;const K=SVK[e.k];if(e.k==='boss'){SV.boss=null;svJolt(.8);svSnd('big');svBuzz(50);return svBossDown(e)}
  if(SV.FX.length<150)SV.FX.push({k:'pop',x:e.x,y:e.y,r:e.r,c:K.col,t:.28});if(SV.t-(SV.popT||0)>.09){SV.popT=SV.t;svTick(150+Math.random()*60,.018,.04)}
@@ -100,7 +102,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  /* you */
  let vx=(K.r?1:0)-(K.l?1:0),vy=(K.d?1:0)-(K.u?1:0);if(SV.joy){vx=SV.joy.dx;vy=SV.joy.dy}else if(SV.grace>0&&SV.gv){SV.grace-=dt;vx=SV.gv[0];vy=SV.gv[1]}else if(vx||vy){const d=Math.hypot(vx,vy);vx/=d;vy/=d}if(SV.bot)[vx,vy]=svBotMove();
  if(vx||vy){P.x=clamp(P.x+vx*P.sp*dt,P.r,SV_W-P.r);P.y=clamp(P.y+vy*P.sp*dt,P.r,SV_H-P.r);const d=Math.hypot(vx,vy);P.fx=vx/d;P.fy=vy/d}
- if(svUp('mend'))P.hp=Math.min(P.mhp,P.hp+P.mhp*.005*svUp('mend')*dt);
+ if(svUp('mend'))P.hp=Math.min(P.mhp,P.hp+P.mhp*.0035*svUp('mend')*dt);
  /* what comes */
  if(!SV.boss){const m=svM();let mult=1;
   if(!SV.deep){const AL=SV.len/SV_ACTS,a=svActN(),rem=(a+1)*AL-SV.t,last=a===SV_ACTS-1,lull=last?8:10,pk=clamp(AL*.22,20,50);
@@ -115,7 +117,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  for(const e of SV.E){const dx=P.x-e.x,dy=P.y-e.y,d=Math.hypot(dx,dy)||1;e.hitT-=dt;e.oT-=dt;e.cd-=dt;if(e.fl>0)e.fl-=dt;if(e.slow>0)e.slow-=dt;const sp=e.sp*(e.slow>0?.5:1);if(d<nd){nd=d;near=e}
   if(e.k==='spit'){if(d>250)e.x+=dx/d*sp*dt,e.y+=dy/d*sp*dt;else if(d<170)e.x-=dx/d*sp*dt,e.y-=dy/d*sp*dt;if(e.cd<=0&&d<420){e.cd=2.6;SV.B.push({x:e.x,y:e.y,vx:dx/d*165,vy:dy/d*165,r:6,d:P.mhp*.05*SV.q,life:4})}}
   else if(e.k==='dash'){if(e.st===1){e.x=clamp(e.x+e.vx*dt,10,SV_W-10);e.y=clamp(e.y+e.vy*dt,10,SV_H-10);e.dt-=dt;if(e.dt<=0)e.st=0}else if(e.st===2){e.dt-=dt;if(e.dt<=0){e.st=1;e.dt=.5}}else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt;if(e.cd<=0&&d<280&&d>90){e.cd=4;e.st=2;e.dt=.7;e.vx=dx/d*430;e.vy=dy/d*430;SV.TG.push({k:'line',x:e.x,y:e.y,x2:e.x+dx/d*230,y2:e.y+dy/d*230,w:16,t:.7,T:.7,d:0})}}}
-  else if(e.k==='boss'){if(!e.mv){e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}if(e.cd<=0){e.cd=e.hp<e.mhp*.4?2.3:3.1;svBossAct(e)}}
+  else if(e.k==='boss'){if(!e.mv){e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}if(e.cd<=0){e.cd=(e.hp<e.mhp*.4?2.3:3.1)/(1+svRage()/140);svBossAct(e)}if(!e.rage&&svRage()>0){e.rage=1;svSay('It is breaking, and it knows. It comes at you with everything it has left.');svSnd('horn');svJolt(.4)}}
   else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}
   if(d<e.r+P.r-3&&e.hitT<=0){e.hitT=.8;svHurt(P.mhp*.03*e.dm*SV.q*(1+svM()*.04))}
   const key=(e.x/cell|0)*4096+(e.y/cell|0);let L=grid.get(key);if(!L)grid.set(key,L=[]);for(const o of L){const ox=e.x-o.x,oy=e.y-o.y,od=Math.hypot(ox,oy)||.01,want=e.r+o.r;if(od<want){const k=(want-od)/od*.5;e.x+=ox*k;e.y+=oy*k;o.x-=ox*k;o.y-=oy*k}}L.push(e)}

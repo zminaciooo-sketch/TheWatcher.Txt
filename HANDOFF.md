@@ -571,3 +571,11 @@ Second half of `www/tidings.js`.
 - The map HUD shows the oldest call as a chip, "Name's burial · Place · by next season" (`.call`, `A.call(n)`), which rides to the nearest site in that region.
 - `callDaily()` (from `campDaily`) plays the generated scene `GEN.call` when the player is in that region and not busy. Each choice raises the bond with every host (and with the person, for a wedding or a birth), and some cost a day or gold. When the time runs out instead, each host's bond drops (8 for a burial, 4 otherwise) and the life's chronicle gets a line. Either way `c.rem` on the person gets `[year,'came'|'away']` for later use.
 - Smoke: the "News you can answer" block (it must stay before "Save safety", which reloads the page).
+
+### The lord breaks; two gifts retuned (cycle 17)
+
+In `www/surv.js`.
+
+- `svRage()` is the number of seconds a lord has lived past `SV_RAGE` (70). From then on every blow against it is multiplied by `1 + svRage()/30` and its attacks come `1 + svRage()/140` times as often; its damage does not rise. One line is shown when it starts. Measured with the stand-in at 1.6 times your power, rank E: the lord lasted 192 s on average before, 119 to 162 s after, with win rates inside the noise (7 of 8 before; 4 of 8 and 7 of 10 in two runs after).
+- Second breath mends 0.35% of health a second per rank (was 0.5%). Keen eye gives +10% critical chance per rank and makes critical hits 0.1 stronger per rank (was +8%, nothing else).
+- `tools/gift-table.js` takes an optional fourth argument, a list of gifts to measure.

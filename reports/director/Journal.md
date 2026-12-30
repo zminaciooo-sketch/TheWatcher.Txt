@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 17, 30 December 2026: the lord breaks
+
+**What I did.** A gate's lord that is still alive after seventy seconds now starts to break: each blow against it counts for more and more, and it strikes faster. A line says so when it begins. The fight ends, one way or the other, instead of dragging. Also two gifts retuned after measuring them again with pairings in: Second breath mends a little less, and Keen eye, which was the weakest, now also makes critical hits stronger.
+
+**Why.** Measured in cycle 11 and again today: at hard odds the lord took three to six minutes to kill in a six-minute gate. The outcome was usually decided in the first minute; the rest was waiting. The research on pacing (R9) is plain that the end of a run should be its sharpest minute, not its longest. I raised what your blows do and how often it attacks, not how hard it hits, because being killed outright by a tired lord would feel like a cheat.
+
+**Measured.** Stand-in player, rank E. At 1.6 times your power the lord lasted 192 seconds on average before and 119 to 162 after; the longest went from 379 to 262. Wins: 7 of 8 before; 4 of 8 and 7 of 10 in two runs after, which is inside the noise of samples this small. At equal power nothing changed (most lords die before seventy seconds). Gifts at 1.4 times your power, 12 gates each: picking at random wins 6; favouring Keen eye now wins 10 (it was 4 of 10); Second breath still wins 11, so it is still the safest pick for a player who avoids everything, as the stand-in does. All automatic checks pass, one new.
+
+**Departed from.** Nothing. D-04's lord "whose attacks can be dodged" is kept; D-13 applied.
+
+**What to try.** Pick a gate marked "Hard" or "Deadly". When the line "It is breaking" appears, does the end of the fight feel faster and more dangerous, or just shorter?
+
+**Not done or not sure.** A companion's own gift in the offers (the other half of this item) is not done. Second breath probably needs a different shape, not a smaller number: mending that stops while you are being hit, for instance. I would rather see the owner's play log before changing it again.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** A companion's gift in the gate, then second list item 4: reading the battle at phone size.
+
 ## Cycle 16, 30 December 2026: news you can answer
 
 **What I did.** When someone close to you dies, marries or has a child while you are elsewhere, it is now somewhere to go. The map shows it: "Kangmin's burial · Plum Ridge · by next season". Tap it and you ride there. Arriving plays a short scene with whoever is actually there (your mother at your father's burial; the couple at a wedding): stay and sit up with them, say what the person was to you, pay for the stone; dance, give coin for the house; hold the child. Everyone present is closer to you for it. If two seasons pass and you did not come, each of them is a little further from you, and your own chronicle says so: "You were not there when they buried Kangmin. Elowen does not bring it up. That is how you know."
