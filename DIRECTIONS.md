@@ -44,12 +44,16 @@ Reading (D-18–19, 2026-12-29): generate reusable layered assets and spriteshee
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
 
 - Skills will get artwork and, later, animation.
+- 2026-12-30, said to the director, as thinking and not yet as an order: "I think the different systems can work well if the game has a real incentive for it. Which is why I think the towns will be scratched."
+- 2026-12-30, same: "I also think duels should just use the skeleton of gates but then I think bosses in both gates and people in duels need to try and dodge our attacks too, instead of just coming after us like all other enemies."
+- 2026-12-30, same, on battles: "It's clear they are flawed as is. I think you should be able to position your troops in a strategy phase and then use some simplified rts buttons to say when and how they attack. This way the player has more control over the battle, can save their best troops etc. The cpu also implements strategy, tho they should have a couple of modes like aggressive, cautious, kite, etc."
 - The owner described the walking and the dungeons as "the two big step ups"; what follows is "polishing and depth".
 
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
 
+- 2026-12-30: Three ideas from the owner (towns scratched, duels on the gate skeleton with foes that dodge, battles with a strategy phase and simple orders) added under "Waiting for their moment". (Director)
 - 2026-12-29: D-18 and D-19 added from owner’s artwork-manager instructions. (Dot)
 - 2026-12-29: D-17 added, the director agent. (Claude)
 - 2026-12-29: File created from what the owner has said so far in the project. (Claude)
