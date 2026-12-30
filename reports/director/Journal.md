@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 89, 30 December 2026: two questions closed, nothing changed
+
+All automatic runs for the last version (04dd232) were green. No game file changed this cycle.
+
+**The duel's reason card.** There is none to measure. I set up a person who holds the hero in contempt and opened their page: the button reads "Duel for your honour" in the list of things to do with them, and pressing it either starts the fight or says "Ysolde is not here. Ride to Halvern Keep first". The reason is in the button's name. That closes the sideways sweep: every card and page I know of has been measured.
+
+**Is a new player's nearest fight a real one?** Last cycle's nearest band was a walkover. With five militia, the three nearest bands in nine fresh worlds:
+
+| | Worlds |
+|---|---|
+| A band rated 0.8 to 1.25 among the nearest three | 8 of 9 |
+| None (nearest were 0.75, 1.27 and 2.52) | 1 of 9 |
+
+Typical world: one even band, one walkover, one too strong. The card says which is which. Last cycle's walkover was the player's choice of the nearest, not a lack of choice. No spawn number changed.
+
+**Doubts.**
+- Nine worlds, not eight, because my test stopped starting new worlds after the third in each run and I ran it three times. I did not find out why; it may be my test, or it may be the title's quick start refusing once three lives are saved. Worth a look.
+- The duel button sits at 945 on the person's page, several screens down a sideways phone, under the list of everyone they know. I left it: a duel to the death is not something to put first.
+
 ## Cycle 88, 30 December 2026: owed pictures, and the first battle read again
 
 All automatic runs for the last two versions (ef0fa70, 18698b8) were green.
