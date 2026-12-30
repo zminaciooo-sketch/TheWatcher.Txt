@@ -12,6 +12,11 @@ function mvBase(){const K=MV.K,W=MW*K,H=MH*K,D=mapData(),n=noise2(S.seed),R=S.re
   else{const h=n(x/14+70,y/14),h2=n((x+1.2)/14+70,(y+1.2)/14),sh=clamp((h-h2)*900,-34,34),gr=(n(x*1.7+500,y*1.7)-.5)*14,sand=e>.772?(e-.772)/.028:0;
    d[o]=d[o]*(1-sand)+214*sand+sh+gr;d[o+1]=d[o+1]*(1-sand)+196*sand+sh+gr;d[o+2]=d[o+2]*(1-sand)+150*sand+sh*.8+gr}}
  c.putImageData(im,0,0);
+ /* D-32: painted ground. When art/map/ground-<kind>.jpg exists it is laid, tiled, over that kind of country, leaving the code's shading showing through a little; with no file the colours above are the map. A picture that arrives later rebuilds the ground. */
+ try{for(const kind in BIOME){const tx=typeof artImg==='function'?artImg('map/ground-'+kind,()=>{MV.base=null;MV.dirty=true}):null;if(!tx)continue;
+   const mk=document.createElement('canvas');mk.width=MW;mk.height=MH;const mc=mk.getContext('2d'),mi=mc.createImageData(MW,MH);let any=0;for(let i=0;i<MW*MH;i++){const g=D.reg[i];if(g>=0&&(BIOME[R[g].kind]?R[g].kind:'town')===kind){mi.data[i*4+3]=255;any=1}}if(!any)continue;mc.putImageData(mi,0,0);
+   const t=document.createElement('canvas');t.width=W;t.height=H;const tc=t.getContext('2d');tc.imageSmoothingEnabled=true;tc.drawImage(mk,0,0,W,H);tc.globalCompositeOperation='source-in';const ts=Math.max(64,Math.round(64*K/4)),tile=document.createElement('canvas');tile.width=tile.height=ts;tile.getContext('2d').drawImage(tx,0,0,ts,ts);tc.fillStyle=tc.createPattern(tile,'repeat');tc.fillRect(0,0,W,H);
+   c.globalAlpha=.78;c.drawImage(t,0,0);c.globalAlpha=1}}catch(e){}
  /* roads between neighbouring seats */
  c.lineCap='round';c.lineJoin='round';const done=new Set();
  R.forEach((g,i)=>{for(const j of g.adj){const key=Math.min(i,j)+'-'+Math.max(i,j);if(done.has(key))continue;done.add(key);const a=mainOf(i),b=mainOf(j),P=[[a.x,a.y],...siteRoute(a,b)];for(const[w,col,dash]of[[3.2,'rgba(60,44,26,.35)',[]],[1.6,'rgba(214,190,140,.8)',[7,6]]]){c.strokeStyle=col;c.lineWidth=w;c.setLineDash(dash);c.beginPath();P.forEach((p,k)=>k?c.lineTo(p[0]*K,p[1]*K):c.moveTo(p[0]*K,p[1]*K));c.stroke()}}});c.setLineDash([]);

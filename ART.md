@@ -226,7 +226,7 @@ The owner: "The skill tree looks good, but there should be unique icons made by 
 
 **What the tree shows now.** Every step is a small round or diamond node, 28 to 48 pixels across on a phone. The 24 skill steps already show `skill/<id>.png` (the skill chosen there, or the first of the two on offer), cut to a circle. The 40 steps that give a boon instead of a skill show a plain "+" until they have a picture of their own.
 
-**Wanted: 40 pictures, `www/art/tree/<element>.<step>.png`, 256 × 256, PNG.** Same style as the skill icons: one bold shape on a dark ground, readable at 30 pixels, in the element's colour. The game cuts it to a circle, so keep the subject inside the middle 80%. Nothing needs registering: drop the file in and it shows.
+**Wanted: 40 pictures, `www/art/tree/<element>.<step>.png`, 256 × 256, PNG.** Same style as the skill icons: one bold shape on a dark ground, readable at 30 pixels, in the element's colour. The game cuts it to a circle, so keep the subject inside the middle 80%. Drop the file in, run `node tools/art-manifest.js` as for any new picture, and it shows.
 
 | File | Element | Name | What it gives |
 | --- | --- | --- | --- |
@@ -322,7 +322,7 @@ The owner: "The map needs to be revised, we've overhauled the other graphics, I 
 
 **What is drawn today.** The ground is painted by code from flat colours per kind of country (wood, peak, ruin, town, port, keep), with small triangles for trees and hatched patches for fields; roads and borders are plain lines. Places and riding parties already use pictures (`icon/<name>.png`, listed above under "Map icons").
 
-**What the map could take, in the order that would change its look most.** None of these slots is read by the game yet; the director adds the code for a slot when its first picture arrives, with today's painting as the fallback. Say in `HANDOFF.md` which you start with.
+**What the map could take, in the order that would change its look most.** **The six land ground slots are read by the game now** (cycle 116): put `map/ground-wood.jpg` in, run `node tools/art-manifest.js`, and the woods are painted with it, tiled, with the code's shading showing through a little. The sea and the other slots are not read yet; the director adds the code for each when its first picture arrives. Say in `HANDOFF.md` which you start with.
 
 | Slot | Size | What |
 | --- | --- | --- |

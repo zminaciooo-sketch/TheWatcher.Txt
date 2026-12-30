@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 116, 30 December 2026: the map is ready for painted ground; the gifts measured
+
+All automatic runs for the last version (90547fa) were green.
+
+**D-32, the owner: "The map needs to be revised… more in tune with it (chat gpt for the artwork)".**
+- The map's ground now uses a painted texture for each kind of country when one exists (`map/ground-wood.jpg` and the five others), tiled, with the code's shading showing through a little. With no file, the map is as before.
+- Tested with a plain test colour for two kinds: it appeared on those kinds of country and nowhere else. Test files removed; nothing of the test is committed.
+- Not done: the sea, tree and field stamps, roads, the frame. Not judged: how a real painted texture looks, since none exists yet.
+
+**A mistake of mine corrected.** In cycles 112 and 113 I wrote that a new picture shows as soon as the file is dropped in. It does not: the art list must be rebuilt (`node tools/art-manifest.js`), as for every other picture. The art guide now says so.
+
+**The enemy lord, compared fairly** (same world, alternating, a last-rank lord and five guards against a hero of 700 and 40 soldiers; two worlds, six battles each way).
+- With the half lift: five wins and one loss; soldiers lost 2, 3, 3, 12, 19 and all 40.
+- With no lift: six wins; soldiers lost 1, 3, 3, 3, 5, 16.
+- Kept at half. Such a lord is dangerous and sometimes wins, which suits the last rank, but is not a certain massacre. The owner may want it otherwise; asked.
+
+**The ways' gifts, measured in the running game.**
+
+| Gift | Without | With the first step | With the whole way |
+|---|---|---|---|
+| Selling a 200-gold ring (Trade) | 100 | 115 | 180 |
+| Slipping away from six raiders (Shadow) | 50% | 58% | 90% (the ceiling) |
+| Talking down the same raiders | 23% | 31% (Trade's Silver tongue) | 41% (Shadow) |
+| One land's income a season (Crown) | 18 | 20 | 38 |
+
+No double payment on guild sales.
+
+**Not done.** A gate with six companions. The ways named on the Character page.
+
+**Doubts.**
+- Land: even the whole Crown way makes one land pay 38 gold a season. The purse question raised in cycle 100 stands; Crown does not answer it.
+- Slipping at 90% makes a full Shadow nearly uncatchable by small bands. That may be the point of the way.
+
 ## Cycle 115, 30 December 2026: the enemy's one-man army, six companions, battle length
 
 All automatic runs for the last version (2567635) were green.

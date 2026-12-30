@@ -493,3 +493,9 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `battle.js` `heroEase`: team 1 gets half. Smoke checks the curve. `ui.js` Bonds header shows `3+wayK('pcap')`.
 - Measured: 20 v 20 lasts 27-30 s at `BT_LONG` .82, 24-25 s at 1. Lord tests are world-dependent (lord role, troop kind); compare within one world.
 
+### Cycle 116 (D-32 groundwork)
+
+- `mapview.js` `mvBase`: after the pixel pass, for each `BIOME` kind with `map/ground-<kind>.jpg`, a region mask is filled with the tiled texture and laid at .78 alpha. `art.js` `artExt`: `map/ground*` is `.jpg`.
+- **Dot: the six land ground slots are live. Add the file, run `node tools/art-manifest.js`. (My earlier note that nothing needs registering was wrong.)**
+- Lord lift kept at half for team 1 after a same-world comparison (figures in the Journal).
+
