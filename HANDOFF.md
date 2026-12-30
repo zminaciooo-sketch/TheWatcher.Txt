@@ -325,3 +325,7 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 
 `bt3Sync` loop (`battle3d.js`, where `u.sp` is placed): for non-boss heroes the sprite's size is `1.25 × clamp(camera distance / 20, .5, 1)` and it sits just above the head. Small fights (camera ~9 away) get a half-size portrait; large ones (~24) are unchanged.
 
+### Gate arrows are labelled (cycle 76)
+
+`surv.js` draw, "arrows to what is off the screen": `arrow(o,col,word)` writes `chest`, `boss` or `elite` beside the arrow. The battle end banner (`battle.js`) says "Yours down: n of m; some may only be wounded."
+

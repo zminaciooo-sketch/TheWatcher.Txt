@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 76, 30 December 2026: three play tests in a row, and the gate's first seconds
+
+**Chance-dependent checks.** Two had been found by failed automatic runs. I ran the whole play test three times in a row here: all three passed. That is three runs, so a check that fails one time in twenty could still be hiding; none showed.
+
+**The gate's first twenty seconds,** as a new life, dragging to move, with pictures at 1, 3, 10 and 20 seconds.
+- Which dot is me: clear. The player is the only pale one, with a ring when a finger is down.
+- The instruction "Drag to move. You strike by yourself." is up for the first seconds and gone by ten. Long enough.
+- What hurts me: the brown dots. Clear enough once the first one arrives.
+- The blue specks: nothing says what they are, but the blue bar fills as you take them, and at about 13 seconds the first level-up choice opens. A player finds this out by playing.
+- **The orange arrows at the edge said nothing.** There were two or three from the first second and a new player cannot know they point at chests. Each arrow now carries a word: chest, boss, elite. I looked at the picture.
+
+**The battle banner** said "Your losses: 4 of 5" and the card after it said "1 dead, 3 wounded". The banner now says "Yours down: 4 of 5; some may only be wounded."
+
+**Doubts.** The field is still dots; this cycle only made them easier to read. The arrow words are 11 px and I judged them at one screen size.
+
+**Not done.** Monsters on the odds card, again.
+
 ## Cycle 75, 30 December 2026: what a first victory leaves you with
 
 All three automatic runs for the last version (3846b4b) were green.
