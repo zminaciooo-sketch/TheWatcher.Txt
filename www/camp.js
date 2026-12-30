@@ -78,7 +78,7 @@ function aiDay(p){const cp=S.camp,pp=cp.pp,M=S.me&&!pp.in&&!cp.enc;
   if(p.sg)return;if(p.rest>0){p.rest--;return}
   const foe=p.in?null:nearFoe(p,30),ps=pStr(p);
   if(M&&hostile(p)&&!p.in&&dist(p,pp)<32&&visibleToFoe(p)){const fr=fightRate(p);if(fr<.87){p.chase='me';p.goal=null;return}if(fr>1.3&&dist(p,pp)<20){p.chase=null;return flee(p,pp)}}
-  if(p.chase==='me'&&(!M||dist(p,pp)>44||!hostile(p)))p.chase=null;
+  if(p.chase==='me'&&(!M||(dist(p,pp)>44&&!(p.hunt>cp.d))||!hostile(p)))p.chase=null;
   if(foe&&p.chase!=='me'){const fs=pStr(foe);if(ps>fs*1.15){p.chase=foe.id;return}if(fs>ps*1.3){p.chase=null;return flee(p,foe)}}
   if(p.chase)return;const e=F(f.war);
   if(e&&lands(e)&&stN(p.tr)>=want*.55){const t=warTarget(f,e);if(t&&p.goal?.s!==t.id)return pGoSite(p,t,'siege');if(t)return}

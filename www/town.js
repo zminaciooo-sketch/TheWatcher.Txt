@@ -279,3 +279,11 @@ const peaceCost=f=>Math.max(150,Math.round(-((S.p.fh||{})[f.id]||0)*8*GM[S.p.tie
  peaceLine=f=>{if(!f||((S.p.fh||{})[f.id]||0)>-40)return'';const w=peaceWhy(f);return b(`Send a gift and ask for peace<small>${w||`${peaceCost(f)} gold. They stop hunting you and open their gates; they will not be warm`}</small>`,'site','peace','choice',w?'disabled':'')};
 {const a0=angerFac;angerFac=function(fid,n){const p=S.p;(p.fhT=p.fhT||{})[fid]=S.camp?S.camp.d:0;return a0(fid,n)};
  const d0=campDaily;campDaily=function(){const r=d0.apply(this,arguments),p=S.p;if(p&&p.fh){const mine=myFac();for(const id in p.fh){const v=p.fh[id];if(v<0&&!(mine&&mine.war===id)&&S.camp.d-((p.fhT||{})[id]??-99)>=20){p.fh[id]=v+1;if(v===-40&&F(id))note(`The ${F(id).name} has stopped looking for you. Its gates are open to you again.`,'up')}}}return r}}
+
+/* a faction you struck sends someone (cycle 52). Hostile lords already ran you down if you came within a day's ride; from far off nobody ever came.
+   Once a week, for each faction you struck in the last thirty days, its nearest lord afield within 120 who rates you a clear win rides for you for twelve days,
+   and you are told. One hunter at a time. Being in a town, buying peace or time passing all end it, through the chase rules that were already there */
+{const d0=campDaily;campDaily=function(){const r=d0.apply(this,arguments),p=S.p,cp=S.camp;if(!p||!p.fh||cp.d%7!==5||p.jail>0)return r;
+ for(const fid in p.fh){if(p.fh[fid]>-40||cp.d-((p.fhT||{})[fid]??-99)>30)continue;const L=parties().filter(q=>q.k==='lord'&&q.fac===fid&&C(q.lead)&&C(q.lead).alive);if(L.some(q=>q.hunt>cp.d))continue;
+  const q=L.filter(q=>!q.in&&!q.sg&&dist(q,cp.pp)<120&&fightRate(q)<.87).sort((a,b)=>dist(a,cp.pp)-dist(b,cp.pp))[0];if(!q)continue;q.hunt=cp.d+12;q.chase='me';q.goal=null;q.rest=0;
+  note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}return r}}

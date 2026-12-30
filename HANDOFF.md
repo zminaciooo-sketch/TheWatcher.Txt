@@ -915,3 +915,9 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 - `www/town.js` (end): `peaceCost(f)`, `peaceWhy(f)`, `peaceLine(f)` (button on the shut-gates page, action `site:peace` handled in `siteAct`, sets `p.fh[f]=-20`); wrapper round `angerFac` stamps `p.fhT[fid]` (day last struck); wrapper round `campDaily` cools `p.fh` by 1 a day after 20 quiet days unless the player's faction is at war with them.
 - `www/battle.js`: `heroUnit` returns FULL strength again plus `pw`; `heroField(u)` applies the scale-down (health, blow, `str=heroP*1.2`, flag `fs`) and is called from `btAdd` and from `heroQ`. Cycle 46's version scaled inside `heroUnit`, which also weakened the player in gates and duels above power 120. Dot: nothing to change.
 
+### A struck faction sends a hunter (cycle 52)
+
+- `www/town.js` (end): second wrapper round `campDaily`. On days with `cp.d%7===5`, for each faction with `p.fh<=-40` struck within 30 days (`p.fhT`), the nearest of its lords afield within 120 with `fightRate(q)<.87` gets `q.hunt=cp.d+12`, `q.chase='me'`; one hunter per faction; a note names him.
+- `www/camp.js` `aiDay`: a lord's chase is no longer dropped beyond 44 while `p.hunt>cp.d`.
+- The card's odds against real lords were checked (144 battles) and left as they are.
+

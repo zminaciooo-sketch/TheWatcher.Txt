@@ -12,7 +12,7 @@ One version of the game, on `main`; the art worker pushes there too. Entries bel
 - *First five minutes:* one tap, a scene at home, one gentle gate a relative asks you to close. It pays about 120 gold.
 - *First month:* the company reaches its limit of 24 to 31. First bowmen from promotion around day 28 to 58. Bands of 5 to 10 are easy.
 - *First two years:* 50 to 60 soldiers, gold never short. Once you lead twelve, a warband of about your strength gathers each week nothing else matches you. In one played life: 23 battles, 21 won, 2 lost, each loss costing 27 soldiers.
-- *Lords:* a lord's host is what you must beat. Forty to sixty soldiers of rank 2 and 3 beat a lesser lord (power 200 to 600 with 20 to 30 men); ninety beat most; the great ones (power over 1,000) and caster lords are the hardest.
+- *Lords:* a lord's host is what you must beat. Forty to sixty soldiers of rank 2 and 3 beat a lesser lord (power 200 to 600 with 20 to 30 men); ninety beat most; the great ones (power over 1,000) and caster lords are the hardest. Beating one pays renown and his enemies hear of it. Striking a faction shuts its gates and brings one of its lords after you; twenty quiet days or a gift at the gates mends it.
 - *Gates:* gifts and pairings, companions, a lord that keeps its distance, circles, breaks after seventy seconds and has one skill of its own.
 - *Duels:* only for a reason, a place to stand that matters, an opponent who is quick, strong or gifted, something settled afterwards.
 - *Field battles:* squads, a captain opposite whose temper you are told, a reserve, single combat instead of the battle, signature skills. A holding line now meets an attack together.
@@ -31,6 +31,26 @@ Then Menu, Play log, Copy, and send it.
 - Nothing here has been held in a hand. The unkillable-lord fault sat in the game for a day and a half of work without anyone meeting it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
+
+## Cycle 52, 30 December 2026: the card holds against real lords; a struck faction sends someone
+
+**The card against real lords.** Twelve real lords across two worlds, each fought at three company sizes chosen so the card read about 1.0, 1.35 and 1.75; four battles each, active play, 144 battles.
+
+| the card said | won |
+|---|---|
+| about 1.0 ("an even fight") | 24 of 48 |
+| about 1.35 ("you have the edge") | 46 of 48 |
+| about 1.75 ("no match for you") | 48 of 48 |
+
+That is what the words promise. I changed nothing.
+
+**Being hunted.** I made a faction hostile and waited forty days with thirty soldiers. Nobody came. Hostile lords did run you down, but only if you wandered within a day's ride of one; from across the island, striking a faction cost you its gates and nothing else.
+
+**What changed.** Once a week, a faction you struck in the last thirty days sends its nearest lord afield (within 120, and only one who rates you a clear win) to find you for twelve days, and you are told who is coming and with how many. In the same test afterwards a lord caught me on day six. A town's walls, buying peace, or time all end it. With last cycle's peace gift this makes a small loop: strike, be hunted, fight, hide or pay.
+
+**Doubts.** I have not played the caught encounter through by hand to see how it feels to be run down by forty men with thirty. A weak player who raids one caravan is now hunted by a lord he cannot beat; the gift (480 gold) or a town is the way out, and the warning says who is coming. That may be harsh in a first month.
+
+**Not done.** Nothing left over this cycle.
 
 ## Cycle 51, 30 December 2026: a way back to peace, and a slip of mine put right
 
