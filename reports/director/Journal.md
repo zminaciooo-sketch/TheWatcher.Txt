@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 98, 30 December 2026: how long is the first rank?
+
+All automatic runs for the last version (4655aa3) were green.
+
+**What power is.** Strength, agility and magic in full, half of wit, a quarter of luck, the gift's level, what is worn, and the skills known. Rank 2 asks power 250 and fame 45.
+
+**Measured in one new life.**
+
+| Moment | Power | Fame |
+|---|---|---|
+| Start | 76 | 0 |
+| First gate cleared (about seven minutes) | 80 | 6 |
+| Its three wearable finds put on | 87 | 6 |
+| The three starting skill points spent | 115 | 6 |
+
+- A cleared gate gave +4 to one stat, about +7 in gear, and +6 fame. A Simple job gives +2 to a stat and +5 fame.
+- So fame 45 is about eight gates or jobs. Power is the longer road: 135 more after the first sitting, at roughly 11 a gate before counting skill points earned on the way and better gear bought.
+- My estimate, and it is only that: one and a half to two hours of play to the second rank. That seems a fair first rank. I did not measure how fast skill points come, which could halve it.
+
+**Fixed.** The Character page said "Next: Reach power 250 and fame 45." and showed the player's own power in a badge above and fame in a chip below. It now adds, on the same line, "You have power 115 and fame 6."
+
+**Seen in passing.** The hero wore nothing after the gate until I put the finds on by hand: the result card names the four things but nothing says "open the Bag to wear them". A new player with a Worn Greataxe in the bag and bare hands is a likely sight. Not fixed; to look at next.
+
+**Not done.** "Hold court" again. Making the hero a faction's leader did not bring up "Your rule" on the town's front page; it must sit under the lord's hall. Third cycle I have missed it.
+
 ## Cycle 97, 30 December 2026: the middle game, first look
 
 Automatic runs for the last version (8ba9288) were green.

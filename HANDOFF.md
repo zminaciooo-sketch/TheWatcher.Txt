@@ -413,3 +413,7 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 `town.js` lord's hall, "Your oath": a dim paragraph says how standing is earned (serve +1; take or defend a place +2; a taken place is yours) and that standing 4 allows the challenge for the banner.
 
+### Cycle 98
+
+`ui.js` `SH.path`: the "Next: …" line ends with "You have power N and fame M." (ranks 1 to 4). Power is `power(c)` in `sim.js`: str+agi+mag, half wit, quarter luck, the gift's level, worn gear, known skills.
+
