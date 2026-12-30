@@ -24,11 +24,38 @@ One version of the game, on `main`; the art worker pushes there too. Entries bel
 Then Menu, Play log, Copy, and send it.
 
 **The biggest open questions.**
-- **A lord is a one-man army.** The weakest lord on the island, alone, kills a company of forty rank-2 and rank-3 soldiers every time; your own leader at the start is nowhere near that. So for the first years no lord can be fought, whatever you command. If this world is meant to be one where the strong walk through armies, that is right and the game now says so ("they would crush you"). If field battles against lords are meant to be the heart of it, heroes need to count for less on the field. This is the owner's call; I have not changed it.
+- **A lord is a one-man army.** The weakest lord on the island, alone, kills a company of forty rank-2 and rank-3 soldiers every time; your own leader at the start is nowhere near that. So for the first years no lord can be fought, whatever you command. If this world is meant to be one where the strong walk through armies, that is right and the game now says so ("they would crush you"). If field battles against lords are meant to be the heart of it, heroes need to count for less on the field. This is the owner's call; I have not changed it. Cycle 41 adds: casters are worth four or five times a hand-to-hand fighter of the same power, and a new life starts at power 80 in a world whose median adult is 217.
 - Nothing here has been held in a hand. Every number is the game playing itself on a simulated 800 by 360 screen.
 - A lost battle still costs about half the company even after stragglers return.
 - No horse in two years.
 - Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
+
+## Cycle 41, 30 December 2026: what one person is worth on the field
+
+**Why.** Last cycle showed a lord alone beats forty soldiers. Before the owner decides whether that is right, they should see the other half: what your own leader is worth.
+
+**Measured.** One fighter alone against a growing number of looters (the weakest swordsmen) or footmen (rank 2), eight fights each; "worth" is the largest number they beat at least half the time.
+
+| who | power | worth, looters | worth, footmen |
+|---|---|---|---|
+| your leader at the start (fights hand to hand) | 80 | 4 | 2 |
+| your leader, trained to tier 2 | 303 | 13 | 6 |
+| your leader at a lord's level | 611 | 26 | 13 |
+| an ordinary person in the world, an archer | 217 | 13 | |
+| the weakest lord, a caster | 350 | 70 | |
+| a middling lord, a caster | 592 | about 50 to 70 | |
+
+Two things stand out.
+- **You start far below everyone.** The median adult in the world has power 217; a new life has 80. The nineteen lords run from 350 to 1,120.
+- **Casters are worth four or five times a hand-to-hand fighter of the same power.** A caster lord of 350 beats seventy looters alone; your leader at 611, fighting hand to hand, beats twenty-six. So "a lord is a one-man army" is partly "a caster is a one-man army".
+
+**What changed** (small, and true whichever way the owner decides):
+- The encounter card with a lord, when the odds are against you, now adds either "You might still beat him alone, if he will come out: attack, and offer single combat before the lines move" (when your power is at least six tenths of his) or "And he alone is beyond you too, for now."
+- The company page says where bows and horse come from: bows at the second rank, horse at the third, or hired in a tavern. Horse was missing from my played lives because it needs two promotions of the same soldiers, not because it is absent.
+
+**Doubts.** Eight fights a cell. I measured lone fighters; in a real battle a leader has soldiers round him, which makes a hand-to-hand leader safer and a caster even stronger. A bold lord accepts single combat whenever he is the stronger, so that road only helps a player who is nearly his match.
+
+**Not done.** Anything about how strong heroes or casters are; that waits for the owner.
 
 ## Cycle 40, 30 December 2026: lords, and a rating refitted
 

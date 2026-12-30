@@ -857,3 +857,9 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - `www/camp.js` `warband`: sized to 60 to 90% of `myFight()`.
 - "State of the game" at the top of `reports/director/Journal.md` is rewritten after cycle 40.
 
+### What one fighter is worth (cycle 41)
+
+- Measured, not changed: a hand-to-hand leader is worth about power/23 looters alone (80: 4, 303: 13, 611: 26); a caster lord of 350 is worth about 70. Median adult power 217, lords 350 to 1,120, a new life 80. Table in the Journal.
+- `www/town.js` encounter card: with a lord and odds of 0.95 or worse, one more sentence about single combat, depending on `power(me()) >= power(lord)*.6`.
+- Company page help: one sentence on where bows and horse come from.
+
