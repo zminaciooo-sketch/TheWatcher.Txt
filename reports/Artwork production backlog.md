@@ -10,7 +10,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 78/108 | 30 |
+| 5. Skill icons | 108/108 | 0 |
 | 6. Items and relics | 60/60 | 0 |
 | 7. Worn gear | 120/120 | 0 |
 
@@ -230,60 +230,60 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/rebirth.png`
 - [x] `skill/rime.png`
 - [x] `skill/rlance.png`
-- [ ] `skill/sig-aldric.png`
+- [x] `skill/sig-aldric.png`
 - [x] `skill/sig-antler.png`
 - [x] `skill/sig-archmage.png`
-- [ ] `skill/sig-bastien.png`
+- [x] `skill/sig-bastien.png`
 - [x] `skill/sig-bowshadow.png`
 - [x] `skill/sig-breathin.png`
 - [x] `skill/sig-brine.png`
-- [ ] `skill/sig-c_any.png`
-- [ ] `skill/sig-c_farmer.png`
-- [ ] `skill/sig-c_hunter.png`
-- [ ] `skill/sig-c_mage.png`
-- [ ] `skill/sig-c_monk.png`
-- [ ] `skill/sig-c_noble.png`
-- [ ] `skill/sig-c_priest.png`
-- [ ] `skill/sig-c_rogue.png`
-- [ ] `skill/sig-c_scholar.png`
-- [ ] `skill/sig-c_smith.png`
-- [ ] `skill/sig-c_sword.png`
-- [ ] `skill/sig-cassian.png`
+- [x] `skill/sig-c_any.png`
+- [x] `skill/sig-c_farmer.png`
+- [x] `skill/sig-c_hunter.png`
+- [x] `skill/sig-c_mage.png`
+- [x] `skill/sig-c_monk.png`
+- [x] `skill/sig-c_noble.png`
+- [x] `skill/sig-c_priest.png`
+- [x] `skill/sig-c_rogue.png`
+- [x] `skill/sig-c_scholar.png`
+- [x] `skill/sig-c_smith.png`
+- [x] `skill/sig-c_sword.png`
+- [x] `skill/sig-cassian.png`
 - [x] `skill/sig-castellan.png`
-- [ ] `skill/sig-corvin.png`
-- [ ] `skill/sig-dorian.png`
+- [x] `skill/sig-corvin.png`
+- [x] `skill/sig-dorian.png`
 - [x] `skill/sig-everyeye.png`
 - [x] `skill/sig-firstsmith.png`
 - [x] `skill/sig-flies.png`
 - [x] `skill/sig-footfall.png`
 - [x] `skill/sig-galelost.png`
-- [ ] `skill/sig-garrick.png`
+- [x] `skill/sig-garrick.png`
 - [x] `skill/sig-graveless.png`
-- [ ] `skill/sig-hyerin.png`
-- [ ] `skill/sig-jaeho.png`
-- [ ] `skill/sig-kael.png`
-- [ ] `skill/sig-kestrel.png`
+- [x] `skill/sig-hyerin.png`
+- [x] `skill/sig-jaeho.png`
+- [x] `skill/sig-kael.png`
+- [x] `skill/sig-kestrel.png`
 - [x] `skill/sig-lastverse.png`
 - [x] `skill/sig-lightsout.png`
-- [ ] `skill/sig-liora.png`
-- [ ] `skill/sig-lucan.png`
-- [ ] `skill/sig-matthias.png`
+- [x] `skill/sig-liora.png`
+- [x] `skill/sig-lucan.png`
+- [x] `skill/sig-matthias.png`
 - [x] `skill/sig-oathbound.png`
 - [x] `skill/sig-oathiron.png`
 - [x] `skill/sig-oru.png`
 - [x] `skill/sig-planting.png`
 - [x] `skill/sig-portcullis.png`
-- [ ] `skill/sig-ravenna.png`
-- [ ] `skill/sig-rurik.png`
+- [x] `skill/sig-ravenna.png`
+- [x] `skill/sig-rurik.png`
 - [x] `skill/sig-secondself.png`
 - [x] `skill/sig-selvane.png`
 - [x] `skill/sig-shatter.png`
 - [x] `skill/sig-toground.png`
 - [x] `skill/sig-undertow.png`
-- [ ] `skill/sig-vesna.png`
-- [ ] `skill/sig-veyra.png`
-- [ ] `skill/sig-watcher.png`
-- [ ] `skill/sig-ysolde.png`
+- [x] `skill/sig-vesna.png`
+- [x] `skill/sig-veyra.png`
+- [x] `skill/sig-watcher.png`
+- [x] `skill/sig-ysolde.png`
 - [x] `skill/slash.png`
 - [x] `skill/smite.png`
 - [x] `skill/smoke.png`

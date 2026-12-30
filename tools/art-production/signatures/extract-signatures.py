@@ -8,6 +8,7 @@ p.add_argument('sheet',type=Path);p.add_argument('dest',type=Path)
 p.add_argument('--cols',type=int,default=3);p.add_argument('--rows',type=int,default=4)
 p.add_argument('--ids',nargs='+',required=True);p.add_argument('--colors',nargs='+',required=True)
 p.add_argument('--gallery',type=Path,required=True);p.add_argument('--audit',type=Path,required=True)
+p.add_argument('--clip-bottom',nargs='*',default=[],help='motif IDs where adjacent-row art intrudes; fade last 12%')
 a=p.parse_args()
 assert len(a.ids)==a.cols*a.rows==len(a.colors)
 sheet=Image.open(a.sheet).convert('RGBA')
@@ -19,6 +20,7 @@ for i,name in enumerate(a.ids):
     cell=sheet.crop(bounds); z=np.array(cell,dtype=float);h,w=z.shape[:2];y,x=np.indices((h,w))
     edge=np.minimum.reduce([x,y,w-1-x,h-1-y]);fade=np.clip(edge/(min(w,h)*.055),0,1)
     # Fade barely visible broad matte/haze to unify the game background; preserve painted highlights.
+    if name in a.clip_bottom:fade*=np.clip((h*.90-y)/(h*.03),0,1)
     al=z[:,:,3]/255
     z[:,:,3]*=fade*np.clip(al/.40,0,1)
     z[z[:,:,3]<2]=0

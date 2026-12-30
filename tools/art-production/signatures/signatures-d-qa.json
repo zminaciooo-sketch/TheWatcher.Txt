@@ -1,0 +1,139 @@
+{
+  "count": 12,
+  "dimension_check": true,
+  "all_unique": true,
+  "icons": [
+    {
+      "id": "dorian",
+      "file": "sig-dorian.png",
+      "sha256": "d3366a6d75ff666c9a649472262986db434dcbe7bc75e5448218e82df6484b84",
+      "bytes": 75402,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.21
+    },
+    {
+      "id": "vesna",
+      "file": "sig-vesna.png",
+      "sha256": "d90cbf5c111c2fca0390e76a873b8830c81805a56e129ed1a3c7988f4ca0018d",
+      "bytes": 86699,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.287
+    },
+    {
+      "id": "ravenna",
+      "file": "sig-ravenna.png",
+      "sha256": "1ea80ed9cb898eb4eec7fc0c59a8ce3ed7aaa33d225b3ea687cc8db6671f11a3",
+      "bytes": 66737,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.206
+    },
+    {
+      "id": "cassian",
+      "file": "sig-cassian.png",
+      "sha256": "d1774fa96f7bfc6191747f5b902f7ac816906a961aa6c892feaf0e96975da89c",
+      "bytes": 75355,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.335
+    },
+    {
+      "id": "lucan",
+      "file": "sig-lucan.png",
+      "sha256": "96423bd04e9fd4e69e91d09f29d59eb2ad8637b7f0527a6456cadc0a0deb7c7f",
+      "bytes": 81267,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.402
+    },
+    {
+      "id": "bastien",
+      "file": "sig-bastien.png",
+      "sha256": "35db61c436f24221f641817c90b28005a60a613eb8d73c0e27af3f6ce053c273",
+      "bytes": 88994,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.264
+    },
+    {
+      "id": "kestrel",
+      "file": "sig-kestrel.png",
+      "sha256": "6b97470bbb4b871202120045b09b913f9c03906443a45e6f74a3a607f4cfd8e5",
+      "bytes": 76198,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.279
+    },
+    {
+      "id": "c_sword",
+      "file": "sig-c_sword.png",
+      "sha256": "f8f0f39bc0220dbb9cc1423bf13c9714a3ef20333092b61d233219924083083e",
+      "bytes": 80852,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.334
+    },
+    {
+      "id": "c_mage",
+      "file": "sig-c_mage.png",
+      "sha256": "24bf37b8505f6a8d2222c86847bd8e94b8b5a8ab3907debdbf9e6c5cb24745d6",
+      "bytes": 69123,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.304
+    },
+    {
+      "id": "c_rogue",
+      "file": "sig-c_rogue.png",
+      "sha256": "69381dbd0d6af01f2a0b0c0c76be9e1806a3aa3fcff6b3d60ac6569cfc8fb176",
+      "bytes": 68607,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.318
+    },
+    {
+      "id": "c_priest",
+      "file": "sig-c_priest.png",
+      "sha256": "27ec1bddcc4588f25ed546dc441246358b5d0c19d04c34bb50f0bd3f4a63052e",
+      "bytes": 80203,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.512
+    },
+    {
+      "id": "c_monk",
+      "file": "sig-c_monk.png",
+      "sha256": "26f331d23c0208d19717faf6c72d7e9aaeaccc8c37fc77ba7ce90d9d232edbbd",
+      "bytes": 85865,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.419
+    }
+  ]
+}

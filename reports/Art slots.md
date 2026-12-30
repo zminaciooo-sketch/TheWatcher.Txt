@@ -233,36 +233,36 @@ One named skill that belongs to one foe (`www/sigs.js`). Shown on the person's p
 | `skill/sig-firstsmith.png` | The Bellows | the first smith | The forge floor breaks, and breaks wider. | yes |
 | `skill/sig-oru.png` | Every Door At Once | oru, keeper of doors | Doors open under your feet, one after another. | yes |
 | `skill/sig-selvane.png` | The Kind Lie | selvane, the kind lie | She is not where you see her. | yes |
-| `skill/sig-watcher.png` | It Looks Back | the one who watches | You are seen from every side at once. |  |
-| `skill/sig-aldric.png` | The King's Peace | Aldric Vael | A line is drawn across the floor. One place is left to stand. |  |
-| `skill/sig-ysolde.png` | Vael's Daughter | Ysolde Vael | She comes three times. She has practised this since she could walk. |  |
-| `skill/sig-garrick.png` | Twenty Years Unbeaten | Garrick Hale | He is behind you before you saw him move. |  |
-| `skill/sig-veyra.png` | The Spire Falls | Veyra Namgung | Ash rains where you stand. |  |
-| `skill/sig-kael.png` | Dokgo Lattice | Kael Dokgo | Two lines of fire cross, then two more. |  |
-| `skill/sig-hyerin.png` | White Lotus Wheel | Hyerin Baek | A wheel of light turns outward from her. |  |
-| `skill/sig-rurik.png` | Drake Standard | Rurik Drake | He calls the charge three times, and leads each one. |  |
-| `skill/sig-corvin.png` | Ashdown Feint | Corvin Ashdown | He steps out of your sight and into your back. |  |
-| `skill/sig-jaeho.png` | Ten Thousand Steps | Jaeho Kwon | The floor shakes where he lands, and again. |  |
-| `skill/sig-matthias.png` | Fairweather Sermon | Matthias Fairweather | A ring of light closes round you. |  |
-| `skill/sig-liora.png` | Mercy Withheld | Liora Yoon | What her light takes from you mends her. |  |
-| `skill/sig-dorian.png` | Grave Oath | Dorian Graves | The ground round him breaks. |  |
-| `skill/sig-vesna.png` | The Drowned Bell | Vesna Graves | It tolls, and you are pulled toward the sound. |  |
-| `skill/sig-ravenna.png` | Rook's Gambit | Ravenna Rook | She has already left knives where you mean to stand. |  |
-| `skill/sig-cassian.png` | Voss Flourish | Cassian Voss | Three fans of knives, each thrown where you are. |  |
-| `skill/sig-lucan.png` | Plum Blossom Palm | Lucan Moyong | He is behind you. Then he is behind you. |  |
-| `skill/sig-bastien.png` | Kingsgrave Stillness | Bastien Oake | He does not move. The ground does. |  |
-| `skill/sig-kestrel.png` | Salt Market Snare | Kestrel Ryu | Snares, laid where you were going. |  |
-| `skill/sig-c_sword.png` | Cross Cut | anyone who is a sword, blade, warlord | Two cuts cross where you stand. |  |
-| `skill/sig-c_mage.png` | Falling Stars | anyone who is a mage, arcanist | Fire falls where you stand. |  |
-| `skill/sig-c_rogue.png` | Back Step | anyone who is a rogue | They are behind you. |  |
-| `skill/sig-c_priest.png` | Closing Prayer | anyone who is a priest, saint | A ring of light closes round you. |  |
-| `skill/sig-c_monk.png` | Earth Step | anyone who is a monk | The ground round them breaks. |  |
-| `skill/sig-c_hunter.png` | Three Flights | anyone who is a hunter | Three flights of arrows. |  |
-| `skill/sig-c_noble.png` | Stand Aside | anyone who is a noble | A line is drawn across the floor with one gap. |  |
-| `skill/sig-c_scholar.png` | Worked Example | anyone who is a scholar | A spiral of sparks, exactly as written. |  |
-| `skill/sig-c_smith.png` | Hammerfall | anyone who is a smith | The ground round them breaks. |  |
-| `skill/sig-c_farmer.png` | Bull Rush | anyone who is a farmer | They come at you three times. |  |
-| `skill/sig-c_any.png` | All In | anyone who is a person without a calling | They come at you three times. |  |
+| `skill/sig-watcher.png` | It Looks Back | the one who watches | You are seen from every side at once. | yes |
+| `skill/sig-aldric.png` | The King's Peace | Aldric Vael | A line is drawn across the floor. One place is left to stand. | yes |
+| `skill/sig-ysolde.png` | Vael's Daughter | Ysolde Vael | She comes three times. She has practised this since she could walk. | yes |
+| `skill/sig-garrick.png` | Twenty Years Unbeaten | Garrick Hale | He is behind you before you saw him move. | yes |
+| `skill/sig-veyra.png` | The Spire Falls | Veyra Namgung | Ash rains where you stand. | yes |
+| `skill/sig-kael.png` | Dokgo Lattice | Kael Dokgo | Two lines of fire cross, then two more. | yes |
+| `skill/sig-hyerin.png` | White Lotus Wheel | Hyerin Baek | A wheel of light turns outward from her. | yes |
+| `skill/sig-rurik.png` | Drake Standard | Rurik Drake | He calls the charge three times, and leads each one. | yes |
+| `skill/sig-corvin.png` | Ashdown Feint | Corvin Ashdown | He steps out of your sight and into your back. | yes |
+| `skill/sig-jaeho.png` | Ten Thousand Steps | Jaeho Kwon | The floor shakes where he lands, and again. | yes |
+| `skill/sig-matthias.png` | Fairweather Sermon | Matthias Fairweather | A ring of light closes round you. | yes |
+| `skill/sig-liora.png` | Mercy Withheld | Liora Yoon | What her light takes from you mends her. | yes |
+| `skill/sig-dorian.png` | Grave Oath | Dorian Graves | The ground round him breaks. | yes |
+| `skill/sig-vesna.png` | The Drowned Bell | Vesna Graves | It tolls, and you are pulled toward the sound. | yes |
+| `skill/sig-ravenna.png` | Rook's Gambit | Ravenna Rook | She has already left knives where you mean to stand. | yes |
+| `skill/sig-cassian.png` | Voss Flourish | Cassian Voss | Three fans of knives, each thrown where you are. | yes |
+| `skill/sig-lucan.png` | Plum Blossom Palm | Lucan Moyong | He is behind you. Then he is behind you. | yes |
+| `skill/sig-bastien.png` | Kingsgrave Stillness | Bastien Oake | He does not move. The ground does. | yes |
+| `skill/sig-kestrel.png` | Salt Market Snare | Kestrel Ryu | Snares, laid where you were going. | yes |
+| `skill/sig-c_sword.png` | Cross Cut | anyone who is a sword, blade, warlord | Two cuts cross where you stand. | yes |
+| `skill/sig-c_mage.png` | Falling Stars | anyone who is a mage, arcanist | Fire falls where you stand. | yes |
+| `skill/sig-c_rogue.png` | Back Step | anyone who is a rogue | They are behind you. | yes |
+| `skill/sig-c_priest.png` | Closing Prayer | anyone who is a priest, saint | A ring of light closes round you. | yes |
+| `skill/sig-c_monk.png` | Earth Step | anyone who is a monk | The ground round them breaks. | yes |
+| `skill/sig-c_hunter.png` | Three Flights | anyone who is a hunter | Three flights of arrows. | yes |
+| `skill/sig-c_noble.png` | Stand Aside | anyone who is a noble | A line is drawn across the floor with one gap. | yes |
+| `skill/sig-c_scholar.png` | Worked Example | anyone who is a scholar | A spiral of sparks, exactly as written. | yes |
+| `skill/sig-c_smith.png` | Hammerfall | anyone who is a smith | The ground round them breaks. | yes |
+| `skill/sig-c_farmer.png` | Bull Rush | anyone who is a farmer | They come at you three times. | yes |
+| `skill/sig-c_any.png` | All In | anyone who is a person without a calling | They come at you three times. | yes |
 
 ## Inside a gate and a duel: style pending, do not draw yet
 
@@ -323,4 +323,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**258 of 288 slots drawn.** 44 more are set aside as style pending.
+**288 of 288 slots drawn.** 44 more are set aside as style pending.

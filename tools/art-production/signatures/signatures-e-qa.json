@@ -1,0 +1,73 @@
+{
+  "count": 6,
+  "dimension_check": true,
+  "all_unique": true,
+  "icons": [
+    {
+      "id": "c_hunter",
+      "file": "sig-c_hunter.png",
+      "sha256": "e729ae48716ddf3a4c65bf11881c9baf99a54c273012ddae256bb2bf8d25be51",
+      "bytes": 49227,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.085
+    },
+    {
+      "id": "c_noble",
+      "file": "sig-c_noble.png",
+      "sha256": "c4c13bfe18bde3c1f063ecb73d56f3761e24459f83a7327f436a2ca82a8939f1",
+      "bytes": 62029,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.314
+    },
+    {
+      "id": "c_scholar",
+      "file": "sig-c_scholar.png",
+      "sha256": "4ae82c27a89b136371736a3c1a79eb41e269ebe3d4078be5209d52925f1f580c",
+      "bytes": 69195,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.32
+    },
+    {
+      "id": "c_smith",
+      "file": "sig-c_smith.png",
+      "sha256": "3a4f072723ed4968619421925264bf15ad8b4afd097d5ecab4d1796fe557c2b6",
+      "bytes": 58161,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.169
+    },
+    {
+      "id": "c_farmer",
+      "file": "sig-c_farmer.png",
+      "sha256": "e922c69cc94ca901fbbfb4129e58473f8ffe7c8eb141efaf4d07dabf70c08872",
+      "bytes": 62510,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.228
+    },
+    {
+      "id": "c_any",
+      "file": "sig-c_any.png",
+      "sha256": "9b54d36e05321e3e89ca699314733b64c947c3e362013d71603408136dd61d97",
+      "bytes": 60477,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.245
+    }
+  ]
+}
