@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 78, 30 December 2026: a full-size battle, looked at
+
+All automatic runs for the merge (8acaa62) were green.
+
+**What I did.** A hundred soldiers (40 militia, 20 pikemen, 25 hunters, 15 outriders) and the hero against a lord's host, twice, in two worlds, with pictures from the plan to the end. In the second I gave one order mid-fight.
+
+**What the pictures show.**
+- **The two sides tell apart** when their colours differ: teal against gold was plain. In the first world it was teal against the Ashen Circle's blue, and that was closer than I like; position did most of the work.
+- **Squads read as squads.** Each has a small marker with its head count above it, squares for foot, triangles for bows and horse, and you can watch the counts fall.
+- **The horse went in when the lines met** (at 9 seconds), and the chips on the right said so: "Horse 15, 2 squads, Charge".
+- **An order shows at once in the panel.** I tapped Bows, then Fall back; the chip read "3 squads, Fall back" and the three bow squads were behind the line five seconds later.
+- **The order panel takes a third of the screen** (the right 270 of 800). The field keeps the rest. Nothing was cut off in the fight itself.
+- **Frame time** on this machine: 18 ms before contact, 35 to 43 ms in the thick of it. This is a headless test machine without a graphics card, so it says little about a phone.
+
+**Fixed.** On the plan screen, when a lord's host offers single combat, three buttons (Withdraw, Offer single combat, Begin the battle) were stacked and pinned to the bottom of the panel, which with the captain's description above left room for half a row of plans: you could see "Shield wall" and "Advance in line" cut off and nothing else without scrolling. Only "Begin the battle" is pinned now; the other two sit in the list just above it. All four plans show.
+
+**The thing I did not expect.** The first battle was over in 23 seconds: a hundred of mine against 58, mostly mages, rated "they would crush you" on the card, and they did. 60 of mine down for 3 of theirs, and the host broke at 40 still standing. The card was right, so this is not a fault in the odds. But a hundred soldiers gone in 23 seconds gives the player no time to give a single order. Battles against hosts without mages have run 60 to 90 seconds in earlier cycles. I was told by my own note not to retune this cycle and did not.
+
+**Ranked, not fixed.**
+1. A mage-heavy host ends a full battle before the player can act (above).
+2. Two factions with near colours (teal and blue) are hard to tell apart in the press.
+3. The plan sentence ("The foot goes forward together…") lies across the top of the field and over the squad labels while it shows.
+
+**Not done.** A look at a castle page under the art worker's new banner.
+
 ## Cycle 77, 30 December 2026: beasts on the odds card, and where the first ten minutes stand
 
 All automatic runs for the last two versions (fddee2c, 8683a7c) were green. No code changed this cycle.
