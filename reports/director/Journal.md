@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 103, 30 December 2026: the first duel is unforgiving
+
+All automatic runs for the last version (a262ae6) were green.
+
+**Why.** Last cycle showed the two ends: a hero who stands still or rushes in falls in under 22 seconds, and a practised one wins unhurt. The middle, where a real beginner sits, was missing.
+
+**Measured** (new lives, three worlds each):
+
+| Where | How the hero plays | Outcome | Time | Foe's health left |
+|---|---|---|---|---|
+| Tower floor 1 | holds the bright band, never steps off an attack | fell 3 of 3 | 16 s | about 60% |
+| Pit | the same | fell 3 of 3 | 20 to 22 s | 11% to 30% |
+| Tower floor 1 | plays well one second in three | fell 3 of 3 | 26 to 38 s | 52% to 78% |
+| Pit | the same | fell 3 of 3 | 33 to 35 s | about 60% |
+
+Twelve of twelve fell. A beginner who does exactly what the one hint says ("Stand where the ring is bright and your blows land in full") loses every time, and in the Tower loses with the foe barely past half. The hero has about 155 health and it is gone in 16 to 20 seconds of standing in the right place.
+
+**What the screen shows.** The foe's coming blow is drawn: a red lane or shape on the ground before it lands. So the knowledge that wins (step off the red, strike after) is visible, but nothing says it.
+
+**Fixed, the small certain part.** Six seconds into a duel, in a life's first three duels, the line now reads: "Red on the ground is their blow coming. Step off it, then strike while they recover."
+
+**Not changed, and for the owner.** The numbers. A first duel that ends a learner in 16 seconds may be right (a fall costs only health, and the fight is short enough to retry) or may be too sharp for floor 1, where the card says "power 78 against your 77" and suggests an even fight. Options if it is too sharp: floor 1 and the pit hit a first-rank hero less hard, or the hero's health in the ring is larger. One number either way.
+
+**Doubts.**
+- My middling players are scripts. "Holds the band and never steps away" is a harsher beginner than most people.
+- The slip: my picture caught the frame, but the word "slips" was not in it. Still unseen.
+- The new hint may be covered by the foe's own attack line if that speaks at the same moment.
+
 ## Cycle 102, 30 December 2026: falling in the ring, and a careless player
 
 All automatic runs for the last version (db738bd) were green.

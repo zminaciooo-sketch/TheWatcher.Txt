@@ -437,3 +437,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `player.js` line 83 fall card: Tower "Health low · Your best is still floor N"; gate "Health low · Loot lost".
 - Measured: in the duel ring (pit, Tower floor 1) a hero who stands still or walks straight in falls in 13 to 22 s; one who keeps the band wins unhurt. A fall costs health only.
 
+### Cycle 103
+
+- `duel.js` step wrapper: a second hint at 6 s ("Red on the ground is their blow coming…"), shown in a life's first three duels (`S.p.flags.dlTip`).
+- Measured: on Tower floor 1 and in the pit, a first-rank hero who holds the band but never steps off an attack falls 6 of 6 in 16 to 22 s. Numbers left for the owner.
+
