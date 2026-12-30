@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 118, 30 December 2026: the merchant's year, simulated: no trade to be had
+
+All automatic runs for the last version (697b567) were green. No game code changed this cycle.
+
+**What I ran.** A merchant's first 120 days (four seasons) by script: go round the towns, buy any town good that another town pays more for than it costs here, carry it there, sell, and spend every skill point on the Trade way. This used the game's own price and stock functions, not button presses, and travel skipped road encounters, so it measures the economy, not the danger.
+
+**Result, in two worlds.** Zero purchases in both. There was never a good worth carrying.
+- Why: a town pays dear for one kind of thing only, and that kind is made cheap in one kind of town only (weapons: made by smiths, dear in loom towns; armour: made in loom towns, dear in charm and salt towns; trinkets: made in charm towns, dear in grain towns). A world has four towns drawn from seven trades. Both worlds I drew had no matching pair.
+- With four Trade steps a crossbow cost 64 where it is made and fetched 52 anywhere else.
+- Skill points after the year: 5 and 6 to 9 across runs, all from the starting three and rank. None from trade, since nothing was sold.
+
+**So: last cycle's loop is real only in lucky worlds. The Trade way still has almost nothing to stand on.** I said last cycle it "pays only for someone on the Trade way, and modestly"; in most worlds it does not pay at all.
+
+**What a merchant life needs (proposal, not built).** Goods by the sack, separate from gear:
+- each town trade makes one (smith: ironware; loom: cloth; charm: charms; grain: grain; herb: herbs; salt: salt; book: books), sold cheap at its source, a set number of sacks a season;
+- every other town buys it, paying more the farther it has come;
+- the hero carries a limited number of sacks (more with a company or a caravan step on the Trade way);
+- skill points for trade come from profit made, not pieces sold.
+This is a new small system: a market section in each town, two actions, one new kind of thing in the pack. I would build it next unless the owner says otherwise; the Trade way they asked for cannot work without something like it.
+
+**Crown, by reading the code: how a player comes to hold land.**
+- Raise a banner: 300 gold, if a free region exists. Possible in a first year.
+- Claim another free region: about 200 gold and up, by tier.
+- Take a faction by challenging its leader and winning.
+- Capture a town or castle by siege, which raises a new banner if the hero has none.
+- At fame above 250 a following forms and takes a free region.
+A first land costs 300 gold and pays 18 a season, so it earns its cost back in about four years. With the whole Crown way, two years. Land is a title, not an income. That is the question already open with the owner.
+
+**Dropped from the owed list.** The ways named on the Character page: the tree page already shows them, and it kept slipping behind things that matter more.
+
+**Still owed.** A gate with six companions.
+
 ## Cycle 117, 30 December 2026: a merchant had nothing to trade; now there is a small loop
 
 All automatic runs for the last version (4a0f9f6) were green.
