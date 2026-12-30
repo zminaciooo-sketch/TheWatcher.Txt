@@ -504,3 +504,10 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `player.js`: `sellHere(it)` (1 by default) and `sellFor(it)` = half worth × `sellHere` × Trade gift, capped at 0.9 × `price(it)` here. `sell()` and the pack button use it. `towns.js` sets `sellHere` from `twnK`: 1.4 where the category is dear, .8 where cheap.
 - Smoke: "nothing can be sold for as much as the same town asks" and "carrying goods loses money untrained and does better with the Trade way".
 
+### Cycle 119 (trade goods)
+
+- `towns.js`: `GOODS` (by town trade), `S.p.sacks=[{id,n,from,cost}]`, `sst(id).gd={t,left}` (6 a season), `sackCap()`, `sackBuy(s)`, `sackSell(stack,s)`; actions `A.twn('sack')` and `A.twn('unsack:i')`; block inserted in the market tab above "Arms and curios".
+- `skills.js` `treeEarned`: wins cap 28; `min(6, p.n.profit/120)` replaces the sold-pieces term.
+- TODO: sacks lost on defeat or pay-off; sacks line in the pack.
+- **Dot: 7 optional icons `www/art/item/good-<id>.png` (ironware, cloth, charms, grain, herbs, salt, books), 256 × 256, a sack or crate of the good. Not read by the game yet.**
+

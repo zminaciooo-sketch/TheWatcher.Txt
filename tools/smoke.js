@@ -526,6 +526,16 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    }catch(e){o.err=String(e)}p.tree=JSON.parse(keep.tree);S.camp.pp.in=keep.pin;return o});
   console.log('  trade figures (towns, best gain on a 200-gold piece carried between towns: untrained, whole Trade way): '+JSON.stringify(tr.fig));if(tr.err)console.log(tr.err);
   check(tr.spot,'nothing can be sold for as much as the same town asks for it');check(tr.plain&&tr.way,'carrying goods between towns loses money untrained and does better with the Trade way');
+  const sk=await page.evaluate(()=>{const p=S.p,m=me(),o={},keep={tree:JSON.stringify(p.tree),pin:S.camp.pp.in,x:S.camp.pp.x,y:S.camp.pp.y,gold:m.gold,sacks:JSON.stringify(p.sacks||[]),n:JSON.stringify(p.n),sh:UI.sheets};try{campSites();const towns=Object.values(CAMP.by).filter(s=>s.kind==='town'&&townOf(s)),t=treeSt();t.got=[];t.pick={};t.add={};t.syn=[];
+    const a=towns[0],z=towns.filter(x=>x!==a&&GOODS[townOf(x).trade][0]!==GOODS[townOf(a).trade][0]).sort((u,v)=>dist(a,v)-dist(a,u))[0],x={id:GOODS[townOf(a).trade][0],n:1,from:a.id,cost:sackBuy(a)};
+    o.fig=[sackBuy(a),sackSell(x,a),z?sackSell(x,z):null,z?Math.round(dist(a,z)):null];o.spot=towns.every(s=>sackSell({id:GOODS[townOf(s).trade][0],from:s.id},s)<sackBuy(s));o.far=!z||sackSell(x,z)>sackBuy(a);
+    t.got=['trade.t1','trade.t2','trade.t3','trade.t4','trade.t5','trade.s1','trade.u'];o.spotWay=towns.every(s=>sackSell({id:GOODS[townOf(s).trade][0],from:s.id},s)<sackBuy(s));t.got=[];
+    S.camp.pp.in=a.id;m.gold=500;p.sacks=[];p.n.profit=0;const e0=treeEarned(),l0=sackLeft(a);A.twn('sack');o.bought=sacksHeld()===1&&sackLeft(a)===l0-1&&m.gold===500-sackBuy(a);sst(a.id).gd.left=l0;
+    if(z){S.camp.pp.in=z.id;p.sacks=[{id:x.id,n:8,from:a.id,cost:10}];const g0=m.gold;A.twn('unsack:0');o.sold=m.gold>g0&&!p.sacks.length&&p.n.profit>0;p.n.profit=600;o.pts=treeEarned()>e0}else{o.sold=o.pts=true}
+    S.camp.pp.in=a.id;UI.sheets=[{k:'site',id:a.id,t:'market'}];draw();o.page=/Trade goods/.test([...document.querySelectorAll('.sheet')].pop().textContent);
+   }catch(e){o.err=String(e)}p.tree=JSON.parse(keep.tree);S.camp.pp.in=keep.pin;S.camp.pp.x=keep.x;S.camp.pp.y=keep.y;m.gold=keep.gold;p.sacks=JSON.parse(keep.sacks);p.n=JSON.parse(keep.n);UI.sheets=keep.sh;draw();return o});
+  console.log('  sack figures (price where made, sold back there, sold in the farthest other town, distance): '+JSON.stringify(sk.fig));if(sk.err)console.log(sk.err);
+  check(sk.spot&&sk.spotWay&&sk.far,'a sack sells for more far from where it was made, and never for more on the spot');check(sk.bought&&sk.sold&&sk.pts&&sk.page,'sacks can be bought and sold from the market page, and profit in trade earns skill points');
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

@@ -32,6 +32,44 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 119, 30 December 2026: trade goods by the sack
+
+No new word from the owner. I built the proposal from cycle 118 on my own authority, because the Trade way the owner asked for (D-31: "a merchant need[s] their own paths… some are for trading") had nothing to reward. It is small and easy to remove.
+
+**What a player sees.** Every town's market has a new block, "Trade goods".
+- "Buy a sack of books · 48 gold · 6 left this season. Made here, so cheap here."
+- For each kind carried: "Sell 3 sacks of ironware · 63 gold each · From Cinder Row, bought at 40. 23 gain a sack".
+- The heading shows "carrying 3 of 4 sacks".
+
+**The rules.**
+- Seven goods, one per town trade: ironware, cloth, charms, grain, herbs, salt, books. 24 to 48 gold a sack.
+- A town sells six sacks of its own good a season.
+- Every other town buys it for more, and more still the farther it has come (about a third more from a near town, up to double from across the island).
+- A town buys its own good back for less than it sells it. Nothing can be made on the spot. The play test checks this in every world, with and without the Trade way.
+- The hero carries 4 sacks, plus 2 for each companion and 1 for every ten soldiers.
+- Skill points: one for every 120 gold of trade profit, up to 6. (Before: one for every 8 things sold, up to 4.) Fighting's share drops from 30 to 28 so the total is unchanged.
+
+**Measured: a merchant's 120 days by simulation** (the game's own buy and sell actions; road meetings skipped).
+
+| Who | Profit in the year | Skill points at the end |
+|---|---|---|
+| No Trade steps | about 1,180 gold | 11 |
+| Spending points on Trade as they come (two worlds) | 2,400 and 2,900 | 12 and 11 |
+
+For scale: a new life starts with 100 gold and a company of 40 costs about 200 a week.
+
+**Seen by picture.** The market block with one sack to buy and three foreign sacks to sell.
+
+**Not done.**
+- Bandits do not take sacks when they win or are paid off.
+- No pictures for the goods; seven slots listed for the art worker.
+- The carried sacks show only in a town's market, not in the pack.
+
+**Doubts.**
+- One simulated run stopped trading after its first season (profit flat at 468, one road meeting). Two later runs with the same script did not. I do not know the cause. It may be my script; it may be a state the game can reach.
+- The simulation skips the road. Twenty road meetings in a year for a lone walker carrying goods is the real risk, and it is unmeasured.
+- 1,200 gold a year untrained may be too easy next to quests. I have no figure for what a year of quests pays.
+
 ## Cycle 118, 30 December 2026: the merchant's year, simulated: no trade to be had
 
 All automatic runs for the last version (697b567) were green. No game code changed this cycle.
