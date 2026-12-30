@@ -607,3 +607,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `towns.js`: `TR_ORDERS` (authored rows: `ask`, `good`, `n`, `why`, `win`, `gain`, `op`, `fh`, `karma`; add a row to add an order), `trTownOf(person)` (their town or the nearest), `trLimit()` (day Mirae fills: 20, 24 with Edda's regard, 12 in a war, 28 as partner), `trOrders(site[,season])` (authored first, plain town order as fallback; lazily tallies last season's unfilled orders to `S.p.n.mirae`, `S.p.trSeen`), `trCard`, `trFace` (Mirae's offer), `A.twn('deal:partner|war')`, `S.p.trDeal`.
 - `cast-minor.js`: `edda` added at the end.
 
+### Cycle 137 (D-34/D-39: the company talks)
+
+- `cast.js` (end): `PAIR_WRITTEN` (key: two cast ids, alphabetical, joined by `+`; add a row to write a pair), `pairDue()`, `GEN.pair` (written scene, else built from the tie: cold / debt / warm), `pairDo`, `GEN.oath`, `oathDue()`, `OATH_SAY`; `nextScene` wrapped. State: `S.p.pairSeen`, `S.p.pairT`, `S.p.n.pairs`, `S.p.oath` ('calamity'|'home'|'each'), `S.p.oathStay`. `guide.js`: ambition `oath`.
+- Smoke: the prisoner check no longer depends on where the hero stands.
+

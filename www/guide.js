@@ -39,7 +39,8 @@ const AMB=[ // id, name, what it asks, [have, need], reward
  ['ghost','Nobody saw','Rob five caravans by night without being seen.',()=>[S.p.n.night||0,5],{fame:60,gold:400},'shadow'],
  ['friend','Someone at your side','Have a companion march with you.',()=>[S.p.party.length,1],{mor:8,fame:5},'fellow'],
  ['bonds','Three who would follow','Hold three bonds of 60 or more.',()=>[Object.values(me().rel||{}).filter(r=>r.v>=60).length,3],{fame:30,mor:8},'fellow'],
- ['fellowship','A fellowship','March with five companions. The Fellowship way makes room for them.',()=>[S.p.party.length,5],{fame:120,gold:300},'fellow']];
+ ['fellowship','A fellowship','March with five companions. The Fellowship way makes room for them.',()=>[S.p.party.length,5],{fame:120,gold:300},'fellow'],
+ ['oath','Something to march for','When five march with you, one of them will ask what it is for. Answer.',()=>[S.p.oath?1:0,1],{fame:150},'fellow']];
 const AMB_WAY={five:'command',blood:'command',fifteen:'command','five wins':'command',thirty:'command',twenty:'command',purse:'self',rank:'self',tower:'self',banner:'crown',fief:'crown',three:'crown'},ambWay=x=>x[5]||AMB_WAY[x[0]]||'self',
  AMB_WAYN={command:'Command',trade:'Trade',shadow:'Shadow',crown:'Crown',fellow:'Fellowship',self:'Your own strength'};
 function ambHeld(){const m=me();if(!m)return 0;return S.regions.filter(g=>g.lord===m.id||(g.o&&F(g.o)&&F(g.o).leader===m.id)).length}

@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 137, 30 December 2026: the company talks (D-34, D-39, Fellowship)
+
+Owner: "make sure there's truly enough depth around the game for all five ways ... add characters if need be, more story, more background" and "if the characters have their stories, the world is connected, it feels alive."
+
+**One automatic run failed** (branch, commit 885de51; the same commit passed on main). The check "a prisoner ... can only be freed there" assumed the hero was somewhere else; in that run's world the hero happened to be standing at the holder's seat. The check now moves the hero elsewhere first and prints its figures if it fails. A fault in my check, not in the game.
+
+**Before.** The Fellowship way had people to recruit and nothing that happened between them. Its last goal was a head-count.
+
+**Now the company talks by the fire.** The cast database holds 212 written ties between people (19 of them hidden until someone confides). When two companions with a tie travel together, they have a scene, once.
+- **Five pairs are fully written.** Garrick Hale and his son Ren: "Garrick Hale watches his son go through the sword forms at dusk. Ren knows he is being watched, and gets worse. The champion opens his mouth. Everyone in camp who has ever had a father waits for it." Catch his eye and shake your head, and: "After a while he says, 'Your back foot is good.' ... It is the first thing his father has ever said about his sword that was not a correction." Also Ash and Cassian (the stolen page, unsaid), Ash and Yerin, Kestrel and Ines, Lucan and Jaeho (sold from the same school in the same year).
+- **Every other tied pair gets a scene built from the tie's own words.** "Ysolde Vael and Rurik Drake have not spoken since the last village. To Ysolde, Rurik is the captain she refused to pay. To Rurik, Ysolde is the princess who tore his contract. Tonight it comes out, over nothing: who takes the first watch." Three shapes: cold (rivals, enemies), money between them (debt), and warm (kin, friends, teacher and pupil). Whether two cold people come to blows depends on their natures.
+- Choices move the tie between the two of them, lastingly, and their regard for you.
+
+**And the way has an end.** When five march with you, one asks: "What is this for?" Up to three companions answer from their own goal ("I came for the pay. I notice I have stopped counting it."), and the hero chooses:
+- "To be standing in front of the Calamity when it comes." Every companion a twentieth stronger, for good.
+- "To make one place on this island that nobody can take." They will not leave over what you do.
+- "For each other. That is enough." Every pair in the company grows closer.
+The answer is kept, and is the Fellowship way's new last goal: "Something to march for".
+
+**Seen.** By taps: Garrick and Ren's scene on top, reading well; first choice moved their bond from 15 to 37. The question on top with five companions. First picture showed two companions saying the identical line (same goal); fixed so speakers have different goals and the others "say nothing, and wait for your answer". The fix was checked by the play test, not pictured again.
+
+**Doubts.**
+- The built scenes are three shapes. After a few pairs a player will recognise the frame, however true the words inside it. More written pairs are the cure; five is a start.
+- The kept answer does one thing each. Nothing later in the game refers to it: no companion reminds you of it, the Calamity does not know.
+- Scenes need both people in the party, and the great are hard to recruit. I have not measured how often a player would actually see one.
+- Command got nothing this cycle. I found the game already has a deserter scene and a pay warning; what it lacks is a named sergeant who speaks for the ranks. Left for next cycle sooner than build it thin.
+
 ## Cycle 136, 30 December 2026: orders become people's needs; a rival trader (D-39, Trade)
 
 Owner: "who is the merchant? ... What do we gain? Who is he?" and "adding characters and story lines is important".
@@ -442,6 +469,7 @@ No game code changed this cycle; only the play test.
 | db7fcb5 | branch | first morning: tapping the map's "asked" line | something else was on top in that world | not yet known; the test now prints what it was |
 | 80aa475 | main | a gate closed for someone | the test stopped at a gift choice mid-run | the test |
 | c2fb49a | branch | carrying gear loses money untrained | a year of plenty makes buying cheap | my check's premise |
+| 885de51 | branch | a prisoner can only be freed at the holder's seat | the check assumed the hero was elsewhere; in that world the hero stood at the seat | the check moves the hero elsewhere first and prints its figures |
 
 **Also fixed.** The deep-gate check ("the Heart of the Gate") had the same stop-at-a-gift-choice fault as the second failure; it now answers the choice. One more helper in the gate checks (line 101, `run`) also stops at a choice; its callers read the phase on purpose in places, so I left it and note it here.
 
