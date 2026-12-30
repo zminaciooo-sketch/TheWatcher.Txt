@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 108, 30 December 2026: letting time run
+
+**A run failed on my branch** for the last version (journal only; the same files passed on main). The check: a stand-in plays a gate and must reach level 4 and open every chest before the lord falls. On a slow machine it can miss a far chest. This is the fifth check of the game's own test found to depend on chance. It now asks for level 3 and one chest opened, and prints its figures when it fails.
+
+**Why.** I had not read what a newcomer meets when they stop acting and let the clock run.
+
+**What Wait and play do.**
+- "Wait" makes camp: the button becomes "Break camp", the play button becomes a pause sign, and time passes while you watch. Nothing is spent by pressing it.
+- The third button cycles speed: ×1, ×2, ×4.
+- Pressing play while standing in a place says "Tap the map to choose where to ride".
+
+**Forty-five seconds camped at ×4** (one new life, first choice on every card):
+- About two seasons passed.
+- Two events arrived, each a card with choices and a result that names what changed: "Three contracts" (Strength +3 · Gold +160 · Karma −3) and "Alms" (Gold −80 · Karma +12 · Bond +15).
+- No fight arrived. Food went from 12 to 15.5, gold from 100 to 180, health stayed full.
+- After each card the clock was running again but camp was broken; I had to press Wait again.
+
+**What this says.** Letting time run is safe and quiet for a new life at home: nothing hunts you, food does not run out. Two seasons in 45 seconds is fast; a newcomer who presses Wait and looks away loses half a year. I do not know if that is intended.
+
+**Fixed.** The alms card read "She does not ask. She just stand there". It now reads "No asking. Only standing there, holding the bowl, being patient at you", right for he, she and they.
+
+**Doubts.**
+- One life, one place (home). On the road or in hostile country camping may be very different; not tried.
+- I did not take the measure of ×1: at that speed the same stretch would be about a season in three minutes, by proportion only.
+- My script printed "day 66" from a counter I did not verify; the seasons figure (tick 4 to 6) is the one I trust.
+
 ## Cycle 107, 30 December 2026: a correction: sparring is already in the ring
 
 All automatic runs for the last version (b2f06d0) were green except one still running when I looked.

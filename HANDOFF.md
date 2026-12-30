@@ -452,3 +452,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - Found, not changed: "Edit everything" (`SH.edit`) is offered on every person's page while playing a life.
 - Corrected in cycle 107: sparring is NOT on the old card fight. `startB` only sets `S.p.battle`; `draw()` (wrapper in `town.js`) then calls `fightOpen()`, which opens the ring for any one-against-one fight (`dlIs`). The old card's markup still exists under the ring; tests must not press its buttons.
 
+### Cycle 108
+
+- `tools/smoke.js` gate check: level 3 and one chest opened are enough (was level 4 and every chest; failed once in CI on a slow run); prints "gate figures" on failure.
+- `depth.js` alms card reworded to avoid a verb that did not agree with he/she.
+

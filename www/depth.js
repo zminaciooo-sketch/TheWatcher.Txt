@@ -76,7 +76,7 @@ const GEN={
    {t:'Go together',ok:{text:'The stairs go down much further than the hill is tall.',fx:{fightM:{n:'Archive Warden',x:1,art:'golem'},skill:'rand',bond:25}}},
    {t:'Go, and keep what you find',ok:{text:`You come up alone with your arms full. {Who} is still shouting at the sealed door.`,fx:{fightM:{n:'Archive Warden',x:1,art:'golem'},skill:'rand',item:1,bond:-40,karma:-8}}},
    {t:'Some doors are shut for a reason',ok:{text:`{They} go anyway. {They} would have gone anyway.`,fx:{wit:2},run(){w.stats.mag+=10;S.threat=clamp(S.threat+3,0,99);return''}}}]});
-  if(q.goal==='faith')return B({title:'Alms',text:`{Who} is collecting for the shrine at ${pl}. {They} do not ask. {They} just stand there, holding the bowl, being patient at you.`,choices:[
+  if(q.goal==='faith')return B({title:'Alms',text:`{Who} is collecting for the shrine at ${pl}. No asking. Only standing there, holding the bowl, being patient at you.`,choices:[
    {t:'Give generously',ok:{text:'The bowl is heavy when you are done. So, oddly, are you lighter.',fx:{gold:-80,karma:12,bond:15,threat:-3}}},
    {t:`Walk the pilgrim road with {them}`,ok:{text:'Nine days, bad shoes, good company. You remember all of it.',fx:{wit:4,luck:4,bond:25}}},
    {t:`Ask what the gods ever did for {them}`,ok:{text:`{They} answer for an hour. You regret asking after the first minute, and are still thinking about it a month later.`,fx:{bond:-12,wit:3}}}]});
