@@ -592,3 +592,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 
 - `towns.js`: `thJobs(site)` (seeded by world, town and season; kinds lift/spring/vanish; `pc`, `pay`, `key`), `thDo(site,i)`, `thRank()` from `S.p.n.jobs` (2/5/10), `TH_RANK`. State: `S.p.thDone{key:1 done|2 failed|3 taken}`, `S.p.thJob{fac,until,pay,key}` (paid in the `onight` success branch). Site action `tjob:<i>`; the back room block lists jobs for members.
 
+### Cycle 134 (D-34 Trade; D-39 recorded)
+
+- `towns.js`: `trOrders(site)` (seeded per town and season; a good the town does not make; `n`, `prem`, `left`, `key`), `trRank()` from `S.p.n.orders` (3/8), `TR_RANK`, `trHave(id)`, `trFace(site)` (Ottilie in Cinder Row, Mirae in Greywater), `A.twn('order:i')`, `sst(id).sup` (+5% sell). `S.p.trDone`. `guide.js`: ambition `orders`.
+- **D-39 (owner):** offers must come out of the cast database and say who and why. Cycle 133's guild jobs do not (they can target the Hollow Court's own people); to be rebuilt next cycle around the Hollow Court.
+

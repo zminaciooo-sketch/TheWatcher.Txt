@@ -31,6 +31,7 @@ const AMB=[ // id, name, what it asks, [have, need], reward
  ['three','A realm in the making','Hold three places.',()=>[ambHeld(),3],{fame:120,gold:600}],
  /* D-34: something to aim for on the ways that are not war. A sixth entry names the way; the list offers the next one of each way */
  ['cargo','A first cargo','Carry goods to another town and sell them for more than you paid.',()=>[Math.min(1,(S.p.n.profit||0)>0?1:0),1],{fame:10,mor:4},'trade'],
+ ['orders','Asked for by name','Fill three orders that towns have posted in their markets.',()=>[S.p.n.orders||0,3],{fame:25,gold:120},'trade'],
  ['trader','A known trader','Make 2,000 gold of profit carrying goods.',()=>[S.p.n.profit||0,2000],{fame:40,gold:200},'trade'],
  ['magnate','The one they borrow from','Make 15,000 gold of profit carrying goods.',()=>[S.p.n.profit||0,15000],{fame:150},'trade'],
  ['night','A hand in the dark','Rob a caravan by night and get away unseen.',()=>[S.p.n.night||0,1],{gold:60},'shadow'],

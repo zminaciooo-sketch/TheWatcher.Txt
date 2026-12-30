@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 134, 30 December 2026: town orders; and the owner on why the world must carry the work
+
+**The owner wrote during this cycle** (recorded as D-39): "The proposals are all good, they add depth specific to gameplay which is important, still in the end it's important to add to the world. The gameplay needs to be supported by a world that has the depth for it, for example: 'who is the merchant? why should we free this prisoner from the keep? What do we gain? Who is he?' ... the depth is exactly why i asked you to build a database, if the characters have their stories, the world is connected, it feels alive. That's why adding characters and story lines is important. If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct that they'd have high value prisoners from the thieves guild, for example."
+
+**What that shows about last cycle's work.** I went back to the cast database after reading it. Two things I had missed:
+- The world already has its thieves: the Hollow Court, one of the five realms, led by Ravenna Rook, "the Hollow Queen", whose story is a ledger of every debt and secret on the island. Ash is "the thief with the wrong page". Dahlia Han is "the fence who wants a shopfront" and wants out.
+- My guild job in cycle 133 offered: "Lift the strongbox of Dahlia Han". The guild sent me to rob its own fence. The job named a person and knew nothing about her. That is exactly the fault the owner describes.
+So cycle 133's jobs work as a mechanism and are wrong as a world. Next cycle rebuilds them from the database: the guild is the Hollow Court; its people give the work; the mark is someone the Court has a reason to rob; the prisoner is one of theirs, held by a lord whose nature explains it; the card says who, why, and what is gained.
+
+**Built this cycle, before the owner wrote: orders in the market (Trade).**
+- Each season a town posts an order for sacks of something it does not make: "Cinder Row wants 3 sacks of salt, +16 a sack over the going price, if they come within 28 days. You carry 3 of 3."
+- Filling it pays the going price plus the premium and is counted. The town then pays you a twentieth more for everything.
+- A trader's standing: a carrier; a factor after three orders (two orders in every town); a merchant of the island after eight (larger orders).
+- Two named traders now speak in their home markets, and what they say changes with that standing: Ottilie Winterhall, "the banker everyone calls Grandmother", in Cinder Row; Mirae Sterling, "the heiress buying the island", in Greywater.
+- A new ambition: fill three orders.
+
+**Seen.** By taps: the market of Cinder Row with Ottilie's line and the order on top; three sacks of salt delivered for 189 gold where a plain sale gave 141. The play test printed 328 against 212 in its world.
+
+**The same fault is in the orders, less glaring.** "Cinder Row wants salt" has no who or why. Ottilie's line is a greeting, not a story. The orders should come from people: who is asking, what for, and what follows if it is not delivered.
+
+**Not done.** No loan or share offer from the banker. The fair battle per enemy kind from cycle 131.
+
 ## Cycle 133, 30 December 2026: work from the thieves' back room (D-34, Shadow)
 
 Owner: "make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background, etc."
