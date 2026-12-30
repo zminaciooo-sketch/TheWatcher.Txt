@@ -112,3 +112,7 @@ Original complete weapon atlas `batch6-weapons-sheet.png`; `extract-item-icons.p
 ## Worn gear batch 7B
 
 `register-worn-trinkets.py --group base|relic` reuses original item atlases with neck/shoulder/ear registration and added cords for ring, talismans and seals. Bracer is shown on a shoulder strap because hands fall outside the bust. Actual equipped portrait verifier and both galleries passed, including visibility checks and exact keys. No source artwork regenerated.
+
+## Worn gear batch 7C and final integration
+
+`register-worn-armour.py --group base|relic` reuses 11 original inventory armour paintings and fits both existing body templates with cleaned matte and exact neckline envelopes. Fixed neutral material colors preserved. Actual base/relic galleries verified and reviewed. `verify-worn-combinations.js` renders 44 unique actual equipped triples (weapon, armour, trinket) and checks exact v2 keys. Final `batch7-all-gear-combinations.jpg` reviewed; complete smoke passes. The registered backlog is 343/343 with no missing files.

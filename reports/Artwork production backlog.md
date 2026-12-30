@@ -12,7 +12,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 4. Remaining listed portrait layers | 111/111 | 0 |
 | 5. Skill icons | 54/54 | 0 |
 | 6. Items and relics | 39/39 | 0 |
-| 7. Worn gear | 56/78 | 22 |
+| 7. Worn gear | 78/78 | 0 |
 
 ## Exact registered filenames
 
@@ -294,17 +294,17 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `item/wrap.png`
 
 ### 7. Worn gear
-- [ ] `part/v2/f/fit/ashenmantle.png`
-- [ ] `part/v2/f/fit/battlerobe.png`
-- [ ] `part/v2/f/fit/chainmail.png`
-- [ ] `part/v2/f/fit/deeproad.png`
-- [ ] `part/v2/f/fit/firstsilence.png`
-- [ ] `part/v2/f/fit/hollowshroud.png`
-- [ ] `part/v2/f/fit/leathers.png`
-- [ ] `part/v2/f/fit/plate.png`
-- [ ] `part/v2/f/fit/scale.png`
-- [ ] `part/v2/f/fit/wardenplate.png`
-- [ ] `part/v2/f/fit/wrap.png`
+- [x] `part/v2/f/fit/ashenmantle.png`
+- [x] `part/v2/f/fit/battlerobe.png`
+- [x] `part/v2/f/fit/chainmail.png`
+- [x] `part/v2/f/fit/deeproad.png`
+- [x] `part/v2/f/fit/firstsilence.png`
+- [x] `part/v2/f/fit/hollowshroud.png`
+- [x] `part/v2/f/fit/leathers.png`
+- [x] `part/v2/f/fit/plate.png`
+- [x] `part/v2/f/fit/scale.png`
+- [x] `part/v2/f/fit/wardenplate.png`
+- [x] `part/v2/f/fit/wrap.png`
 - [x] `part/v2/f/trk/amulet.png`
 - [x] `part/v2/f/trk/bracer.png`
 - [x] `part/v2/f/trk/calamityheart.png`
@@ -333,17 +333,17 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/f/wpn/stairbrand.png`
 - [x] `part/v2/f/wpn/windreaver.png`
 - [x] `part/v2/f/wpn/worldsedge.png`
-- [ ] `part/v2/m/fit/ashenmantle.png`
-- [ ] `part/v2/m/fit/battlerobe.png`
-- [ ] `part/v2/m/fit/chainmail.png`
-- [ ] `part/v2/m/fit/deeproad.png`
-- [ ] `part/v2/m/fit/firstsilence.png`
-- [ ] `part/v2/m/fit/hollowshroud.png`
-- [ ] `part/v2/m/fit/leathers.png`
-- [ ] `part/v2/m/fit/plate.png`
-- [ ] `part/v2/m/fit/scale.png`
-- [ ] `part/v2/m/fit/wardenplate.png`
-- [ ] `part/v2/m/fit/wrap.png`
+- [x] `part/v2/m/fit/ashenmantle.png`
+- [x] `part/v2/m/fit/battlerobe.png`
+- [x] `part/v2/m/fit/chainmail.png`
+- [x] `part/v2/m/fit/deeproad.png`
+- [x] `part/v2/m/fit/firstsilence.png`
+- [x] `part/v2/m/fit/hollowshroud.png`
+- [x] `part/v2/m/fit/leathers.png`
+- [x] `part/v2/m/fit/plate.png`
+- [x] `part/v2/m/fit/scale.png`
+- [x] `part/v2/m/fit/wardenplate.png`
+- [x] `part/v2/m/fit/wrap.png`
 - [x] `part/v2/m/trk/amulet.png`
 - [x] `part/v2/m/trk/bracer.png`
 - [x] `part/v2/m/trk/calamityheart.png`
