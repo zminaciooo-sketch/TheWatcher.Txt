@@ -38,7 +38,7 @@ function btOpen(spec){btApart(spec);if(UI.auto)stopAuto();MV.run=false;let el=$(
   for(const k of['inf','rng','cav']){const L=BT.U.filter(u=>u.team===team&&u.grp===k).sort((a,b)=>b.tier-a.tier||(a.tid<b.tid?-1:1)),n=Math.max(1,Math.round(L.length/sq)),per=Math.ceil(L.length/n);/* even squads: nine soldiers are three threes, not four, four and one */for(let i=0;i<n;i++)mk(i?k+(i+1):k,k,L.slice(i*per,(i+1)*per),i,n)}
   mk('hero','hero',BT.U.filter(u=>u.team===team&&u.grp==='hero'),0,1)}
  BT.temper=btTemper();/* with everyone on the field at once a big battle would be over in a minute; blows are scaled so it lasts long enough to be commanded */
- BT.pace=BT.duel||BT.wall?1:clamp(110/Math.max(1,BT.U.length),.55,1);
+ BT.pace=BT.duel||BT.wall?1:clamp(110/Math.max(1,BT.U.length),.55,1)*BT_LONG;
  if(BT.wall){const g=BT.wall.gate,att=BT.U.filter(u=>u.team!==BT.wall.def&&u.range<40);g.mhp=g.hp=Math.max(60,att.reduce((s,u)=>s+u.atk,0)/Math.max(1,att.length)*(60+BT.wall.lvl*45))}
  btDeploy(0);btDeploy(1);{const P=PRESET[BT.wall&&BT.wall.def===0?'wall':'line'][2];for(const g of Object.values(BT.G[0])){const q=P[g.k];if(!q)continue;g.order=g.k==='cav'&&BT.wall?'hold':q[0];if(q[1])g.form=q[1];if(BT.wall&&BT.wall.def!==0&&(g.k==='inf'||g.k==='hero'))g.order='charge';grpSlots(g)}}BT.ai[1]=btPickAi(1);btApplyAi(1,true);for(const u of BT.U)btSnap(u);
  el.innerHTML=`<div class="bthead"><div class="btside a"><b>${esc(spec.A.name||'You')}</b><div class="bar"><i id="btb0"></i></div><small id="btn0"></small></div><div class="bttitle"><strong>${esc(spec.title)}</strong><small id="btsub"></small></div><div class="btside b"><b>${esc(spec.B.name||'Enemy')}</b><div class="bar r"><i id="btb1"></i></div><small id="btn1"></small></div></div>
@@ -112,6 +112,7 @@ function btSel(){const K=selKind();return BT.sel==='all'||K?Object.values(BT.G[0
 function btResY(team){const L=Object.values(BT.G[team]).filter(g=>g.k==='inf'&&!g.res&&g.n),y=L.length?L.reduce((s,g)=>s+g.ay,0)/L.length:(team?120:FH-120);return clamp(y+(team?-95:95),30,FH-30)}
 function btReserve(g,on){if(!g||g.k==='hero')return;g.res=on;g.order='hold';g.wp=null;if(on&&BT.phase==='plan'){g.ay=btResY(0);grpSlots(g);for(const u of g.units)btSnap(u)}}
 /* fresh men arriving is worth more than their number: for a while they hit harder, their side's runaways turn back, and heart passes from the other side to theirs in proportion to how many came, fading over a quarter of a minute */
+/* D-26: field battles run a little longer now that the player gives orders; one number, lower is longer */const BT_LONG=.82;
 const RES_T=20,RES_E=1.6,/* small battles run faster (see BT.pace), so the others tire sooner */btWorn=()=>BT.contact?Math.min(1,(BT.t-BT.contact)/(RES_T*.55/(BT.pace||.55))):0,btRipe=()=>{const w=btWorn();return w<.15?'the lines have not met':w<.6?'they are not tired yet':w<1?'nearly time':'now, while there is a line'};
 function btFresh(team,L){const n=L.reduce((k,g)=>k+g.units.filter(u=>u.st===0).length,0);if(!n)return 0;/* how much fresh men are worth depends on how long the others have been at it: nothing at the first clash, the most after about twenty seconds of fighting */
  const worn=btWorn(),edge=1+RES_E*worn;for(const g of L)for(const u of g.units){u.fresh=BT.t+22;u.edge=edge}const all=BT.U.filter(u=>u.team===team&&!u.hero&&u.st<2).length||1;

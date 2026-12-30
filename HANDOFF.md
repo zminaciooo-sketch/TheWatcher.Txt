@@ -457,3 +457,11 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `tools/smoke.js` gate check: level 3 and one chest opened are enough (was level 4 and every chest; failed once in CI on a slow run); prints "gate figures" on failure.
 - `depth.js` alms card reworded to avoid a verb that did not agree with he/she.
 
+### Cycle 110 (owner directions D-25 to D-32 added to DIRECTIONS.md)
+
+- D-25: `ui.js` person page shows "Edit everything" only when `me()` is null; `A.edit` refuses while a life is played.
+- D-26: `battle.js` `BT_LONG=.82` multiplies `BT.pace` for field battles (not duels or walls). Lower is longer.
+- D-27: `ui.js` creation page: "Let chance decide" button, `set('origin:random')` picks another origin.
+- Bandits: `towns.js` offers `oslip` to any caught hostile party without a lord; `town.js` hides `rear` when the hero has no troops. Smoke check "Run down by bandits".
+- For Dot: D-30 (a unique icon per skill) and D-32 (the map's look) are coming; the director will list the slots in `ART.md` before any art is needed.
+

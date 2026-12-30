@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 110, 30 December 2026: the owner answers, and bandits on day three
+
+Both automatic runs for the last version (d93c561) were green.
+
+**The owner spoke.** Five answers to my open questions and three new objectives. All eight are in `DIRECTIONS.md` in the owner's words (D-25 to D-32).
+
+**Done at once, the three that were one small change each.**
+- **D-25, "edit everything should only available in the god mode".** The button is gone from a person's page while a life is being played, and the action refuses if called anyway. It remains when watching.
+- **D-26, "battles should be slightly longer".** One number: blows in field battles land at 82% of what they did, so a fight runs roughly a fifth longer. Duels and wall fights are untouched. Not timed yet.
+- **D-27, "random origin should be an option, not necessarily a must".** The creation page has a first choice, "Let chance decide: a random origin. Tap again for another".
+
+**Not yet done.** D-28 (the hero's scale-down easing with their stats), D-29 (a hard, stat-based chance to talk your way out even in a first year), D-30 (a mapped icon slot for every skill, for the art worker), D-31 (playstyle branches in the skill tree with the owner's cost rules), D-32 (the map's look). D-31 is the large one.
+
+**Before the owner wrote, this cycle's own work: bandits.**
+- A lone new hero run down by bandits was offered "Attack", "Pay them off, 15 gold for the road", and either "Ride away" or "Leave a rearguard and run: some of your people will not come back". With no people, the rearguard cost nothing and always worked.
+- The stat-based ways out the owner asked for earlier (talk, slip, confess) existed only against lords.
+- Now: bandits can be slipped on an agility chance, stated on the button ("Agility: 50% you get clear. If not, they are on you"), and a hero with no troops is not offered a rearguard.
+- Tried: slipping worked once and failed once (the failure opens the battle); paying took 15 gold. A new check covers the card.
+
+**Doubts.**
+- What a lone hero loses when the bandits win was not measured.
+- Bandits still cannot be talked to; D-29 asks for that, and it is next.
+- The longer battles are untimed.
+
 ## Cycle 109, 30 December 2026: the pace of the clock, and camping in the wild
 
 All automatic runs for the last version (6fc586b) were green. No game code changed this cycle.

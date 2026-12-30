@@ -54,6 +54,22 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-24 | Sound effects (Dot owns this part) | "The sound effects for the weapons, skills, characters etc, you are the one that will build those" and "start by searching public domain ones you can just apply"; "Make sure you let Claude what you're doing" | Standing |
 
+| D-25 | The "Edit everything" button and any tool that rewrites a person | "edit everything should only available in the god mode". Reading (director): shown only when watching (no life being played), never on a person's page while living a life. | Standing |
+
+| D-26 | Field battle length | "battles should be slightly longer, since now you have a bit more control over them". Reading: one step slower pace, not a redesign. | Standing |
+
+| D-27 | The creation page | "random origin should be an option, not necessarily a must". Reading: a button to roll a random origin; the page does not force one. | Standing |
+
+| D-28 | Heroes in field battles | "the hero scale down stays but the nerfs diminish with stats, meaning the more powerful the hero, the less their nerfed (this way late game if the player wants and built their character this way, they can be a 1 man army." | Standing |
+
+| D-29 | Being caught, hunted or run down, at any stage | "even in the first year you should have a percentage probably to talk your way out of it, but it's correlated to your stats, so it should be hard to do." | Standing |
+
+| D-30 | Skill tree icons (art by ChatGPT/Dot) | "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them." Reading: the director maps one icon slot per skill and lists them for Dot. | Open |
+
+| D-31 | Skill tree branches | "while not increasing massively the amount of skill points a player gets, there's a lot to add: Different playstyles mean that a commander, or a merchant need their own paths. This way the commander branches for example, can rival the power of a player that focuses on becoming a one man army. (no need for synergies). But so: economy, military, assassin... I don't know think of the classes per say that we are creating through the different playstyles and create the branches that reward them. Here are some rules: 4 ultimates are still the limit, but not all skills in these branches are for battle, some are for trading for example. If a player divides all their skill points equally through all the branches, by the time they reach the calamity they have all the mid tier skill options, but no ultimates (this is for you to balance the cost of each new unlock). A player that does the original plan of unlocking 4 ultimates, should still be able to get most minor skills or some mid tier" | Open |
+
+| D-32 | The world map's look (art by ChatGPT/Dot) | "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)". Reading: the director maps the slots and what the map needs; Dot makes the art. | Open |
+
 Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
 
 ### Sound-production refinement (owner, 30 December 2026)
@@ -88,6 +104,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: D-25 to D-32 added from the owner's answers to the director's open questions and three new objectives (skill tree icons, playstyle branches, the map's look). (Director)
 
 - 2026-12-30: Owner authorised more numerous and diverse sound effects (D-24). (Dot)
 
