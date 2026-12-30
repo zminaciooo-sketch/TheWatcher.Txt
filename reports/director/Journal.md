@@ -32,6 +32,29 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 50, 30 December 2026: what beating a lord gets you
+
+**Why.** Lords can now be beaten. The question was whether it is worth doing.
+
+**What I did.** Put a company of eighty beside the lesser lord the card rated best, attacked through the game's own path, let the battle run actively, and tried each way of dealing with him. Six fights in two runs.
+
+**What happens.**
+- Attacking a lord who was not your enemy makes his whole faction hostile.
+- Winning (five of six, 5 to 12 dead): 120 to 240 gold, 5 to 7 prisoners, a dozen soldiers ready for promotion, and his party leaves the map.
+- About three times in four that he falls in the fight he is brought before you: spare him, kill him, or ransom him (about 260 gold for a lesser lord). Otherwise he gets away.
+- Losing (once, to a lord of 584 with 34 men the card rated 1.45): you are taken prisoner for four days, lose a third of your gold, and the company scatters; 46 of 80 gone.
+
+**What was broken.** Taking a lord alive paid no renown at all, and no stat gain; letting him get away paid both. Capturing was the worse result.
+
+**What changed.** Beating a lord now pays renown by his power (double for the head of a faction), whether or not you take him, on top of the usual renown for the battle. If his faction is at war with another, that other faction hears of it and thinks a little better of you. For a lesser lord at tier 1 that is about 8 renown where a band gives 1 to 3. A check covers it.
+
+**Doubts.**
+- One loss at a rating of 1.45 means the card is still too kind against some lords; six fights do not say which.
+- Gold from a lord (about 500 with ransom) is less than a good gate (about 2,200). Renown and standing are now the reason to do it, which seems right for a lord, but there is still nothing lasting: no land, no title. Taking a town does give those and already exists.
+- I did not see his faction send anyone after me in the ten days that followed. I did not look hard.
+
+**Not done.** A full two-year life that hunts lords by itself; whether factions answer an attack.
+
 ## Cycle 49, 30 December 2026: the odds refitted to active play
 
 **Why.** After the two faults found in cycles 47 and 48, everything fitted earlier needed checking with the player's side actually fighting.

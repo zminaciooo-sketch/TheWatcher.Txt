@@ -906,3 +906,7 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 - `www/battle.js` `btSane(u)` runs in `btAdd`: non-finite `mhp/atk/str/def/iv/spd/range/hp` are replaced and reported with `console.warn`.
 - "State of the game" in the Journal is current as of cycle 49 and says which older numbers not to trust.
 
+### Beating a lord pays renown (cycle 50)
+
+- `www/town.js` `lordBeaten(c,i,n,held)`, called from `fightParty`'s `onWin` for a lord whether captured or not: renown `(2+power/150) x FM[tier]`, doubled for a faction leader, plus the normal battle renown when captured (the captured path used `spoils(...,true)`, which skipped it); `p.fh[enemy]+=6` for the faction his is at war with. Adds to the capture message, or a note when he gets away.
+

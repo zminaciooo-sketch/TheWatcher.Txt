@@ -115,7 +115,12 @@ function fightParty(q){const cp=S.camp,f=F(q.fac),lead=q.k==='lord'&&C(q.lead);c
  const tr=foes.length?[...q.tr,...foes.flatMap(a=>a.tr)].reduce((L,x)=>(stAdd(L,x.id,x.n),L),[]):q.tr;
  fieldBattle({title:foes.length?`${pName(q)} and ${foes.length} more`:pName(q),sub:lead?`The ${f.name}`:q.k==='caravan'?'Caravan guards':'',foeName:pName(q),foeColor:f?f.color:q.k==='mon'?'#7b4bb0':'#8a6a4c',tr,heroes:[lead,...foes.map(a=>a.k==='lord'&&C(a.lead))].filter(Boolean),party:q,allies,wild:q.k==='bandit'||q.k==='mon',mon:q.k==='mon',gold:q.gold+foes.reduce((s,a)=>s+a.gold,0),
   onWin(o,i){for(const a of foes)a.k==='lord'?lordDown(a,12):delParty(a);if(q.k==='caravan'){me().karma-=6}
-   if(lead&&lead.alive&&rnd()<(i.r.B.down.includes(lead.id)?.75:.3)){const n=spoils(o,i,true);p_note(`You defeat ${lead.name} in the field.`);holdLord(lead,n)}else spoils(o,i)}})}
+   if(lead&&lead.alive&&rnd()<(i.r.B.down.includes(lead.id)?.75:.3)){const n=spoils(o,i,true);p_note(`You defeat ${lead.name} in the field.`);lordBeaten(lead,i,n,true);holdLord(lead,n)}else{spoils(o,i);if(lead)lordBeaten(lead,i,null,false)}}})}
+/* beating a lord in the field is worth a name (cycle 50). Before, taking the lord alive paid no renown at all, less than letting them get away.
+   Now either way pays renown by the lord's power, double for a faction's leader, and whoever is at war with their faction hears of it and thinks better of you */
+function lordBeaten(c,i,n,held){const p=S.p,m=me(),f=F(c.fac),FMk=FM[p.tier-1];let fame=Math.max(1,Math.round((2+power(c)/150)*FMk*(isLeader(c)?2:1)));if(held)fame+=Math.max(1,Math.round((1+i.ratio*5)*FMk));m.fame+=fame;
+ const e=f&&f.war&&F(f.war),mine=myFac();let heard='';if(e&&e!==mine&&e.id!==c.fac){p.fh[e.id]=(p.fh[e.id]||0)+6;heard=`The ${e.name}, at war with the ${f.name}, will hear of it`}
+ if(n){n.push(`Renown +${fame}`);if(heard)n.push(heard)}else note(`You beat ${c.name}${f?` of the ${f.name}`:''} in the field. Renown +${fame}.${heard?' '+heard+'.':''}`,'up')}
 const p_note=t=>note(t,'up');
 Object.assign(A,{enc(a){const cp=S.camp,e=cp.enc,m=me(),p=S.p;if(!e)return draw();
  if(e.k==='defend'){const s=site(e.site);cp.enc=null;if(a==='abandon'){cp.pp.x=s.x;cp.pp.y=s.y+3;cp.pp.in=null;p.stand=Math.max(0,p.stand-1);UI.sheets=[];note(`You leave ${s.n} to its fate.`,'bad');return draw()}return defendSite(s)}
