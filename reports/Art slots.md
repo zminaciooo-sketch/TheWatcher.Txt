@@ -315,6 +315,27 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 | `gate/pair-reaper.png` | Pairing: Reaping. Blows hit twice as hard against anything under a third of its health | `skill/exec.png` | illustrated |
 | `gate/pair-bulwark.png` | Pairing: Bulwark. When you are hurt, the blow bursts back at everything near you | `gate/pair-bulwark.png` | illustrated |
 
+## Town and tavern scenes (assigned optional variations)
+
+1200 × 450 JPG, consistent with the existing scene/town and scene/tavern illustrations. Runtime falls back to the original generic scenes when missing. These newly assigned slots are counted separately from 288 skill/item/worn slots.
+
+| File | Scene brief | Drawn |
+|---|---|---|
+| `scene/town-smith.jpg` | its smiths. Hammers from first light. Half the swords in the realm were born in this smoke. |  |
+| `scene/town-loom.jpg` | its looms and tanneries. The river runs three colours below the dye works, and the whole town smells of oak bark. |  |
+| `scene/town-charm.jpg` | its charm-makers. Every second door has a bead curtain and somebody behind it who can fix your luck for a price. |  |
+| `scene/town-grain.jpg` | its granaries. Wagons queue at the weigh-house from dawn. Bread here is the cheapest you will ever eat. |  |
+| `scene/town-herb.jpg` | its apothecaries. Drying racks on every roof, and a smell that is half kitchen and half sickroom. |  |
+| `scene/town-salt.jpg` | its salt pans and fish sheds. Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted. |  |
+| `scene/town-book.jpg` | its copyists. Quiet streets, ink-stained thumbs, and more people who can read than anywhere else you have been. |  |
+| `scene/tavern-rough.jpg` | Sawdust, a cracked mirror, and a landlord who keeps a cudgel where you can see it. |  |
+| `scene/tavern-merry.jpg` | A fiddle that never stops, a fire too big for the room, and somebody always halfway through a song. |  |
+| `scene/tavern-quiet.jpg` | Low voices, high-backed settles, and a pot of something that has been on the fire since last winter. |  |
+| `scene/tavern-sharp.jpg` | Clean tables, quick eyes, and a board by the hearth with a knife stuck in the middle of it. |  |
+| `scene/tavern-old.jpg` | Smoke-black beams and a corner by the fire that belongs to whoever has the longest story. |  |
+
+**0/12 location scene variations drawn.**
+
 ## In battle
 
 Existing 3D fallback remains optional. Illustrated combat (experimental) maps real troop IDs to reuseable animated weapon families and creature atlases in art/combat; see ART.md and the 2D brief. Exact character shape/gear mapping remains work in progress.

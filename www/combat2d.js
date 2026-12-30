@@ -131,6 +131,7 @@ const identityHeadKey=(t,id,actor)=>'part/v2/'+(actor.sex==='f'?'f':'m')+'/'+t+'
 const identityHeadParts=(L,actor,rear)=>{
  const front=FRONT_HAIR.has(L.hf)?L.hf:null;
  const keys={front:front&&front!=='bald'&&identityHeadKey('hf',front,actor),acc:!rear&&FACE_ORNAMENT.has(L.acc)&&identityHeadKey('acc',L.acc,actor),head:HEAD_ORNAMENT.has(L.head)&&(!rear||REAR_HEAD.has(L.head))&&identityHeadKey('head',L.head,actor)};
+ for(const field of ['face','eyes','brow','mark','beard','ears'])if((!rear||field==='ears')&&LOOK[field].includes(L[field])&&!['none','human'].includes(L[field]))keys[field]=identityHeadKey(field,L[field],actor);
  const result={front,keys};for(const k of Object.keys(keys))result[k+'Img']=keys[k]&&artImg(keys[k]);return result
 };
 const identityHeadFrames=(mask,W)=>{
@@ -139,7 +140,7 @@ const identityHeadFrames=(mask,W)=>{
   if(maxX<minX||maxY<minY)continue;const w=maxX-minX+1,h=maxY-minY+1;frames.push({bx,by,minX,maxX,minY,maxY,w,h,cx:bx+(minX+maxX)/2,cy:by+minY})
  }return frames
 };
-const identityFringe=(tile,mask,parts,hair,skin,rear,frames)=>{
+const identityScalp=(tile,mask,parts,skin,rear,frames)=>{
  if(!parts.front||parts.front!=='bald'&&!parts.frontImg)return tile;
  const g=tile.getContext('2d',{willReadFrequently:true}),W=tile.width,bald=parts.front==='bald';
  // Turn just the old hair region into a shaded scalp; untouched eye/face, cloth, and weapons.
@@ -151,11 +152,45 @@ const identityFringe=(tile,mask,parts,hair,skin,rear,frames)=>{
    for(let j=0;j<3;j++)p[i+j]=p[i+j]*(1-weight)+Math.max(0,Math.min(255,c[j]*shade))*weight
   }g.putImageData(D,0,0)
  }
- if(bald)return tile;
- const im=partTone(parts.frontImg,hair,'hair');
+ return tile
+};
+const identityFringe=(tile,parts,hair,rear,frames)=>{
+ if(!parts.frontImg)return tile;const g=tile.getContext('2d'),im=partTone(parts.frontImg,hair,'hair');
  for(const a of frames){const sc=a.w/255,top=a.cy-55*sc;g.save();g.beginPath();g.rect(a.bx+1,a.by+1,94,94);g.clip();if(rear){g.beginPath();g.rect(a.bx,a.cy-a.w*.35,96,a.h*.55+a.w*.35);g.clip()}
   g.drawImage(im,a.cx-257*sc,top,512*sc,512*sc);g.restore()
  }return tile
+};
+// The frontal portrait is projected into the existing oblique head zone, not pasted as a bust.
+// A small proportional jaw adjustment reinforces the five actual existing face plates at 96px.
+const FACE_PROJECTION={oval:[1,1],sharp:[.91,1.04],round:[1.11,.88],square:[1.10,.96],long:[.91,1.10]};
+const identityInk=(im,bounds,gain,shade=1)=>{const c=partCv('identityInk'),g=c.g;g.drawImage(im,0,0,512,512);const {x,y,w,h}=bounds,D=g.getImageData(x,y,w,h),p=D.data;for(let i=0;i<p.length;i+=4){if(!p[i+3])continue;p[i+3]=Math.min(255,p[i+3]*gain);for(let j=0;j<3;j++)p[i+j]*=shade}g.putImageData(D,x,y);return c};
+const identityFaceLayers=(tile,parts,L,hair,rear,frames)=>{
+ const g=tile.getContext('2d');
+ const draw=(im,fn)=>{if(!im)return;for(const a of frames){const sx=a.w/255,sy=a.h/240,eye=a.cy+a.h*.83;g.save();g.beginPath();g.rect(a.bx+1,a.by+1,94,94);g.clip();fn(im,a,sx,sy,eye);g.restore()}};
+ // Both elf and beast ears are silhouette identity in both views; rear uses only their alpha silhouette.
+ if(parts.earsImg)draw(partTone(parts.earsImg,L.ears==='beast'?hair:L.skin,L.ears==='beast'?'hair':'skin'),(im,a,sx,sy,eye)=>{
+  const sc=a.w/232,top=a.cy-55*sc;g.drawImage(im,a.cx-257*sc,top,512*sc,512*sc)
+ });
+ if(rear)return tile;
+ if(parts.faceImg)draw(partTone(parts.faceImg,L.skin,'skin'),(im,a,sx,sy,eye)=>{
+  const [wx,hy]=FACE_PROJECTION[L.face]||[1,1],x=sx*wx,y=sy*hy;
+  // The source face file contains a neck and shoulders; crop at the portrait jaw/ear limits only.
+  g.beginPath();g.rect(a.cx-a.w*.52,a.cy+a.h*.50,a.w*1.04,a.h*.53+3);g.clip();g.globalAlpha=.72;
+  g.drawImage(im,152,195,210,150,a.cx+(152-257)*x,eye+(195-224)*y,210*x,150*y);
+ });
+ const detail=(im,kind,scaleX=1,scaleY=1)=>draw(im,(src,a,sx,sy,eye)=>{
+  const x=sx*scaleX,y=sy*scaleY;
+  // Each image has alpha outside its single feature; the shared transparent plate keeps anatomy anchored.
+  g.drawImage(src,a.cx-257*x,eye-224*y,512*x,512*y)
+ });
+ if(parts.markImg){const I=partInfo(parts.markImg),gain={scar:2.6,cheekscar:2.6,freckles:2.8,mole:2.2,rune:2.0,tattoo:1.55,warpaint:1.25,blush:1.1}[L.mark]||1,ink=identityInk(parts.markImg,I,gain,['scar','cheekscar','freckles'].includes(L.mark)?.73:1);
+  const local=['scar','cheekscar','mole','tattoo','rune'].includes(L.mark),stretch=L.mark==='mole'?2.8:local?1.55:1.05;
+  draw(ink,(src,a,sx,sy,eye)=>{const w=I.w*sx,h=I.h*sy,dx=a.cx+(I.x+I.w/2-257)*sx,dy=eye+(I.y+I.h/2-224)*sy,hy=local?stretch:1.24;g.drawImage(src,I.x,I.y,I.w,I.h,dx-w*stretch/2,dy-h*hy/2,w*stretch,h*hy)})
+ }
+ if(parts.eyesImg)detail(parts.eyesImg,'eyes',1.02,1.35);
+ if(parts.browImg)detail(partTone(parts.browImg,dark(hair,.24),'hair'),'brow',1.03,1.25);
+ if(parts.beardImg){const beard=partTone(parts.beardImg,dark(hair,.13),'hair'),im=L.beard==='stubble'?identityInk(beard,partInfo(parts.beardImg),2.1,.9):beard;detail(im,'beard',1.05,1.04)}
+ return tile
 };
 const identityHeadOrnaments=(tile,parts,rear,frames)=>{
  if(!parts.accImg&&!parts.headImg)return tile;const g=tile.getContext('2d');
@@ -185,15 +220,51 @@ const identityBody=actor=>{
  return{x:clamp(1+(sho-50)*.0022+(mus-50)*.0009,.90,1.12),y:clamp(1+(h-50)*.0014,.93,1.07)}
 };
 P.identityBody=identityBody;
+// Exact actual equipped weapon art, composited once per identity atlas on the native pose anchors.
+// A shared weaponless body is reused by every compatible standard/relic item in that family.
+const WEAPON_LAYER_DATA={"items":{"saber":["sword",45,211,235,12],"longsword":["sword",42,214,238,11],"oathkeeper":["sword",47,213,239,11],"windreaver":["sword",47,214,242,11],"worldsedge":["sword",40,211,239,12],"skysplitter":["sword",43,217,243,11],"spear":["spear",110,148,234,11],"gatefang":["spear",109,145,245,11],"prayerspear":["spear",110,145,245,11],"glaive":["glaive",101,166,235,11],"stairbrand":["glaive",102,160,243,10],"bow":["bow",109,129,236,10,19,245],"heartstring":["bow",105,134,235,12,17,245]},"positions":{"sword":{"front":[[40.2,49.5,52.2054,64.8662],[40.2,49.695,52.2054,65.0612],[40.2,49.8377,52.2054,65.204],[40.2,49.89,52.2054,65.2562],[40.2,49.8377,52.2054,65.204],[40.2,49.695,52.2054,65.0612],[40.2,49.5,52.2054,64.8662],[40.2,49.305,52.2054,64.6712],[40.2,49.1623,52.2054,64.5285],[40.2,49.11,52.2054,64.4762],[40.2,49.1623,52.2054,64.5285],[40.2,49.305,52.2054,64.6712],[40.2,50.1,52.2054,65.4662],[41.2332,49.9243,53.2386,65.2905],[42.1092,49.5,54.1146,64.8662],[42.6945,49.0757,54.6999,64.4419],[42.9,48.9,54.9054,64.2662],[42.6945,49.0757,54.6999,64.4419],[42.1092,49.5,54.1146,64.8662],[41.2332,49.9243,53.2386,65.2905],[40.2,50.1,52.2054,65.4662],[39.1668,49.9243,51.1722,65.2905],[38.2908,49.5,50.2962,64.8662],[37.7055,49.0757,49.7109,64.4419],[37.5,48.9,49.5054,64.2662],[37.7055,49.0757,49.7109,64.4419],[38.2908,49.5,50.2962,64.8662],[39.1668,49.9243,51.1722,65.2905],[40.2816,50.3766,53.8275,64.4037],[35.7146,50.0773,45.509,66.9391],[27.2905,46.6319,28.1844,66.1114],[22.4803,41.8486,16.6059,60.4428],[21.1539,39.708,13.0013,57.422],[20.3213,36.2642,8.9012,52.0703],[28.6951,46.2513,29.9422,65.7114],[53.4853,43.6933,72.9007,45.5069],[58.5334,34.5135,75.8654,25.5776],[58.4809,32.7653,74.8487,22.166],[58.0771,32.5968,74.2941,21.7682],[57.1966,36.5786,75.341,29.4351],[54.0549,42.5144,73.5505,42.0984],[48.4148,47.4249,66.6322,54.3804],[42.7618,49.7707,57.9812,61.9617],[40.2816,50.3766,53.8275,64.4037]],"rear":[[57.0,47.4,71.4913,60.448],[57.0,47.595,71.4913,60.643],[57.0,47.7377,71.4913,60.7858],[57.0,47.79,71.4913,60.838],[57.0,47.7377,71.4913,60.7858],[57.0,47.595,71.4913,60.643],[57.0,47.4,71.4913,60.448],[57.0,47.205,71.4913,60.253],[57.0,47.0623,71.4913,60.1103],[57.0,47.01,71.4913,60.058],[57.0,47.0623,71.4913,60.1103],[57.0,47.205,71.4913,60.253],[57.0,48.0,71.4913,61.048],[55.9668,47.8243,70.4581,60.8723],[55.0908,47.4,69.5821,60.448],[54.5055,46.9757,68.9968,60.0238],[54.3,46.8,68.7913,59.848],[54.5055,46.9757,68.9968,60.0238],[55.0908,47.4,69.5821,60.448],[55.9668,47.8243,70.4581,60.8723],[57.0,48.0,71.4913,61.048],[58.0332,47.8243,72.5246,60.8723],[58.9092,47.4,73.4005,60.448],[59.4945,46.9757,73.9858,60.0238],[59.7,46.8,74.1913,59.848],[59.4945,46.9757,73.9858,60.0238],[58.9092,47.4,73.4005,60.448],[58.0332,47.8243,72.5246,60.8723],[54.5465,49.6164,64.8799,66.1534],[57.4784,48.8429,70.4434,63.4086],[62.7863,46.0527,79.824,55.5378],[65.8821,42.8667,84.7154,47.9218],[68.3129,38.9547,87.8105,39.2586],[70.8686,30.9139,88.5913,22.7802],[71.935,28.7885,88.6562,18.7561],[72.2808,24.8843,86.5099,11.5508],[72.2593,23.7941,85.6336,9.6033],[72.9548,32.3696,91.296,25.7476],[71.7864,35.8986,91.0497,32.8697],[70.3372,39.083,89.8318,39.5397],[66.8567,43.6498,85.3645,49.791],[61.6089,47.3296,77.1974,59.0449],[56.6754,49.1062,68.7163,64.4447],[54.5465,49.6164,64.8799,66.1534]]},"spear":{"front":[[45.0,43.5,64.8477,26.0922],[45.0,43.71,64.8477,26.3022],[45.0,43.8637,64.8477,26.456],[45.0,43.92,64.8477,26.5122],[45.0,43.8637,64.8477,26.456],[45.0,43.71,64.8477,26.3022],[45.0,43.5,64.8477,26.0922],[45.0,43.29,64.8477,25.8822],[45.0,43.1363,64.8477,25.7285],[45.0,43.08,64.8477,25.6722],[45.0,43.1363,64.8477,25.7285],[45.0,43.29,64.8477,25.8822],[45.0,43.5,64.8477,26.0922],[45.0,43.6607,64.8477,26.253],[45.0,43.797,64.8477,26.3892],[45.0,43.888,64.8477,26.4803],[45.0,43.92,64.8477,26.5122],[45.0,43.888,64.8477,26.4803],[45.0,43.797,64.8477,26.3892],[45.0,43.6607,64.8477,26.253],[45.0,43.5,64.8477,26.0922],[45.0,43.3393,64.8477,25.9315],[45.0,43.203,64.8477,25.7953],[45.0,43.112,64.8477,25.7042],[45.0,43.08,64.8477,25.6722],[45.0,43.112,64.8477,25.7042],[45.0,43.203,64.8477,25.7953],[45.0,43.3393,64.8477,25.9315],[45.0,43.5,66.0166,27.5231],[44.5637,43.9651,66.4503,29.2023],[43.5329,44.5668,67.009,32.4906],[42.4961,44.877,67.0882,35.2757],[42.3655,44.8464,67.2636,36.069],[45.9211,43.6327,71.528,37.2101],[50.8055,42.9538,76.9625,39.3805],[52.4625,42.8386,78.7306,40.203],[52.4625,42.6639,78.7306,40.0283],[52.0999,42.5408,78.368,39.9052],[49.625,42.6553,75.8834,39.9245],[46.9987,42.7213,72.9784,38.0289],[46.3591,42.6555,71.448,34.4394],[45.8267,42.7666,69.3478,30.7784],[45.2521,43.1575,67.0747,28.3003],[45.0,43.5,66.0166,27.5231]],"rear":[[48.6,43.5,63.3054,21.5749],[48.6,43.71,63.3054,21.7849],[48.6,43.8637,63.3054,21.9386],[48.6,43.92,63.3054,21.9949],[48.6,43.8637,63.3054,21.9386],[48.6,43.71,63.3054,21.7849],[48.6,43.5,63.3054,21.5749],[48.6,43.29,63.3054,21.3649],[48.6,43.1363,63.3054,21.2111],[48.6,43.08,63.3054,21.1549],[48.6,43.1363,63.3054,21.2111],[48.6,43.29,63.3054,21.3649],[48.6,43.5,63.3054,21.5749],[48.6,43.6607,63.3054,21.7356],[48.6,43.797,63.3054,21.8719],[48.6,43.888,63.3054,21.9629],[48.6,43.92,63.3054,21.9949],[48.6,43.888,63.3054,21.9629],[48.6,43.797,63.3054,21.8719],[48.6,43.6607,63.3054,21.7356],[48.6,43.5,63.3054,21.5749],[48.6,43.3393,63.3054,21.4141],[48.6,43.203,63.3054,21.2779],[48.6,43.112,63.3054,21.1868],[48.6,43.08,63.3054,21.1549],[48.6,43.112,63.3054,21.1868],[48.6,43.203,63.3054,21.2779],[48.6,43.3393,63.3054,21.4141],[48.6,43.5,61.2753,20.3419],[48.3216,44.1174,62.2863,21.7132],[47.5682,45.0994,64.0797,24.5002],[46.7123,45.8131,65.2521,27.0185],[46.5732,45.84,65.7283,27.6729],[49.3469,43.2772,70.1093,26.9713],[53.5775,40.6555,76.0042,26.7269],[55.1086,39.8607,78.0191,26.7431],[55.1086,39.6861,78.0191,26.5684],[54.7923,39.7076,77.7028,26.59],[52.6269,40.8112,75.4897,27.6107],[50.2778,41.9377,72.0862,27.0597],[49.6595,42.14,69.2177,24.4077],[49.183,42.4661,65.7716,21.9289],[48.7602,43.0696,62.6279,20.6053],[48.6,43.5,61.2753,20.3419]]},"glaive":{"front":[[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,67.6946,26.4885],[46.9047,43.2561,68.095,28.0187],[45.7761,43.7979,68.6168,31.1682],[44.7681,44.0197,68.7851,33.8024],[45.3066,43.7094,69.6504,34.2973],[48.9751,42.4543,74.0891,35.3482],[53.1786,41.9332,78.9208,37.6265],[54.5392,41.9666,80.419,38.5832],[54.5392,41.9666,80.419,38.5832],[53.6561,42.0821,79.5359,38.6986],[51.0116,42.4145,76.879,38.9373],[48.9772,42.566,74.5109,37.1586],[48.6641,42.4436,73.2132,33.5805],[48.1234,42.5035,71.0113,29.9594],[47.613,42.7455,68.7372,27.4165],[47.4,42.9,67.6946,26.4885]],"rear":[[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,64.4286,23.1203],[47.4,42.9,61.5019,20.9376],[47.0419,43.3939,62.3633,22.2641],[46.141,44.2632,63.8493,25.0897],[45.2539,44.7907,64.8377,27.5372],[45.6675,44.3268,65.8147,27.7347],[48.7549,41.9815,70.3587,27.336],[52.5811,40.1645,75.6618,27.9788],[53.8832,39.7682,77.3849,28.4156],[53.8832,39.7682,77.3849,28.4156],[53.0813,40.1556,76.5829,28.803],[50.6756,41.3031,74.1359,29.8654],[48.792,42.0868,71.3286,28.9219],[48.4564,42.0691,68.9712,25.9337],[47.9619,42.2961,65.742,23.189],[47.5535,42.6863,62.7834,21.4906],[47.4,42.9,61.5019,20.9376]]},"bow":{"front":[[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.4,41.4,54.528,25.956],[56.761,41.3268,54.889,25.8828],[57.5318,41.1706,55.6598,25.7266],[58.2441,41.0262,56.3721,25.5822],[58.4844,40.9775,56.6124,25.5335],[58.9917,40.8746,57.1197,25.4306],[59.7918,40.7124,57.9198,25.2684],[60.4163,40.5859,58.5443,25.1419],[60.5163,40.5656,58.6443,25.1216],[60.5163,40.5656,58.6443,25.1216],[60.3453,40.6003,58.4733,25.1563],[59.6362,40.744,57.7642,25.3],[58.6205,40.9499,56.7485,25.5059],[57.5647,41.1639,55.6927,25.7199],[56.7356,41.332,54.8636,25.888],[56.4,41.4,54.528,25.956]],"rear":[[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.4,41.4,51.096,25.956],[56.7267,41.2299,51.4227,25.7859],[57.4243,40.8667,52.1203,25.4227],[58.069,40.5311,52.765,25.0871],[58.2864,40.4179,52.9824,24.9739],[58.7456,40.1789,53.4416,24.7349],[59.4697,39.8019,54.1657,24.3579],[60.0349,39.5076,54.7309,24.0636],[60.1254,39.4605,54.8214,24.0165],[60.1254,39.4605,54.8214,24.0165],[59.9706,39.5411,54.6666,24.0971],[59.3289,39.8752,54.0249,24.4312],[58.4096,40.3538,53.1056,24.9098],[57.4541,40.8512,52.1501,25.4072],[56.7038,41.2419,51.3998,25.7979],[56.4,41.4,51.096,25.956]]}}};
+const WEAPON_LAYER_FAMILY={directional:'sword','levy-sword':'sword','robe-sword':'sword',spear:'spear','levy-spear':'spear','robe-spear':'spear','line-glaive':'glaive','light-line-glaive':'glaive','robe-line-glaive':'glaive','ranged-bow':'bow','heavy-ranged-bow':'bow','robe-ranged-bow':'bow'};
+const WEAPON_NATIVE_FAMILY={Saber:'sword',Longsword:'sword',Spear:'spear',Glaive:'glaive','War Bow':'bow'};
+const identityWeaponSpec=(actor,source)=>{
+ if(!actor||!source)return null;const m=source.match(/^(.*)-(front|rear)-red$/),family=m&&WEAPON_LAYER_FAMILY[m[1]];if(!family)return null;
+ const eq=actor.id===S.me?S.p?.eq:(S.p?.party||[]).includes(actor.id)?actor.eq:null,weap=eq?.w,id=itemKey(weap),layout=WEAPON_LAYER_DATA.items[id];
+ if(!layout||layout[0]!==family||WEAPON_NATIVE_FAMILY[itemBase(weap)]!==family)return null;
+ return{id,family,view:m[2],body:'no-weapon-'+source,mask:'identity-no-weapon-'+source.replace(/-red$/,''),foreground:family==='sword'?null:'weapon-foreground-'+source.replace(/-red$/,''),anchors:layout.slice(1,5),bowBottom:family==='bow'?layout.slice(5,7):null,poses:WEAPON_LAYER_DATA.positions[family][m[2]]}
+};
+P.identityWeaponId=(actor,source)=>identityWeaponSpec(actor,source)?.id||null;
+const identityWeaponPlan=(actor,source)=>{
+ const spec=identityWeaponSpec(actor,source);if(!spec)return null;
+ const image=artImg('item/'+spec.id),body=get(spec.body),mask=get(spec.mask),foreground=spec.foreground&&get(spec.foreground);
+ if(!image||!body||!mask||body.width!==mask.width||body.height!==mask.height||spec.foreground&&!foreground)return null;
+ return{...spec,image,bodyImage:body,maskImage:mask,foregroundImage:foreground}
+};
+// Native bowstring is articulated separately; remove the exact stock/relic icon's static
+// chord corridor (same isolation rule as the original ranged rig) before placing the bow.
+const identityBowSource=plan=>{
+ if(!plan.bowBottom)return plan.image;const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d',{willReadFrequently:true});g.drawImage(plan.image,0,0,256,256);const d=g.getImageData(0,0,256,256),p=d.data,[,,tx,ty]=plan.anchors,[bx,by]=plan.bowBottom,dx=tx-bx,dy=ty-by,den=dx*dx+dy*dy,len=Math.sqrt(den);
+ for(let y=0;y<256;y++)for(let x=0;x<256;x++){const X=x-bx,Y=y-by,t=(X*dx+Y*dy)/den,dist=Math.abs(X*dy-Y*dx)/len;if(t>.08&&t<.92&&dist<3.6)p[(y*256+x)*4+3]=0}
+ g.putImageData(d,0,0);return c
+};
+const identityComposeWeapon=(tile,plan)=>{
+ if(!plan)return tile;const overlay=document.createElement('canvas');overlay.width=tile.width;overlay.height=tile.height;const g=overlay.getContext('2d');g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';
+ const weaponSource=identityBowSource(plan),[gx,gy,tx,ty]=plan.anchors,sx=tx-gx,sy=ty-gy,den=sx*sx+sy*sy;
+ for(let f=0;f<44;f++){const bx=f%4*96,by=Math.floor(f/4)*96,[x,y,px,py]=plan.poses[f],dx=px-x,dy=py-y,a=(dx*sx+dy*sy)/den,b=(dy*sx-dx*sy)/den;
+  g.save();g.beginPath();g.rect(bx+1,by+1,94,94);g.clip();g.translate(bx+x,by+y);g.transform(a,b,-b,a,0,0);g.translate(-gx,-gy);g.drawImage(weaponSource,0,0);g.restore();
+ }
+ // Native two-handed poses draw their forearms/gloves after the polearm. Erase precisely
+ // those foreground pixels from the separate weapon layer, then composite over the body.
+ if(plan.foregroundImage){g.globalCompositeOperation='destination-out';g.drawImage(plan.foregroundImage,0,0);g.globalCompositeOperation='source-over'}
+ tile.getContext('2d').drawImage(overlay,0,0);return tile
+};
 const identityAtlas=(k,actor,baseImage,teamColor)=>{
  if(!k||!actor?.look||actor.cal)return baseImage;
- const source=k.replace(/-blue$/,'-red'),maskKey='identity-'+source.replace(/-red$/,'');
+ const nativeSource=k.replace(/-blue$/,'-red'),weaponPlan=identityWeaponPlan(actor,nativeSource),source=weaponPlan?weaponPlan.body:nativeSource,maskKey=weaponPlan?weaponPlan.mask:'identity-'+source.replace(/-red$/,'');
  const L=actor.look;if(!identityHex(L.skin)||!identityHex(L.hair))return baseImage;
  const cloth=identityHex(L.fitc)?L.fitc:identityHex(S.facs[actor.fac]?.color)?S.facs[actor.fac].color:identityHex(teamColor)?teamColor:'#8a3345';
  const hair=actor.age>58&&!L.ageless?mix(L.hair,'#d9d9de',clamp((actor.age-58)/24,0,.85)):L.hair;
- const rear=source.includes('-rear-'),parts=identityHeadParts(L,actor,rear),shape=parts.front==='bald'?null:identityShape(L),shapeKey=identityShapeKey(shape,actor),shapeImg=shapeKey&&artImg(shapeKey),key=[source,L.skin,hair,cloth,shapeImg?shapeKey:'base',parts.front==='bald'?'bald':parts.frontImg?parts.keys.front:'base',parts.accImg?parts.keys.acc:'none',parts.headImg?parts.keys.head:'none'].join(':');
+ const rear=source.includes('-rear-'),parts=identityHeadParts(L,actor,rear),shape=parts.front==='bald'?null:identityShape(L),shapeKey=identityShapeKey(shape,actor),shapeImg=shapeKey&&artImg(shapeKey),key=[source,L.skin,hair,cloth,shapeImg?shapeKey:'base',parts.front==='bald'?'bald':parts.frontImg?parts.keys.front:'base',parts.accImg?parts.keys.acc:'none',parts.headImg?parts.keys.head:'none',...['face','eyes','brow','mark','beard','ears'].map(f=>parts[f+'Img']?parts.keys[f]:'none'),weaponPlan?.id||'base-weapon'].join(':');
  if(identityCache.has(key)){const hit=identityCache.get(key);identityCache.delete(key);identityCache.set(key,hit);P.identityStats.hits++;return hit}
- const img=get(source),mask=get(maskKey);if(!img||!mask||img.width!==mask.width||img.height!==mask.height)return baseImage;
+ const img=weaponPlan?weaponPlan.bodyImage:get(source),mask=weaponPlan?weaponPlan.maskImage:get(maskKey);if(!img||!mask||img.width!==mask.width||img.height!==mask.height)return baseImage;
  // A bounded LRU plus a creation rate limit prevents large battles from rebuilding many atlases per frame.
  const now=performance.now();if(now-identityLastBuild<36)return baseImage;identityLastBuild=now;
  try{const tile=document.createElement('canvas'),mc=document.createElement('canvas');tile.width=mc.width=img.width;tile.height=mc.height=img.height;
@@ -204,7 +275,7 @@ const identityAtlas=(k,actor,baseImage,teamColor)=>{
    const sum=weights[0]+weights[1]+weights[2];if(sum<=0)continue;const div=Math.max(1,sum);
    for(let j=0;j<3;j++){let v=p[i+j]*(1-Math.min(1,sum));for(let a=0;a<3;a++)v+=Math.min(255,targets[a][j]*Math.max(0,lum/refs[a]))*weights[a]/div;p[i+j]=v}
   }
-  ctx.putImageData(pixels,0,0);const headFrames=identityHeadFrames(m,tile.width),fringeTile=identityFringe(tile,m,parts,hair,L.skin,rear,headFrames),backTile=identityHairShape(fringeTile,m,shape,shapeImg,hair,rear),finalTile=identityHeadOrnaments(backTile,parts,rear,headFrames);if(parts.front==='bald'||parts.frontImg)P.identityStats.frontBuilds=(P.identityStats.frontBuilds||0)+1;if(parts.accImg||parts.headImg)P.identityStats.ornamentBuilds=(P.identityStats.ornamentBuilds||0)+1;identityCache.set(key,finalTile);P.identityStats.builds++;if(shapeImg)P.identityStats.shapeBuilds=(P.identityStats.shapeBuilds||0)+1;
+  ctx.putImageData(pixels,0,0);const headFrames=identityHeadFrames(m,tile.width),scalpTile=identityScalp(tile,m,parts,L.skin,rear,headFrames),faceTile=identityFaceLayers(scalpTile,parts,L,hair,rear,headFrames),fringeTile=identityFringe(faceTile,parts,hair,rear,headFrames),backTile=identityHairShape(fringeTile,m,shape,shapeImg,hair,rear),finalTile=identityComposeWeapon(identityHeadOrnaments(backTile,parts,rear,headFrames),weaponPlan);if(weaponPlan)P.identityStats.weaponBuilds=(P.identityStats.weaponBuilds||0)+1;if(['face','eyes','brow','mark','beard','ears'].some(f=>parts[f+'Img']))P.identityStats.faceBuilds=(P.identityStats.faceBuilds||0)+1;if(parts.front==='bald'||parts.frontImg)P.identityStats.frontBuilds=(P.identityStats.frontBuilds||0)+1;if(parts.accImg||parts.headImg)P.identityStats.ornamentBuilds=(P.identityStats.ornamentBuilds||0)+1;identityCache.set(key,finalTile);P.identityStats.builds++;if(shapeImg)P.identityStats.shapeBuilds=(P.identityStats.shapeBuilds||0)+1;
   if(identityCache.size>identityMax){const old=identityCache.keys().next().value;identityCache.delete(old);P.identityStats.evictions++}return finalTile
  }catch{return baseImage}
 };
@@ -289,11 +360,13 @@ P.draw=()=>{
  if(BT.phase==='plan'){const[z0,z1]=btZone();c.fillStyle='rgba(242,201,76,.12)';c.fillRect(0,z0-10,FW,z1-z0+30)}
  if(W){c.fillStyle='#8a7d68';c.fillRect(0,W.y-4,FW,8);c.fillStyle=W.gate.open?'#3a2a1a':'#6b4a2a';c.fillRect(W.gate.x-W.gate.w/2,W.y-5,W.gate.w,10);for(const l of W.lad)if(l.up){c.fillStyle='#c9a36a';c.fillRect(l.x-l.w/2,W.y-9,l.w,18)}}
  const [x0,y0]=P.point(-45,-65),[x1,y1]=P.point(BT.vw+45,BT.vh+65);
+ P.fieldFxGround(c,x0,y0,x1,y1);
  for(const u of BT.U.filter(u=>u.st!==3).slice().sort((a,b)=>a.y-b.y)){
   if(u.x<x0||u.x>x1||u.y<y0||u.y>y1){P.stats.culled++;continue}
   soldier(c,u)
  }
- for(const p of BT.pr){const k=p.t/p.T;c.fillStyle=p.mag?'#c59bff':'#f5e6b8';c.beginPath();c.arc(p.x+(p.tx-p.x)*k,p.y+(p.ty-p.y)*k,p.mag?2.5:1.3,0,7);c.fill()}
+ for(const p of BT.pr){const k=p.t/p.T,x=p.x+(p.tx-p.x)*k,y=p.y+(p.ty-p.y)*k;P.fieldShot(c,p,x,y);c.fillStyle=p.mag?'#c59bff':'#f5e6b8';c.beginPath();c.arc(x,y,p.mag?2.5:1.3,0,7);c.fill()}
+ P.fieldFxForeground(c,x0,y0,x1,y1);
  }finally{c.restore()}btOverlay(P.project,0);drawBadges();const rc=$('btrecam');if(rc)rc.hidden=!(P.cam.free&&BT.phase==='run')
 };
 // Save the live inverse callback (3D owns it when enabled); restore after every experimental session.
@@ -414,20 +487,56 @@ P.gateProp=(g,key,x,y,size,raised=false)=>{
  g.save();try{g.drawImage(im,n%4*128,Math.floor(n/4)*128,128,128,x-size/2,y-size*(raised?.69:.5),size,size);P.gateStats['prop-'+key]=(P.gateStats['prop-'+key]||0)+1;return true}catch{return false}finally{g.restore()}
 };
 const artKey={slash:0,thrust:1,sparks:2,dust:3,fire:4,ice:5,lightning:6,poison:7,divine:8,chaos:9,wind:10,ward:11};
-function accent(g,key,x,y,size,angle=0,mirror=false,opacity=1){
- const im=get('vfx'),i=artKey[key];if(!im||i===undefined)return;g.save();try{g.translate(x,y);g.rotate(angle);if(mirror)g.scale(-1,1);g.globalAlpha*=opacity;g.drawImage(im,i%4*128,Math.floor(i/4)*128,128,128,-size/2,-size/2,size,size);P.gateStats.vfx++}finally{g.restore()}
+// One existing VFX atlas; no event-specific bitmap builds. Fixed per-pass limits keep dense encounters readable.
+P.vfxStats={field:{ring:0,beam:0,cast:0,shot:0,keys:{},skills:{},signatures:{}},gate:{ring:0,beam:0,arc:0,line:0,pop:0,bolt:0,shot:0,notice:0,keys:{},skills:{}}};
+let fieldShotN=0,gateShotN=0,gateSigNotice=null;
+const elementVfx={fire:'fire',light:'lightning',wind:'wind',div:'divine',ice:'ice',steel:'slash',poison:'poison',chaos:'chaos'};
+const colorVfx={'#ff8a3c':'fire','#9fd0ff':'ice','#ffe27a':'lightning','#9be36a':'poison','#fff0b0':'divine','#c08bff':'chaos','#9fe3d0':'wind','#86ece4':'ward','#8fd0ff':'ice','#c9ced6':'slash','#7fd08a':'ward','#7fd6a0':'ward','#cfe8ff':'ward','#e8dcc0':'ward','#ffb86b':'fire','#b8bcc8':'dust','#b79cff':'sparks','#c59bff':'sparks','#ff8a5c':'sparks','#ffd27a':'sparks','#ff5f8a':'chaos','#f3e7c4':'thrust','#ffb84a':'wind','#fff':'dust'};
+const signatureVfx={wall:'sparks',cross:'thrust',quake:'dust',quake2:'dust',rain:'sparks',mines:'dust',volley:'thrust',cage:'sparks',spiral:'wind',charge3:'slash',blink:'wind',blink2:'wind',pull:'wind',drain:'ward',heart:'ward'};
+function eventAccent(f,gate=false){
+ // Actual source IDs written by skCast/svSkill/signature creation, not guessed from a generic attack colour.
+ if(f.vfxSkill&&SK[f.vfxSkill]){const k=SK[f.vfxSkill],el=typeof skElem==='function'?skElem(f.vfxSkill):'';if(['heal','guard','ward'].includes(k.t))return 'ward';if(elementVfx[el])return elementVfx[el]}
+ if(f.vfxSig&&typeof SIG!=='undefined'&&SIG[f.vfxSig])return signatureVfx[SIG[f.vfxSig][2]]||'sparks';
+ const colour=String(f.c||'').toLowerCase();if(gate&&colour==='#f2c94c')return 'divine';return colorVfx[colour]||null
 }
-P.gateFx=(g,f)=>{
- if(!P.enabled())return;
- // Native arc/line/ring geometry is drawn after the cosmetic accent. No warning is replaced.
- try{if(f.k==='arc')accent(g,'slash',f.x+Math.cos(f.a)*f.R*.56,f.y+Math.sin(f.a)*f.R*.56,f.R*1.12,f.a,true,.8);
- else if(f.k==='line')accent(g,'thrust',f.x+Math.cos(f.a)*f.R*.5,f.y+Math.sin(f.a)*f.R*.5,f.R*1.07,f.a,false,.9);
- else if(f.k==='pop')accent(g,'sparks',f.x,f.y,Math.min(50,f.r*3),0,false,.7);
- else if(f.k==='bolt')accent(g,'lightning',f.x,f.y-43,100,Math.PI*.2,false,.7);
- else if(f.k==='ring'&&f.c!=='#ff5f4d'){
- const colour=String(f.c||'').toLowerCase(),key={'#ff8a3c':'fire','#9fd0ff':'ice','#ffe27a':'lightning','#9be36a':'poison','#fff0b0':'divine','#c08bff':'chaos','#9fe3d0':'wind','#86ece4':'ward','#8fd0ff':'ice','#f2c94c':'divine'}[colour];
- if(key)accent(g,key,f.x,f.y,Math.min(f.R*1.5,160),0,false,.55)
- }}catch{}
+function accent(g,key,x,y,size,angle=0,mirror=false,opacity=1,scope='gate'){
+ const im=get('vfx'),i=artKey[key];if(!im||i===undefined||!Number.isFinite(x+y+size)||size<=0)return false;g.save();try{g.translate(x,y);g.rotate(angle);if(mirror)g.scale(-1,1);g.globalAlpha*=opacity;g.drawImage(im,i%4*128,Math.floor(i/4)*128,128,128,-size/2,-size/2,size,size);if(scope==='gate')P.gateStats.vfx++;return true}finally{g.restore()}
+}
+const countFx=(scope,type,key,f)=>{const s=P.vfxStats[scope];s[type]++;s.keys[key]=(s.keys[key]||0)+1;if(f.vfxSkill&&SK[f.vfxSkill])s.skills[f.vfxSkill]=(s.skills[f.vfxSkill]||0)+1;if(scope==='field'&&f.vfxSig&&typeof SIG!=='undefined'&&SIG[f.vfxSig])s.signatures[f.vfxSig]=(s.signatures[f.vfxSig]||0)+1};
+P.fieldFxGround=(g,x0,y0,x1,y1)=>{
+ fieldShotN=0;if(!P.active||BT.phase==='plan')return;let n=0;
+ // Decorative ground impacts render under actors; native btOverlay still draws unchanged radii, beams, names and numbers above them.
+ for(const f of BT.fx){if(n>=24)break;if(!['r','b','t'].includes(f.k))continue;if(f.k==='t'&&!f.vfxSkill&&!f.vfxSig)continue;if(f.x<x0-80||f.x>x1+80||f.y<y0-80||f.y>y1+80)continue;
+  const key=eventAccent(f);if(!key)continue;const a=clamp(f.t*2.7,0,1);let ok=false,type;
+  if(f.k==='r'){if(f.R<=80)continue;type='ring';ok=accent(g,key,f.x,f.y,clamp(f.R*.9,22,76),0,false,a*.45,'field')}
+  else if(f.k==='b'){type='beam';ok=accent(g,key,(f.x+f.tx)/2,(f.y+f.ty)/2,clamp(Math.hypot(f.tx-f.x,f.ty-f.y)*.25,12,24),Math.atan2(f.ty-f.y,f.tx-f.x),false,a*.40,'field')}
+  else{type='cast';ok=accent(g,key,f.x,f.y,26,0,false,Math.min(.33,a*.35),'field')}
+  if(ok){countFx('field',type,key,f);n++}
+ }
 };
+P.fieldFxForeground=(g,x0,y0,x1,y1)=>{if(!P.active||BT.phase==='plan')return;let n=0;
+ // Small actual impacts rise above the struck sprites for legibility; all native labels/radii remain on the overlay above this.
+ for(const f of BT.fx){if(n>=12)break;if(f.k!=='r'||f.R>80||f.x<x0-60||f.x>x1+60||f.y<y0-60||f.y>y1+60)continue;const key=eventAccent(f);if(!key)continue;
+  const a=clamp(f.t*2.7,0,1);if(accent(g,key,f.x,f.y-5,clamp(f.R*1.25,20,64),0,false,a*.74,'field')){countFx('field','ring',key,f);n++}
+ }
+};
+function projectileTrail(g,x,y,dx,dy,len,col,opacity,width){const d=Math.hypot(dx,dy);if(!d)return;g.save();try{g.globalAlpha*=opacity;g.strokeStyle=col;g.lineWidth=width;g.lineCap='round';g.beginPath();g.moveTo(x-dx/d*len,y-dy/d*len);g.lineTo(x,y);g.stroke()}finally{g.restore()}}
+P.fieldShot=(g,p,x,y)=>{if(!P.active||fieldShotN>=36)return;fieldShotN++;projectileTrail(g,x,y,p.tx-p.x,p.ty-p.y,p.mag?11:7,p.mag?'#c59bff':'#f5e6b8',.5,p.mag?2.3:1.2);P.vfxStats.field.shot++};
+P.gateFx=(g,f)=>{
+ if(!P.enabled())return false;const a=clamp(f.t*4,0,1);let ok=false,key=null,type=f.k;
+ // All active danger telegraphs remain native on top of this ground-decoration pass. Red enemy hit ring remains native only.
+ try{if(f.k==='arc'){const heavy=f.vfxWeapon==='War Hammer';key=heavy?'dust':'slash';ok=accent(g,key,f.x+Math.cos(f.a)*f.R*.56,f.y+Math.sin(f.a)*f.R*.56,heavy?f.R*.85:f.R*1.12,f.a,true,a*.7)}
+ else if(f.k==='line'){key='thrust';ok=accent(g,key,f.x+Math.cos(f.a)*f.R*.5,f.y+Math.sin(f.a)*f.R*.5,f.R*1.07,f.a,false,a*.8)}
+ else if(f.k==='pop'){key='sparks';ok=accent(g,key,f.x,f.y,Math.min(50,f.r*3),0,false,a*.6)}
+ else if(f.k==='bolt'){key='lightning';ok=accent(g,key,f.x,f.y-43,100,Math.PI*.2,false,a*.6)}
+ else if(f.k==='ring'&&f.c!=='#ff5f4d'){key=eventAccent(f,true);if(key)ok=accent(g,key,f.x,f.y,Math.min(f.R*1.3,145),0,false,a*.52)}
+ else if(f.k==='beam'){key=eventAccent(f,true);if(key)ok=accent(g,key,(f.x+f.tx)/2,(f.y+f.ty)/2,clamp(Math.hypot(f.tx-f.x,f.ty-f.y)*.18,22,44),Math.atan2(f.ty-f.y,f.tx-f.x),false,a*.38)}
+ if(ok)countFx('gate',type,key,f);return ok}catch{return false}
+};
+P.gateFxGround=(g,on)=>{gateShotN=0;if(!P.enabled())return;let n=0;for(const f of SV.FX){if(n>=32)break;if(!on(f,300)&&!(f.k==='beam'&&on({x:f.tx,y:f.ty},100)))continue;if(P.gateFx(g,f))n++}};
+P.gateShot=(g,s,on)=>{if(!P.enabled()||gateShotN>=48||!on(s,40))return;gateShotN++;projectileTrail(g,s.x,s.y,s.vx,s.vy,clamp(s.r*3,8,22),s.col,.42,Math.max(1,s.r*.55));P.vfxStats.gate.shot++};
+// Actual signature name/description is still the native message; a small exact approved motif appears beside it only when available.
+P.noticeGateSig=id=>{if(P.enabled()&&typeof SIG!=='undefined'&&SIG[id])gateSigNotice={id,run:SV.run}};
+P.gateSignatureHud=m=>{if(!m)return;const n=gateSigNotice,want=P.enabled()&&n&&n.run===SV.run&&SV.msgT>0&&String(SV.msg).includes(SIG[n.id][0]);if(!want){m.classList.remove('has-sig-art');m.style.removeProperty('--sig-art');return}const im=artImg('skill/sig-'+n.id);if(!im){m.classList.remove('has-sig-art');m.style.removeProperty('--sig-art');return}const key='url("'+im.src+'")';if(m.style.getPropertyValue('--sig-art')!==key){m.style.setProperty('--sig-art',key);P.vfxStats.gate.notice++}m.classList.add('has-sig-art')};
 window.COMBAT2D=P;
 })();

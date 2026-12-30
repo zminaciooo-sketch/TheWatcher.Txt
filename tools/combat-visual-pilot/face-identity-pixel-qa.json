@@ -1,0 +1,346 @@
+{
+  "front-face": {
+    "oval": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "sharp": {
+      "headPixelsChanged": 20,
+      "headPeakDelta": 60,
+      "bodyPixelsChanged": 0
+    },
+    "round": {
+      "headPixelsChanged": 36,
+      "headPeakDelta": 86,
+      "bodyPixelsChanged": 0
+    },
+    "square": {
+      "headPixelsChanged": 58,
+      "headPeakDelta": 99,
+      "bodyPixelsChanged": 0
+    },
+    "long": {
+      "headPixelsChanged": 28,
+      "headPeakDelta": 60,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-eyes": {
+    "sharp": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "round": {
+      "headPixelsChanged": 7,
+      "headPeakDelta": 30,
+      "bodyPixelsChanged": 0
+    },
+    "droopy": {
+      "headPixelsChanged": 5,
+      "headPeakDelta": 18,
+      "bodyPixelsChanged": 0
+    },
+    "narrow": {
+      "headPixelsChanged": 4,
+      "headPeakDelta": 21,
+      "bodyPixelsChanged": 0
+    },
+    "wide": {
+      "headPixelsChanged": 7,
+      "headPeakDelta": 32,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-brow": {
+    "straight": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "arched": {
+      "headPixelsChanged": 5,
+      "headPeakDelta": 62,
+      "bodyPixelsChanged": 0
+    },
+    "thick": {
+      "headPixelsChanged": 6,
+      "headPeakDelta": 61,
+      "bodyPixelsChanged": 0
+    },
+    "thin": {
+      "headPixelsChanged": 6,
+      "headPeakDelta": 76,
+      "bodyPixelsChanged": 0
+    },
+    "slashed": {
+      "headPixelsChanged": 5,
+      "headPeakDelta": 67,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-mark": {
+    "none": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "scar": {
+      "headPixelsChanged": 4,
+      "headPeakDelta": 105,
+      "bodyPixelsChanged": 0
+    },
+    "cheekscar": {
+      "headPixelsChanged": 3,
+      "headPeakDelta": 54,
+      "bodyPixelsChanged": 0
+    },
+    "freckles": {
+      "headPixelsChanged": 5,
+      "headPeakDelta": 104,
+      "bodyPixelsChanged": 0
+    },
+    "mole": {
+      "headPixelsChanged": 1,
+      "headPeakDelta": 89,
+      "bodyPixelsChanged": 0
+    },
+    "tattoo": {
+      "headPixelsChanged": 4,
+      "headPeakDelta": 130,
+      "bodyPixelsChanged": 0
+    },
+    "warpaint": {
+      "headPixelsChanged": 8,
+      "headPeakDelta": 106,
+      "bodyPixelsChanged": 0
+    },
+    "rune": {
+      "headPixelsChanged": 3,
+      "headPeakDelta": 34,
+      "bodyPixelsChanged": 0
+    },
+    "blush": {
+      "headPixelsChanged": 12,
+      "headPeakDelta": 29,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-beard": {
+    "none": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "stubble": {
+      "headPixelsChanged": 7,
+      "headPeakDelta": 29,
+      "bodyPixelsChanged": 0
+    },
+    "mustache": {
+      "headPixelsChanged": 5,
+      "headPeakDelta": 126,
+      "bodyPixelsChanged": 0
+    },
+    "goatee": {
+      "headPixelsChanged": 7,
+      "headPeakDelta": 131,
+      "bodyPixelsChanged": 0
+    },
+    "full": {
+      "headPixelsChanged": 42,
+      "headPeakDelta": 163,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-ears": {
+    "human": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "elf": {
+      "headPixelsChanged": 27,
+      "headPeakDelta": 130,
+      "bodyPixelsChanged": 0
+    },
+    "beast": {
+      "headPixelsChanged": 43,
+      "headPeakDelta": 142,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-face": {
+    "oval": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "sharp": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "round": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "square": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "long": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-eyes": {
+    "sharp": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "round": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "droopy": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "narrow": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "wide": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-brow": {
+    "straight": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "arched": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "thick": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "thin": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "slashed": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-mark": {
+    "none": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "scar": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "cheekscar": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "freckles": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "mole": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "tattoo": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "warpaint": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "rune": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "blush": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-beard": {
+    "none": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "stubble": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "mustache": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "goatee": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "full": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-ears": {
+    "human": {
+      "headPixelsChanged": 0,
+      "headPeakDelta": 0,
+      "bodyPixelsChanged": 0
+    },
+    "elf": {
+      "headPixelsChanged": 33,
+      "headPeakDelta": 150,
+      "bodyPixelsChanged": 0
+    },
+    "beast": {
+      "headPixelsChanged": 48,
+      "headPeakDelta": 149,
+      "bodyPixelsChanged": 0
+    }
+  }
+}

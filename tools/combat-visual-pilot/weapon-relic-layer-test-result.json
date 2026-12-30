@@ -1,0 +1,1500 @@
+{
+  "results": [
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "longsword",
+      "relic": false,
+      "base": "Longsword",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Longsword",
+      "kind": "arc",
+      "R": 112,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "longsword",
+      "before": {
+        "size": 0,
+        "hits": 0,
+        "builds": 0,
+        "evictions": 0
+      },
+      "family": "directional",
+      "settled": {
+        "size": 1,
+        "hits": 6,
+        "builds": 1,
+        "evictions": 0,
+        "weaponBuilds": 1,
+        "faceBuilds": 1,
+        "frontBuilds": 1
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 112,
+            "a": 0.5763752205911985
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 1,
+          "hits": 15,
+          "builds": 1,
+          "evictions": 0,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1
+        },
+        "after": {
+          "size": 1,
+          "hits": 27,
+          "builds": 1,
+          "evictions": 0,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "oathkeeper",
+      "relic": true,
+      "base": "Longsword",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Longsword",
+      "kind": "arc",
+      "R": 112,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "oathkeeper",
+      "before": {
+        "size": 1,
+        "hits": 27,
+        "builds": 1,
+        "evictions": 0,
+        "weaponBuilds": 1,
+        "faceBuilds": 1,
+        "frontBuilds": 1
+      },
+      "family": "directional",
+      "settled": {
+        "size": 3,
+        "hits": 33,
+        "builds": 3,
+        "evictions": 0,
+        "weaponBuilds": 2,
+        "faceBuilds": 3,
+        "frontBuilds": 3
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 112,
+            "a": 0.5763752205911888
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 4,
+          "hits": 50,
+          "builds": 4,
+          "evictions": 0,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 4
+        },
+        "after": {
+          "size": 4,
+          "hits": 62,
+          "builds": 4,
+          "evictions": 0,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 4
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "skysplitter",
+      "relic": true,
+      "base": "Longsword",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Longsword",
+      "kind": "arc",
+      "R": 112,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "skysplitter",
+      "before": {
+        "size": 4,
+        "hits": 62,
+        "builds": 4,
+        "evictions": 0,
+        "weaponBuilds": 3,
+        "faceBuilds": 3,
+        "frontBuilds": 4
+      },
+      "family": "directional",
+      "settled": {
+        "size": 5,
+        "hits": 69,
+        "builds": 5,
+        "evictions": 0,
+        "weaponBuilds": 4,
+        "faceBuilds": 4,
+        "frontBuilds": 5
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 112,
+            "a": 0.5763752205912239
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 5,
+          "hits": 78,
+          "builds": 5,
+          "evictions": 0,
+          "weaponBuilds": 4,
+          "faceBuilds": 4,
+          "frontBuilds": 5
+        },
+        "after": {
+          "size": 5,
+          "hits": 90,
+          "builds": 5,
+          "evictions": 0,
+          "weaponBuilds": 4,
+          "faceBuilds": 4,
+          "frontBuilds": 5
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "oathkeeper",
+      "relic": true,
+      "base": "Longsword",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "Longsword",
+      "kind": "arc",
+      "R": 112,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "oathkeeper",
+      "before": {
+        "size": 5,
+        "hits": 90,
+        "builds": 5,
+        "evictions": 0,
+        "weaponBuilds": 4,
+        "faceBuilds": 4,
+        "frontBuilds": 5
+      },
+      "family": "levy-sword",
+      "settled": {
+        "size": 6,
+        "hits": 96,
+        "builds": 6,
+        "evictions": 0,
+        "weaponBuilds": 5,
+        "faceBuilds": 5,
+        "frontBuilds": 6
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 112,
+            "a": 0.5763752205911952
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 6,
+          "hits": 105,
+          "builds": 6,
+          "evictions": 0,
+          "weaponBuilds": 5,
+          "faceBuilds": 5,
+          "frontBuilds": 6
+        },
+        "after": {
+          "size": 6,
+          "hits": 117,
+          "builds": 6,
+          "evictions": 0,
+          "weaponBuilds": 5,
+          "faceBuilds": 5,
+          "frontBuilds": 6
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "oathkeeper",
+      "relic": true,
+      "base": "Longsword",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "weapon": "Longsword",
+      "kind": "arc",
+      "R": 112,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "oathkeeper",
+      "before": {
+        "size": 6,
+        "hits": 117,
+        "builds": 6,
+        "evictions": 0,
+        "weaponBuilds": 5,
+        "faceBuilds": 5,
+        "frontBuilds": 6
+      },
+      "family": "robe-sword",
+      "settled": {
+        "size": 7,
+        "hits": 123,
+        "builds": 7,
+        "evictions": 0,
+        "weaponBuilds": 6,
+        "faceBuilds": 6,
+        "frontBuilds": 7
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 112,
+            "a": 0.5763752205912007
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 7,
+          "hits": 132,
+          "builds": 7,
+          "evictions": 0,
+          "weaponBuilds": 6,
+          "faceBuilds": 6,
+          "frontBuilds": 7
+        },
+        "after": {
+          "size": 7,
+          "hits": 144,
+          "builds": 7,
+          "evictions": 0,
+          "weaponBuilds": 6,
+          "faceBuilds": 6,
+          "frontBuilds": 7
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "saber",
+      "relic": false,
+      "base": "Saber",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "Saber",
+      "kind": "arc",
+      "R": 100,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "saber",
+      "before": {
+        "size": 7,
+        "hits": 144,
+        "builds": 7,
+        "evictions": 0,
+        "weaponBuilds": 6,
+        "faceBuilds": 6,
+        "frontBuilds": 7
+      },
+      "family": "levy-sword",
+      "settled": {
+        "size": 9,
+        "hits": 150,
+        "builds": 9,
+        "evictions": 0,
+        "weaponBuilds": 7,
+        "faceBuilds": 8,
+        "frontBuilds": 9
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 100,
+            "a": 0.5763752205911788
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 9,
+          "hits": 159,
+          "builds": 9,
+          "evictions": 0,
+          "weaponBuilds": 7,
+          "faceBuilds": 8,
+          "frontBuilds": 9
+        },
+        "after": {
+          "size": 9,
+          "hits": 171,
+          "builds": 9,
+          "evictions": 0,
+          "weaponBuilds": 7,
+          "faceBuilds": 8,
+          "frontBuilds": 9
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "windreaver",
+      "relic": true,
+      "base": "Saber",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "Saber",
+      "kind": "arc",
+      "R": 100,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "windreaver",
+      "before": {
+        "size": 9,
+        "hits": 171,
+        "builds": 9,
+        "evictions": 0,
+        "weaponBuilds": 7,
+        "faceBuilds": 8,
+        "frontBuilds": 9
+      },
+      "family": "levy-sword",
+      "settled": {
+        "size": 10,
+        "hits": 178,
+        "builds": 10,
+        "evictions": 0,
+        "weaponBuilds": 8,
+        "faceBuilds": 9,
+        "frontBuilds": 10
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 100,
+            "a": 0.5763752205912133
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 10,
+          "hits": 187,
+          "builds": 10,
+          "evictions": 0,
+          "weaponBuilds": 8,
+          "faceBuilds": 9,
+          "frontBuilds": 10
+        },
+        "after": {
+          "size": 10,
+          "hits": 199,
+          "builds": 10,
+          "evictions": 0,
+          "weaponBuilds": 8,
+          "faceBuilds": 9,
+          "frontBuilds": 10
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "worldsedge",
+      "relic": true,
+      "base": "Saber",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "Saber",
+      "kind": "arc",
+      "R": 100,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "worldsedge",
+      "before": {
+        "size": 10,
+        "hits": 199,
+        "builds": 10,
+        "evictions": 0,
+        "weaponBuilds": 8,
+        "faceBuilds": 9,
+        "frontBuilds": 10
+      },
+      "family": "levy-sword",
+      "settled": {
+        "size": 11,
+        "hits": 206,
+        "builds": 11,
+        "evictions": 0,
+        "weaponBuilds": 9,
+        "faceBuilds": 10,
+        "frontBuilds": 11
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 100,
+            "a": 0.5763752205911734
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 11,
+          "hits": 215,
+          "builds": 11,
+          "evictions": 0,
+          "weaponBuilds": 9,
+          "faceBuilds": 10,
+          "frontBuilds": 11
+        },
+        "after": {
+          "size": 11,
+          "hits": 227,
+          "builds": 11,
+          "evictions": 0,
+          "weaponBuilds": 9,
+          "faceBuilds": 10,
+          "frontBuilds": 11
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "spear",
+      "relic": false,
+      "base": "Spear",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Spear",
+      "kind": "line",
+      "R": 170,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "spear",
+      "before": {
+        "size": 11,
+        "hits": 227,
+        "builds": 11,
+        "evictions": 0,
+        "weaponBuilds": 9,
+        "faceBuilds": 10,
+        "frontBuilds": 11
+      },
+      "family": "spear",
+      "settled": {
+        "size": 12,
+        "hits": 233,
+        "builds": 12,
+        "evictions": 0,
+        "weaponBuilds": 10,
+        "faceBuilds": 11,
+        "frontBuilds": 12
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 170,
+            "a": 0.5763752205912027
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 12,
+          "hits": 242,
+          "builds": 12,
+          "evictions": 0,
+          "weaponBuilds": 10,
+          "faceBuilds": 11,
+          "frontBuilds": 12
+        },
+        "after": {
+          "size": 12,
+          "hits": 254,
+          "builds": 12,
+          "evictions": 0,
+          "weaponBuilds": 10,
+          "faceBuilds": 11,
+          "frontBuilds": 12
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "gatefang",
+      "relic": true,
+      "base": "Spear",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Spear",
+      "kind": "line",
+      "R": 170,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "gatefang",
+      "before": {
+        "size": 12,
+        "hits": 254,
+        "builds": 12,
+        "evictions": 0,
+        "weaponBuilds": 10,
+        "faceBuilds": 11,
+        "frontBuilds": 12
+      },
+      "family": "spear",
+      "settled": {
+        "size": 14,
+        "hits": 260,
+        "builds": 14,
+        "evictions": 0,
+        "weaponBuilds": 11,
+        "faceBuilds": 13,
+        "frontBuilds": 14
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 170,
+            "a": 0.5763752205911857
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 15,
+          "hits": 277,
+          "builds": 15,
+          "evictions": 0,
+          "weaponBuilds": 12,
+          "faceBuilds": 13,
+          "frontBuilds": 15
+        },
+        "after": {
+          "size": 15,
+          "hits": 289,
+          "builds": 15,
+          "evictions": 0,
+          "weaponBuilds": 12,
+          "faceBuilds": 13,
+          "frontBuilds": 15
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "prayerspear",
+      "relic": true,
+      "base": "Spear",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Spear",
+      "kind": "line",
+      "R": 170,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "prayerspear",
+      "before": {
+        "size": 15,
+        "hits": 289,
+        "builds": 15,
+        "evictions": 0,
+        "weaponBuilds": 12,
+        "faceBuilds": 13,
+        "frontBuilds": 15
+      },
+      "family": "spear",
+      "settled": {
+        "size": 16,
+        "hits": 296,
+        "builds": 16,
+        "evictions": 0,
+        "weaponBuilds": 13,
+        "faceBuilds": 14,
+        "frontBuilds": 16
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 170,
+            "a": 0.5763752205911767
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 16,
+          "hits": 305,
+          "builds": 16,
+          "evictions": 0,
+          "weaponBuilds": 13,
+          "faceBuilds": 14,
+          "frontBuilds": 16
+        },
+        "after": {
+          "size": 16,
+          "hits": 317,
+          "builds": 16,
+          "evictions": 0,
+          "weaponBuilds": 13,
+          "faceBuilds": 14,
+          "frontBuilds": 16
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "gatefang",
+      "relic": true,
+      "base": "Spear",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "Spear",
+      "kind": "line",
+      "R": 170,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "gatefang",
+      "before": {
+        "size": 16,
+        "hits": 317,
+        "builds": 16,
+        "evictions": 0,
+        "weaponBuilds": 13,
+        "faceBuilds": 14,
+        "frontBuilds": 16
+      },
+      "family": "levy-spear",
+      "settled": {
+        "size": 17,
+        "hits": 323,
+        "builds": 17,
+        "evictions": 0,
+        "weaponBuilds": 14,
+        "faceBuilds": 15,
+        "frontBuilds": 17
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 170,
+            "a": 0.5763752205911933
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 17,
+          "hits": 332,
+          "builds": 17,
+          "evictions": 0,
+          "weaponBuilds": 14,
+          "faceBuilds": 15,
+          "frontBuilds": 17
+        },
+        "after": {
+          "size": 17,
+          "hits": 344,
+          "builds": 17,
+          "evictions": 0,
+          "weaponBuilds": 14,
+          "faceBuilds": 15,
+          "frontBuilds": 17
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "gatefang",
+      "relic": true,
+      "base": "Spear",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "weapon": "Spear",
+      "kind": "line",
+      "R": 170,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "gatefang",
+      "before": {
+        "size": 17,
+        "hits": 344,
+        "builds": 17,
+        "evictions": 0,
+        "weaponBuilds": 14,
+        "faceBuilds": 15,
+        "frontBuilds": 17
+      },
+      "family": "robe-spear",
+      "settled": {
+        "size": 18,
+        "hits": 350,
+        "builds": 18,
+        "evictions": 0,
+        "weaponBuilds": 15,
+        "faceBuilds": 16,
+        "frontBuilds": 18
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 170,
+            "a": 0.5763752205911902
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 18,
+          "hits": 359,
+          "builds": 18,
+          "evictions": 0,
+          "weaponBuilds": 15,
+          "faceBuilds": 16,
+          "frontBuilds": 18
+        },
+        "after": {
+          "size": 18,
+          "hits": 371,
+          "builds": 18,
+          "evictions": 0,
+          "weaponBuilds": 15,
+          "faceBuilds": 16,
+          "frontBuilds": 18
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "glaive",
+      "relic": false,
+      "base": "Glaive",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Glaive",
+      "kind": "line",
+      "R": 150,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "glaive",
+      "before": {
+        "size": 18,
+        "hits": 371,
+        "builds": 18,
+        "evictions": 0,
+        "weaponBuilds": 15,
+        "faceBuilds": 16,
+        "frontBuilds": 18
+      },
+      "family": "line-glaive",
+      "settled": {
+        "size": 19,
+        "hits": 377,
+        "builds": 19,
+        "evictions": 0,
+        "weaponBuilds": 16,
+        "faceBuilds": 17,
+        "frontBuilds": 19
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 150,
+            "a": 0.5763752205911788
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 19,
+          "hits": 386,
+          "builds": 19,
+          "evictions": 0,
+          "weaponBuilds": 16,
+          "faceBuilds": 17,
+          "frontBuilds": 19
+        },
+        "after": {
+          "size": 19,
+          "hits": 398,
+          "builds": 19,
+          "evictions": 0,
+          "weaponBuilds": 16,
+          "faceBuilds": 17,
+          "frontBuilds": 19
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "stairbrand",
+      "relic": true,
+      "base": "Glaive",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "Glaive",
+      "kind": "line",
+      "R": 150,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "stairbrand",
+      "before": {
+        "size": 19,
+        "hits": 398,
+        "builds": 19,
+        "evictions": 0,
+        "weaponBuilds": 16,
+        "faceBuilds": 17,
+        "frontBuilds": 19
+      },
+      "family": "line-glaive",
+      "settled": {
+        "size": 20,
+        "hits": 404,
+        "builds": 21,
+        "evictions": 1,
+        "weaponBuilds": 17,
+        "faceBuilds": 19,
+        "frontBuilds": 21
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 150,
+            "a": 0.5763752205911548
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 421,
+          "builds": 22,
+          "evictions": 2,
+          "weaponBuilds": 18,
+          "faceBuilds": 19,
+          "frontBuilds": 22
+        },
+        "after": {
+          "size": 20,
+          "hits": 433,
+          "builds": 22,
+          "evictions": 2,
+          "weaponBuilds": 18,
+          "faceBuilds": 19,
+          "frontBuilds": 22
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "stairbrand",
+      "relic": true,
+      "base": "Glaive",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "Glaive",
+      "kind": "line",
+      "R": 150,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "stairbrand",
+      "before": {
+        "size": 20,
+        "hits": 433,
+        "builds": 22,
+        "evictions": 2,
+        "weaponBuilds": 18,
+        "faceBuilds": 19,
+        "frontBuilds": 22
+      },
+      "family": "light-line-glaive",
+      "settled": {
+        "size": 20,
+        "hits": 439,
+        "builds": 23,
+        "evictions": 3,
+        "weaponBuilds": 19,
+        "faceBuilds": 20,
+        "frontBuilds": 23
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 150,
+            "a": 0.5763752205911888
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 448,
+          "builds": 23,
+          "evictions": 3,
+          "weaponBuilds": 19,
+          "faceBuilds": 20,
+          "frontBuilds": 23
+        },
+        "after": {
+          "size": 20,
+          "hits": 460,
+          "builds": 23,
+          "evictions": 3,
+          "weaponBuilds": 19,
+          "faceBuilds": 20,
+          "frontBuilds": 23
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "stairbrand",
+      "relic": true,
+      "base": "Glaive",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "weapon": "Glaive",
+      "kind": "line",
+      "R": 150,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "stairbrand",
+      "before": {
+        "size": 20,
+        "hits": 460,
+        "builds": 23,
+        "evictions": 3,
+        "weaponBuilds": 19,
+        "faceBuilds": 20,
+        "frontBuilds": 23
+      },
+      "family": "robe-line-glaive",
+      "settled": {
+        "size": 20,
+        "hits": 466,
+        "builds": 24,
+        "evictions": 4,
+        "weaponBuilds": 20,
+        "faceBuilds": 21,
+        "frontBuilds": 24
+      },
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 150,
+            "a": 0.5763752205911885
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 475,
+          "builds": 24,
+          "evictions": 4,
+          "weaponBuilds": 20,
+          "faceBuilds": 21,
+          "frontBuilds": 24
+        },
+        "after": {
+          "size": 20,
+          "hits": 487,
+          "builds": 24,
+          "evictions": 4,
+          "weaponBuilds": 20,
+          "faceBuilds": 21,
+          "frontBuilds": 24
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "bow",
+      "relic": false,
+      "base": "War Bow",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "bow",
+      "before": {
+        "size": 20,
+        "hits": 487,
+        "builds": 24,
+        "evictions": 4,
+        "weaponBuilds": 20,
+        "faceBuilds": 21,
+        "frontBuilds": 24
+      },
+      "family": "heavy-ranged-bow",
+      "settled": {
+        "size": 20,
+        "hits": 493,
+        "builds": 25,
+        "evictions": 5,
+        "weaponBuilds": 21,
+        "faceBuilds": 22,
+        "frontBuilds": 25
+      },
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 502,
+          "builds": 25,
+          "evictions": 5,
+          "weaponBuilds": 21,
+          "faceBuilds": 22,
+          "frontBuilds": 25
+        },
+        "after": {
+          "size": 20,
+          "hits": 514,
+          "builds": 25,
+          "evictions": 5,
+          "weaponBuilds": 21,
+          "faceBuilds": 22,
+          "frontBuilds": 25
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "heartstring",
+      "relic": true,
+      "base": "War Bow",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "heartstring",
+      "before": {
+        "size": 20,
+        "hits": 514,
+        "builds": 25,
+        "evictions": 5,
+        "weaponBuilds": 21,
+        "faceBuilds": 22,
+        "frontBuilds": 25
+      },
+      "family": "heavy-ranged-bow",
+      "settled": {
+        "size": 20,
+        "hits": 520,
+        "builds": 27,
+        "evictions": 7,
+        "weaponBuilds": 22,
+        "faceBuilds": 24,
+        "frontBuilds": 27
+      },
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 537,
+          "builds": 28,
+          "evictions": 8,
+          "weaponBuilds": 23,
+          "faceBuilds": 24,
+          "frontBuilds": 28
+        },
+        "after": {
+          "size": 20,
+          "hits": 549,
+          "builds": 28,
+          "evictions": 8,
+          "weaponBuilds": 23,
+          "faceBuilds": 24,
+          "frontBuilds": 28
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "heartstring",
+      "relic": true,
+      "base": "War Bow",
+      "armor": "Gambeson",
+      "kit": "light",
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "heartstring",
+      "before": {
+        "size": 20,
+        "hits": 549,
+        "builds": 28,
+        "evictions": 8,
+        "weaponBuilds": 23,
+        "faceBuilds": 24,
+        "frontBuilds": 28
+      },
+      "family": "ranged-bow",
+      "settled": {
+        "size": 20,
+        "hits": 555,
+        "builds": 29,
+        "evictions": 9,
+        "weaponBuilds": 24,
+        "faceBuilds": 25,
+        "frontBuilds": 29
+      },
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 564,
+          "builds": 29,
+          "evictions": 9,
+          "weaponBuilds": 24,
+          "faceBuilds": 25,
+          "frontBuilds": 29
+        },
+        "after": {
+          "size": 20,
+          "hits": 576,
+          "builds": 29,
+          "evictions": 9,
+          "weaponBuilds": 24,
+          "faceBuilds": 25,
+          "frontBuilds": 29
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Corisande Oake",
+      "id": "heartstring",
+      "relic": true,
+      "base": "War Bow",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "heartstring",
+      "before": {
+        "size": 20,
+        "hits": 576,
+        "builds": 29,
+        "evictions": 9,
+        "weaponBuilds": 24,
+        "faceBuilds": 25,
+        "frontBuilds": 29
+      },
+      "family": "robe-ranged-bow",
+      "settled": {
+        "size": 20,
+        "hits": 582,
+        "builds": 30,
+        "evictions": 10,
+        "weaponBuilds": 25,
+        "faceBuilds": 26,
+        "frontBuilds": 30
+      },
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 591,
+          "builds": 30,
+          "evictions": 10,
+          "weaponBuilds": 25,
+          "faceBuilds": 26,
+          "frontBuilds": 30
+        },
+        "after": {
+          "size": 20,
+          "hits": 603,
+          "builds": 30,
+          "evictions": 10,
+          "weaponBuilds": 25,
+          "faceBuilds": 26,
+          "frontBuilds": 30
+        },
+        "draws": 12
+      }
+    }
+  ],
+  "requests": [
+    "combat/gate-floor-beast.png",
+    "combat/gate-floor.png",
+    "combat/directional-front-red.png",
+    "item/longsword.png",
+    "combat/no-weapon-directional-front-red.png",
+    "combat/identity-no-weapon-directional-front.png",
+    "combat/identity-directional-front.png",
+    "combat/vfx.png",
+    "combat/grunt-rear.png",
+    "item/oathkeeper.png",
+    "combat/directional-rear-red.png",
+    "combat/no-weapon-directional-rear-red.png",
+    "combat/identity-no-weapon-directional-rear.png",
+    "combat/identity-directional-rear.png",
+    "item/skysplitter.png",
+    "combat/levy-sword-front-red.png",
+    "combat/no-weapon-levy-sword-front-red.png",
+    "combat/identity-no-weapon-levy-sword-front.png",
+    "combat/identity-levy-sword-front.png",
+    "combat/robe-sword-front-red.png",
+    "combat/no-weapon-robe-sword-front-red.png",
+    "combat/identity-no-weapon-robe-sword-front.png",
+    "combat/identity-robe-sword-front.png",
+    "item/saber.png",
+    "item/windreaver.png",
+    "item/worldsedge.png",
+    "combat/spear-front-red.png",
+    "item/spear.png",
+    "combat/no-weapon-spear-front-red.png",
+    "combat/identity-no-weapon-spear-front.png",
+    "combat/weapon-foreground-spear-front.png",
+    "combat/identity-spear-front.png",
+    "item/gatefang.png",
+    "combat/spear-rear-red.png",
+    "combat/no-weapon-spear-rear-red.png",
+    "combat/identity-no-weapon-spear-rear.png",
+    "combat/weapon-foreground-spear-rear.png",
+    "combat/identity-spear-rear.png",
+    "item/prayerspear.png",
+    "combat/levy-spear-front-red.png",
+    "combat/no-weapon-levy-spear-front-red.png",
+    "combat/identity-no-weapon-levy-spear-front.png",
+    "combat/weapon-foreground-levy-spear-front.png",
+    "combat/identity-levy-spear-front.png",
+    "combat/robe-spear-front-red.png",
+    "combat/no-weapon-robe-spear-front-red.png",
+    "combat/identity-no-weapon-robe-spear-front.png",
+    "combat/weapon-foreground-robe-spear-front.png",
+    "combat/identity-robe-spear-front.png",
+    "combat/line-glaive-front-red.png",
+    "item/glaive.png",
+    "combat/no-weapon-line-glaive-front-red.png",
+    "combat/identity-no-weapon-line-glaive-front.png",
+    "combat/weapon-foreground-line-glaive-front.png",
+    "combat/identity-line-glaive-front.png",
+    "item/stairbrand.png",
+    "combat/line-glaive-rear-red.png",
+    "combat/no-weapon-line-glaive-rear-red.png",
+    "combat/identity-no-weapon-line-glaive-rear.png",
+    "combat/weapon-foreground-line-glaive-rear.png",
+    "combat/identity-line-glaive-rear.png",
+    "combat/light-line-glaive-front-red.png",
+    "combat/no-weapon-light-line-glaive-front-red.png",
+    "combat/identity-no-weapon-light-line-glaive-front.png",
+    "combat/weapon-foreground-light-line-glaive-front.png",
+    "combat/identity-light-line-glaive-front.png",
+    "combat/robe-line-glaive-front-red.png",
+    "combat/no-weapon-robe-line-glaive-front-red.png",
+    "combat/identity-no-weapon-robe-line-glaive-front.png",
+    "combat/weapon-foreground-robe-line-glaive-front.png",
+    "combat/identity-robe-line-glaive-front.png",
+    "combat/heavy-ranged-bow-front-red.png",
+    "item/bow.png",
+    "combat/no-weapon-heavy-ranged-bow-front-red.png",
+    "combat/identity-no-weapon-heavy-ranged-bow-front.png",
+    "combat/weapon-foreground-heavy-ranged-bow-front.png",
+    "combat/identity-heavy-ranged-bow-front.png",
+    "item/heartstring.png",
+    "combat/heavy-ranged-bow-rear-red.png",
+    "combat/no-weapon-heavy-ranged-bow-rear-red.png",
+    "combat/identity-no-weapon-heavy-ranged-bow-rear.png",
+    "combat/weapon-foreground-heavy-ranged-bow-rear.png",
+    "combat/identity-heavy-ranged-bow-rear.png",
+    "combat/ranged-bow-front-red.png",
+    "combat/no-weapon-ranged-bow-front-red.png",
+    "combat/identity-no-weapon-ranged-bow-front.png",
+    "combat/weapon-foreground-ranged-bow-front.png",
+    "combat/identity-ranged-bow-front.png",
+    "combat/robe-ranged-bow-front-red.png",
+    "combat/no-weapon-robe-ranged-bow-front-red.png",
+    "combat/identity-no-weapon-robe-ranged-bow-front.png",
+    "combat/weapon-foreground-robe-ranged-bow-front.png",
+    "combat/identity-robe-ranged-bow-front.png"
+  ],
+  "errors": []
+}
