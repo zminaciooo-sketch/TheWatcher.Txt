@@ -232,3 +232,10 @@ Mirror results after (12 battles a cell; cells swing by about 3): bold captain: 
 - Tried and removed: squads steering for the kind they beat (cycle 62), and soldiers who are not charging seeing their prey twice as far. Neither helped.
 - Not understood: a forced "slippery" captain with few bows loses 12 of 12 to a wall, against its own description. Real slippery captains have 40% bows or more; not measured.
 
+### Slippery captains have an answer; spears are worth their price (cycle 64)
+
+- `btPickAi`: the player's captains answer a slippery (`kite`) enemy with `{mode:'defend',patience:90,bows:1}`: foot holds a wall, bows advance into range (`A.bows` in the `defend` branch of `btApplyAi`). It was attack-and-press, which won 0 mirror battles in 16; now 10 in 16. `TEMPER.kite` text says the same. By hand the same plan (Shield wall, then Bows: Advance) won 13 in 16.
+- `soldier()` base row for spears: `[1.05,.95,.16,32,13,1.5]` (health, attack, block, speed, reach, seconds per blow); it was `[1,.9,.12,32,13,1.6]`. Spears cost the same as swords and were about 40% weaker before any what-beats-what; now about 25%, which is what `trStr` (.75) already assumed. `BT_EDGE` unchanged.
+- The card after both: "even" 32 of 48, "edge" 42 of 48, "no match" 40 of 44. "Even" is above the 40-60% band; `fightQ` NOT refitted yet because the error is lord by lord (next job).
+- Known: the synergy meter (`#btsyn`) is hidden behind the announcement banner while a message shows.
+

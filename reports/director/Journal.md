@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 64, 30 December 2026: slippery captains, and spears worth their price
+
+The automatic runs for the last version (b59de56) were green, play test and Android.
+
+**Slippery captains as they really occur** (an army that is nearly half bows). Two findings.
+1. Such an army loses to a mixed army of the same size whatever anyone does: 16 of 16 for the player on every plan. Bows in bulk are weak; the odds card already counts them so.
+2. In a mirror, his plan beat every plan the player had: advance 0 of 16, wall 4, all-out charge 0, captains 0. His hint said "go at them fast", which was the worst advice available. What works is the opposite: hold the foot in a wall and send your bows forward to answer his. By hand that won 13 of 16.
+
+**Changed.** The hint now says that. Your captains, when they lead, do that: 0 of 16 before, 10 of 16 after.
+
+**Spears.** Same price and wage as swords of the same rank, but less health, a weaker and slower blow and a worse block: about 40% weaker before the what-beats-what table was even applied. I raised their base numbers so the gap is about 25%. Eight battles each, opening plan:
+
+| Your army | Their army | Before | After |
+|---|---|---|---|
+| 18 spears, 6 bows | 12 horse, 8 swords | 2 to 3 | 7 |
+| 18 spears, 6 bows | 18 swords, 6 bows | 0 | 0 |
+| 20 spears | 20 swords | 0 | 0 |
+| 18 spears, 6 bows | 14 bows, 8 swords | 0 | 0 (closer) |
+| 18 swords, 6 bows | 12 horse, 8 swords | 0 to 1 | 2 |
+
+Spears now do the one job they are for. Swords still rout them at equal rank, as asked ("sword beats spear"); it is a rout, not a contest, and softening the table did not change that when I tried it, so I left the table alone.
+
+**Synergies at a measure of 12** (hero about 540 power, eight battles each): none: 8 of 8, 39 s, hero ends at 38% health. One: 8 of 8, 3.0 bursts a battle, 28 s, 68%. Two: 8 of 8, 2.6 bursts, 29 s, 46%. One burst on twenty fresh soldiers: 32% of their health, none killed. Gates: 206 kills in 90 s without, 221 with, 11 bursts. I looked at the field screenshot: the ring and the name show, but the little meter under the name is hidden while a message banner is up.
+
+**The card after this cycle** (two runs, real lords): "even" 32 of 48, "you have the edge" 42 of 48, "no match for you" 40 of 44.
+
+**Doubts.**
+- "Even" at two in three is too easy; my own limit was 40 to 60%. I did not refit, because at the same time four "no match" fights were lost: the card's error is by lord, not a general tilt, and a general nudge would make the second problem worse. That is next.
+- A synergy still shortens a battle by about a quarter.
+- Bold captains: wall nearly always wins, opening plan mostly loses. Not touched this cycle.
+
+**Not done.** The card lord by lord; the bold-captain balance; the hidden meter.
+
 ## Cycle 63, 30 December 2026: the plan a battle opens with was a losing plan
 
 **Why.** Last cycle a mirror match (the same mixed army on both sides) went 3 of 12 for the player on the plan every battle opens with.
