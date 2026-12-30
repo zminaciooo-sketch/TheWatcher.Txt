@@ -315,6 +315,18 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    SV.E[0].fl=.09;SV.hurtT=.45;svDraw();svHud(true);o.draws=parseFloat(document.querySelector('#svvig').style.opacity)<=.36}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{Object.assign(META.set,st);saveMeta();if(SV.on)svClose();p.run=null;p.result=null;draw()}return o});
  if(!(cf.menu&&cf.cycle&&cf.off&&cf.pace&&cf.draws))console.log(JSON.stringify(cf));check(cf.menu&&cf.cycle&&cf.off,'the menu offers a gentler pace inside gates and a switch for flashes');check(cf.pace&&cf.draws,'the gentle pace slows the gate to seven tenths, and with flashes off the red edge is faint');
 
+ console.log('News you can answer');
+ const cl=await page.evaluate(()=>{const o={};try{const p=S.p,m=me();for(const k of['result','scene','boon','cpick','battle'])p[k]=null;UI.sheets=[];p.flags.g1=1;p.calls=[];S.camp.enc=null;MV.run=false;const fam=p.fam.map(C).filter(c=>c.alive);if(fam.length<2)return{skip:1};
+   const dead=fam[0],left=fam[1],far=(m.loc+2)%S.regions.length;for(const c of fam)c.loc=far;const v0=rel(m,left).v;kill(dead,'a fever that took three days',null,true);const k=p.calls[0];o.made=p.calls.length===1&&k.kind==='death'&&k.who===dead.id&&k.reg===far&&k.hosts.includes(left.id);
+   draw();const chip=document.querySelector('#mvhud .call');o.chip=!!chip&&chip.textContent.includes('burial')&&chip.textContent.includes(S.regions[far].n);o.notyet=(callDaily(),!p.scene)||callHere()===far;p.scene=null;
+   A.call(k.n);const pp=S.camp.pp;o.rides=pp.dest&&pp.dest.k==='site'&&regAt(site(pp.dest.id).x,site(pp.dest.id).y)===far;MV.run=false;const s=site(pp.dest.id);pp.path=null;pp.dest=null;pp.in=s.id;pp.x=s.x;pp.y=s.y;callDaily();
+   const e=p.scene&&sceneEv(p.scene);o.scene=!!e&&p.scene.gen==='call'&&e.title.includes('burial')&&e.choices.length>=2;A.choose(1);o.came=rel(m,left).v===v0+7&&p.calls.length===0&&!!p.result&&p.result.n.includes('+7');p.result=null;p.scene=null;
+   /* and staying away is remembered */
+   const sib=fam[1],v1=rel(m,sib).v,other=alive().find(c=>c!==m&&!p.fam.includes(c.id)&&c.age>=18);bond(sib,other,80,'spouse');p.calls=[];say(`${sib.name} and ${other.name} are married in ${S.regions[far].n}.`,2,[sib.id,other.id],'love');o.wed=p.calls.length===1&&p.calls[0].kind==='wed';
+   pp.in=null;const h=campSites().find(x=>regAt(x.x,x.y)!==far);pp.x=h.x;pp.y=h.y;S.tick+=3;const n0=p.life.length;callDaily();S.tick-=3;o.missed=p.calls.length===0&&rel(m,sib).v===v1-4&&p.life.length===n0+1&&/wedding went by without you/.test(p.life.at(-1).t);
+   say(`${other.name} buys a goat.`,1,[other.id]);o.small=p.calls.length===0;draw()}catch(e){o.err=String(e&&e.stack||e).slice(0,400)}return o});
+ if(!cl.skip){if(!(cl.made&&cl.chip&&cl.rides&&cl.scene&&cl.came&&cl.wed&&cl.missed&&cl.small))console.log(JSON.stringify(cl));check(cl.made&&cl.chip&&cl.rides,'a death in the family becomes somewhere to go, and the map takes you');check(cl.scene&&cl.came,'arriving plays it out with those who are there, and they are closer for it');check(cl.wed&&cl.missed&&cl.small,'a wedding you stay away from is remembered, and small news asks nothing')}
+
  console.log('Save safety');
  const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;
    localStorage.setItem(SKEY(i),'{"v":2,"brok');const x=readSlot(i);o.mend=!!x&&x.chars[x.me].name===nm&&localStorage.getItem(SKEY(i)).length>1000;o.slot=i;o.name=nm;S=null;localStorage.clear()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});

@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 16, 30 December 2026: news you can answer
+
+**What I did.** When someone close to you dies, marries or has a child while you are elsewhere, it is now somewhere to go. The map shows it: "Kangmin's burial · Plum Ridge · by next season". Tap it and you ride there. Arriving plays a short scene with whoever is actually there (your mother at your father's burial; the couple at a wedding): stay and sit up with them, say what the person was to you, pay for the stone; dance, give coin for the house; hold the child. Everyone present is closer to you for it. If two seasons pass and you did not come, each of them is a little further from you, and your own chronicle says so: "You were not there when they buried Kangmin. Elowen does not bring it up. That is how you know."
+
+**Why.** Last cycle's tidings told you the world had moved; this lets you move with it. The research on attachment (R5, R6) is that people care about characters through shared events with a cost, and that an absence which is noticed does as much as a presence. It also gives a reason to travel that is not loot, and a pull against always doing the next gate: the game now sometimes asks which matters more.
+
+**Measured.** All automatic checks pass, three new. Small news (a goat bought) asks nothing; only deaths, weddings and births of people you are tied to do.
+
+**Departed from.** Nothing. D-11 and D-12 are what this is built on.
+
+**What to try.** Play until a "burial", "wedding" or "child" chip appears (a few years, or sooner in a brutal world). Go once; stay away once. Did either feel like it mattered? Was two seasons the right length of time?
+
+**Not done or not sure.** How often this happens depends on how many people you are tied to; early in a life it may be rare. The scenes are one per kind, so a second burial reads the same as the first apart from the names. Nothing yet happens later because you came or stayed away beyond the bond; the fact is stored on the person for that.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** Second list, item 2: the lord at hard odds (a fight that cannot drag for ten minutes).
+
 ## Cycle 15, 30 December 2026: arena speed measured, and a second list
 
 **What I did.** The last item on the first list was to make the gate arena faster. I measured before touching it, with a new tool (`tools/arena-speed.js`): 230 enemies alive, blades, storm and ring all running, on a processor slowed six times to stand in for a modest phone. One frame took about 1.3 ms in the middle case and 13.5 ms at the very worst, against the 16.7 ms a frame has. So I changed nothing. The long frame I saw on the first day did not come back in 900 measured frames; it was my own measuring.

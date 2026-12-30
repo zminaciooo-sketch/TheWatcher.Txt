@@ -550,3 +550,12 @@ All in `www/surv.js`.
 ### Arena speed (cycle 15)
 
 No code change. `tools/arena-speed.js N` measures one frame of the arena (step and drawing) with 230 enemies on a processor slowed N times. At 6: step 0.6 ms middle, 7.2 worst; drawing 0.7 middle, 6.3 worst. The second work list is at the end of `reports/director/Vision.md`.
+
+### News you can answer (cycle 16)
+
+Second half of `www/tidings.js`.
+
+- `callMaybe(e)` runs on every chronicle line. A death (`k:'death'`), a birth (`k:'birth'`) or a marriage (text match) involving someone with `tidKnown` of 2 or more, that the player was not part of, becomes a call in `S.p.calls`: `{n, kind:'death'|'wed'|'birth', who, reg, until, hosts}`. `hosts` are up to three living people there (the family, the person's kin and spouse). It stays open for `CALL_SEASONS` (2).
+- The map HUD shows the oldest call as a chip, "Name's burial · Place · by next season" (`.call`, `A.call(n)`), which rides to the nearest site in that region.
+- `callDaily()` (from `campDaily`) plays the generated scene `GEN.call` when the player is in that region and not busy. Each choice raises the bond with every host (and with the person, for a wedding or a birth), and some cost a day or gold. When the time runs out instead, each host's bond drops (8 for a burial, 4 otherwise) and the life's chronicle gets a line. Either way `c.rem` on the person gets `[year,'came'|'away']` for later use.
+- Smoke: the "News you can answer" block (it must stay before "Save safety", which reloads the page).
