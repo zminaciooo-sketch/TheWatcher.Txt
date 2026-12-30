@@ -20,7 +20,7 @@ function mainV(){if(!S.camp||S.camp.v!==1)campInit();if(S.p){if(!S.p.tr)coInit()
 topV=function(){const m=me();if(m){const p=S.p,f=F(m.fac);return`<div id="top">${b(face(m),'sheet','path','av','aria-label="Your character"')}<div class="who"><strong>${esc(m.name)}</strong><small>${esc(m.title||TIER[p.tier])} · rank ${rank(power(m))}${f?` · <span style="color:${f.color}">${esc(f.name)}</span>`:''}</small><br><small><b class="gold">${num(m.gold)}</b> gold · renown ${num(m.fame)} · age ${m.age}</small></div>${b(ico('globe'),'world','','ic','aria-label="World"')}${b(ico('menu'),'sheet','menu','ic','aria-label="Menu"')}</div>`}
  return`<div id="top"><span class="av ic" style="color:var(--sys)">${ico('eye')}</span><div class="who"><strong>The Watcher</strong><small>${SEASON[S.tick%4]} ${year()} · ${alive().length} souls${liveFacs().some(f=>f.war)?' · at war':''}</small></div>${b(ico('book'),'sheet','log','ic','aria-label="Chronicle"')}${b(ico('menu'),'sheet','menu','ic','aria-label="Menu"')}</div>`};
 {const b0=botV;botV=function(){const m=me();if(!m)return b0();const p=S.p,pw=power(m),r=rankI(pw),nx=RANKS[r+1],pr=nx?(pw-RANKS[r][1])/(nx[1]-RANKS[r][1])*100:100,pp=S.camp.pp,s=pp.in&&site(pp.in);
- return`<div id="bot"><div class="navrow">${nb('path','Character')}${nb('people',`Company`,'company')}<button id="age" data-a="${s?'enter':'camp'}">${s?(typeof WK!=='undefined'&&WK.on&&WK.site===s.id?'Open<br>menu':'Enter<br>'+esc(s.kind==='tower'?'Tower':cap(s.kind))):'Make<br>camp'}</button>${nb('bonds','Bonds')}${nb('bag','Bag')}</div>
+ return`<div id="bot"><div class="navrow">${nb('path','Character')}${nb('people',`Company`,'company')}<button id="age" data-a="${s?'enter':'camp'}">${s?'Enter<br>'+esc(s.kind==='tower'?'Tower':cap(s.kind)):'Make<br>camp'}</button>${nb('bonds','Bonds')}${nb('bag','Bag')}</div>
  <div class="bars"><div><span>Health<b>${m.hp}/${m.mhp}</b></span>${bar(m.hp/m.mhp*100,'r')}</div><div><span>Power ${num(pw)}<b>${nx?'next '+nx[0]:'beyond'}</b></span>${bar(pr)}</div>
  <div><span>Morale<b>${Math.round(p.mor)}</b></span>${bar(p.mor,'g')}</div><div><span>${esc(m.sss.name.slice(0,18))}<b>${p.charge}</b></span>${bar(p.charge/Math.max(1,maxCharge())*100,'v')}</div></div></div>`}}
 SH.log=function(){const m=me();return['Chronicle',(m?'':`<div class="seg"><span>Show</span>${[['all','All'],['major','Major'],['fav','Followed']].map(([k,t])=>b(t,'logf',k,UI.logf===k?'on':'')).join('')}</div>`)+`<div id="feed">${feedV()}</div>`]};
@@ -292,3 +292,8 @@ dayRule(function dayHunters(){if(S.p&&S.camp.d%7===5)sendHunters()})
    Add one with siteRule(function myName(sh,r){...return r}); do not wrap SH.site. A rule that throws is logged and the page stays as it was */
 const SITE_RULES=[];function siteRule(f){SITE_RULES.push(f)}
 {const s0=SH.site;SH.site=function(sh){let r=s0(sh);for(const f of SITE_RULES)try{r=f(sh,r)}catch(e){console.warn('site rule '+f.name,e)}return r}}
+/* Entering a place opens its page. (The walkable streets, walk.js, were retired on 30 Dec 2026 on the owner's word.) Other files may wrap siteOpen */
+function siteOpen(id){if(site(id))open({k:'site',id})}
+/* a small stable number from a string, for choices that must not change between visits */
+function wkHash(s){let h=2166136261;for(const c of String(s)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+

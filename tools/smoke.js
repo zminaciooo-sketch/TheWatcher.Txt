@@ -92,22 +92,6 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  });
  if(!v2.skip){check(v2.n===24,'24 v2 gender-specific portrait combinations render');check(v2.hetero,'right iris color changes independently')}
 
- console.log('Walking a town');
- const walk=await page.evaluate(()=>{const p=S.p,m=me(),o={},clear=()=>{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;p.evolve=false;S.camp.enc=null;UI.sheets=[]},pp=S.camp.pp,keep={in:pp.in,x:pp.x,y:pp.y};
-  try{MV.run=false;clear();const town=campSites().find(s=>s.kind==='town'&&wkCan(s)),vil=campSites().find(s=>s.kind==='village');pp.in=town.id;draw();
-   siteOpen(town.id);o.on=WK.on&&WK.site===town.id&&!UI.sheets.length&&!document.getElementById('walk').hidden;o.plan=['tavern','market','board','halls','arena','temple','hall','inn','gate'].every(id=>WK.L.B.some(b=>b.id===id));
-   const y0=WK.pl.y;WK.keys={u:1};for(let i=0;i<60;i++)wkStep(.016);WK.keys={};o.moved=WK.pl.y<y0-100;
-   const tav=WK.L.B.find(b=>b.id==='tavern');WK.pl.x=tav.x+tav.w/2;WK.pl.y=tav.y+tav.h/2+200;const before=WK.pl.y;WK.keys={u:1};for(let i=0;i<200;i++)wkStep(.016);WK.keys={};o.solid=WK.pl.y>tav.y+tav.h&&WK.pl.y<before;
-   WK.pl.x=tav.door.x;WK.pl.y=tav.door.y;wkStep(.016);o.near=WK.near&&WK.near.b&&WK.near.b.id==='tavern';wkUse(WK.near);o.sheet=UI.sheets.at(-1)?.k==='site'&&UI.sheets.at(-1).t==='tavern';A.sgo('');o.back=!UI.sheets.length&&WK.on;
-   wkFit();wkDraw();const z=WK.cam.z,hall=WK.L.B.find(b=>b.id==='hall');WK.pl.x=hall.door.x;WK.pl.y=hall.door.y+120;wkStep(.016);wkTap((hall.x+hall.w/2-WK.cam.x)*z,(hall.y+hall.h/2-WK.cam.y)*z);for(let i=0;i<300&&!UI.sheets.length;i++)wkStep(.016);o.tap=UI.sheets.at(-1)?.t==='hall';clear();
-   const c=adults().find(x=>x!==m);WK.pl.x=WK.L.spawn.x;WK.pl.y=WK.L.spawn.y-60;WK.N=[{id:c.id,n:'Test',x:WK.pl.x+20,y:WK.pl.y,hx:WK.pl.x+20,hy:WK.pl.y,tx:WK.pl.x+20,ty:WK.pl.y,w:9,col:'#fff'}];wkStep(.016);o.person=WK.near&&WK.near.n&&WK.near.n.id===c.id;wkUse(WK.near);o.talk=UI.sheets.at(-1)?.k==='char'&&UI.sheets.at(-1).id===c.id;clear();
-   A.enter();o.menu=UI.sheets.at(-1)?.k==='site'&&WK.on;clear();A.wk('leave');o.left=!WK.on;
-   pp.in=vil.id;siteOpen(vil.id);o.village=WK.on&&WK.L.B.some(b=>b.id==='fields')&&WK.L.B.some(b=>b.id==='green');wkClose();
-   META.set.walk=0;siteOpen(vil.id);o.off=!WK.on&&UI.sheets.at(-1)?.k==='site';META.set.walk=1;return o}
-  finally{clear();wkClose();pp.in=keep.in;pp.x=keep.x;pp.y=keep.y;draw()}});
- check(walk.on&&walk.plan&&walk.village,'entering a town or village puts you on its streets, with every building there');check(walk.moved&&walk.solid,'you can walk, and not through walls');
- check(walk.near&&walk.sheet&&walk.back&&walk.tap,'a building opens its business, by walking up or by tapping it');check(walk.person&&walk.talk,'people in the place can be walked up to');check(walk.menu&&walk.left&&walk.off,'the menu still works, and walking can be left or turned off');
-
  console.log('A gate, survived');
  const gate=await page.evaluate(()=>{const p=S.p,m=me(),o={},clear=()=>{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;p.evolve=false;S.camp.enc=null;UI.sheets=[]},keep={inv:p.inv.slice(),gold:m.gold,gates:p.gates,n:clone(p.n),stats:clone(m.stats),relics:S.relics};
   const run=(rank,fn,cap)=>{clear();p.run=null;m.hp=m.mhp;p.gates=[{rank,reg:m.loc,rooms:3,red:false}];SV.bot=true;A.gate(0);if(!SV.on)return null;fn&&fn();let g=0;while(SV.on&&SV.phase==='run'&&g++<30*400){svStep(1/30);if(cap&&SV.boss){o.came=SV.boss.cd>0&&SV.t>=75;if(SV.t>SV.bossAt+20&&SV.boss.hp>50)SV.boss.hp=50}}return SV.phase};
@@ -285,7 +269,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(await page.evaluate(()=>!!S&&UI.view==='game'),`${presses} random button presses without leaving the game`);
 
  console.log('Save and reload');
- await page.evaluate(()=>{if(SV.on)svEnd('leave');if(WK.on)wkClose();for(const k of['result','scene','boon','cpick'])if(S&&S.p)S.p[k]=null});
+ await page.evaluate(()=>{if(SV.on)svEnd('leave');for(const k of['result','scene','boon','cpick'])if(S&&S.p)S.p[k]=null});
  for(let i=0;i<60&&await page.evaluate(()=>BT.on);i++){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(150)}if(await page.evaluate(()=>BT.on))console.log('battle still open:',await page.evaluate(()=>JSON.stringify([BT.phase,BT.over,BT.pause,[...document.querySelectorAll('[data-bt]')].map(e=>e.dataset.bt+(e.disabled?'!':'')).join(',')])));await modals();
  const before=await page.evaluate(()=>{if(BT.on)return null;MV.run=false;UI.sheets=[];saveGame();return{name:me()?.name||'',day:S.camp.d,slot:META.slot}});
  check(!!before,'the game can be saved');if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);

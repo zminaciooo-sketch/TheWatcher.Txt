@@ -79,9 +79,13 @@ Things the owner has said that are not work yet. Move one up into the table when
 
 - 2026-12-30, to the director: "Also chat has began work on the sound effects. Make sure there's a mapped place for it to add them. Afterwards it's time for you to make an assessment of the whole code. We have different workers, and I'm vibe coding I didn't plan in depth the game before we started, so we might run into spaghetti code. Make sure all is in order"
 
+- 2026-12-30, to the director: "Yes, trim the handoff and retire the old screens. And as fun as we tried to make the system we should still add a rock paper scissors dynamic. For example sword beats spear, spear beats horse. But way more in depth, elite spearmen don't lose to low tier swordsmen for example. Afterwards we have the synergies, they should be passives as I said but with an active effect to them, for example (not balanced) someone that has a lightning and poison synergy, their basic attacks have passive lightining imbued and a poison aoe around them and after a certain threshold of attacks or kills, they unleash the skill automatically. This is an example, but that's what I want you to work on"
+
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: The owner: trim the handoff, retire the old screens; a rock-paper-scissors dynamic between troop kinds, with tier mattering; synergies as passives with an automatic active effect. (Director)
 
 - 2026-12-30: The owner: a mapped place for the art worker's sound effects; then an assessment of the whole code, to put it in order. (Director)
 

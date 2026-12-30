@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 58, 30 December 2026: the handoff trimmed, the walkable streets retired
+
+**The owner said:** "Yes, trim the handoff and retire the old screens."
+
+**Handoff.** 160 KB down to 26 KB. A new "Start here" says where the work is, what to read, what the owner wants now, and the rules for code. Everything older moved, unchanged, to `reports/Handoff archive.md`.
+
+**Old screens.** The walkable town streets are removed; entering a place opens its page at once. The old one-against-one battle screen turned out to be already out of the player's reach (every duel of yours opens the arena); what is left of it serves only fights the Watcher watches, so I left it.
+
+**Measured.** Play test passes. The game is one script and about 16 KB lighter.
+
+**Doubts.** People in a town are now met only through the page's lists, as before the streets existed. Nothing else leaned on the streets that I could find.
+
+**Next, on the owner's word:** a rock-paper-scissors dynamic between troop kinds in which tier still counts; then synergies as passives with an automatic active effect.
+
 ## Cycle 57, 30 December 2026: town pages made one list; the owed soak
 
 **Code.** A town's page was five layers in four files; it is now one function and a list of five named rules. Play test passed afterwards. I read the five layers on entering a gate and left them: they are not additions but each needs to look at the gate before the one below removes it, so a list would change what happens.

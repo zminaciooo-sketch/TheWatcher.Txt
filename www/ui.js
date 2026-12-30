@@ -186,7 +186,6 @@ menu(){const st=META.set,m=me();return['Menu',`<div class="row">${b('Sound: '+(s
  <div class="row">${b('Screen shake: '+(st.shake?'on':'off'),'toggle','shake',st.shake?'on':'')}${b('Slow time when ordering: '+(st.slow?'on':'off'),'toggle','slow',st.slow?'on':'')}</div>
  <div class="row">${b('Confirm a route before riding: '+(st.confirm?'on':'off'),'toggle','confirm',st.confirm?'on':'')}</div>
  <div class="row">${b('Pace inside gates: '+['full','steady (85%)','gentle (70%)'][st.pace|0],'pace')}${b('Flashes: '+(st.flash!==0?'on':'off'),'toggle','flash',st.flash!==0?'on':'')}</div>
- <div class="row">${b('Walk the streets of towns and villages: '+(st.walk===0?'off':'on'),'walkset','',st.walk===0?'':'on')}</div>
  <div class="row">${b('Illustrated combat (experimental): '+(st.combat2d?'on':'off'),'toggle','combat2d',st.combat2d?'on':'')}</div>
  <div class="row">${b('Illustrated portraits: '+['off','where the art fits','everyone'][st.ill|0],'ill')}${b('Tips: '+(st.tips?'on':'off'),'toggle','tips',st.tips?'on':'')}${b('Show the tips again','tipsagain')}</div>
  ${S?`<p class="dim">This world is on ${['power fantasy','balanced','brutal'][S.diff]} difficulty and saves itself after every step, in slot ${META.slot+1}.</p><div class="row">${b('Save and return to title','exit','','go')}${m?b('Leave your body and watch','leave'):b('Be born into this world','reborn')}</div><div class="row">${b('Copy save code','csave')}${b('Load a save code','sheet','load')}</div>`:''}

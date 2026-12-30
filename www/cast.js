@@ -103,14 +103,12 @@ const castSiteId=c=>{const e=castOf(c);if(!e||c.loc!==c.home)return null;const v
 {const n0=nearMe;nearMe=function(c){const r=n0(c);if(!r||!c||!c.cid||!S.cast||!S.p||c.id===S.me||S.p.party.includes(c.id)||c.id===S.p.held)return r;if(typeof lordParty==='function'&&lordParty(c))return r;if(['spouse','lover'].includes(rel(me(),c).t))return r;const s=castSiteId(c),pp=S.camp.pp;return!s||!pp.in||pp.in===s}}
 {const w0=whereIs;whereIs=function(c){const s=c&&c.cid&&!(typeof lordParty==='function'&&lordParty(c))?castSiteId(c):null;return s&&site(s)?site(s).n:w0(c)}}
 {const r0=A.rideto;A.rideto=function(id){const c=C(id),s=c&&c.cid&&!lordParty(c)?castSiteId(c):null;if(s&&site(s)){UI.sheets=[];goSite(s);MV.run=true;MV.follow=true;return draw()}return r0.call(A,id)}}
-if(typeof wkPeople==='function'){const w0=wkPeople;wkPeople=function(s){w0(s);const r=mulberry(wkHash(s.id+'c')||1);for(const n of WK.N){const c=C(n.id),e=castOf(c);if(!e||n.lord||c.loc!==c.home)continue;const B=WK.L.B.find(b=>b.id===e.spot);if(!B||!B.door)continue;
-   n.hx=n.x=n.tx=clamp(B.door.x+(r()-.5)*(B.id==='keep'||B.id==='hall'?170:80),40,WK.L.W-40);n.hy=n.y=n.ty=clamp(B.door.y+16+r()*(B.id==='keep'||B.id==='hall'?70:30),40,WK.L.H-40);n.stay=1}}}
 /* companions notice where they are */
 const HOMELINE=['I know every stone of this place.','Home. It is smaller every time.','Mind the third step by the well. Nobody ever fixes it.','If anyone here asks, I have been behaving.','I did not think I would see this place again so soon.'];
 if(typeof siteOpen==='function'){const o0=siteOpen;siteOpen=function(id){o0(id);const s=site(id),p=S.p;if(!s||!p||!S.cast)return;for(const c of p.party.map(C)){const e=castOf(c);if(!e||!c.alive)continue;const key=c.cid+':'+id;if((S.cast.said[key]||-99)>S.tick-8)continue;
    const here=tiesOf(e.id).map(x=>[x,castC(x.o)]).find(([x,o])=>o&&o.alive&&o.id!==S.me&&!p.party.includes(o.id)&&tieVisible(x.t)&&castSiteId(o)===id),first=c.name.split(' ')[0];
    if(here){S.cast.said[key]=S.tick;const[x,o]=here,v=rel(c,o).v;UI.toast(`${first}: "${o.name.split(' ')[0]} is here. ${v>=30?'I should like to see '+sub(o)[1]+'.':v<=-30?'Keep me away from '+sub(o)[1]+'.':'We have things to say to each other.'}"`)}
-   else if(s.reg===c.home&&castSiteId({...c,loc:c.home})===id){S.cast.said[key]=S.tick;UI.toast(`${first}: "${HOMELINE[(wkHash?wkHash(key):0)%HOMELINE.length]}"`)}}}}
+   else if(s.reg===c.home&&castSiteId({...c,loc:c.home})===id){S.cast.said[key]=S.tick;UI.toast(`${first}: "${HOMELINE[wkHash(key)%HOMELINE.length]}"`)}}}}
 /* ---------- death: the great are hard to kill by accident, and nobody dies unnoticed ---------- */
 /* who will fight, and who will not: the careful do not start duels, the meek decline them */
 {const d0=duel;duel=function(a,b,why){if(S.cast&&a.id!==S.me&&b.id!==S.me&&!a.cal&&!b.cal){if(a.cid&&tend(a,'bold')<=4)return;if(b.cid&&tend(b,'bold')<=2){if(rnd()<.3)say(`${b.name} declines a challenge from ${a.name}, and does not seem to mind what is said about it.`,1,[b.id,a.id]);bond(a,b,-5);return}}return d0(a,b,why)}}
