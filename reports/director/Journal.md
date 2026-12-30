@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 99, 30 December 2026: finds go on
+
+All automatic runs for the last version (5abc064) were green.
+
+**Why.** Last cycle a hero came out of a cleared first gate with a sword, a coat and a seal in the bag and nothing on. Nothing told the player to open the Bag.
+
+**Fixed.**
+- **A wearable thing gained goes straight on when nothing is in its place.** This holds wherever things are gained: gates, rewards, shops. If the place is taken, it goes in the bag as before.
+- **The result says so:** "Plain Rapier (now worn) · Worn Crossbow · Tempered Battle Robe (now worn)". Buying says "You are wearing it" or "It is in your bag", whichever is true.
+- **The Bag compares.** Beside "Equip" on a carried piece: "+2 power" in green or "−1 power" in red against what is worn in that place.
+
+**Measured.** The same first gate now leaves a new hero at power 95, where it was 80 with the finds unworn.
+
+**A check of the game's own play test failed, rightly.** It assumed the hero's hands were empty before dressing a companion, which the new rule makes untrue by that point in the test. The check now empties them first.
+
+**Doubts.**
+- The comparison only covers plain pieces. Relics that add a share of your power show no figure.
+- I did not look at the Bag page by picture after adding the figure.
+- A player who wanted to keep a find unworn (to sell it, say) must take it off first. Minor.
+
+**Not done.** "Hold court", a fourth time. The failed check took its place. It goes first next cycle and I will do nothing else until it is read.
+
 ## Cycle 98, 30 December 2026: how long is the first rank?
 
 All automatic runs for the last version (4655aa3) were green.

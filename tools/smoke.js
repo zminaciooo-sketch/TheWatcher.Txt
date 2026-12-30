@@ -240,7 +240,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(pals.sid==='chain'&&pals.cast>0,`a companion casts the skill they carry (${pals.cast} times)`);
 
  const dress=await page.evaluate(()=>{const p=S.p,m=me(),o={},keep={inv:p.inv.slice(),party:p.party.slice(),eq:Object.assign({},p.eq),tier:p.tier},c=mk({name:'Gear Test',age:30,cls:'sword'});for(const k in c.stats)c.stats[k]=200;
-  try{p.tier=3;p.party=[c.id];p.result=null;p.scene=null;const pw0=power(c),h0=heroUnit(c,0),sw=mkItem(3,'w');sw.b='Longsword';sw.n='x Longsword';const ar=mkRelic('wardenplate');p.inv=[sw,ar];
+  try{p.tier=3;p.party=[c.id];p.result=null;p.scene=null;p.eq=Object.assign({},p.eq,{w:null,a:null});/* the hero may by now be wearing a find (cycle 99) */const pw0=power(c),h0=heroUnit(c,0),sw=mkItem(3,'w');sw.b='Longsword';sw.n='x Longsword';const ar=mkRelic('wardenplate');p.inv=[sw,ar];
    UI.sheets=[];UI.btab='gear';open({k:'bag'});draw();o.tabs=!!document.querySelector(`[data-a=gearwho][data-x="${c.id}"]`);A.gearwho(c.id);o.who=gearWho()===c;
    equip(p.inv.indexOf(sw));equip(p.inv.indexOf(ar));o.worn=c.eq.w===sw&&c.eq.a===ar&&!p.eq.w&&p.inv.length===0;o.power=power(c)>pw0+sw.pw;
    const h1=heroUnit(c,0);o.unit=h1.atk>h0.atk*1.05&&h1.mhp>h0.mhp*1.05;o.look=gearLook(c).fit==='armor'&&typeof face(c)==='string';
@@ -498,6 +498,9 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   console.log('Wage advice from the sums')
   const pa=await page.evaluate(()=>{const p=S.p,m=me(),keep={g:m.gold,tr:JSON.stringify(p.tr),pr:JSON.stringify(p.pris)},o={};try{p.pris=[];p.tr=[{id:'f2',n:5,w:0,up:0}];m.gold=weekWage()-5;o.small=payAdvice();p.tr=[{id:'f4',n:80,w:0,up:0}];m.gold=0;o.big=payAdvice()}catch(e){o.err=String(e)}finally{m.gold=keep.g;p.tr=JSON.parse(keep.tr);p.pris=JSON.parse(keep.pr)}return o})
   check(!pa.err&&/job pays/.test(pa.small)&&!/ransom/.test(pa.small)&&/won fight/.test(pa.big)&&/That covers/.test(pa.small),'the wage warning names only what would cover the shortfall')
+  console.log('A first find is worn')
+  const fw=await page.evaluate(()=>{const p=S.p,keep={eq:Object.assign({},p.eq),inv:p.inv.slice()},o={};try{p.eq.w=null;p.inv=[];const a=mkItem(1);a.slot='w';a.k='eq';addItem(a);o.worn=p.eq.w===a&&!p.inv.includes(a);const b=mkItem(1);b.slot='w';b.k='eq';addItem(b);o.bag=p.eq.w===a&&p.inv.includes(b);o.diff=typeof eqDiff==='function'}catch(e){o.err=String(e)}finally{p.eq=keep.eq;p.inv=keep.inv}return o})
+  check(!fw.err&&fw.worn&&fw.bag&&fw.diff,'a wearable thing gained goes on when its place is empty, and into the bag when it is not')
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

@@ -10,7 +10,7 @@ function become(c,kind,name){S.me=c.id;S.over=null;c.mhp=c.mhp||100;c.hp=c.mhp;c
  S.p={tier:1,acts:3,charge:0,sk:[],inv:[],eq:{w:null,a:null,t:null},party:[],boons:{},boonq:0,n:{wins:0,kills:0,spared:0,gates:0,quests:0},tower:0,home:0,stand:0,seen:{},queue:[],flags:{},gods:0,slain:0,shades:0,
   scene:null,battle:null,result:null,boon:null,evolve:false,run:null,life:[],quests:[],gates:[],shop:[],feats:[],cp:null,rk:0};
  if(c.sid&&SK[c.sid])learn(c.sid);S.p.rk=rankI(power(c));S.p.charge=maxCharge();genQuests();genGates();genShop()}
-function addItem(it){const p=S.p;if(it.k==='use'){const h=p.inv.find(x=>x.k==='use'&&x.id===it.id&&x.sid===it.sid);if(h){h.q+=it.q||1;return it}}if(p.inv.length<60)p.inv.push(it);return it}
+function addItem(it){const p=S.p;if(it.k==='use'){const h=p.inv.find(x=>x.k==='use'&&x.id===it.id&&x.sid===it.sid);if(h){h.q+=it.q||1;return it}}/* a first sword is no use in the pack: a wearable thing goes straight on when nothing is in its place */if(it.k==='eq'&&it.slot&&p.eq&&!p.eq[it.slot]){p.eq[it.slot]=it;if(typeof PART!=='undefined'&&PART.cache)PART.cache.clear();return it}if(p.inv.length<60)p.inv.push(it);return it}
 function takeUse(id){const p=S.p,i=p.inv.findIndex(x=>x.k==='use'&&x.id===id);if(i<0)return false;if(--p.inv[i].q<=0)p.inv.splice(i,1);return true}
 const hasUse=id=>S.p.inv.some(x=>x.k==='use'&&x.id===id);
 function learn(id){const p=S.p,m=me(),k=SK[id];if(!k)return'nothing';const h=p.sk.find(x=>x.id===id);if(h){h.lv=Math.min(5,h.lv+1);return k.n+' (now level '+(h.lv+1)+')'}
@@ -120,7 +120,7 @@ function roomAct(a){const p=S.p,r=p.run,m=me(),c=r.cur,nd=r.base*.25;
  if(a==='pray'){m.hp=clamp(m.hp+Math.round(m.mhp*.4),0,m.mhp);return res('The shrine is warm','Whoever is worshipped here does not mind visitors.','Health +40%')}
  if(a==='rob'){const gd=Math.round(90*GM[p.tier-1]);r.gold+=gd;m.karma-=6;return res('Offerings','You empty the bowl. The statue watches you do it.',`Run gold +${gd} · Karma -6`)}}
 function finishRun(clear){const p=S.p,r=p.run,m=me();p.run=null;if(!r)return;if(r.kind==='tower')return res('You descend',`The Tower remembers: floor ${p.tower}.`,'');
- const n=[];for(const it of r.loot){addItem(it);n.push(it.n)}m.gold+=r.gold;if(clear){p.n.gates++;const f=Math.round((6+r.rank*4)*(r.red?1.5:1));m.fame+=f;S.threat=clamp(S.threat-2,0,100);const k=pick(['str','agi','mag']),g=gain(k,tg()+r.rank);n.unshift(`${STATS[k]} +${g}`,`Fame +${f}`);note(`You clear the ${r.name}.`,'up')}
+ const n=[];for(const it of r.loot){addItem(it);n.push(it.n+(p.eq[it.slot]===it?' (now worn)':''))}m.gold+=r.gold;if(clear){p.n.gates++;const f=Math.round((6+r.rank*4)*(r.red?1.5:1));m.fame+=f;S.threat=clamp(S.threat-2,0,100);const k=pick(['str','agi','mag']),g=gain(k,tg()+r.rank);n.unshift(`${STATS[k]} +${g}`,`Fame +${f}`);note(`You clear the ${r.name}.`,'up')}
  res(clear?'Gate cleared':'You withdraw',clear?'The tear in the air folds shut behind you.':'You leave while leaving is still a choice.',`Gold +${r.gold}${n.length?' · '+n.join(' · '):''}`);prog()}
 /* quests, shop */
 const QT=[['Escort a nervous merchant to {place}','agi'],['Find the missing heir of the {fac}','wit'],['Cull the things in the fields near {place}','str'],['Negotiate a debt for the {fac}','cha'],['Seal a leaking gate under {place}','mag'],['Win a bet for a desperate brewer','luck'],
@@ -134,7 +134,7 @@ function doQuest(i){const p=S.p,m=me(),q=p.quests[i];if(!q||p.acts<1)return;p.ac
 const questOdds=q=>oddsRaw(q.stat,QN[S.p.tier-1]*(1+q.hard*.3));
 function genShop(){const p=S.p,t=p.tier;p.shop=[mkUse('potion'),mkUse('gift'),mkItem(clamp(t-1+ri(-1,1),0,5)),mkItem(clamp(t-1+ri(0,1),0,5)),mkUse('tome',pick(skPool(['D','C','B','A','S'][clamp(t-1+ri(-1,0),0,4)])))];if(rnd()<.5)p.shop.push(mkUse('elixir'));if(t>=3&&rnd()<.35)p.shop.push(mkUse('feather'))}
 let price=it=>Math.round(it.v*(typeof guildK==='function'?guildK('buy'):1)*(it.k==='eq'?1:GM[S.p.tier-1]**.5)*(S.p.sk.some(x=>x.id==='haggle')?.8:1)*(S.om&&S.om[year()]==='plenty'?.75:1));
-function buy(i){const p=S.p,m=me(),it=p.shop[i];if(!it||m.gold<price(it))return UI.toast('Not enough gold');const g=price(it);m.gold-=g;p.shop.splice(i,1);addItem(it);sfx('coin');UI.toast(`${it.n||'It'} bought for ${g} gold. It is in your bag`);prog()}
+function buy(i){const p=S.p,m=me(),it=p.shop[i];if(!it||m.gold<price(it))return UI.toast('Not enough gold');const g=price(it);m.gold-=g;p.shop.splice(i,1);addItem(it);sfx('coin');UI.toast(`${it.n||'It'} bought for ${g} gold. ${p.eq[it.slot]===it?'You are wearing it':'It is in your bag'}`);prog()}
 function sell(i){const p=S.p,it=p.inv[i];if(!it)return;me().gold+=Math.round(it.v*.5);UI.toast(`${it.n||'It'} sold for ${Math.round(it.v*.5)} gold`);if(it.k==='use'&&it.q>1)it.q--;else p.inv.splice(i,1);sfx('coin')}
 function equip(i){const p=S.p,it=p.inv[i];if(!it||it.k!=='eq')return;const old=p.eq[it.slot];p.eq[it.slot]=it;p.inv.splice(i,1);if(old)p.inv.push(old);sfx('tap');prog()}
 function useItem(i){const p=S.p,m=me(),it=p.inv[i];if(!it||it.k!=='use')return;

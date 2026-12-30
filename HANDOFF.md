@@ -417,3 +417,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 `ui.js` `SH.path`: the "Next: …" line ends with "You have power N and fame M." (ranks 1 to 4). Power is `power(c)` in `sim.js`: str+agi+mag, half wit, quarter luck, the gift's level, worn gear, known skills.
 
+### Cycle 99: gained gear is worn when its slot is empty
+
+- `player.js` `addItem(it)`: an `eq` item whose `slot` is empty on the hero (`S.p.eq`) is equipped at once and does not enter `p.inv`. Test with `p.eq[it.slot]===it`. Gate results append " (now worn)"; the shop toast says which happened.
+- `ui.js` `eqDiff(i,E)`: the Bag's Equip button shows "+N power" / "−N power" against the worn piece (plain `pw` items only).
+
