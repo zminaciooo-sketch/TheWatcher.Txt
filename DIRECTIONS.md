@@ -39,6 +39,10 @@ Status is one of: **Standing** (applies from now on), **Open** (to be done once,
 
 Reading (D-18–19, 2026-12-29): generate reusable layered assets and spritesheets, verify real renders, keep the exact backlog and handoff current after each vetted batch, pause only on actual quota or intervention. No changes to gameplay, no overwriting other contributors, no duplicate generation.
 
+| D-20 | Dot/ChatGPT task coordination | "Every 2 hours you should check the repository for tasks that are meant for you" | Standing |
+
+Reading (D-20, 2026-12-30): Dot checks the shared branch handoff, art backlog and assigned tasks every two hours; publishes verified assigned work and updates the handoff, stays quiet if no new task, and keeps checking even when the backlog is empty. Battle/gate graphics are being considered for a change; await an agreed brief or specific assignment before replacing them.
+
 ## Waiting for their moment
 
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
@@ -49,6 +53,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: D-20 added; Dot checks for assigned repository tasks every two hours. (Dot)
 
 - 2026-12-29: D-18 and D-19 added from owner’s artwork-manager instructions. (Dot)
 - 2026-12-29: D-17 added, the director agent. (Claude)
