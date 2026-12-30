@@ -1,0 +1,293 @@
+{
+  "registry": {
+    "base": [
+      "might",
+      "haste",
+      "reach",
+      "swift",
+      "vigor",
+      "mend",
+      "magnet",
+      "guard",
+      "keen",
+      "multi",
+      "orbit",
+      "storm",
+      "nova",
+      "arcane"
+    ],
+    "pairs": [
+      "tempest",
+      "wheel",
+      "winter",
+      "reaper",
+      "bulwark"
+    ],
+    "illustratedCombat": 0,
+    "art": {
+      "might": "skill/smite",
+      "haste": "skill/frenzy",
+      "reach": "skill/rlance",
+      "swift": "skill/step",
+      "vigor": "gate/gift-vigor",
+      "mend": "skill/mend",
+      "magnet": "gate/gift-magnet",
+      "guard": "skill/iron",
+      "keen": "skill/mark",
+      "multi": "gate/gift-multi",
+      "orbit": "skill/whirl",
+      "storm": "skill/storm",
+      "nova": "skill/winter",
+      "arcane": "skill/spark",
+      "tempest": "skill/chain",
+      "wheel": "gate/pair-wheel",
+      "winter": "gate/pair-winter",
+      "reaper": "skill/exec",
+      "bulwark": "gate/pair-bulwark"
+    }
+  },
+  "cards": [
+    {
+      "key": "might",
+      "name": "Might",
+      "description": "Your blows and skills hit 20% harder",
+      "art": "skill/smite",
+      "loaded": true
+    },
+    {
+      "key": "haste",
+      "name": "Quick hands",
+      "description": "You strike 12% more often",
+      "art": "skill/frenzy",
+      "loaded": true
+    },
+    {
+      "key": "reach",
+      "name": "Long reach",
+      "description": "Everything you do reaches 15% further",
+      "art": "skill/rlance",
+      "loaded": true
+    },
+    {
+      "key": "swift",
+      "name": "Fleet",
+      "description": "You move 10% faster",
+      "art": "skill/step",
+      "loaded": true
+    },
+    {
+      "key": "vigor",
+      "name": "Vigour",
+      "description": "Health +20%, and you are healed that much",
+      "art": "gate/gift-vigor",
+      "loaded": true
+    },
+    {
+      "key": "mend",
+      "name": "Second breath",
+      "description": "You mend every second, once four seconds have passed without being hit",
+      "art": "skill/mend",
+      "loaded": true
+    },
+    {
+      "key": "magnet",
+      "name": "Gathering",
+      "description": "Shards come to you from further away",
+      "art": "gate/gift-magnet",
+      "loaded": true
+    },
+    {
+      "key": "guard",
+      "name": "Thick hide",
+      "description": "Blows hurt 8% less",
+      "art": "skill/iron",
+      "loaded": true
+    },
+    {
+      "key": "keen",
+      "name": "Keen eye",
+      "description": "Critical hits +10%, and they hit harder",
+      "art": "skill/mark",
+      "loaded": true
+    },
+    {
+      "key": "multi",
+      "name": "Twin stroke",
+      "description": "Your weapon strikes once more each time",
+      "art": "gate/gift-multi",
+      "loaded": true
+    },
+    {
+      "key": "orbit",
+      "name": "Circling blades",
+      "description": "A blade circles you and cuts what it touches. One more each level",
+      "art": "skill/whirl",
+      "loaded": true
+    },
+    {
+      "key": "storm",
+      "name": "Calling storm",
+      "description": "Lightning falls on something near you. One more bolt each level",
+      "art": "skill/storm",
+      "loaded": true
+    },
+    {
+      "key": "nova",
+      "name": "Winter ring",
+      "description": "A ring of cold bursts from you, hurting and slowing",
+      "art": "skill/winter",
+      "loaded": true
+    },
+    {
+      "key": "arcane",
+      "name": "Open channels",
+      "description": "Your battle skills come 15% sooner",
+      "art": "skill/spark",
+      "loaded": true
+    },
+    {
+      "key": "tempest",
+      "name": "Tempest",
+      "description": "Every bolt leaps on to a second enemy",
+      "art": "skill/chain",
+      "loaded": true
+    },
+    {
+      "key": "wheel",
+      "name": "Great wheel",
+      "description": "Your blades turn twice as fast and cut twice as deep",
+      "art": "gate/pair-wheel",
+      "loaded": true
+    },
+    {
+      "key": "winter",
+      "name": "Deep winter",
+      "description": "The ring comes twice as often, and each one mends you",
+      "art": "gate/pair-winter",
+      "loaded": true
+    },
+    {
+      "key": "reaper",
+      "name": "Reaping",
+      "description": "Blows hit twice as hard against anything under a third of its health",
+      "art": "skill/exec",
+      "loaded": true
+    },
+    {
+      "key": "bulwark",
+      "name": "Bulwark",
+      "description": "When you are hurt, the blow bursts back at everything near you",
+      "art": "gate/pair-bulwark",
+      "loaded": true
+    }
+  ],
+  "mobile": {
+    "client": 336,
+    "scroll": 336,
+    "bounds": [
+      {
+        "width": 336,
+        "height": 109.5,
+        "top": 201.5625,
+        "bottom": 311.0625,
+        "icon": 48
+      },
+      {
+        "width": 336,
+        "height": 109.5,
+        "top": 319.0625,
+        "bottom": 428.5625,
+        "icon": 48
+      },
+      {
+        "width": 336,
+        "height": 109.5,
+        "top": 436.5625,
+        "bottom": 546.0625,
+        "icon": 48
+      }
+    ],
+    "reroll": true
+  },
+  "buddies": [
+    {
+      "name": "Ada's aim",
+      "art": "skill/volley"
+    },
+    {
+      "name": "Bram's fire",
+      "art": "skill/ember"
+    },
+    {
+      "name": "Cara's care",
+      "art": "skill/aegis"
+    }
+  ],
+  "fallback": {
+    "loaded": false,
+    "visible": "visible",
+    "clickable": true
+  },
+  "vigor": {
+    "rank": 1,
+    "mhp": 198,
+    "hp": 198,
+    "phase": "run"
+  },
+  "pairOffer": {
+    "first": "tempest",
+    "phase": "pick",
+    "count": 3
+  },
+  "pair": {
+    "taken": true,
+    "phase": "run",
+    "nativeRing": true,
+    "ranks": [
+      3,
+      3
+    ]
+  },
+  "beforeReroll": {
+    "picks": [
+      "storm",
+      "mend",
+      "magnet"
+    ],
+    "rr": 2
+  },
+  "reroll": {
+    "picks": [
+      "arcane",
+      "haste",
+      "multi"
+    ],
+    "rr": 1,
+    "phase": "pick"
+  },
+  "requests": [
+    "skill/smite.png",
+    "skill/frenzy.png",
+    "skill/rlance.png",
+    "skill/step.png",
+    "gate/gift-vigor.png",
+    "skill/mend.png",
+    "gate/gift-magnet.png",
+    "skill/iron.png",
+    "skill/mark.png",
+    "gate/gift-multi.png",
+    "skill/whirl.png",
+    "skill/storm.png",
+    "skill/winter.png",
+    "skill/spark.png",
+    "skill/chain.png",
+    "gate/pair-wheel.png",
+    "gate/pair-winter.png",
+    "skill/exec.png",
+    "gate/pair-bulwark.png",
+    "skill/volley.png",
+    "skill/ember.png",
+    "skill/aegis.png"
+  ],
+  "errors": []
+}

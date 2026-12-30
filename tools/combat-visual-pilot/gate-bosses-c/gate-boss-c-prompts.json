@@ -1,0 +1,13 @@
+{
+  "generation": "built-in image_gen",
+  "references": [
+    "../gate-enemies/gate-enemy-kit-b.png",
+    "../gate-bosses-b/drowned-choir-lantern-eater-source.png"
+  ],
+  "sheets": [
+    {
+      "name": "mirror-saint-gardener-colossus-source.png",
+      "prompt": "Use case: stylized-concept. A modular 4×4 EXACT sixteen-cell sprite cutout atlas for FOUR named gate lords in a manhwa/anime dark-fantasy mobile game. Match supplied references' refined clean painterly linework, detailed cel shading, cracked material, strong mobile sprite silhouette. Every component isolated with genuine alpha transparency. Four columns, four rows, no text/grid/background/cast shadow, generous transparent padding so cells never cross. Column 1 MIRROR FIEND: silver-black angular demonic crystal armor, dual asymmetrical split mirror-mask face with purple eyes and two reflected shard horns, black-violet crystal ribs, narrow spiky body, no wings. Column 2 CARRION SAINT: disturbing spectral insectoid/cultic saint in dark olive-black decayed chitin and tarnished bronze, distinctive spiked circular broken holy halo around hooded skull mask, sickly lime glow, torso draped in torn ragged dark priestly cloth and skeletal rib/chitin plates, a few fly-shaped chitin embellishments but no separate flying particles or gore. Column 3 NIGHT GARDENER: sinister floating botanical wraith, pointed black thorn-bark hood with dark forest-green narrow leaf mask and emerald glowing eyes, long trailing root tendrils, thorny vines and dark seed pods on robe body; no legs, avoid actual floor or plants growing separately. Column 4 MARROW COLOSSUS: colossal ivory/ochre-bone stone golem, blunt massive hornless skull helmet composed of fused heavy bone plates, lantern amber eyes, enormously wide thick ribcage-like shoulders and massive chest, ochre-gray bone plates, heavy ragged tan cloth around hips, no exposed gore. Row1 all columns are isolated FRONT/SOUTHEAST VIEW head with short neck, three-quarter down/right, no shoulders or torso. Row2 corresponding FRONT/SOUTHEAST torso (shoulder girdle, chest, hips, waistcloth; Night Gardener has long floating root-robe with no legs); no head, no arms or legs. Row3 corresponding REAR/NORTHEAST VIEW isolated head from behind, no visible face. Row4 corresponding rear/northeast torso, matching previous frontal body. Each torso neck socket opening oriented upper-right, hips below and left, modular arm sockets. Same elevated camera angle as supplied art. Clearly distinguish all four creature types with different palette and silhouette even at small size; do NOT create identical recolors. Generous cell padding, no weapons, no gore, no baked projectiles or warning circles."
+    }
+  ]
+}

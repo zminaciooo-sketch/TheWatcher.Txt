@@ -1,0 +1,20 @@
+actual_id,name,original_logical_slot,actual_art_key,source
+might,Might,gate/gift-might.png,skill/smite.png,existing alias
+haste,Quick hands,gate/gift-haste.png,skill/frenzy.png,existing alias
+reach,Long reach,gate/gift-reach.png,skill/rlance.png,existing alias
+swift,Fleet,gate/gift-swift.png,skill/step.png,existing alias
+vigor,Vigour,gate/gift-vigor.png,gate/gift-vigor.png,new original
+mend,Second breath,gate/gift-mend.png,skill/mend.png,existing alias
+magnet,Gathering,gate/gift-magnet.png,gate/gift-magnet.png,new original
+guard,Thick hide,gate/gift-guard.png,skill/iron.png,existing alias
+keen,Keen eye,gate/gift-keen.png,skill/mark.png,existing alias
+multi,Twin stroke,gate/gift-multi.png,gate/gift-multi.png,new original
+orbit,Circling blades,gate/gift-orbit.png,skill/whirl.png,existing alias
+storm,Calling storm,gate/gift-storm.png,skill/storm.png,existing alias
+nova,Winter ring,gate/gift-nova.png,skill/winter.png,existing alias
+arcane,Open channels,gate/gift-arcane.png,skill/spark.png,existing alias
+tempest,Tempest,gate/pair-tempest.png,skill/chain.png,existing alias
+wheel,Great wheel,gate/pair-wheel.png,gate/pair-wheel.png,new original
+winter,Deep winter,gate/pair-winter.png,gate/pair-winter.png,new original
+reaper,Reaping,gate/pair-reaper.png,skill/exec.png,existing alias
+bulwark,Bulwark,gate/pair-bulwark.png,gate/pair-bulwark.png,new original

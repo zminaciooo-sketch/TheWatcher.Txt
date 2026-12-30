@@ -1,0 +1,23 @@
+{
+  "start": {
+    "realDuel": true,
+    "opponent": "Aldric Vael",
+    "opponentId": "c6",
+    "radius": 16,
+    "telegraphs": 1,
+    "projectiles": 0
+  },
+  "proof": {
+    "unchanged": true,
+    "draws": 140,
+    "identity": {
+      "size": 2,
+      "hits": 278,
+      "builds": 2,
+      "evictions": 0
+    },
+    "warn": 1
+  },
+  "errors": [],
+  "limitations": "Headless desktop; unknown or nonhuman duel opponents retain fallback."
+}

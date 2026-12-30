@@ -17,8 +17,8 @@
     "unchanged": true,
     "error": 1.1368683772161603e-13,
     "stats": {
-      "illustrated": 182,
-      "fallback": 20,
+      "illustrated": 202,
+      "fallback": 0,
       "culled": 0
     },
     "tap": {
@@ -49,12 +49,12 @@
   "combat": {
     "unchanged": true,
     "stats": {
-      "illustrated": 182,
-      "fallback": 20,
+      "illustrated": 202,
+      "fallback": 0,
       "culled": 0
     },
-    "median": 2,
-    "p95": 3.5
+    "median": 2.5,
+    "p95": 4.1000000005587935
   },
   "siege": {
     "active": true,
@@ -104,6 +104,6 @@
     "unchanged": true,
     "setting": 0
   },
-  "combatRequests": 14,
+  "combatRequests": 20,
   "errors": []
 }

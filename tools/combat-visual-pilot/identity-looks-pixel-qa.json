@@ -1,0 +1,29 @@
+{
+  "different_pixels_vs_none": {
+    "front-none": 0,
+    "front-bob": 86,
+    "front-long": 164,
+    "front-wavy": 166,
+    "front-ponytail": 54,
+    "front-twin": 165,
+    "front-braid": 102,
+    "front-bun": 48,
+    "front-mane": 276,
+    "front-cascade": 232,
+    "rear-none": 0,
+    "rear-bob": 82,
+    "rear-long": 180,
+    "rear-wavy": 150,
+    "rear-ponytail": 100,
+    "rear-twin": 174,
+    "rear-braid": 90,
+    "rear-bun": 46,
+    "rear-mane": 270,
+    "rear-cascade": 225
+  },
+  "minimum_pairwise_style_difference": {
+    "front": 48,
+    "rear": 46
+  },
+  "body_difference": 1064
+}

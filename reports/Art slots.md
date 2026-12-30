@@ -264,63 +264,63 @@ One named skill that belongs to one foe (`www/sigs.js`). Shown on the person's p
 | `skill/sig-c_farmer.png` | Bull Rush | anyone who is a farmer | They come at you three times. | yes |
 | `skill/sig-c_any.png` | All In | anyone who is a person without a calling | They come at you three times. | yes |
 
-## Inside a gate and a duel: style pending, do not draw yet
+## Arena logical visual coverage (separate from skill/item counts)
 
-Everything in the arena is drawn in code as plain shapes. The owner has said the art style of gates and battles may change, so these names are set aside and nothing should be made for them until the style is settled. They are not counted above.
+The optional illustrated combat mode uses packed animated art, not duplicate one-off static files at the historical logical names. Gift cards use existing skill icons or six new icons and are available in either render mode. The table maps each logical slot to actual physical files; pending rows retain native fallback.
 
-| File | What it is |
-|---|---|
-| `gate/player.png` | You, seen from above |
-| `gate/duellist.png` | A person fought in single combat, seen from above |
-| `gate/companion.png` | A companion beside you |
-| `gate/enemy-grunt.png` | Enemy kind: grunt |
-| `gate/enemy-fast.png` | Enemy kind: fast |
-| `gate/enemy-brute.png` | Enemy kind: brute |
-| `gate/enemy-spit.png` | Enemy kind: spit |
-| `gate/enemy-dash.png` | Enemy kind: dash |
-| `gate/enemy-elite.png` | Enemy kind: elite |
-| `gate/enemy-boss.png` | Enemy kind: boss |
-| `gate/lord-gate-warden.png` | Gate lord: Gate Warden |
-| `gate/lord-bonewood-stag.png` | Gate lord: Bonewood Stag |
-| `gate/lord-drowned-choir.png` | Gate lord: Drowned Choir |
-| `gate/lord-lantern-eater.png` | Gate lord: Lantern Eater |
-| `gate/lord-salt-wyrm.png` | Gate lord: Salt Wyrm |
-| `gate/lord-ash-hound.png` | Gate lord: Ash Hound |
-| `gate/lord-rust-paladin.png` | Gate lord: Rust Paladin |
-| `gate/lord-mirror-fiend.png` | Gate lord: Mirror Fiend |
-| `gate/lord-carrion-saint.png` | Gate lord: Carrion Saint |
-| `gate/lord-thousand-eyed-toad.png` | Gate lord: Thousand-Eyed Toad |
-| `gate/lord-glass-serpent.png` | Gate lord: Glass Serpent |
-| `gate/lord-night-gardener.png` | Gate lord: Night Gardener |
-| `gate/lord-marrow-colossus.png` | Gate lord: Marrow Colossus |
-| `gate/lord-laughing-tide.png` | Gate lord: Laughing Tide |
-| `gate/lord-heart.png` | The Heart of the Gate |
-| `gate/gift-might.png` | Gift: Might. Your blows and skills hit 20% harder |
-| `gate/gift-haste.png` | Gift: Quick hands. You strike 12% more often |
-| `gate/gift-reach.png` | Gift: Long reach. Everything you do reaches 15% further |
-| `gate/gift-swift.png` | Gift: Fleet. You move 10% faster |
-| `gate/gift-vigor.png` | Gift: Vigour. Health +20%, and you are healed that much |
-| `gate/gift-mend.png` | Gift: Second breath. You mend every second, once four seconds have passed without being hit |
-| `gate/gift-magnet.png` | Gift: Gathering. Shards come to you from further away |
-| `gate/gift-guard.png` | Gift: Thick hide. Blows hurt 8% less |
-| `gate/gift-keen.png` | Gift: Keen eye. Critical hits +10%, and they hit harder |
-| `gate/gift-multi.png` | Gift: Twin stroke. Your weapon strikes once more each time |
-| `gate/gift-orbit.png` | Gift: Circling blades. A blade circles you and cuts what it touches. One more each level |
-| `gate/gift-storm.png` | Gift: Calling storm. Lightning falls on something near you. One more bolt each level |
-| `gate/gift-nova.png` | Gift: Winter ring. A ring of cold bursts from you, hurting and slowing |
-| `gate/gift-arcane.png` | Gift: Open channels. Your battle skills come 15% sooner |
-| `gate/pair-tempest.png` | Pairing: Tempest. Every bolt leaps on to a second enemy |
-| `gate/pair-wheel.png` | Pairing: Great wheel. Your blades turn twice as fast and cut twice as deep |
-| `gate/pair-winter.png` | Pairing: Deep winter. The ring comes twice as often, and each one mends you |
-| `gate/pair-reaper.png` | Pairing: Reaping. Blows hit twice as hard against anything under a third of its health |
-| `gate/pair-bulwark.png` | Pairing: Bulwark. When you are hurt, the blow bursts back at everything near you |
+| Logical slot | What it is | Actual art (representative atlas or alias) | Status |
+|---|---|---|---|
+| `gate/player.png` | You, generic weapon families | `combat/directional-front-red.png`, `combat/directional-rear-red.png` | illustrated |
+| `gate/duellist.png` | Named human duellist; nonhuman/unknown retains fallback | `combat/directional-front-red.png`, `combat/directional-rear-red.png` | illustrated |
+| `gate/companion.png` | Named companion, role-specific art | `combat/ranged-bow-front-red.png`, `combat/ranged-staff-front-red.png`, `combat/ranged-wand-front-red.png` | illustrated |
+| `gate/enemy-grunt.png` | Enemy kind: grunt | `combat/grunt-front.png`, `combat/grunt-rear.png` | illustrated |
+| `gate/enemy-fast.png` | Enemy kind: fast | `combat/fast-front.png`, `combat/fast-rear.png` | illustrated |
+| `gate/enemy-brute.png` | Enemy kind: brute | `combat/brute-front.png`, `combat/brute-rear.png` | illustrated |
+| `gate/enemy-spit.png` | Enemy kind: spit | `combat/spit-front.png`, `combat/spit-rear.png` | illustrated |
+| `gate/enemy-dash.png` | Enemy kind: dash | `combat/dash-front.png`, `combat/dash-rear.png` | illustrated |
+| `gate/enemy-elite.png` | Enemy kind: elite | `combat/elite-front.png`, `combat/elite-rear.png` | illustrated |
+| `gate/enemy-boss.png` | Enemy kind: boss, exact named models; unknown entities retain glyph | `combat/boss-portcullis-front.png`, `combat/boss-breathin-front.png` | illustrated |
+| `gate/lord-gate-warden.png` | Gate lord: Gate Warden | `combat/boss-portcullis-front.png`, `combat/boss-portcullis-rear.png` | illustrated |
+| `gate/lord-bonewood-stag.png` | Gate lord: Bonewood Stag | `combat/boss-antler-front.png`, `combat/boss-antler-rear.png` | illustrated |
+| `gate/lord-drowned-choir.png` | Gate lord: Drowned Choir | `combat/boss-lastverse-front.png`, `combat/boss-lastverse-rear.png` | illustrated |
+| `gate/lord-lantern-eater.png` | Gate lord: Lantern Eater | `combat/boss-lightsout-front.png`, `combat/boss-lightsout-rear.png` | illustrated |
+| `gate/lord-salt-wyrm.png` | Gate lord: Salt Wyrm | `combat/boss-brine-front.png`, `combat/boss-brine-rear.png` | illustrated |
+| `gate/lord-ash-hound.png` | Gate lord: Ash Hound | `combat/boss-toground-front.png`, `combat/boss-toground-rear.png` | illustrated |
+| `gate/lord-rust-paladin.png` | Gate lord: Rust Paladin | `combat/boss-oathiron-front.png`, `combat/boss-oathiron-rear.png` | illustrated |
+| `gate/lord-mirror-fiend.png` | Gate lord: Mirror Fiend | `combat/boss-secondself-front.png`, `combat/boss-secondself-rear.png` | illustrated |
+| `gate/lord-carrion-saint.png` | Gate lord: Carrion Saint | `combat/boss-flies-front.png`, `combat/boss-flies-rear.png` | illustrated |
+| `gate/lord-thousand-eyed-toad.png` | Gate lord: Thousand-Eyed Toad | `combat/boss-everyeye-front.png`, `combat/boss-everyeye-rear.png` | illustrated |
+| `gate/lord-glass-serpent.png` | Gate lord: Glass Serpent | `combat/boss-shatter-front.png`, `combat/boss-shatter-rear.png` | illustrated |
+| `gate/lord-night-gardener.png` | Gate lord: Night Gardener | `combat/boss-planting-front.png`, `combat/boss-planting-rear.png` | illustrated |
+| `gate/lord-marrow-colossus.png` | Gate lord: Marrow Colossus | `combat/boss-footfall-front.png`, `combat/boss-footfall-rear.png` | illustrated |
+| `gate/lord-laughing-tide.png` | Gate lord: Laughing Tide | `combat/boss-undertow-front.png`, `combat/boss-undertow-rear.png` | illustrated |
+| `gate/lord-heart.png` | The Heart of the Gate | `combat/boss-breathin-front.png`, `combat/boss-breathin-rear.png` | illustrated |
+| `gate/gift-might.png` | Gift: Might. Your blows and skills hit 20% harder | `skill/smite.png` | illustrated |
+| `gate/gift-haste.png` | Gift: Quick hands. You strike 12% more often | `skill/frenzy.png` | illustrated |
+| `gate/gift-reach.png` | Gift: Long reach. Everything you do reaches 15% further | `skill/rlance.png` | illustrated |
+| `gate/gift-swift.png` | Gift: Fleet. You move 10% faster | `skill/step.png` | illustrated |
+| `gate/gift-vigor.png` | Gift: Vigour. Health +20%, and you are healed that much | `gate/gift-vigor.png` | illustrated |
+| `gate/gift-mend.png` | Gift: Second breath. You mend every second, once four seconds have passed without being hit | `skill/mend.png` | illustrated |
+| `gate/gift-magnet.png` | Gift: Gathering. Shards come to you from further away | `gate/gift-magnet.png` | illustrated |
+| `gate/gift-guard.png` | Gift: Thick hide. Blows hurt 8% less | `skill/iron.png` | illustrated |
+| `gate/gift-keen.png` | Gift: Keen eye. Critical hits +10%, and they hit harder | `skill/mark.png` | illustrated |
+| `gate/gift-multi.png` | Gift: Twin stroke. Your weapon strikes once more each time | `gate/gift-multi.png` | illustrated |
+| `gate/gift-orbit.png` | Gift: Circling blades. A blade circles you and cuts what it touches. One more each level | `skill/whirl.png` | illustrated |
+| `gate/gift-storm.png` | Gift: Calling storm. Lightning falls on something near you. One more bolt each level | `skill/storm.png` | illustrated |
+| `gate/gift-nova.png` | Gift: Winter ring. A ring of cold bursts from you, hurting and slowing | `skill/winter.png` | illustrated |
+| `gate/gift-arcane.png` | Gift: Open channels. Your battle skills come 15% sooner | `skill/spark.png` | illustrated |
+| `gate/pair-tempest.png` | Pairing: Tempest. Every bolt leaps on to a second enemy | `skill/chain.png` | illustrated |
+| `gate/pair-wheel.png` | Pairing: Great wheel. Your blades turn twice as fast and cut twice as deep | `gate/pair-wheel.png` | illustrated |
+| `gate/pair-winter.png` | Pairing: Deep winter. The ring comes twice as often, and each one mends you | `gate/pair-winter.png` | illustrated |
+| `gate/pair-reaper.png` | Pairing: Reaping. Blows hit twice as hard against anything under a third of its health | `skill/exec.png` | illustrated |
+| `gate/pair-bulwark.png` | Pairing: Bulwark. When you are hurt, the blow bursts back at everything near you | `gate/pair-bulwark.png` | illustrated |
 
 ## In battle
 
-The 3D figure of the player already shows the kind of weapon and armour worn (sword, spear, daggers, bow or staff; plate, scale, mail, leather, robe or wrap) and tints the weapon by rarity. That needs no pictures. Relics use the shape of their kind.
+Existing 3D fallback remains optional. Illustrated combat (experimental) maps real troop IDs to reuseable animated weapon families and creature atlases in art/combat; see ART.md and the 2D brief. Exact character shape/gear mapping remains work in progress.
 
 ## Reserved, not shown yet
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**288 of 288 slots drawn.** 44 more are set aside as style pending.
+**288 of 288 slots drawn.** 44 logical arena slots mapped to real art, 0 still pending (separate from above).

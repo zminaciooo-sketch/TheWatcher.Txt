@@ -1,0 +1,17 @@
+# Gate gift cards and pairing artwork (P14)
+
+The 19 registered style-pending gate gift logical slots (reports/Art slots.md) now have explicit renderer mappings: all 14 current `SVU` base gifts and all five `SVE` pairings. `gift-card-registry.csv` maps each exact identifier/name/logical slot to its actual physical art path. Thirteen maps re-use approved existing skill motifs directly, keeping only one physical bitmap; six genuine gaps get new icons in `www/art/gate`: Gathering shards, Twin stroke paired steel blades, Vigour heart, Great wheel doubled orbital steel, Deep winter frost ring with healing light, Bulwark shield shockwave. Generated one 3×2 source atlas, exact prompt and extraction script included; 256px dark-background RGB like existing skills. No additional credits purchased. No duplicate existing icon files.
+
+## Renderer and fallback
+
+Visual-only surgical changes to `www/surv.js`: `SV_GIFT_ART` maps the real IDs, `svGiftArt` returns role-specific existing art for named buddy gifts (aim→volley; fire→ember; care→aegis). Actual individual companion names/descriptions remain unchanged; no individualized artwork is claimed. `svGiftIcon` renders a simple decorative SVG while the real `artImg` loader loads; callback only paints that still-connected icon and never rebuilds the panel or mutates gameplay. Art is optional and appears on both original and illustrated gate renderer settings. Missing/unregistered art preserves text, click target and visible SVG fallback. All 19 mapped keys use the actual shared lazy loader/manifest. Existing gate progression, gift grades/caps, eligibility, rank, pairing text, choice/reroll/buttons, keyboard and native effects remain authoritative. New mobile grid keeps 48px motif and untouched card copy, desktop 54px. All icons decorative (aria-hidden); text remains accessible.
+
+## Actual game verification
+
+`CHROMIUM=/path/to/chromium node tools/combat-visual-pilot/gate-gifts/prove-gift-cards.js` loads actual native game, opens real gate with experimental combat OFF, then renders all 19 registered cards in actual panel. 19/19 icons loaded, all labels/descriptions present. 360×740 mobile layout: no horizontal overflow (336 client/scroll), 48px icons, three 109.5px non-overlapping cards, reroll visible; 960×520 desktop reviewed. Named buddy role cards preserved and loaded. Explicitly unavailable Gathering image showed native button/text and visible SVG fallback, restored correctly. Actual Vigour click increased MHP and HP by native +20% and rank1; actual rank3 Storm+Keen offered Tempest first, clicking it preserved native ring, ranks and phase; actual reroll decremented allowance 2→1 and offered three other gifts. Zero JS errors. See JSON/screenshots. Physical Android untested; browser dimensions only.
+
+## Merge
+
+Copy six www/art/gate PNGs, this complete tools/combat-visual-pilot/gate-gifts directory, and surgical patch to latest www/surv.js, preserving all other gate/duel/hero changes. Regenerate latest manifest/cache. Do not copy stale manifest or count 13 reused aliases as missing, duplicated or newly generated files. No gameplay or save formats changed.
+
+Existing native stand-in gate-sim.js also completed a rank0 gate at ratio0.7 with three companions, won at level23 and took the actual Tempest pairing. This single stochastic run is a smoke regression, not a balance result. See native-gate-sim-result.jsonl.

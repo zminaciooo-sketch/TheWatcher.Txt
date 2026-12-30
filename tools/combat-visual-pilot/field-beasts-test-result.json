@@ -1,0 +1,54 @@
+{
+  "fixture": {
+    "actors": 201,
+    "kinds": {
+      "m1": 40,
+      "m2": 40,
+      "m3": 40,
+      "m4": 40,
+      "m5": 40
+    }
+  },
+  "initial": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "active": {
+    "melee": 62,
+    "magic": 4,
+    "maxMelee": 62,
+    "maxMagic": 4,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    },
+    "beastAttack": 66
+  },
+  "postload": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "assetRequests": [
+    "grunt-front.png",
+    "field-wraith-front.png",
+    "field-hound-front.png",
+    "fast-front.png",
+    "brute-front.png",
+    "brute-rear.png",
+    "fast-rear.png",
+    "field-hound-rear.png",
+    "grunt-rear.png",
+    "field-wraith-rear.png"
+  ],
+  "errors": []
+}

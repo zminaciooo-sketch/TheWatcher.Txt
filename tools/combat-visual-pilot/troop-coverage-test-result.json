@@ -1,0 +1,939 @@
+{
+  "audit": {
+    "troopCount": 67,
+    "mapped": 67,
+    "uniqueDecoded": 60,
+    "missing": [],
+    "bad": [],
+    "unsupportedBoss": true,
+    "rows": [
+      {
+        "id": "a1",
+        "name": "Ashen Novice",
+        "type": "spr",
+        "tier": 1,
+        "keys": [
+          "levy-spear-rear-red",
+          "levy-spear-front-red",
+          "levy-spear-rear-blue",
+          "levy-spear-front-blue"
+        ]
+      },
+      {
+        "id": "a2",
+        "name": "Spellblade",
+        "type": "inf",
+        "tier": 2,
+        "keys": [
+          "levy-sword-rear-red",
+          "levy-sword-front-red",
+          "levy-sword-rear-blue",
+          "levy-sword-front-blue"
+        ]
+      },
+      {
+        "id": "a2b",
+        "name": "Acolyte",
+        "type": "mag",
+        "tier": 2,
+        "keys": [
+          "ranged-staff-rear-red",
+          "ranged-staff-front-red",
+          "ranged-staff-rear-blue",
+          "ranged-staff-front-blue"
+        ]
+      },
+      {
+        "id": "a3",
+        "name": "Wardblade",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "a3b",
+        "name": "Adept",
+        "type": "mag",
+        "tier": 3,
+        "keys": [
+          "ranged-staff-rear-red",
+          "ranged-staff-front-red",
+          "ranged-staff-rear-blue",
+          "ranged-staff-front-blue"
+        ]
+      },
+      {
+        "id": "a4",
+        "name": "Ashen Warden",
+        "type": "inf",
+        "tier": 4,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "a4b",
+        "name": "Magister",
+        "type": "mag",
+        "tier": 4,
+        "keys": [
+          "ranged-staff-rear-red",
+          "ranged-staff-front-red",
+          "ranged-staff-rear-blue",
+          "ranged-staff-front-blue"
+        ]
+      },
+      {
+        "id": "a5b",
+        "name": "Archmagister",
+        "type": "mag",
+        "tier": 5,
+        "keys": [
+          "ranged-staff-rear-red",
+          "ranged-staff-front-red",
+          "ranged-staff-rear-blue",
+          "ranged-staff-front-blue"
+        ]
+      },
+      {
+        "id": "b1",
+        "name": "Looter",
+        "type": "inf",
+        "tier": 1,
+        "keys": [
+          "levy-sword-rear-red",
+          "levy-sword-front-red",
+          "levy-sword-rear-blue",
+          "levy-sword-front-blue"
+        ]
+      },
+      {
+        "id": "b2",
+        "name": "Forest Bandit",
+        "type": "arc",
+        "tier": 2,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "b2m",
+        "name": "Mountain Reaver",
+        "type": "inf",
+        "tier": 2,
+        "keys": [
+          "levy-sword-rear-red",
+          "levy-sword-front-red",
+          "levy-sword-rear-blue",
+          "levy-sword-front-blue"
+        ]
+      },
+      {
+        "id": "b3",
+        "name": "Sea Raider",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "b3c",
+        "name": "Brigand Rider",
+        "type": "cav",
+        "tier": 3,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "b4",
+        "name": "Bandit Chief",
+        "type": "inf",
+        "tier": 4,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "c1",
+        "name": "Halvern Levy",
+        "type": "spr",
+        "tier": 1,
+        "keys": [
+          "levy-spear-rear-red",
+          "levy-spear-front-red",
+          "levy-spear-rear-blue",
+          "levy-spear-front-blue"
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Footman",
+        "type": "inf",
+        "tier": 2,
+        "keys": [
+          "levy-sword-rear-red",
+          "levy-sword-front-red",
+          "levy-sword-rear-blue",
+          "levy-sword-front-blue"
+        ]
+      },
+      {
+        "id": "c2b",
+        "name": "Bowman",
+        "type": "arc",
+        "tier": 2,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Man-at-Arms",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "c3b",
+        "name": "Longbowman",
+        "type": "arc",
+        "tier": 3,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "c3c",
+        "name": "Squire",
+        "type": "cav",
+        "tier": 3,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "c4",
+        "name": "Crown Sergeant",
+        "type": "inf",
+        "tier": 4,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "c4b",
+        "name": "Royal Marksman",
+        "type": "arc",
+        "tier": 4,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "c4c",
+        "name": "Knight",
+        "type": "cav",
+        "tier": 4,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "c5",
+        "name": "Crown Guard",
+        "type": "inf",
+        "tier": 5,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "c5c",
+        "name": "Knight of the Crown",
+        "type": "cav",
+        "tier": 5,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "d1",
+        "name": "Pilgrim",
+        "type": "spr",
+        "tier": 1,
+        "keys": [
+          "levy-spear-rear-red",
+          "levy-spear-front-red",
+          "levy-spear-rear-blue",
+          "levy-spear-front-blue"
+        ]
+      },
+      {
+        "id": "d2",
+        "name": "Lay Brother",
+        "type": "spr",
+        "tier": 2,
+        "keys": [
+          "levy-spear-rear-red",
+          "levy-spear-front-red",
+          "levy-spear-rear-blue",
+          "levy-spear-front-blue"
+        ]
+      },
+      {
+        "id": "d2b",
+        "name": "Chorister",
+        "type": "mag",
+        "tier": 2,
+        "keys": [
+          "ranged-staff-rear-red",
+          "ranged-staff-front-red",
+          "ranged-staff-rear-blue",
+          "ranged-staff-front-blue"
+        ]
+      },
+      {
+        "id": "d3",
+        "name": "Halberdier",
+        "type": "spr",
+        "tier": 3,
+        "keys": [
+          "line-halberd-rear-red",
+          "line-halberd-front-red",
+          "line-halberd-rear-blue",
+          "line-halberd-front-blue"
+        ]
+      },
+      {
+        "id": "d3b",
+        "name": "Cantor",
+        "type": "mag",
+        "tier": 3,
+        "keys": [
+          "ranged-staff-rear-red",
+          "ranged-staff-front-red",
+          "ranged-staff-rear-blue",
+          "ranged-staff-front-blue"
+        ]
+      },
+      {
+        "id": "d3c",
+        "name": "Templar",
+        "type": "cav",
+        "tier": 3,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "d4",
+        "name": "Dawn Sentinel",
+        "type": "spr",
+        "tier": 4,
+        "keys": [
+          "spear-rear-red",
+          "spear-front-red",
+          "spear-rear-blue",
+          "spear-front-blue"
+        ]
+      },
+      {
+        "id": "d4c",
+        "name": "Dawn Templar",
+        "type": "cav",
+        "tier": 4,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "d5c",
+        "name": "Paladin",
+        "type": "cav",
+        "tier": 5,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "f1",
+        "name": "Peasant",
+        "type": "spr",
+        "tier": 1,
+        "keys": [
+          "levy-spear-rear-red",
+          "levy-spear-front-red",
+          "levy-spear-rear-blue",
+          "levy-spear-front-blue"
+        ]
+      },
+      {
+        "id": "f2",
+        "name": "Militia",
+        "type": "spr",
+        "tier": 2,
+        "keys": [
+          "levy-spear-rear-red",
+          "levy-spear-front-red",
+          "levy-spear-rear-blue",
+          "levy-spear-front-blue"
+        ]
+      },
+      {
+        "id": "f2b",
+        "name": "Hunter",
+        "type": "arc",
+        "tier": 2,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "f3",
+        "name": "Pikeman",
+        "type": "spr",
+        "tier": 3,
+        "keys": [
+          "spear-rear-red",
+          "spear-front-red",
+          "spear-rear-blue",
+          "spear-front-blue"
+        ]
+      },
+      {
+        "id": "f3b",
+        "name": "Ranger",
+        "type": "arc",
+        "tier": 3,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "f3c",
+        "name": "Outrider",
+        "type": "cav",
+        "tier": 3,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      },
+      {
+        "id": "f4",
+        "name": "Free Sergeant",
+        "type": "inf",
+        "tier": 4,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "h1",
+        "name": "Cutpurse",
+        "type": "inf",
+        "tier": 1,
+        "keys": [
+          "melee-dagger-rear-red",
+          "melee-dagger-front-red",
+          "melee-dagger-rear-blue",
+          "melee-dagger-front-blue"
+        ]
+      },
+      {
+        "id": "h2",
+        "name": "Knife",
+        "type": "inf",
+        "tier": 2,
+        "keys": [
+          "melee-dagger-rear-red",
+          "melee-dagger-front-red",
+          "melee-dagger-rear-blue",
+          "melee-dagger-front-blue"
+        ]
+      },
+      {
+        "id": "h2b",
+        "name": "Slinger",
+        "type": "arc",
+        "tier": 2,
+        "keys": [
+          "ranged-sling-rear-red",
+          "ranged-sling-front-red",
+          "ranged-sling-rear-blue",
+          "ranged-sling-front-blue"
+        ]
+      },
+      {
+        "id": "h3",
+        "name": "Shadowblade",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "h3b",
+        "name": "Hollow Marksman",
+        "type": "arc",
+        "tier": 3,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "h4",
+        "name": "Nightblade",
+        "type": "inf",
+        "tier": 4,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "h4b",
+        "name": "Deadeye",
+        "type": "arc",
+        "tier": 4,
+        "keys": [
+          "ranged-bow-rear-red",
+          "ranged-bow-front-red",
+          "ranged-bow-rear-blue",
+          "ranged-bow-front-blue"
+        ]
+      },
+      {
+        "id": "m1",
+        "name": "Gate-spawn",
+        "type": "mon",
+        "tier": 1,
+        "keys": [
+          "grunt-rear",
+          "grunt-front",
+          "grunt-rear",
+          "grunt-front"
+        ]
+      },
+      {
+        "id": "m2",
+        "name": "Ash Hound",
+        "type": "mon",
+        "tier": 2,
+        "keys": [
+          "field-hound-rear",
+          "field-hound-front",
+          "field-hound-rear",
+          "field-hound-front"
+        ]
+      },
+      {
+        "id": "m3",
+        "name": "Bone Stalker",
+        "type": "mon",
+        "tier": 3,
+        "keys": [
+          "fast-rear",
+          "fast-front",
+          "fast-rear",
+          "fast-front"
+        ]
+      },
+      {
+        "id": "m4",
+        "name": "Lantern Wraith",
+        "type": "mag",
+        "tier": 4,
+        "keys": [
+          "field-wraith-rear",
+          "field-wraith-front",
+          "field-wraith-rear",
+          "field-wraith-front"
+        ]
+      },
+      {
+        "id": "m5",
+        "name": "Marrow Brute",
+        "type": "mon",
+        "tier": 5,
+        "keys": [
+          "brute-rear",
+          "brute-front",
+          "brute-rear",
+          "brute-front"
+        ]
+      },
+      {
+        "id": "r1",
+        "name": "Red Recruit",
+        "type": "inf",
+        "tier": 1,
+        "keys": [
+          "levy-sword-rear-red",
+          "levy-sword-front-red",
+          "levy-sword-rear-blue",
+          "levy-sword-front-blue"
+        ]
+      },
+      {
+        "id": "r2",
+        "name": "Sellsword",
+        "type": "inf",
+        "tier": 2,
+        "keys": [
+          "levy-sword-rear-red",
+          "levy-sword-front-red",
+          "levy-sword-rear-blue",
+          "levy-sword-front-blue"
+        ]
+      },
+      {
+        "id": "r2b",
+        "name": "Crossbowman",
+        "type": "arc",
+        "tier": 2,
+        "keys": [
+          "ranged-crossbow-rear-red",
+          "ranged-crossbow-front-red",
+          "ranged-crossbow-rear-blue",
+          "ranged-crossbow-front-blue"
+        ]
+      },
+      {
+        "id": "r3",
+        "name": "Red Veteran",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "r3b",
+        "name": "Arbalist",
+        "type": "arc",
+        "tier": 3,
+        "keys": [
+          "ranged-crossbow-rear-red",
+          "ranged-crossbow-front-red",
+          "ranged-crossbow-rear-blue",
+          "ranged-crossbow-front-blue"
+        ]
+      },
+      {
+        "id": "r3c",
+        "name": "Lancer",
+        "type": "cav",
+        "tier": 3,
+        "keys": [
+          "mounted-lance-rear-red",
+          "mounted-lance-front-red",
+          "mounted-lance-rear-blue",
+          "mounted-lance-front-blue"
+        ]
+      },
+      {
+        "id": "r4",
+        "name": "Red Guard",
+        "type": "inf",
+        "tier": 4,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "r4b",
+        "name": "Siege Arbalist",
+        "type": "arc",
+        "tier": 4,
+        "keys": [
+          "ranged-crossbow-rear-red",
+          "ranged-crossbow-front-red",
+          "ranged-crossbow-rear-blue",
+          "ranged-crossbow-front-blue"
+        ]
+      },
+      {
+        "id": "r4c",
+        "name": "Red Lancer",
+        "type": "cav",
+        "tier": 4,
+        "keys": [
+          "mounted-lance-rear-red",
+          "mounted-lance-front-red",
+          "mounted-lance-rear-blue",
+          "mounted-lance-front-blue"
+        ]
+      },
+      {
+        "id": "r5",
+        "name": "Banner Champion",
+        "type": "inf",
+        "tier": 5,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "sh",
+        "name": "Shade",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "field-shade-rear",
+          "field-shade-front",
+          "field-shade-rear",
+          "field-shade-front"
+        ]
+      },
+      {
+        "id": "x2",
+        "name": "Hired Crossbow",
+        "type": "arc",
+        "tier": 2,
+        "keys": [
+          "ranged-crossbow-rear-red",
+          "ranged-crossbow-front-red",
+          "ranged-crossbow-rear-blue",
+          "ranged-crossbow-front-blue"
+        ]
+      },
+      {
+        "id": "x3",
+        "name": "Sworn Sword",
+        "type": "inf",
+        "tier": 3,
+        "keys": [
+          "directional-rear-red",
+          "directional-front-red",
+          "directional-rear-blue",
+          "directional-front-blue"
+        ]
+      },
+      {
+        "id": "x3c",
+        "name": "Hedge Knight",
+        "type": "cav",
+        "tier": 3,
+        "keys": [
+          "mounted-sword-rear-red",
+          "mounted-sword-front-red",
+          "mounted-sword-rear-blue",
+          "mounted-sword-front-blue"
+        ]
+      }
+    ]
+  },
+  "fixture": {
+    "actors": 201,
+    "kinds": {
+      "h2b": 80,
+      "sh": 80
+    }
+  },
+  "initial": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "active": {
+    "melee": 10,
+    "physicalShots": 27,
+    "maxMelee": 46,
+    "maxPhysicalShots": 79,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    },
+    "mixedAttack": 36
+  },
+  "postload": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "fallback": {
+    "fallback": 40,
+    "restored": true,
+    "unchanged": true
+  },
+  "cacheBefore": {
+    "loaded": 61,
+    "estimatedBytes": 93634560,
+    "cap": 58720256,
+    "evicted": 0
+  },
+  "cacheAfter": {
+    "loaded": 39,
+    "estimatedBytes": 57950208,
+    "cap": 58720256,
+    "evicted": 22,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "assetRequests": [
+    "levy-spear-rear-red.png",
+    "levy-spear-front-red.png",
+    "levy-spear-rear-blue.png",
+    "levy-spear-front-blue.png",
+    "levy-sword-rear-red.png",
+    "levy-sword-front-red.png",
+    "levy-sword-rear-blue.png",
+    "levy-sword-front-blue.png",
+    "ranged-staff-rear-red.png",
+    "ranged-staff-front-red.png",
+    "ranged-staff-rear-blue.png",
+    "ranged-staff-front-blue.png",
+    "directional-rear-red.png",
+    "directional-front-red.png",
+    "directional-rear-blue.png",
+    "directional-front-blue.png",
+    "ranged-bow-rear-red.png",
+    "ranged-bow-front-red.png",
+    "ranged-bow-rear-blue.png",
+    "ranged-bow-front-blue.png",
+    "mounted-sword-rear-red.png",
+    "mounted-sword-front-red.png",
+    "mounted-sword-rear-blue.png",
+    "mounted-sword-front-blue.png",
+    "line-halberd-rear-red.png",
+    "line-halberd-front-red.png",
+    "line-halberd-rear-blue.png",
+    "line-halberd-front-blue.png",
+    "spear-rear-red.png",
+    "spear-front-red.png",
+    "spear-rear-blue.png",
+    "spear-front-blue.png",
+    "melee-dagger-rear-red.png",
+    "melee-dagger-front-red.png",
+    "melee-dagger-rear-blue.png",
+    "melee-dagger-front-blue.png",
+    "ranged-sling-rear-red.png",
+    "ranged-sling-front-red.png",
+    "ranged-sling-rear-blue.png",
+    "ranged-sling-front-blue.png",
+    "grunt-rear.png",
+    "grunt-front.png",
+    "field-hound-rear.png",
+    "field-hound-front.png",
+    "fast-rear.png",
+    "fast-front.png",
+    "field-wraith-rear.png",
+    "field-wraith-front.png",
+    "brute-rear.png",
+    "brute-front.png",
+    "ranged-crossbow-rear-red.png",
+    "ranged-crossbow-front-red.png",
+    "ranged-crossbow-rear-blue.png",
+    "ranged-crossbow-front-blue.png",
+    "mounted-lance-rear-red.png",
+    "mounted-lance-front-red.png",
+    "mounted-lance-rear-blue.png",
+    "mounted-lance-front-blue.png",
+    "field-shade-rear.png",
+    "field-shade-front.png",
+    "identity-directional-rear.png"
+  ],
+  "errors": []
+}

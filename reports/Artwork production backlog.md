@@ -494,5 +494,5 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - Existing title, active scenes, map icons, troop cards and battle ground: already shipped per ART.md.
 - Victory, defeat and captive banners: reserved; do not generate unless used.
 - Element and synergy icon slots are reserved, not currently shown; see Art slots.md.
-- Named cast appearance presets, guilds, settlement tiles and gate enemies: review latest handoff and renderer for registered slots before creating; not counted as production-ready. Active 2D rig-based combat art is tracked separately in reports/2D combat art and animation brief.md; gate style-pending slots remain excluded until specifications are agreed.
+- Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications.
 - Optional tint masks beyond required iris and cloth pairs depend on the chosen art and renderer.

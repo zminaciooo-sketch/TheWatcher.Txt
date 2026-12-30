@@ -1,0 +1,170 @@
+{
+  "types": {
+    "secondself": {
+      "name": "Mirror Fiend",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "flies": {
+      "name": "Carrion Saint",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "planting": {
+      "name": "Night Gardener",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "footfall": {
+      "name": "Marrow Colossus",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    }
+  },
+  "anchor": [
+    80,
+    116
+  ],
+  "cell": 160,
+  "cols": 4,
+  "offset": {
+    "idle": 0,
+    "walk": 8,
+    "attack": 20
+  },
+  "limits": "test-only; no actual gate renderer integration; mirrored opposite diagonals",
+  "sourceRowBoundaries": [
+    0,
+    272,
+    628,
+    891,
+    1254
+  ],
+  "frames": 256,
+  "globallyDistinct": 196,
+  "borderClear": true,
+  "exactDimensions": [
+    640,
+    1280
+  ],
+  "decodedFrames": 256,
+  "borderMaxAlpha": 0,
+  "visibleAlphaRange": [
+    3733,
+    6171
+  ],
+  "visualReview": "front/rear motion and prior slate floor art contrast checked; actual alpha gutters located",
+  "video": {
+    "duration": 4.8,
+    "resolution": [
+      960,
+      560
+    ],
+    "audio": false,
+    "drawOnly": true
+  }
+}
