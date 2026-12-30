@@ -5,7 +5,14 @@ const ERA=[1,1.8,3.2,5.5,9],eraMul=()=>ERA[(S.p?S.p.tier:1)-1],foeMul=()=>[.85,1
 const SCN={town:['town','#f3d9a4','#d99a62','#6b4a36'],castle:['castle','#c9d3dc','#8794a3','#414a55'],village:['village','#f4e2ae','#b5c273','#55652f'],tower:['tower','#4a3d6e','#231d3a','#0f0b1c'],camp:['camp','#39406a','#1d2140','#0d0f1e'],
  tavern:['town','#3a2a3e','#7a4a2e','#2a1a14'],market:['town','#f6e3b4','#e0a868','#6b4a36'],arena:['castle','#f0cf90','#c98a5a','#5a3a2a'],temple:['tower','#f4ecd0','#c9b98a','#6a5f45'],hall:['castle','#5a4636','#3a2a20','#1c130b'],alley:['town','#1f2438','#2c2a3a','#0f0e16'],
  siege:['castle','#e8a060','#a8402a','#2a1410'],field:['field','#cfe0e8','#8fa86a','#4a5a2e'],victory:['field','#f6dc9a','#d9a850','#5a4a22'],defeat:['field','#8a8e96','#5a5e62','#2a2c2e'],captive:['castle','#2a2c36','#1a1c24','#0c0d12'],gate:['tower','#5a1a2a','#2a0a18','#12040a']};
-function sceneArt(key){const u=artUrl('scene/'+key);if(u)return`<div class="scene" style="background-image:url(${u})"></div>`;const[k,a,b2,c]=SCN[key]||SCN.field,
+/* Short-screen crops keep each subject in sight without changing the full banner. */
+const SCENE_FOCUS={alley:20,arena:17,camp:30,castle:37,field:43,gate:50,hall:34,market:21,siege:19,tavern:43,temple:23,tower:35,town:39,village:34,
+ 'castle-armoury':52,'castle-chapel':58,'castle-stables':32,'castle-table':49,'castle-watch':26,'castle-yard':38,
+ 'tavern-merry':26,'tavern-old':21,'tavern-quiet':25,'tavern-rough':36,'tavern-sharp':27,
+ 'town-book':55,'town-charm':55,'town-grain':59,'town-herb':58,'town-loom':55,'town-salt':58,'town-smith':55,
+ 'village-bees':44,'village-charcoal':59,'village-hops':58,'village-horses':40,'village-orchard':51,'village-river':60,'village-sheep':57,'village-shrine':38};
+function scenePicture(key){const u=artUrl('scene/'+key);return u?`<div class="scene" style="background-image:url(${u});--scene-focus:${SCENE_FOCUS[key]??50}%"></div>`:''}
+function sceneArt(key){const picture=scenePicture(key);if(picture)return picture;const[k,a,b2,c]=SCN[key]||SCN.field,
  sil={town:'M0 150V96h28V78l14-16 14 16v18h20V60l12-18 12 18v36h22V84h30v-30l16-22 16 22v30h26V70l12-14 12 14v26h30V88l14-14 14 14v8h40V66l10-18 10 18v30h48v54Z',
   castle:'M0 150v-40h60V58h-8V44h10v8h10v-8h10v8h10v-8h10v14h-8v20h70V40h-8V24h10v8h12v-8h12v8h12v-8h10v16h-8v38h70V58h-8V44h10v8h10v-8h10v8h10v-8h10v14h-8v52h60v40Z',
   village:'M0 150v-30h40v-22l24-18 24 18v22h36v-16l18-14 18 14v16h50v-26l26-20 26 20v26h40v-14l16-12 16 12v14h66v30Z',

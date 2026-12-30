@@ -89,7 +89,7 @@ A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=t
   else if(k==='races'){const bet=G(30);if(!pay(bet))return;if(rnd()<.5){m.gold+=bet*2;say(`Your dog wins by a nose. ${bet} gold up.`,'up')}else say(`Your dog stops to look at something. ${bet} gold down.`,'')}
   st.twnV=cp.d;st.twnLast={bell:'rang the bell',garden:'walked the terraces',school:'took a lesson at the fencing school',library:'read in the Chained Library',names:'had your name cut in the wall',baths:'sent your wounded to the springs',races:'bet on a dog'}[k];passNow(days);return keepSheet()}};
 /* Shared, paint-only scene override; missing or loading art leaves the native banner intact. */
-function twnPaint(r,key){const u=artUrl('scene/'+key);if(u&&r[1].startsWith('<div class="scene"'))r[1]=`<div class="scene" style="background-image:url(${u})"></div>`+r[1].slice(r[1].indexOf('</div>')+6)}
+function twnPaint(r,key){const picture=scenePicture(key);if(picture&&r[1].startsWith('<div class="scene"'))r[1]=picture+r[1].slice(r[1].indexOf('</div>')+6)}
 /* the page */
 siteRule(function siteTown(sh,r){const s=site(sh.id),t=townOf(s);if(!t||!r||typeof r[1]!=='string')return r;const d=TWN_TRADE[t.trade],tt=sh.t||'',st=sst(s.id),T=S.p.tier-1,G=n=>Math.round(n*GM[T]),bt=(a,b2,x,c='',dis='')=>b(`${a}<small>${b2}</small>`,'twn',x,'choice '+c,dis);
  const pic=key=>twnPaint(r,key);

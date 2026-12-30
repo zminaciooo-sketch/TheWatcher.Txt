@@ -1,0 +1,2252 @@
+{
+  "cases": [
+    {
+      "key": "alley",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 20%",
+      "declared": 20,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "alley",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 20%",
+      "declared": 20,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "arena",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 17%",
+      "declared": 17,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "arena",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 17%",
+      "declared": 17,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "camp",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 30%",
+      "declared": 30,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "camp",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 30%",
+      "declared": 30,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-armoury",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 52%",
+      "declared": 52,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-armoury",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 52%",
+      "declared": 52,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-chapel",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-chapel",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-stables",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 32%",
+      "declared": 32,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-stables",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 32%",
+      "declared": 32,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-table",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 49%",
+      "declared": 49,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-table",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 49%",
+      "declared": 49,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-watch",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 26%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-watch",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 26%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-yard",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 38%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-yard",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 38%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 37%",
+      "declared": 37,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 37%",
+      "declared": 37,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "field",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 43%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "field",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 43%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "gate",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 50%",
+      "declared": 50,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "gate",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 50%",
+      "declared": 50,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "hall",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 34%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "hall",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 34%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "market",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 21%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "market",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 21%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "siege",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 19%",
+      "declared": 19,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "siege",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 19%",
+      "declared": 19,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-merry",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 26%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-merry",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 26%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-old",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 21%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-old",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 21%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-quiet",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 25%",
+      "declared": 25,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-quiet",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 25%",
+      "declared": 25,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-rough",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 36%",
+      "declared": 36,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-rough",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 36%",
+      "declared": 36,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-sharp",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 27%",
+      "declared": 27,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-sharp",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 27%",
+      "declared": 27,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 43%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 43%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "temple",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 23%",
+      "declared": 23,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "temple",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 23%",
+      "declared": 23,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tower",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 35%",
+      "declared": 35,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tower",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 35%",
+      "declared": 35,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-book",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-book",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-charm",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-charm",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-grain",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 59%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-grain",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 59%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-herb",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-herb",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-loom",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-loom",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-salt",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-salt",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-smith",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-smith",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 55%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 39%",
+      "declared": 39,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 39%",
+      "declared": 39,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-bees",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 44%",
+      "declared": 44,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-bees",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 44%",
+      "declared": 44,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-charcoal",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 59%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-charcoal",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 59%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-hops",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-hops",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 58%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-horses",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 40%",
+      "declared": 40,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-horses",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 40%",
+      "declared": 40,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-orchard",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 51%",
+      "declared": 51,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-orchard",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 51%",
+      "declared": 51,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-river",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 60%",
+      "declared": 60,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-river",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 60%",
+      "declared": 60,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-sheep",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 57%",
+      "declared": 57,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-sheep",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 57%",
+      "declared": 57,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-shrine",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 38%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-shrine",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 38%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village",
+      "kind": "sheet",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        760,
+        84
+      ],
+      "position": "50% 34%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village",
+      "kind": "modal",
+      "width": 800,
+      "height": 360,
+      "banner": [
+        494,
+        52
+      ],
+      "position": "50% 34%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "alley",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 20,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "alley",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 20,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "arena",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 17,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "arena",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 17,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "camp",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 30,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "camp",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 30,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-armoury",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 52,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-armoury",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 52,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-chapel",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-chapel",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-stables",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 32,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-stables",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 32,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-table",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 49,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-table",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 49,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-watch",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-watch",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-yard",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle-yard",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 37,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "castle",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 37,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "field",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "field",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "gate",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 50,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "gate",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 50,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "hall",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "hall",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "market",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "market",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "siege",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 19,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "siege",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 19,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-merry",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-merry",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 26,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-old",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-old",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 21,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-quiet",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 25,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-quiet",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 25,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-rough",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 36,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-rough",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 36,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-sharp",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 27,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern-sharp",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 27,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tavern",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 43,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "temple",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 23,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "temple",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 23,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tower",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 35,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "tower",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 35,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-book",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-book",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-charm",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-charm",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-grain",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-grain",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-herb",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-herb",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-loom",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-loom",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-salt",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-salt",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-smith",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town-smith",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 55,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 39,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "town",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 39,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-bees",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 44,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-bees",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 44,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-charcoal",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-charcoal",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 59,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-hops",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-hops",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 58,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-horses",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 40,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-horses",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 40,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-orchard",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 51,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-orchard",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 51,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-river",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 60,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-river",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 60,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-sheep",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 57,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-sheep",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 57,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-shrine",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village-shrine",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 38,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village",
+      "kind": "sheet",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        328,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    },
+    {
+      "key": "village",
+      "kind": "modal",
+      "width": 360,
+      "height": 740,
+      "banner": [
+        306,
+        118
+      ],
+      "position": "50% 50%",
+      "declared": 34,
+      "loaded": true,
+      "replacement": true
+    }
+  ],
+  "errors": [],
+  "assertions": [
+    "All scene keys loaded",
+    "Shared native override retains original body",
+    "Missing image preserves original banner",
+    "Portrait unchanged",
+    "Actual landscape position per key; original heights retained"
+  ]
+}

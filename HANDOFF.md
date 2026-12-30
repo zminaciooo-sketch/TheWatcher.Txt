@@ -401,6 +401,10 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 
 `player.js` `buy` / `sell` and `town.js` `A.dismiss` end with a `UI.toast` naming the item or soldier, the gold, and (dismiss) the new weekly wage. Tavern hire toast reads "N X join for G gold. Wages are now W a week".
 
+
+### Dot compact landscape banner focus (cycles 81/85, D-01/D-02/D-18)
+
+Director's shortened 52px meeting and 84px page banners are retained, but a universal middle crop clipped many faces and subjects. Dot reviewed all 40 existing scene images at the browser-measured banner dimensions and assigned per-image vertical focus percentages in `SCENE_FOCUS` (`town.js`). The shared `scenePicture` helper serves both native `sceneArt` and `twnPaint`, and the CSS position applies only to compact page/modal banners at heights ≤430px. Portrait remains centered and 118px high; absent variant art still leaves the native banner, and no new assets or gameplay changes are involved. Rebuild proof via `tools/art-production/banner-focus/prove.js` and review contact sheets via `review.py`; 160 browser layout cases, actual image loads and native replacement/fallback passed. Full browser smoke through cycle 93 and the structure checks passed. D-16 phone test: open a town, tavern, gate and a meeting sideways; the action controls should remain in sight, while the strips show the intended subjects. Current illustrated troop materials already derive their team colours from `BT.spec.A/B.color` (cycle 79), not the faction database; no conflicting second colour scheme added.
 ### Cycle 94
 
 `opening.js`: in a new life's first gate, `svStep` is wrapped so that once the first hint has faded (after 9.5 s, flag `SV.aim`) a second line is shown: "Outlast the clock and the lord of this gate comes. Chests are marked at the edge."
