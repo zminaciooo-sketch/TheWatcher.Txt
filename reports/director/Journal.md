@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 109, 30 December 2026: the pace of the clock, and camping in the wild
+
+All automatic runs for the last version (6fc586b) were green. No game code changed this cycle.
+
+**Why.** Last cycle two seasons went by in 45 seconds and I did not know the true pace or what camping away from home does.
+
+**The pace** (camped at home, 20 real seconds at each speed, read from the date in the top bar):
+
+| Speed | Game days in 20 s | One game day | One season (30 days) | One year |
+|---|---|---|---|---|
+| ×1 | 8.5 | about 2.4 s | about 72 s | under 5 minutes |
+| ×2 | 16.5 | about 1.2 s | about 36 s | about 2.5 minutes |
+| ×4 | 34 | about 0.6 s | about 18 s | about 72 s |
+
+The date ("Spring 813 day 9, evening") stays in sight in the top bar while camped. I saw no line or sound marking a new season.
+
+**Food at home.** One person eats a quarter of a unit a day: 12 fell to 5.75 by day 26, then rose to 14 at the turn of the season. I did not find what refilled it.
+
+**Events at home.** None in the first 26 days; three cards in the next 34 (a favour asked at midnight, a talking sword in a pawnshop). Each is a card with choices and a result that names what changed.
+
+**Camping in open country** (a new life placed between home and the farthest town, two runs):
+- Run one: within about three days a card: "Forest Bandits. They have run you down. 1 Bandit Chief, 8 Looters. They would crush you." So danger arrives as a card that names the odds, not as a fight with no warning. I did not answer it.
+- Run two: no bandits; one friendly card in two and a half seasons, and food read 12 at the start and the end. I cannot explain that figure and do not trust it.
+
+**What this says.**
+- A year at ×1 is under five minutes of watching. The hero starts at 15. For a game called The Watcher that may be exactly the intent; for a player living one life it means Wait is a strong button, and the wild is where it bites.
+- Nothing here is broken that I can name with certainty, so nothing was changed.
+
+**Not done.** What "clock running, camp broken" looks like on the map after a card (item 3 of my list). The second wild run's food figure.
+
 ## Cycle 108, 30 December 2026: letting time run
 
 **A run failed on my branch** for the last version (journal only; the same files passed on main). The check: a stand-in plays a gate and must reach level 4 and open every chest before the lord falls. On a slow machine it can miss a far chest. This is the fifth check of the game's own test found to depend on chance. It now asks for level 3 and one chest opened, and prints its figures when it fails.
