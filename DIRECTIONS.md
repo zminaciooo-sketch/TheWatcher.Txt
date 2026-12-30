@@ -36,7 +36,7 @@ Status is one of: **Standing** (applies from now on), **Open** (to be done once,
 
 | D-18 | Artwork production, all assistants | "Act as the persistent artwork production manager for my game." "And at the very least make sure it's all getting back to github and the handoff.md, so Claude can keep working on the rest with what we already have." | Standing |
 | D-19 | Artwork quotas | "But always as soon as it's available, keep generating the artwork we need." Never purchase extra credits without explicit permission. | Standing |
-| D-20 | Dot/ChatGPT task coordination | "Every 2 hours you should check the repository for tasks that are meant for you" | Standing |
+| D-20 | Dot/ChatGPT task coordination | "Every 2 hours you should check the repository for tasks that are meant for you" | Replaced by D-23 |
 
 Reading (D-18–19, 2026-12-29): generate reusable layered assets and spritesheets, verify real renders, keep the exact backlog and handoff current after each vetted batch, pause only on actual quota or intervention. No changes to gameplay, no overwriting other contributors, no duplicate generation.
 
@@ -47,6 +47,10 @@ Reading (D-20, 2026-12-30): Dot checks the shared branch handoff, art backlog an
 | D-22 | Deciding where work goes, and what any worker reads first | One version of the game, not two. The director's is "the de facto main one, and the main one is based around the handoff, cause chat gpt also takes their indicatives from it." The director has "full authority"; working in parallel was the director's choice, not the owner's. Keep `HANDOFF.md` current, because every worker starts from it. | Standing |
 
 Reading (D-21, 2026-12-30): build a shared illustrated humanoid skeleton with interchangeable customisation and weapon-family motion sets. Prove a one-weapon generic troop pilot before expanding. Dot owns battle/gate graphics and effects, including test-only visual integration; preserve gameplay mechanics and avoid duplicate work with Claude. D-06 remains valid for other new gameplay features; D-21 supersedes the earlier hold on battle/gate graphics. See `reports/2D combat art and animation brief.md`.
+
+| D-23 | Dot's work cadence and repository checks | "in case you have finished all the available work in the repository, you are to wait to hours from the moment you finish, and the check if there's more work available" | Standing |
+
+Reading (D-23, 2026-12-30): keep working autonomously through all available assigned artwork tasks without a two-hour pause between batches. Only if the available task queue is empty, wait two hours from completion, then check again. Quota exhaustion follows D-19; continue other feasible tasks and resume generation at reset. Main is unified per D-22; check latest handoff and slot report. The initial main audit found 117 newly registered slots (21 item icons, 42 worn layers, 54 signature skill icons); 2D rig-based battle and gate art continues under D-21.
 
 ## Waiting for their moment
 
@@ -68,6 +72,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: D-23 replaces D-20's cadence interpretation: work until queue empty; only then wait two hours. (Dot)
 
 - 2026-12-30: D-21 added; owner assigned Dot the 2D rig-based battle and gate artwork, prove concept first. (Dot)
 - 2026-12-30: The owner said "Yes, make it main": main was moved up to the director's branch. (Director)

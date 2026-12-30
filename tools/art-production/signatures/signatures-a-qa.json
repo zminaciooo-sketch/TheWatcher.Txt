@@ -1,0 +1,139 @@
+{
+  "count": 12,
+  "dimension_check": true,
+  "all_unique": true,
+  "icons": [
+    {
+      "id": "portcullis",
+      "file": "sig-portcullis.png",
+      "sha256": "545ba748c583fc206f1bc66406d7d630d9d9dc36265d59cf84389dd701852164",
+      "bytes": 73279,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.129
+    },
+    {
+      "id": "antler",
+      "file": "sig-antler.png",
+      "sha256": "0d8168b5a508c71f1c306df429b97ac53c92e5eb30f8517f610b2c5abd7f4397",
+      "bytes": 70061,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.24
+    },
+    {
+      "id": "lastverse",
+      "file": "sig-lastverse.png",
+      "sha256": "31c0df2470aa3ca281a6598bac0673cae7a9fd1433b168cf1af403dbd2410364",
+      "bytes": 80522,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.304
+    },
+    {
+      "id": "lightsout",
+      "file": "sig-lightsout.png",
+      "sha256": "67daf0e633fa8c568c3020563b53ee5e3a785bb217b9b01255254f073a87a172",
+      "bytes": 68716,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.089
+    },
+    {
+      "id": "brine",
+      "file": "sig-brine.png",
+      "sha256": "6a6544cc02ba72d0860111973581243d3c83ae008643a3a71c57ba19cd754b01",
+      "bytes": 81771,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.348
+    },
+    {
+      "id": "toground",
+      "file": "sig-toground.png",
+      "sha256": "0a97c54339290098c46af04cecae47545f0ffef767c6d05a3c3a1639a5249563",
+      "bytes": 57446,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.213
+    },
+    {
+      "id": "oathiron",
+      "file": "sig-oathiron.png",
+      "sha256": "a7f33bef0c4320fbf772ab218a27ab543731dc33bb0e2f6bada72ed9d1d06292",
+      "bytes": 80463,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.253
+    },
+    {
+      "id": "secondself",
+      "file": "sig-secondself.png",
+      "sha256": "225c7ec9782e33e1f97b750364106e09a2a833376f3f210fe619643abab939b2",
+      "bytes": 84417,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.443
+    },
+    {
+      "id": "flies",
+      "file": "sig-flies.png",
+      "sha256": "f4208d3c47afca2c077d322a21dfba1cf3ef536700871d2ed004c6ad04919a6e",
+      "bytes": 72810,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.168
+    },
+    {
+      "id": "everyeye",
+      "file": "sig-everyeye.png",
+      "sha256": "69919cfc60940097c09fde201fc9bc901389463f9c29cf778c37f2b730a5c8db",
+      "bytes": 85845,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.352
+    },
+    {
+      "id": "shatter",
+      "file": "sig-shatter.png",
+      "sha256": "3612f8735c3bb0a97ecb428f5b415d9512001765b1114d655fad324bfff39c3c",
+      "bytes": 70310,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.29
+    },
+    {
+      "id": "planting",
+      "file": "sig-planting.png",
+      "sha256": "48f5aeeb53da32d2ad01cf46938e66a4d98c128824b6582b66fbab0d5b33c9ed",
+      "bytes": 57007,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.134
+    }
+  ]
+}
