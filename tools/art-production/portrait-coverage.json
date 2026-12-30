@@ -1,40 +1,7 @@
 {
   "sample": 5000,
-  "exact_v2": 4523,
-  "v1_fallback": 1,
-  "before_marks_exact_v2": 3478,
-  "missing": [
-    [
-      "part/v2/m/head/circlet.png",
-      71
-    ],
-    [
-      "part/v2/m/head/headband.png",
-      69
-    ],
-    [
-      "part/v2/m/head/hat.png",
-      65
-    ],
-    [
-      "part/v2/f/head/hairpin.png",
-      57
-    ],
-    [
-      "part/v2/f/head/hat.png",
-      56
-    ],
-    [
-      "part/v2/f/head/circlet.png",
-      56
-    ],
-    [
-      "part/v2/f/head/headband.png",
-      55
-    ],
-    [
-      "part/v2/m/head/hairpin.png",
-      48
-    ]
-  ]
+  "exact_v2": 5000,
+  "v1_fallback": 0,
+  "before_headwear_a_exact_v2": 4532,
+  "missing": []
 }

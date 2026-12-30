@@ -60,3 +60,7 @@ Original six-cell atlas `batch4-ears-accessory-sheet.png`; `extract-ears-accesso
 ## Batch 4 facial marks
 
 `draw-marks.py` authors eight small original FX layers at 4× resolution and reduces to 512×512 RGBA; reused on both v2 body templates. Fixed muted paint colors and alpha preserve underlying skin shading. `verify-marks.js` validates 36 controlled renders in both sets and palettes, and saves the reviewed `batch4-mark-rendered.jpg`. Coverage audit isolates the sixteen marked slots.
+
+## Batch 4 everyday headwear and last accessories
+
+`batch4-headwear-a-sheet.png` contains four everyday headwear types and two face covers. `extract-headwear.py --batch a` crops transparent art and registers both v2 body sets. `verify-headwear-a.js head|acc` produced and checked 32 exact portraits; both galleries reviewed. All random-look slots are now illustrated in the 5,000-look audit; custom special headwear remains.
