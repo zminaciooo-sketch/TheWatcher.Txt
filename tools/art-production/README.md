@@ -92,3 +92,7 @@ Final six grey skills in `batch5-grey-sheet.png` use `extract-skill-icons.py --r
 ## Inventory batch 6A
 
 Original complete weapon atlas `batch6-weapons-sheet.png`; `extract-item-icons.py --cols 4 --rows 2` saves transparent 256px illustrations and preserves source for future worn layers. Actual `itemIcon()` load, distinct-image and 40px/80px QA via `verify-item-icons.js` (normal and epic rarity frames). Reviewed `batch6-weapons-rendered.jpg`.
+
+## Inventory batch 6B
+
+`batch6-armour-trinkets-sheet.png`, shared item extractor with `--clear-pale-matte`, and reviewed `batch6-armour-trinkets-rendered.jpg` complete all twelve remaining ordinary item icons. Front-on garment source elements may be adapted to worn templates after visual QA; do not directly overlay opaque neck cavities onto faces.

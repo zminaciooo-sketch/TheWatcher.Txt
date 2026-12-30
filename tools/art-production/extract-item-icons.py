@@ -4,13 +4,18 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy import ndimage
-p=argparse.ArgumentParser();p.add_argument('sheet',type=Path);p.add_argument('repo',type=Path);p.add_argument('--cols',type=int,required=True);p.add_argument('--rows',type=int,required=True);p.add_argument('--ids',nargs='+',required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('sheet',type=Path);p.add_argument('repo',type=Path);p.add_argument('--cols',type=int,required=True);p.add_argument('--rows',type=int,required=True);p.add_argument('--ids',nargs='+',required=True);p.add_argument('--clear-pale-matte',action='store_true');a=p.parse_args()
 assert len(a.ids)<=a.cols*a.rows
 sheet=Image.open(a.sheet).convert('RGBA')
 for i,name in enumerate(a.ids):
     col,row=i%a.cols,i//a.cols
     box=(round(col*sheet.width/a.cols),round(row*sheet.height/a.rows),round((col+1)*sheet.width/a.cols),round((row+1)*sheet.height/a.rows))
     ar=np.array(sheet.crop(box),dtype=float)
+    if a.clear_pale_matte:
+        lum=ar[:,:,:3]@np.array([.299,.587,.114])
+        pale=np.clip((lum-185)/50,0,1)
+        strength=np.clip((ar[:,:,3]-205)/44,0,1)
+        ar[:,:,3]*=1-pale*(1-strength)
     core=ar[:,:,3]>150;lab,n=ndimage.label(core);sizes=np.bincount(lab.ravel());sizes[0]=0
     keep=np.where(sizes>=max(12,sizes.max()*.009))[0]
     ar[:,:,3]*=ndimage.binary_dilation(np.isin(lab,keep),iterations=2)

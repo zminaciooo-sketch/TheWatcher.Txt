@@ -79,18 +79,18 @@ Shown in the pack, the market and the relic list, inside a frame in the colour o
 | `item/staff.png` | Staff | weapon | a mage's staff with a bound crystal | yes |
 | `item/glaive.png` | Glaive | weapon | a long-hafted glaive | yes |
 | `item/fan.png` | Iron Fan | weapon | a folding war fan of iron ribs | yes |
-| `item/leathers.png` | Leathers | armour | a boiled leather jerkin |  |
-| `item/chainmail.png` | Chainmail | armour | a mail hauberk |  |
-| `item/scale.png` | Scale Coat | armour | a coat of overlapping scales |  |
-| `item/battlerobe.png` | Battle Robe | armour | a mage's robe over light mail |  |
-| `item/plate.png` | Plate | armour | full plate harness |  |
-| `item/wrap.png` | Shadow Wrap | armour | dark layered wrappings with a hood |  |
-| `item/ring.png` | Ring | trinket | a heavy signet ring |  |
-| `item/amulet.png` | Amulet | trinket | an amulet on a chain |  |
-| `item/talisman.png` | Talisman | trinket | a paper and bone talisman |  |
-| `item/bracer.png` | Bracer | trinket | an engraved bracer |  |
-| `item/earring.png` | Earring | trinket | a single long earring |  |
-| `item/seal.png` | Jade Seal | trinket | a carved jade seal |  |
+| `item/leathers.png` | Leathers | armour | a boiled leather jerkin | yes |
+| `item/chainmail.png` | Chainmail | armour | a mail hauberk | yes |
+| `item/scale.png` | Scale Coat | armour | a coat of overlapping scales | yes |
+| `item/battlerobe.png` | Battle Robe | armour | a mage's robe over light mail | yes |
+| `item/plate.png` | Plate | armour | full plate harness | yes |
+| `item/wrap.png` | Shadow Wrap | armour | dark layered wrappings with a hood | yes |
+| `item/ring.png` | Ring | trinket | a heavy signet ring | yes |
+| `item/amulet.png` | Amulet | trinket | an amulet on a chain | yes |
+| `item/talisman.png` | Talisman | trinket | a paper and bone talisman | yes |
+| `item/bracer.png` | Bracer | trinket | an engraved bracer | yes |
+| `item/earring.png` | Earring | trinket | a single long earring | yes |
+| `item/seal.png` | Jade Seal | trinket | a carved jade seal | yes |
 | `item/oathkeeper.png` | Oathkeeper (Legendary relic) | weapon | a straight two-handed sword. A sword that was sworn on so often the oaths wore into the steel. |  |
 | `item/windreaver.png` | Windreaver (Legendary relic) | weapon | a curved single-edged sword. Light as a held breath. It has never been parried twice by the same hand. |  |
 | `item/heartstring.png` | Heartstring (Legendary relic) | weapon | a tall war bow. Strung with something that still remembers being loved. |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**62 of 171 slots drawn.**
+**74 of 171 slots drawn.**
