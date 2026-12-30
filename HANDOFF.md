@@ -372,3 +372,9 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 
 `index.html`: under `@media(max-height:430px)`, `.sheet>.body>.scene` is 84 px high (118 upright) and the page's top padding is 8 px. **Dot:** page banners show their middle 84 px band on a landscape phone.
 
+### Skill tree on a short screen (cycle 86)
+
+- `skills.js` `SH.tree`: the diagram and the selected step's card are wrapped in `.tsplit` (left: `#treebox` and the zoom row; right: `.tside` with the card). Under `@media(max-height:430px)` (`index.html`) they sit side by side and `.tside` is sticky. Upright it is the old stacked order.
+- `ui.js` `SH.path`: while `treePts()>0`, a `choice go` button "N skill points to spend" follows the rank line.
+- Smoke: the pre-save clean-up loops until no battle and no card is open (closing an ambush card can start a fight).
+

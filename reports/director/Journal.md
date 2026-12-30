@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 86, 30 December 2026: the skill tree, held sideways
+
+All automatic runs for the last version (85f5a57) were green.
+
+**Why.** A new life has three skill points from the first minute. The way to them was a button two screens down the Character page, and I had never opened the tree as a new player on a sideways phone.
+
+**What I found.** The tree's diagram was 758 points tall on a screen 360 high. Tapping a step drew a ring round it and nothing else in sight: the step's words and its "Learn" button were two screens below the diagram. A new player would tap, see nothing, and leave.
+
+**Fixed.**
+- **The tree.** On short screens the diagram sits on the left and the tapped step's card on the right, staying put while the diagram scrolls. Tap "Fire affinity" and "Strength +6, Learn · 1 point" is beside it. I looked at the picture, then spent points as a player would: a gift, then the choice between Ember Bolt and Cauterize. A learned battle skill is taken into battle by itself.
+- **The Character page.** With points unspent, a gold button "3 skill points to spend" sits right under the rank line. The full Skills section stays where it was.
+- Upright phones are unchanged.
+
+**A fourth chance-dependent check.** My local play test failed once at "the game can be saved": the test closes any open cards before saving, and closing an ambush card can start a fight, which blocks the save. The test now goes round until neither a battle nor a card is left. It passed on the next run. This one was not mine and predates this cycle.
+
+**Doubts.**
+- Side by side, the diagram is 408 points across and its steps are small to tap, about 14 points. "Zoom in" exists but sits below the diagram.
+- The card for a choice of two skills is 33 points taller than its space and scrolls inside itself.
+- No mark on the map tells a player there are points to spend; they must open the Character page.
+
+**Not done.** The town page's first door is still only half in sight.
+
 ## Cycle 85, 30 December 2026: money at scale, and pages held sideways
 
 All automatic runs for the last version (a00c5a1) were green.
