@@ -108,3 +108,7 @@ Original complete weapon atlas `batch6-weapons-sheet.png`; `extract-item-icons.p
 ## Worn gear batch 7A
 
 `register-worn-weapons.py --group base|relic` reuses complete inventory atlas art, rotates and registers body-specific shoulder offsets for all 32 transparent weapon layers. `verify-worn-gear.js wpn` equips real items and checks exact keys, unique variants and visible pre-encoding pixel differences in a real new game. Final base/relic galleries are reviewed. No source artwork regenerated.
+
+## Worn gear batch 7B
+
+`register-worn-trinkets.py --group base|relic` reuses original item atlases with neck/shoulder/ear registration and added cords for ring, talismans and seals. Bracer is shown on a shoulder strap because hands fall outside the bust. Actual equipped portrait verifier and both galleries passed, including visibility checks and exact keys. No source artwork regenerated.

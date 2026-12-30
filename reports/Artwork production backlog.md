@@ -12,7 +12,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 4. Remaining listed portrait layers | 111/111 | 0 |
 | 5. Skill icons | 54/54 | 0 |
 | 6. Items and relics | 39/39 | 0 |
-| 7. Worn gear | 32/78 | 46 |
+| 7. Worn gear | 56/78 | 22 |
 
 ## Exact registered filenames
 
@@ -305,18 +305,18 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/f/fit/scale.png`
 - [ ] `part/v2/f/fit/wardenplate.png`
 - [ ] `part/v2/f/fit/wrap.png`
-- [ ] `part/v2/f/trk/amulet.png`
-- [ ] `part/v2/f/trk/bracer.png`
-- [ ] `part/v2/f/trk/calamityheart.png`
-- [ ] `part/v2/f/trk/earring.png`
-- [ ] `part/v2/f/trk/emptythrone.png`
-- [ ] `part/v2/f/trk/kingsseal.png`
-- [ ] `part/v2/f/trk/lanternheart.png`
-- [ ] `part/v2/f/trk/laststair.png`
-- [ ] `part/v2/f/trk/ring.png`
-- [ ] `part/v2/f/trk/seal.png`
-- [ ] `part/v2/f/trk/talisman.png`
-- [ ] `part/v2/f/trk/wardeneye.png`
+- [x] `part/v2/f/trk/amulet.png`
+- [x] `part/v2/f/trk/bracer.png`
+- [x] `part/v2/f/trk/calamityheart.png`
+- [x] `part/v2/f/trk/earring.png`
+- [x] `part/v2/f/trk/emptythrone.png`
+- [x] `part/v2/f/trk/kingsseal.png`
+- [x] `part/v2/f/trk/lanternheart.png`
+- [x] `part/v2/f/trk/laststair.png`
+- [x] `part/v2/f/trk/ring.png`
+- [x] `part/v2/f/trk/seal.png`
+- [x] `part/v2/f/trk/talisman.png`
+- [x] `part/v2/f/trk/wardeneye.png`
 - [x] `part/v2/f/wpn/bow.png`
 - [x] `part/v2/f/wpn/daggers.png`
 - [x] `part/v2/f/wpn/fan.png`
@@ -344,18 +344,18 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/m/fit/scale.png`
 - [ ] `part/v2/m/fit/wardenplate.png`
 - [ ] `part/v2/m/fit/wrap.png`
-- [ ] `part/v2/m/trk/amulet.png`
-- [ ] `part/v2/m/trk/bracer.png`
-- [ ] `part/v2/m/trk/calamityheart.png`
-- [ ] `part/v2/m/trk/earring.png`
-- [ ] `part/v2/m/trk/emptythrone.png`
-- [ ] `part/v2/m/trk/kingsseal.png`
-- [ ] `part/v2/m/trk/lanternheart.png`
-- [ ] `part/v2/m/trk/laststair.png`
-- [ ] `part/v2/m/trk/ring.png`
-- [ ] `part/v2/m/trk/seal.png`
-- [ ] `part/v2/m/trk/talisman.png`
-- [ ] `part/v2/m/trk/wardeneye.png`
+- [x] `part/v2/m/trk/amulet.png`
+- [x] `part/v2/m/trk/bracer.png`
+- [x] `part/v2/m/trk/calamityheart.png`
+- [x] `part/v2/m/trk/earring.png`
+- [x] `part/v2/m/trk/emptythrone.png`
+- [x] `part/v2/m/trk/kingsseal.png`
+- [x] `part/v2/m/trk/lanternheart.png`
+- [x] `part/v2/m/trk/laststair.png`
+- [x] `part/v2/m/trk/ring.png`
+- [x] `part/v2/m/trk/seal.png`
+- [x] `part/v2/m/trk/talisman.png`
+- [x] `part/v2/m/trk/wardeneye.png`
 - [x] `part/v2/m/wpn/bow.png`
 - [x] `part/v2/m/wpn/daggers.png`
 - [x] `part/v2/m/wpn/fan.png`
