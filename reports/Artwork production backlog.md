@@ -11,7 +11,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
 | 5. Skill icons | 54/54 | 0 |
-| 6. Items and relics | 28/39 | 11 |
+| 6. Items and relics | 39/39 | 0 |
 | 7. Worn gear | 0/78 | 78 |
 
 ## Exact registered filenames
@@ -254,25 +254,25 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 
 ### 6. Items and relics
 - [x] `item/amulet.png`
-- [ ] `item/ashenmantle.png`
+- [x] `item/ashenmantle.png`
 - [x] `item/battlerobe.png`
 - [x] `item/bow.png`
 - [x] `item/bracer.png`
-- [ ] `item/calamityheart.png`
+- [x] `item/calamityheart.png`
 - [x] `item/chainmail.png`
 - [x] `item/daggers.png`
-- [ ] `item/deeproad.png`
+- [x] `item/deeproad.png`
 - [x] `item/earring.png`
-- [ ] `item/emptythrone.png`
+- [x] `item/emptythrone.png`
 - [x] `item/fan.png`
-- [ ] `item/firstsilence.png`
+- [x] `item/firstsilence.png`
 - [x] `item/gatefang.png`
 - [x] `item/glaive.png`
 - [x] `item/heartstring.png`
-- [ ] `item/hollowshroud.png`
-- [ ] `item/kingsseal.png`
-- [ ] `item/lanternheart.png`
-- [ ] `item/laststair.png`
+- [x] `item/hollowshroud.png`
+- [x] `item/kingsseal.png`
+- [x] `item/lanternheart.png`
+- [x] `item/laststair.png`
 - [x] `item/leathers.png`
 - [x] `item/longsword.png`
 - [x] `item/oathkeeper.png`
@@ -287,8 +287,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `item/staff.png`
 - [x] `item/stairbrand.png`
 - [x] `item/talisman.png`
-- [ ] `item/wardeneye.png`
-- [ ] `item/wardenplate.png`
+- [x] `item/wardeneye.png`
+- [x] `item/wardenplate.png`
 - [x] `item/windreaver.png`
 - [x] `item/worldsedge.png`
 - [x] `item/wrap.png`
