@@ -601,3 +601,9 @@ In `www/surv.js`. Each companion beside you in a gate (`SV.pals`) has a `kind` f
 - `ward`: every 7 minus rank seconds mends 2% of health per rank and gives a short ward.
 - Not measured with companions in the simulator: `tools/gate-sim.js` starts a new life with nobody in the party.
 - Smoke: the companion checks in "Gifts in a gate". The "Comfort" check now sets flashes on before toggling, because the random-play step can press that switch.
+
+### Battle reading at phone size (cycle 19)
+
+- In the side-on view during a fight, `btOverlay` (`www/battle.js`) draws a badge above every group of both sides: a square for foot, a triangle for bows, a diamond for horse, in the side's colour, with the number still standing. Your selected group's badge has a gold edge.
+- `#btrecam` ("◎ Follow") appears at the bottom right of the field whenever the player has dragged or pinched the 3D view during a fight; pressing it sets `BT.cam.free=false` so the view frames itself again.
+- Smoke: the landscape battle also drags the field and presses the button.

@@ -18,8 +18,8 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  const battle=async(flat)=>page.evaluate(async flat=>{BT.no3d=!!flat;let res=null;
    btOpen({title:'Smoke test',A:{name:'Ours',troops:[['c2',10],['c1',6],['c2b',8],['c3c',6],['a2b',3]],heroes:[],color:'#3fb8ae'},B:{name:'Theirs',troops:[['c3',8],['c1',8],['c3b',6],['c4c',5]],heroes:[bossUnit('Ogre',200,1)],color:'#d9503e'},terrain:flat?'forest':'hill',siege:flat?{lvl:1,def:false,ladT:2}:null,done(r){res=r}});
    const three=!!BT.three;let wide=null;if(three){await new Promise(r=>setTimeout(r,1200));const t=BT.three,v=new t.T.Vector3();wide={side:!!BT.side,land:BT.vw>BT.vh*1.25,all:BT.U.every(u=>{v.set((u.x-FW/2)/B3K,.5,(u.y-FH/2)/B3K).project(t.cam);return Math.abs(v.x)<1&&Math.abs(v.y)<1}),left:(()=>{const f=k=>{const L=BT.U.filter(u=>u.team===k);let x=0;for(const u of L){v.set((u.x-FW/2)/B3K,.5,(u.y-FH/2)/B3K).project(t.cam);x+=v.x}return x/L.length};return f(0)<f(1)})()}}document.querySelector('[data-bt=preset][data-x=charge]').click();document.querySelector('[data-bt=begin]').click();await new Promise(r=>setTimeout(r,1500));
-   document.querySelector('[data-bt=sel][data-x=inf]')?.click();document.querySelector('[data-bt=ord][data-x=hold]')?.click();await new Promise(r=>setTimeout(r,500));
-   document.querySelector('[data-bt=skip]').click();await new Promise(r=>setTimeout(r,300));const err=BT.err;document.querySelector('[data-bt=close]').click();BT.no3d=false;return{three,done:!!res,err,wide}},flat);
+   document.querySelector('[data-bt=sel][data-x=inf]')?.click();document.querySelector('[data-bt=ord][data-x=hold]')?.click();await new Promise(r=>setTimeout(r,500));let recam=null;if(three&&BT.phase==='run'){btCam(30,0,1);await new Promise(r=>setTimeout(r,250));const rc=document.getElementById('btrecam');recam={shown:!rc.hidden&&BT.cam.free};rc.click();await new Promise(r=>setTimeout(r,250));recam.back=!BT.cam.free&&rc.hidden}
+   document.querySelector('[data-bt=skip]').click();await new Promise(r=>setTimeout(r,300));const err=BT.err;document.querySelector('[data-bt=close]').click();BT.no3d=false;return{three,done:!!res,err,wide,recam}},flat);
 
  console.log('Boot');await page.goto(url);await page.waitForTimeout(600);
  check(await page.evaluate(()=>document.querySelector('h1')?.textContent.includes('Watched World')),'title screen shows');
@@ -270,7 +270,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  const b3=await battle(false);check(b3.done&&!b3.err,`a field battle runs to its end (${b3.three?'3D field':'flat field: no WebGL here'})`);
  {await page.setViewportSize({width:800,height:360});await page.waitForTimeout(300);const bw=await battle(false);await page.setViewportSize({width:412,height:880});await page.waitForTimeout(300);
   if(bw.three){const w=bw.wide||{};if(!(w.land&&w.side&&w.all&&w.left))console.log(JSON.stringify(w));check(bw.done&&!bw.err&&w.land&&w.side&&w.all&&w.left,'on a landscape phone the whole field is in view before the fight, your line on the left')}else console.log('  (no WebGL here: side-on camera not checked)');
-  check(!b3.wide||!b3.wide.side,'held upright, the field keeps its view from behind your line')}
+  check(!b3.wide||!b3.wide.side,'held upright, the field keeps its view from behind your line');if(bw.recam){if(!(bw.recam.shown&&bw.recam.back))console.log(JSON.stringify(bw.recam));check(bw.recam.shown&&bw.recam.back,'after dragging the field, one button hands the view back')}}
  const b2=await battle(true);check(b2.done&&!b2.err&&!b2.three,'a siege runs to its end on the flat fallback field');await modals();
 
  console.log('Random play');

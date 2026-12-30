@@ -27,7 +27,7 @@ function btOpen(spec){if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!
  if(BT.wall){const g=BT.wall.gate,att=BT.U.filter(u=>u.team!==BT.wall.def&&u.range<40);g.mhp=g.hp=Math.max(60,att.reduce((s,u)=>s+u.atk,0)/Math.max(1,att.length)*(60+BT.wall.lvl*45))}
  btDeploy(0);btDeploy(1);{const P=PRESET[BT.wall&&BT.wall.def===0?'wall':'line'][2],G=BT.G[0];for(const k in P){G[k].order=k==='cav'&&BT.wall?'hold':P[k][0];if(P[k][1])G[k].form=P[k][1];grpSlots(G[k])}if(BT.wall&&BT.wall.def!==0)G.inf.order=G.hero.order='charge'}BT.ai[1]=btPickAi(1);btApplyAi(1,true);for(const u of BT.U)btSnap(u);
  el.innerHTML=`<div class="bthead"><div class="btside a"><b>${esc(spec.A.name||'You')}</b><div class="bar"><i id="btb0"></i></div><small id="btn0"></small></div><div class="bttitle"><strong>${esc(spec.title)}</strong><small id="btsub"></small></div><div class="btside b"><b>${esc(spec.B.name||'Enemy')}</b><div class="bar r"><i id="btb1"></i></div><small id="btn1"></small></div></div>
- <div class="btwrap" id="btwrap"><canvas id="btcv" aria-label="Battlefield"></canvas><canvas id="btov"></canvas><div id="btmsg" role="status"></div><div id="btend" hidden></div></div><div class="btctl" id="btctl"></div>`;el.hidden=false;
+ <div class="btwrap" id="btwrap"><canvas id="btcv" aria-label="Battlefield"></canvas><canvas id="btov"></canvas><div id="btmsg" role="status"></div><button id="btrecam" data-bt="recam" hidden aria-label="Let the view follow the fight again">◎ Follow</button><div id="btend" hidden></div></div><div class="btctl" id="btctl"></div>`;el.hidden=false;
  btCanvas();btInput();btCtl();btHud();if(BT.phase==='run')btBegin(true);cancelAnimationFrame(BT.raf);BT.raf=requestAnimationFrame(btFrame)}
 function btAdd(u){Object.assign(u,{hp:u.hp??u.mhp,x:0,y:0,a:u.team?Math.PI/2:-Math.PI/2,cd:Math.random()*.8,tk:Math.random()*.3,mana:0,sh:0,stun:0,flash:0,swing:0,cg:0,mv:0,st:0,tgt:null,walk:Math.random()*6,sl:null,idx:BT.U.length});BT.U.push(u);BT.init[u.team]+=u.str;
  if(u.svg&&!u.img){u.img=new Image();u.img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(u.svg.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" width="120" height="140" '))}return u}
@@ -84,7 +84,7 @@ function btHud(){for(const t of[0,1]){const L=BT.U.filter(u=>u.team===t&&u.st<2&
  const m=$('btmsg');if(m){m.textContent=BT.msgT>0?BT.msg:'';m.hidden=!(BT.msgT>0)}}
 function btSay(t){BT.msg=t;BT.msgT=3}
 function btBegin(quiet){BT.phase='run';if(BT.auto){BT.ai[0]=btPickAi(0);btApplyAi(0,true)}BT.sel='all';if(!quiet){sfx('horn');buzz(20)}btCtl()}
-function btInput(){const w=$('btwrap');let P=new Map,moved=0,pinch=0,start=null;
+function btInput(){const w=$('btwrap'),rc=$('btrecam');if(rc)rc.onpointerdown=rc.onpointerup=rc.onpointermove=e=>e.stopPropagation();let P=new Map,moved=0,pinch=0,start=null;
  w.onpointerdown=e=>{P.set(e.pointerId,[e.clientX,e.clientY]);moved=0;start=[e.clientX,e.clientY];if(P.size===2){const[a,b]=[...P.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1])}try{w.setPointerCapture(e.pointerId)}catch{}};
  w.onpointermove=e=>{if(!P.has(e.pointerId))return;const p=P.get(e.pointerId),dx=e.clientX-p[0],dy=e.clientY-p[1];P.set(e.pointerId,[e.clientX,e.clientY]);
   if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)btCam(0,0,pinch/d);pinch=d;moved=99}else{moved+=Math.abs(dx)+Math.abs(dy);if(moved>10)btCam(dx,dy,1)}};
@@ -103,6 +103,7 @@ document.addEventListener('click',e=>{const x=e.target.closest('[data-bt]');if(!
  else if(a==='preset'){const P=PRESET[v][2];for(const k in P){const g=BT.G[0][k];g.order=P[k][0];if(P[k][1])g.form=P[k][1];if(k==='rng'&&g.order==='advance'&&v==='line')g.order='advance';g.wp=null;grpSlots(g);if(BT.phase==='plan')for(const u of g.units)btSnap(u)}BT.auto=false;btSay(PRESET[v][1]);sfx('tap');btCtl()}
  else if(a==='auto'){BT.auto=!BT.auto;if(BT.phase==='run'){BT.ai[0]=BT.auto?btPickAi(0):null;if(BT.auto)btApplyAi(0,true)}btCtl()}
  else if(a==='begin')btBegin()
+ else if(a==='recam'){if(BT.cam)BT.cam.free=false;const e=$('btrecam');if(e)e.hidden=true}
  else if(a==='pause'){BT.pause=!BT.pause;btCtl()}else if(a==='speed'){BT.speed=BT.speed===1?2:BT.speed===2?4:1;btCtl()}
  else if(a==='skip'){let n=0;BT.pause=false;BT.mute=1;while(!BT.over&&n++<9000)btStep(1/20);BT.mute=0;BT.stop=0}
  else if(a==='flee'){if(BT.phase==='plan'||confirm('Sound the retreat? You will lose men covering it.'))btEnd(false,true)}
@@ -213,6 +214,11 @@ function bt2Draw(){const c=BT.ctx,[ox,oy,s]=btProj2(0,0),A=BT.spec.A.color||'#3f
  for(const p of BT.pr){const k=p.t/p.T;c.fillStyle=p.mag?'#c59bff':'#f5e6b8';c.beginPath();c.arc(p.x+(p.tx-p.x)*k,p.y+(p.ty-p.y)*k,p.mag?2.5:1.3,0,7);c.fill()}c.restore();btOverlay(btProj2,0)}
 /* labels, numbers and markers shared by both fields. proj(x,y,h) gives screen x,y */
 function btOverlay(proj){const c=BT.octx,W=BT.vw,H=BT.vh;c.clearRect(0,0,W,H);c.textAlign='center';
+ {const rc=$('btrecam'),want=!!(BT.three&&BT.cam&&BT.cam.free&&BT.phase==='run');if(rc&&rc.hidden===want)rc.hidden=!want}
+ /* seen from far off, each group carries a badge: a square for foot, a triangle for bows, a diamond for horse, with how many still stand */
+ if(BT.side&&BT.three&&BT.phase==='run'&&!BT.duel)for(const team of[0,1])for(const g of Object.values(BT.G[team])){if(g.k==='hero')continue;const L=g.units.filter(u=>u.st===0&&!u.gone);if(!L.length)continue;let sx=0,sy=0,top=1e9;for(const u of L){const[a,b]=proj(u.x,u.y,2.4);sx+=a;sy+=b;if(b<top)top=b}
+   const x=clamp(sx/L.length,16,W-16),y=clamp(top-12,34,H-14),col=(team?BT.spec.B.color:BT.spec.A.color)||(team?'#d9503e':'#3fb8ae'),r=8;c.beginPath();if(g.k==='rng'){c.moveTo(x,y-r);c.lineTo(x+r,y+r*.8);c.lineTo(x-r,y+r*.8)}else if(g.k==='cav'){c.moveTo(x,y-r);c.lineTo(x+r,y);c.lineTo(x,y+r);c.lineTo(x-r,y)}else c.rect(x-r*.85,y-r*.85,r*1.7,r*1.7);c.closePath();
+   c.fillStyle=col;c.fill();c.lineWidth=BT.sel===g.k&&!team?2.5:1.5;c.strokeStyle=BT.sel===g.k&&!team?'#f2c94c':'#14100a';c.stroke();c.font='700 11px '+'Alegreya,Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';c.strokeText(L.length,x+r+9,y+4);c.fillStyle='#f1e6cc';c.fillText(L.length,x+r+9,y+4)}
  if(BT.phase!=='over')for(const g of Object.values(BT.G[0])){if(!g.n)continue;const sel=BT.sel===g.k,[x,y]=proj(g.ax,g.ay,0);if(sel||BT.phase==='plan'){const L=g.units.filter(u=>u.st===0);let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const u of L){const[a,b]=proj(u.x,u.y,0);x0=Math.min(x0,a);x1=Math.max(x1,a);y0=Math.min(y0,b);y1=Math.max(y1,b)}
    c.strokeStyle=sel?'#f2c94c':'rgba(241,230,204,.45)';c.lineWidth=sel?2:1;c.setLineDash(sel?[]:[5,4]);c.strokeRect(x0-9,y0-12,x1-x0+18,y1-y0+22);c.setLineDash([]);c.font='700 11px Alegreya,Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';const t=`${GRPN[g.k]} · ${ORD[g.order]}`;c.strokeText(t,(x0+x1)/2,y0-16);c.fillStyle=sel?'#f2c94c':'#f1e6cc';c.fillText(t,(x0+x1)/2,y0-16)}}
  for(const u of BT.U)if(u.hero&&u.st<2){const[x,y]=proj(u.x,u.y,u.boss?5:3.1);c.font='600 11px Alegreya,Georgia,serif';c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.9)';c.strokeText(u.name,x,y-8);c.fillStyle=u.me?'#f2c94c':u.team?'#ffb3a7':'#f1e6cc';c.fillText(u.name,x,y-8);const w=u.boss?54:30;c.fillStyle='#14100a';c.fillRect(x-w/2-1,y-5,w+2,5);c.fillStyle=u.team?'#e0523f':'#6fc46a';c.fillRect(x-w/2,y-4,w*u.hp/u.mhp,3);if(u.mana>0){c.fillStyle='#f2c94c';c.fillRect(x-w/2,y,w*u.mana/100,1.6)}}

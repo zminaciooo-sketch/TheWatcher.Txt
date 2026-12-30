@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 19, 30 December 2026: reading the battle at phone size
+
+**What I did.** Two things I listed as doubts in cycle 9. When the side-on view pulls back and soldiers get small, every group on both sides now carries a badge above it: a square for foot, a triangle for bows, a diamond for horse, in that side's colour, with how many still stand. And after you drag or pinch the field, a "Follow" button appears in the corner; one press hands the camera back so it frames the fight by itself again.
+
+**Why.** Shape before colour, and information at the size it will be seen, are the two readability rules that came up most often in the research (R4, R9). You command groups, not soldiers, so the group is the thing that has to read at a glance.
+
+**Measured.** All automatic checks pass, one new. Looked at on screen at 800 by 360 with both armies and a boss in view.
+
+**Departed from.** Nothing.
+
+**What to try.** In a field battle held sideways: can you tell at a glance where their bows and their horse are? Drag the field away, then press Follow.
+
+**Not done or not sure.** Badges can sit on top of each other when two groups merge in a melee. Enemy groups cannot be tapped to see what they are.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%. (Newest figure issued 00:11 UTC; none newer.)
+
+**Next.** Second list, item 5: revealing Company, Bag and ambitions one at a time, each when it first matters.
+
 ## Cycle 18, 30 December 2026: a companion's gift
 
 **What I did.** Whoever walks into a gate beside you now brings one gift of their own into the level-up offers, under their name. An archer or a fighter offers "Mara's aim" (looses more often, the arrow goes through more enemies); a mage or a scholar, "Corin's fire" (the bolts burst); a priest or a monk, "Ilse's care" (mends you and throws a short ward over you every few seconds). Three ranks each. They take none of your seven kinds, because they are theirs.
