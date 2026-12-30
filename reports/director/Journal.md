@@ -22,6 +22,26 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 28, 30 December 2026: the uneven field was my own mistake, and what that does to the reserve
+
+**The cause.** In cycle 26 I placed both sides' squads left to right in the same order. So the far side was the near side reflected, while the horse of each side stood on opposite wings. One side's horse rode into spears, the other's into swords. It was the player who got the spears. Turned the far side round instead.
+
+**Measured.** Same troops, same plan, sixty battles: the player's side won 18 before, 31 after.
+
+**The captains on the even field** (eight battles a line):
+- Bold: hold, 8 of 8. Attack 5 of 8. Skirmish 3 of 8.
+- Careful: skirmish, 6 of 8. Hold 2 of 8. Attack 0 of 8.
+- Slippery: attack, 8 of 8. Skirmish 7 of 8. Hold 4 of 8.
+Each now has one clearly best answer, and they are three different answers.
+
+**A correction about the reserve.** Last cycle I wrote that a reserve sent in as the lines meet won 6 of 10 against 2 of 10 without one. That gain was the uneven field. On the even field: no reserve 7 of 10, early reserve 5 of 10, late reserve 0 of 10. So the reserve as it stands never helps you win. It keeps one squad out of the opening, and that is all. The reason is plain once seen: every soldier can reach an enemy, so holding a fifth back means fighting five against four. A reserve only makes sense when there is not room for everyone to fight at once. That is a change to how all battles work, and I have not made it.
+
+**Signature pictures.** The art worker finished all 54. The person page now shows the picture beside the signature skill.
+
+**What to try.** Read the captain line, then: hold against bold, bows forward against careful, straight in against slippery.
+
+**Not done.** Room to fight (crowding), which the reserve depends on. Signature pictures inside a gate or duel. Signature skills in field battles.
+
 ## Cycle 27, 30 December 2026: an answer for each captain, and what a reserve is worth
 
 **Why.** Last cycle ended with four doubts: holding a line beat every captain; the careful captain's advice was untrue; I had no number for the reserve; a full army was eleven chips.

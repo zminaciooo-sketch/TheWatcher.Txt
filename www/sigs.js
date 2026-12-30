@@ -59,6 +59,8 @@ const SIGP={
  pull(b,d){SV.pullT=1.1;SV.pullB=b;sgQ(.35,()=>{if(sgLive(b))sgC(b.x,b.y,150,.95,d*1.3)});return 1.4},
  heart(b,d){SIGP.pull(b,d);sgQ(1.4,()=>SIGP.rain(b,d));return 4}};
 /* use it: the name goes on screen, the pattern on the floor, and the foe is open afterwards */
+/* the picture for a signature: skill/sig-<id>.png when it has been drawn, a plain mark until then */
+function sigIcon(id,sz){return typeof icoBox==='function'?icoBox(artUrl('skill/sig-'+id),'<svg viewBox="0 0 24 24" width="100%" height="100%"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z" fill="none" stroke="#e6c36a" stroke-width="1.6" stroke-linejoin="round"/></svg>','#e6c36a',sz):''}
 function sigUse(b){const s=SIG[b.sig];if(!s)return false;const dm=SV.P.mhp*(b.duel?.15*clamp(SV.q,.6,1.8):SV.deep?.3:.24),who=String(b.n||'').replace(/^Gate Lord: /,'');svSay(`${who}: ${s[0]}. ${s[1]}`);SV.msgT=4.2;svSnd('horn');const open=SIGP[s[2]](b,dm);b.oa=SV.t+open;if(b.duel)b.cd=open+1.4;b.sigN=(b.sigN||0)+1;return true}
 {const a0=svBossAct;svBossAct=function(b){if(b.sig){b.acts=(b.acts||0)+1;if(b.acts%(b.duel?4:5)===0&&sigUse(b))return}return a0(b)};
  const b0=svBoss;svBoss=function(){b0();const b=SV.boss;if(b)b.sig=SV.deep?'breathin':sigOfMon(SV.run.cur&&SV.run.cur.mon&&SV.run.cur.mon[0])||sigOfMon(String(b.n).replace(/^Gate Lord: /,''))||'c_any'};
@@ -67,4 +69,4 @@ function sigUse(b){const s=SIG[b.sig];if(!s)return false;const dm=SV.P.mhp*(b.du
   if(SV.pullT>0){SV.pullT-=dt;const b=SV.pullB,P=SV.P;if(b&&sgLive(b)){const dx=b.x-P.x,dy=b.y-P.y,d=Math.hypot(dx,dy)||1;if(d>30){P.x+=dx/d*P.sp*.72*dt;P.y+=dy/d*P.sp*.72*dt}}}};
  const o0=svOpen;svOpen=function(run,back){SV.sq=[];SV.pullT=0;return o0(run,back)};
  /* on a person's page */
- if(typeof SH!=='undefined'&&SH.char){const c0=SH.char;SH.char=function(s){const r=c0(s),c=C(s.id);if(!c||c===me()||c.age<16||!r||typeof r[1]!=='string')return r;const g=SIG[sigOfChar(c)];if(g)r[1]+=`<p class="dim sig"><strong style="color:var(--gold)">${esc(g[0])}</strong>, ${c.cid&&SIG_CAST.includes(c.cid)?'a skill nobody else has':'a skill of that calling'}. ${esc(g[1])}</p>`;return r}}}
+ if(typeof SH!=='undefined'&&SH.char){const c0=SH.char;SH.char=function(s){const r=c0(s),c=C(s.id);if(!c||c===me()||c.age<16||!r||typeof r[1]!=='string')return r;const gid=sigOfChar(c),g=SIG[gid];if(g)r[1]+=`<p class="dim sig" style="display:flex;gap:10px;align-items:center">${sigIcon(gid,44)}<span><strong style="color:var(--gold)">${esc(g[0])}</strong>, ${c.cid&&SIG_CAST.includes(c.cid)?'a skill nobody else has':'a skill of that calling'}. ${esc(g[1])}</span></p>`;return r}}}

@@ -49,7 +49,7 @@ function btDeploy(team){const G=BT.G[team],W=BT.wall,my=y=>team?FH-y:y,inside=W&
   :{inf:[FW/2,my(FH-(out?150:205))],hero:[FW/2,my(FH-(out?112:160))],rng:[FW/2,my(FH-(out?92:120))],cav:[team?FW*.2:FW*.8,my(FH-(out?70:185))]};
  if(BT.duel){P.hero=[FW/2,my(FH/2+70)]}
  const back=team?-1:1;for(const id in G){const g=G[id],k=g.k,i=g.i||0,of=g.of||1;let x=P[k][0],y=P[k][1];
-  if(k==='inf'||k==='rng'){const cols=k==='inf'?5:4,sp=k==='inf'?80:104,n=Math.min(of,cols),row=Math.floor(i/cols),inRow=Math.min(cols,of-row*cols);x+=((i%cols)-(inRow-1)/2)*sp;y+=back*row*30*(k==='rng'?-1:1)*(inside?0:1)}
+  if(k==='inf'||k==='rng'){const cols=k==='inf'?5:4,sp=k==='inf'?80:104,n=Math.min(of,cols),row=Math.floor(i/cols),inRow=Math.min(cols,of-row*cols);x+=(team?-1:1)*((i%cols)-(inRow-1)/2)*sp;/* the far side is this side turned round, not reflected: otherwise one side's horse meets spears and the other's does not */y+=back*row*30*(k==='rng'?-1:1)*(inside?0:1)}
   else if(k==='cav'){if(i%2)x=FW-x;y+=back*Math.floor(i/2)*30}
   if(g.res)y=btResY(team);g.ax=clamp(x,30,FW-30);g.ay=clamp(y,14,FH-14);g.fx=0;g.fy=team?1:-1;if(inside&&k==='inf')g.form='wall';grpSlots(g)}}
 function btSnap(u){if(u.sl){u.x=u.sl[0];u.y=u.sl[1]}}
