@@ -1,7 +1,7 @@
 {
   "load": {
-    "files": 73,
-    "ready": 73,
+    "files": 362,
+    "ready": 362,
     "pending": 0,
     "failed": [],
     "voices": 0,
@@ -11,8 +11,11 @@
     "maxVoices": 0,
     "per": {},
     "slots": {},
+    "takes": {},
     "errors": 0,
-    "decodedBytes": 6762736
+    "maxDecodes": 4,
+    "decodedBytes": 30684544,
+    "decodeBudget": 41943040
   },
   "initial": {
     "weaponKeys": [
@@ -268,6 +271,1158 @@
       "horn"
     ]
   },
+  "coverage": {
+    "skill": [
+      [
+        "slash",
+        "skill.wind.slash",
+        [
+          "skill.wind.slash.ogg"
+        ]
+      ],
+      [
+        "ember",
+        "skill.fire.ember",
+        [
+          "skill.fire.ember.ogg"
+        ]
+      ],
+      [
+        "mend",
+        "skill.div.mend",
+        [
+          "skill.div.mend.ogg"
+        ]
+      ],
+      [
+        "iron",
+        "skill.ward.iron",
+        [
+          "skill.ward.iron.ogg"
+        ]
+      ],
+      [
+        "step",
+        "skill.wind.step",
+        [
+          "skill.wind.step.ogg"
+        ]
+      ],
+      [
+        "drain",
+        "skill.chaos.drain",
+        [
+          "skill.chaos.drain.ogg"
+        ]
+      ],
+      [
+        "mist",
+        "skill.ward.mist",
+        [
+          "skill.ward.mist.ogg"
+        ]
+      ],
+      [
+        "storm",
+        "skill.light.storm",
+        [
+          "skill.light.storm.ogg"
+        ]
+      ],
+      [
+        "memory",
+        "skill.steel.memory",
+        [
+          "skill.steel.memory.ogg"
+        ]
+      ],
+      [
+        "grave",
+        "skill.steel.grave",
+        [
+          "skill.steel.grave.ogg"
+        ]
+      ],
+      [
+        "sun",
+        "skill.fire.sun",
+        [
+          "skill.fire.sun.ogg"
+        ]
+      ],
+      [
+        "tide",
+        "skill.poison.tide",
+        [
+          "skill.poison.tide.ogg"
+        ]
+      ],
+      [
+        "aegis",
+        "skill.div.aegis",
+        [
+          "skill.div.aegis.ogg"
+        ]
+      ],
+      [
+        "mark",
+        "skill.steel.mark",
+        [
+          "skill.steel.mark.ogg"
+        ]
+      ],
+      [
+        "whirl",
+        "skill.steel.whirl",
+        [
+          "skill.steel.whirl.ogg"
+        ]
+      ],
+      [
+        "exec",
+        "skill.steel.exec",
+        [
+          "skill.steel.exec.ogg"
+        ]
+      ],
+      [
+        "burn",
+        "skill.fire.burn",
+        [
+          "skill.fire.burn.ogg"
+        ]
+      ],
+      [
+        "ward",
+        "skill.div.ward",
+        [
+          "skill.div.ward.ogg"
+        ]
+      ],
+      [
+        "rally",
+        "skill.steel.rally",
+        [
+          "skill.steel.rally.ogg"
+        ]
+      ],
+      [
+        "drum",
+        "skill.steel.drum",
+        [
+          "skill.steel.drum.ogg"
+        ]
+      ],
+      [
+        "volley",
+        "skill.steel.volley",
+        [
+          "skill.steel.volley.ogg"
+        ]
+      ],
+      [
+        "glory",
+        "skill.steel.glory",
+        [
+          "skill.steel.glory.ogg"
+        ]
+      ],
+      [
+        "smoke",
+        "skill.poison.smoke",
+        [
+          "skill.poison.smoke.ogg"
+        ]
+      ],
+      [
+        "kindle",
+        "skill.fire.kindle",
+        [
+          "skill.fire.kindle.ogg"
+        ]
+      ],
+      [
+        "frost",
+        "skill.ice.frost",
+        [
+          "skill.ice.frost.ogg"
+        ]
+      ],
+      [
+        "rime",
+        "skill.ice.rime",
+        [
+          "skill.ice.rime.ogg"
+        ]
+      ],
+      [
+        "blizz",
+        "skill.ice.blizz",
+        [
+          "skill.ice.blizz.ogg"
+        ]
+      ],
+      [
+        "zero",
+        "skill.ice.zero",
+        [
+          "skill.ice.zero.ogg"
+        ]
+      ],
+      [
+        "gale",
+        "skill.wind.gale",
+        [
+          "skill.wind.gale.ogg"
+        ]
+      ],
+      [
+        "tempest",
+        "skill.wind.tempest",
+        [
+          "skill.wind.tempest.ogg"
+        ]
+      ],
+      [
+        "chain",
+        "skill.light.chain",
+        [
+          "skill.light.chain.ogg"
+        ]
+      ],
+      [
+        "spark",
+        "skill.light.spark",
+        [
+          "skill.light.spark.ogg"
+        ]
+      ],
+      [
+        "judg",
+        "skill.light.judg",
+        [
+          "skill.light.judg.ogg"
+        ]
+      ],
+      [
+        "miasma",
+        "skill.poison.miasma",
+        [
+          "skill.poison.miasma.ogg"
+        ]
+      ],
+      [
+        "hex",
+        "skill.chaos.hex",
+        [
+          "skill.chaos.hex.ogg"
+        ]
+      ],
+      [
+        "frenzy",
+        "skill.chaos.frenzy",
+        [
+          "skill.chaos.frenzy.ogg"
+        ]
+      ],
+      [
+        "unmake",
+        "skill.chaos.unmake",
+        [
+          "skill.chaos.unmake.ogg"
+        ]
+      ],
+      [
+        "smite",
+        "skill.div.smite",
+        [
+          "skill.div.smite.ogg"
+        ]
+      ],
+      [
+        "cauter",
+        "skill.fire.cauter",
+        [
+          "skill.fire.cauter.ogg"
+        ]
+      ],
+      [
+        "phoenix",
+        "skill.fire.phoenix",
+        [
+          "skill.fire.phoenix.ogg"
+        ]
+      ],
+      [
+        "static",
+        "skill.light.static",
+        [
+          "skill.light.static.ogg"
+        ]
+      ],
+      [
+        "surge",
+        "skill.light.surge",
+        [
+          "skill.light.surge.ogg"
+        ]
+      ],
+      [
+        "veil",
+        "skill.wind.veil",
+        [
+          "skill.wind.veil.ogg"
+        ]
+      ],
+      [
+        "eye",
+        "skill.wind.eye",
+        [
+          "skill.wind.eye.ogg"
+        ]
+      ],
+      [
+        "rlance",
+        "skill.div.rlance",
+        [
+          "skill.div.rlance.ogg"
+        ]
+      ],
+      [
+        "wrath",
+        "skill.div.wrath",
+        [
+          "skill.div.wrath.ogg"
+        ]
+      ],
+      [
+        "mirror",
+        "skill.ice.mirror",
+        [
+          "skill.ice.mirror.ogg"
+        ]
+      ],
+      [
+        "winter",
+        "skill.ice.winter",
+        [
+          "skill.ice.winter.ogg"
+        ]
+      ],
+      [
+        "antid",
+        "skill.poison.antid",
+        [
+          "skill.poison.antid.ogg"
+        ]
+      ],
+      [
+        "plague",
+        "skill.poison.plague",
+        [
+          "skill.poison.plague.ogg"
+        ]
+      ],
+      [
+        "pact",
+        "skill.chaos.pact",
+        [
+          "skill.chaos.pact.ogg"
+        ]
+      ],
+      [
+        "rebirth",
+        "skill.chaos.rebirth",
+        [
+          "skill.chaos.rebirth.ogg"
+        ]
+      ],
+      [
+        "thousand",
+        "skill.steel.thousand",
+        [
+          "skill.steel.thousand.ogg"
+        ]
+      ],
+      [
+        "venom",
+        "skill.poison.venom",
+        [
+          "skill.poison.venom.ogg"
+        ]
+      ]
+    ],
+    "sig": [
+      [
+        "portcullis",
+        "sig.area.portcullis",
+        [
+          "sig.area.portcullis.ogg"
+        ]
+      ],
+      [
+        "antler",
+        "sig.rush.antler",
+        [
+          "sig.rush.antler.ogg"
+        ]
+      ],
+      [
+        "lastverse",
+        "sig.area.lastverse",
+        [
+          "sig.area.lastverse.ogg"
+        ]
+      ],
+      [
+        "lightsout",
+        "sig.area.lightsout",
+        [
+          "sig.area.lightsout.ogg"
+        ]
+      ],
+      [
+        "brine",
+        "sig.area.brine",
+        [
+          "sig.area.brine.ogg"
+        ]
+      ],
+      [
+        "toground",
+        "sig.rush.toground",
+        [
+          "sig.rush.toground.ogg"
+        ]
+      ],
+      [
+        "oathiron",
+        "sig.area.oathiron",
+        [
+          "sig.area.oathiron.ogg"
+        ]
+      ],
+      [
+        "secondself",
+        "sig.rush.secondself",
+        [
+          "sig.rush.secondself.ogg"
+        ]
+      ],
+      [
+        "flies",
+        "sig.mend.flies",
+        [
+          "sig.mend.flies.ogg"
+        ]
+      ],
+      [
+        "everyeye",
+        "sig.area.everyeye",
+        [
+          "sig.area.everyeye.ogg"
+        ]
+      ],
+      [
+        "shatter",
+        "sig.area.shatter",
+        [
+          "sig.area.shatter.ogg"
+        ]
+      ],
+      [
+        "planting",
+        "sig.area.planting",
+        [
+          "sig.area.planting.ogg"
+        ]
+      ],
+      [
+        "footfall",
+        "sig.area.footfall",
+        [
+          "sig.area.footfall.ogg"
+        ]
+      ],
+      [
+        "undertow",
+        "sig.pull.undertow",
+        [
+          "sig.pull.undertow.ogg"
+        ]
+      ],
+      [
+        "breathin",
+        "sig.mend.breathin",
+        [
+          "sig.mend.breathin.ogg"
+        ]
+      ],
+      [
+        "oathbound",
+        "sig.rush.oathbound",
+        [
+          "sig.rush.oathbound.ogg"
+        ]
+      ],
+      [
+        "galelost",
+        "sig.area.galelost",
+        [
+          "sig.area.galelost.ogg"
+        ]
+      ],
+      [
+        "bowshadow",
+        "sig.area.bowshadow",
+        [
+          "sig.area.bowshadow.ogg"
+        ]
+      ],
+      [
+        "archmage",
+        "sig.area.archmage",
+        [
+          "sig.area.archmage.ogg"
+        ]
+      ],
+      [
+        "castellan",
+        "sig.area.castellan",
+        [
+          "sig.area.castellan.ogg"
+        ]
+      ],
+      [
+        "graveless",
+        "sig.pull.graveless",
+        [
+          "sig.pull.graveless.ogg"
+        ]
+      ],
+      [
+        "firstsmith",
+        "sig.area.firstsmith",
+        [
+          "sig.area.firstsmith.ogg"
+        ]
+      ],
+      [
+        "oru",
+        "sig.area.oru",
+        [
+          "sig.area.oru.ogg"
+        ]
+      ],
+      [
+        "selvane",
+        "sig.rush.selvane",
+        [
+          "sig.rush.selvane.ogg"
+        ]
+      ],
+      [
+        "watcher",
+        "sig.mend.watcher",
+        [
+          "sig.mend.watcher.ogg"
+        ]
+      ],
+      [
+        "aldric",
+        "sig.area.aldric",
+        [
+          "sig.area.aldric.ogg"
+        ]
+      ],
+      [
+        "ysolde",
+        "sig.rush.ysolde",
+        [
+          "sig.rush.ysolde.ogg"
+        ]
+      ],
+      [
+        "garrick",
+        "sig.rush.garrick",
+        [
+          "sig.rush.garrick.ogg"
+        ]
+      ],
+      [
+        "veyra",
+        "sig.area.veyra",
+        [
+          "sig.area.veyra.ogg"
+        ]
+      ],
+      [
+        "kael",
+        "sig.area.kael",
+        [
+          "sig.area.kael.ogg"
+        ]
+      ],
+      [
+        "hyerin",
+        "sig.area.hyerin",
+        [
+          "sig.area.hyerin.ogg"
+        ]
+      ],
+      [
+        "rurik",
+        "sig.rush.rurik",
+        [
+          "sig.rush.rurik.ogg"
+        ]
+      ],
+      [
+        "corvin",
+        "sig.rush.corvin",
+        [
+          "sig.rush.corvin.ogg"
+        ]
+      ],
+      [
+        "jaeho",
+        "sig.area.jaeho",
+        [
+          "sig.area.jaeho.ogg"
+        ]
+      ],
+      [
+        "matthias",
+        "sig.area.matthias",
+        [
+          "sig.area.matthias.ogg"
+        ]
+      ],
+      [
+        "liora",
+        "sig.mend.liora",
+        [
+          "sig.mend.liora.ogg"
+        ]
+      ],
+      [
+        "dorian",
+        "sig.area.dorian",
+        [
+          "sig.area.dorian.ogg"
+        ]
+      ],
+      [
+        "vesna",
+        "sig.pull.vesna",
+        [
+          "sig.pull.vesna.ogg"
+        ]
+      ],
+      [
+        "ravenna",
+        "sig.area.ravenna",
+        [
+          "sig.area.ravenna.ogg"
+        ]
+      ],
+      [
+        "cassian",
+        "sig.area.cassian",
+        [
+          "sig.area.cassian.ogg"
+        ]
+      ],
+      [
+        "lucan",
+        "sig.rush.lucan",
+        [
+          "sig.rush.lucan.ogg"
+        ]
+      ],
+      [
+        "bastien",
+        "sig.area.bastien",
+        [
+          "sig.area.bastien.ogg"
+        ]
+      ],
+      [
+        "kestrel",
+        "sig.area.kestrel",
+        [
+          "sig.area.kestrel.ogg"
+        ]
+      ],
+      [
+        "c_sword",
+        "sig.area.c_sword",
+        [
+          "sig.area.c_sword.ogg"
+        ]
+      ],
+      [
+        "c_mage",
+        "sig.area.c_mage",
+        [
+          "sig.area.c_mage.ogg"
+        ]
+      ],
+      [
+        "c_rogue",
+        "sig.rush.c_rogue",
+        [
+          "sig.rush.c_rogue.ogg"
+        ]
+      ],
+      [
+        "c_priest",
+        "sig.area.c_priest",
+        [
+          "sig.area.c_priest.ogg"
+        ]
+      ],
+      [
+        "c_monk",
+        "sig.area.c_monk",
+        [
+          "sig.area.c_monk.ogg"
+        ]
+      ],
+      [
+        "c_hunter",
+        "sig.area.c_hunter",
+        [
+          "sig.area.c_hunter.ogg"
+        ]
+      ],
+      [
+        "c_noble",
+        "sig.area.c_noble",
+        [
+          "sig.area.c_noble.ogg"
+        ]
+      ],
+      [
+        "c_scholar",
+        "sig.area.c_scholar",
+        [
+          "sig.area.c_scholar.ogg"
+        ]
+      ],
+      [
+        "c_smith",
+        "sig.area.c_smith",
+        [
+          "sig.area.c_smith.ogg"
+        ]
+      ],
+      [
+        "c_farmer",
+        "sig.rush.c_farmer",
+        [
+          "sig.rush.c_farmer.ogg"
+        ]
+      ],
+      [
+        "c_any",
+        "sig.rush.c_any",
+        [
+          "sig.rush.c_any.ogg"
+        ]
+      ]
+    ],
+    "syn": [
+      [
+        "fire+light",
+        "syn.fire+light",
+        [
+          "syn.fire+light.ogg"
+        ]
+      ],
+      [
+        "fire+wind",
+        "syn.fire+wind",
+        [
+          "syn.fire+wind.ogg"
+        ]
+      ],
+      [
+        "div+fire",
+        "syn.div+fire",
+        [
+          "syn.div+fire.ogg"
+        ]
+      ],
+      [
+        "fire+ice",
+        "syn.fire+ice",
+        [
+          "syn.fire+ice.ogg"
+        ]
+      ],
+      [
+        "fire+steel",
+        "syn.fire+steel",
+        [
+          "syn.fire+steel.ogg"
+        ]
+      ],
+      [
+        "fire+poison",
+        "syn.fire+poison",
+        [
+          "syn.fire+poison.ogg"
+        ]
+      ],
+      [
+        "chaos+fire",
+        "syn.chaos+fire",
+        [
+          "syn.chaos+fire.ogg"
+        ]
+      ],
+      [
+        "light+wind",
+        "syn.light+wind",
+        [
+          "syn.light+wind.ogg"
+        ]
+      ],
+      [
+        "div+light",
+        "syn.div+light",
+        [
+          "syn.div+light.ogg"
+        ]
+      ],
+      [
+        "ice+light",
+        "syn.ice+light",
+        [
+          "syn.ice+light.ogg"
+        ]
+      ],
+      [
+        "light+steel",
+        "syn.light+steel",
+        [
+          "syn.light+steel.ogg"
+        ]
+      ],
+      [
+        "light+poison",
+        "syn.light+poison",
+        [
+          "syn.light+poison.ogg"
+        ]
+      ],
+      [
+        "chaos+light",
+        "syn.chaos+light",
+        [
+          "syn.chaos+light.ogg"
+        ]
+      ],
+      [
+        "div+wind",
+        "syn.div+wind",
+        [
+          "syn.div+wind.ogg"
+        ]
+      ],
+      [
+        "ice+wind",
+        "syn.ice+wind",
+        [
+          "syn.ice+wind.ogg"
+        ]
+      ],
+      [
+        "steel+wind",
+        "syn.steel+wind",
+        [
+          "syn.steel+wind.ogg"
+        ]
+      ],
+      [
+        "poison+wind",
+        "syn.poison+wind",
+        [
+          "syn.poison+wind.ogg"
+        ]
+      ],
+      [
+        "chaos+wind",
+        "syn.chaos+wind",
+        [
+          "syn.chaos+wind.ogg"
+        ]
+      ],
+      [
+        "div+ice",
+        "syn.div+ice",
+        [
+          "syn.div+ice.ogg"
+        ]
+      ],
+      [
+        "div+steel",
+        "syn.div+steel",
+        [
+          "syn.div+steel.ogg"
+        ]
+      ],
+      [
+        "div+poison",
+        "syn.div+poison",
+        [
+          "syn.div+poison.ogg"
+        ]
+      ],
+      [
+        "chaos+div",
+        "syn.chaos+div",
+        [
+          "syn.chaos+div.ogg"
+        ]
+      ],
+      [
+        "ice+steel",
+        "syn.ice+steel",
+        [
+          "syn.ice+steel.ogg"
+        ]
+      ],
+      [
+        "ice+poison",
+        "syn.ice+poison",
+        [
+          "syn.ice+poison.ogg"
+        ]
+      ],
+      [
+        "chaos+ice",
+        "syn.chaos+ice",
+        [
+          "syn.chaos+ice.ogg"
+        ]
+      ],
+      [
+        "poison+steel",
+        "syn.poison+steel",
+        [
+          "syn.poison+steel.ogg"
+        ]
+      ],
+      [
+        "chaos+steel",
+        "syn.chaos+steel",
+        [
+          "syn.chaos+steel.ogg"
+        ]
+      ],
+      [
+        "chaos+poison",
+        "syn.chaos+poison",
+        [
+          "syn.chaos+poison.ogg"
+        ]
+      ]
+    ],
+    "weapons": [
+      [
+        "Saber",
+        "swing.saber",
+        [
+          "swing.saber-1.ogg",
+          "swing.saber-2.ogg"
+        ]
+      ],
+      [
+        "Longsword",
+        "swing.longsword",
+        [
+          "swing.longsword-1.ogg",
+          "swing.longsword-2.ogg"
+        ]
+      ],
+      [
+        "Twin Daggers",
+        "swing.twin-daggers",
+        [
+          "swing.twin-daggers-1.ogg",
+          "swing.twin-daggers-2.ogg"
+        ]
+      ],
+      [
+        "Iron Fan",
+        "swing.iron-fan",
+        [
+          "swing.iron-fan-1.ogg",
+          "swing.iron-fan-2.ogg"
+        ]
+      ],
+      [
+        "Spear",
+        "swing.spear",
+        [
+          "swing.spear-1.ogg",
+          "swing.spear-2.ogg"
+        ]
+      ],
+      [
+        "Glaive",
+        "swing.glaive",
+        [
+          "swing.glaive-1.ogg",
+          "swing.glaive-2.ogg"
+        ]
+      ],
+      [
+        "War Bow",
+        "swing.war-bow",
+        [
+          "swing.war-bow-1.ogg",
+          "swing.war-bow-2.ogg"
+        ]
+      ],
+      [
+        "Staff",
+        "swing.staff",
+        [
+          "swing.staff-1.ogg",
+          "swing.staff-2.ogg"
+        ]
+      ],
+      [
+        "War Hammer",
+        "swing.war-hammer",
+        [
+          "swing.war-hammer-1.ogg",
+          "swing.war-hammer-2.ogg"
+        ]
+      ],
+      [
+        "Halberd",
+        "swing.halberd",
+        [
+          "swing.halberd-1.ogg",
+          "swing.halberd-2.ogg"
+        ]
+      ],
+      [
+        "Rapier",
+        "swing.rapier",
+        [
+          "swing.rapier-1.ogg",
+          "swing.rapier-2.ogg"
+        ]
+      ],
+      [
+        "Crossbow",
+        "swing.crossbow",
+        [
+          "swing.crossbow-1.ogg",
+          "swing.crossbow-2.ogg"
+        ]
+      ],
+      [
+        "Throwing Knives",
+        "swing.throwing-knives",
+        [
+          "swing.throwing-knives-1.ogg",
+          "swing.throwing-knives-2.ogg"
+        ]
+      ],
+      [
+        "Wand",
+        "swing.wand",
+        [
+          "swing.wand-1.ogg",
+          "swing.wand-2.ogg"
+        ]
+      ],
+      [
+        "Greataxe",
+        "swing.greataxe",
+        [
+          "swing.greataxe-1.ogg",
+          "swing.greataxe-2.ogg"
+        ]
+      ],
+      [
+        "Chain Whip",
+        "swing.chain-whip",
+        [
+          "swing.chain-whip-1.ogg",
+          "swing.chain-whip-2.ogg"
+        ]
+      ]
+    ],
+    "voices": [
+      [
+        "mhurt",
+        "voice.m.hurt",
+        [
+          "male-hurt-1.ogg",
+          "male-hurt-2.ogg",
+          "male-hurt-3.ogg",
+          "male-hurt-4.ogg",
+          "male-hurt-5.ogg",
+          "male-hurt-6.ogg",
+          "male-hurt-7.ogg",
+          "male-hurt-8.ogg"
+        ]
+      ],
+      [
+        "meffort",
+        "voice.m.effort",
+        [
+          "male-effort-1.ogg",
+          "male-effort-2.ogg",
+          "male-effort-3.ogg",
+          "male-effort-4.ogg",
+          "male-effort-5.ogg",
+          "male-effort-6.ogg",
+          "male-effort-7.ogg",
+          "male-effort-8.ogg"
+        ]
+      ],
+      [
+        "fhurt",
+        "voice.f.hurt",
+        [
+          "female-hurt-1.ogg",
+          "female-hurt-2.ogg",
+          "female-hurt-3.ogg",
+          "female-hurt-4.ogg",
+          "female-hurt-5.ogg",
+          "female-hurt-6.ogg",
+          "female-hurt-7.ogg",
+          "female-hurt-8.ogg"
+        ]
+      ],
+      [
+        "feffort",
+        "voice.f.effort",
+        [
+          "female-effort-1.ogg",
+          "female-effort-2.ogg",
+          "female-effort-3.ogg",
+          "female-effort-4.ogg",
+          "female-effort-5.ogg",
+          "female-effort-6.ogg",
+          "female-effort-7.ogg",
+          "female-effort-8.ogg"
+        ]
+      ]
+    ]
+  },
+  "takes": [
+    "swing.twin-daggers-1.ogg",
+    "swing.twin-daggers-2.ogg"
+  ],
   "gate": [
     {
       "n": "Saber",
@@ -410,13 +1565,49 @@
     "v": "male-hurt",
     "played": true
   },
+  "synergyGate": {
+    "burst": true,
+    "played": true
+  },
+  "creature": [
+    {
+      "kind": "grunt",
+      "played": true,
+      "acted": true
+    },
+    {
+      "kind": "fast",
+      "played": true,
+      "acted": true
+    },
+    {
+      "kind": "brute",
+      "played": true,
+      "acted": true
+    },
+    {
+      "kind": "spit",
+      "played": true,
+      "acted": true
+    },
+    {
+      "kind": "dash",
+      "played": true,
+      "acted": true
+    },
+    {
+      "kind": "elite",
+      "played": true,
+      "acted": true
+    }
+  ],
   "guards": {
     "silent": true,
     "voices": 0
   },
   "parity": {
     "a": {
-      "hp": 9991.49,
+      "hp": 9990.57,
       "calls": 1,
       "fx": [
         [
@@ -427,7 +1618,7 @@
       ]
     },
     "b": {
-      "hp": 9991.49,
+      "hp": 9990.57,
       "calls": 1,
       "fx": [
         [
@@ -451,24 +1642,28 @@
   "fieldSkill": {
     "played": true
   },
+  "synergyField": {
+    "burst": true,
+    "played": true
+  },
   "stress": {
-    "files": 73,
-    "ready": 73,
+    "files": 362,
+    "ready": 362,
     "pending": 0,
     "failed": [],
-    "voices": 5,
-    "played": 57,
-    "dropped": 2017,
+    "voices": 7,
+    "played": 86,
+    "dropped": 2006,
     "fallback": 0,
     "maxVoices": 7,
     "per": {
       "tap": 3,
       "sys": 1,
       "horn": 2,
+      "dagger-swing": 3,
       "sword-swing": 3,
-      "male-effort": 2,
-      "hit": 14,
-      "dagger-swing": 1,
+      "male-effort": 9,
+      "hit": 19,
       "fan": 1,
       "spear-swing": 4,
       "bow": 1,
@@ -487,9 +1682,15 @@
       "steel": 1,
       "poison": 1,
       "chaos": 1,
-      "sig-area": 1,
-      "hurt": 1,
-      "male-hurt": 1,
+      "sig-area": 3,
+      "hurt": 5,
+      "male-hurt": 4,
+      "beast.gate.grunt": 1,
+      "beast.gate.fast": 1,
+      "beast.gate.brute": 1,
+      "beast.gate.spit": 1,
+      "beast.gate.dash": 1,
+      "beast.gate.elite": 1,
       "sword": 2,
       "coin": 1,
       "monster": 1
@@ -498,11 +1699,11 @@
       "tap": 3,
       "sys": 1,
       "gate.open": 1,
+      "swing.twin-daggers": 3,
       "swing.saber": 2,
-      "voice.m.effort": 2,
-      "hit": 14,
+      "voice.m.effort": 8,
+      "hit": 19,
       "swing.longsword": 1,
-      "swing.twin-daggers": 1,
       "swing.iron-fan": 1,
       "swing.spear": 1,
       "swing.glaive": 1,
@@ -526,25 +1727,99 @@
       "skill.chaos.drain": 1,
       "gate.lord": 1,
       "sig.area.shatter": 1,
-      "hurt": 1,
-      "voice.m.hurt": 1,
+      "hurt": 5,
+      "voice.m.hurt": 4,
+      "syn.light+poison": 1,
+      "beast.gate.grunt": 1,
+      "beast.gate.fast": 1,
+      "beast.gate.brute": 1,
+      "beast.gate.spit": 1,
+      "beast.gate.dash": 1,
+      "beast.gate.elite": 1,
       "wpn.inf.sword": 1,
       "wpn.bow.shot.crossbow": 1,
+      "syn.fire+wind": 1,
       "sword": 1,
+      "ice": 1,
       "coin": 1,
       "monster": 1,
-      "ice": 1
+      "male-effort": 1
+    },
+    "takes": {
+      "tap-1.ogg": 2,
+      "tap-2.ogg": 1,
+      "sys-1.ogg": 1,
+      "gate.open.ogg": 1,
+      "swing.twin-daggers-1.ogg": 2,
+      "swing.twin-daggers-2.ogg": 1,
+      "swing.saber-1.ogg": 1,
+      "male-effort-1.ogg": 2,
+      "maul-1.ogg": 19,
+      "swing.longsword-1.ogg": 1,
+      "male-effort-2.ogg": 1,
+      "swing.iron-fan-1.ogg": 1,
+      "swing.spear-1.ogg": 1,
+      "male-effort-3.ogg": 1,
+      "swing.glaive-1.ogg": 1,
+      "swing.war-bow-1.ogg": 1,
+      "male-effort-4.ogg": 1,
+      "swing.staff-1.ogg": 1,
+      "swing.war-hammer-1.ogg": 1,
+      "male-effort-5.ogg": 1,
+      "swing.halberd-1.ogg": 1,
+      "swing.rapier-1.ogg": 1,
+      "male-effort-6.ogg": 1,
+      "swing.crossbow-1.ogg": 1,
+      "swing.throwing-knives-1.ogg": 1,
+      "male-effort-7.ogg": 1,
+      "swing.wand-1.ogg": 1,
+      "swing.greataxe-1.ogg": 1,
+      "male-effort-8.ogg": 1,
+      "swing.chain-whip-1.ogg": 1,
+      "skill.fire.ember.ogg": 1,
+      "skill.light.storm.ogg": 1,
+      "skill.wind.slash.ogg": 1,
+      "skill.div.smite.ogg": 1,
+      "skill.ice.frost.ogg": 2,
+      "skill.steel.memory.ogg": 1,
+      "skill.poison.venom.ogg": 1,
+      "skill.chaos.drain.ogg": 1,
+      "gate.lord.ogg": 1,
+      "sig.area.shatter.ogg": 1,
+      "thud-1.ogg": 3,
+      "male-hurt-1.ogg": 1,
+      "syn.light+poison.ogg": 1,
+      "beast.gate.grunt-1.ogg": 1,
+      "thud-2.ogg": 2,
+      "male-hurt-2.ogg": 1,
+      "beast.gate.fast-1.ogg": 1,
+      "beast.gate.brute-1.ogg": 1,
+      "male-hurt-3.ogg": 1,
+      "beast.gate.spit-1.ogg": 1,
+      "beast.gate.dash-1.ogg": 1,
+      "beast.gate.elite-1.ogg": 1,
+      "male-hurt-4.ogg": 1,
+      "swing.saber-2.ogg": 1,
+      "wpn.inf.sword-1.ogg": 1,
+      "crossbow-1.ogg": 1,
+      "syn.fire+wind.ogg": 1,
+      "sword-1.ogg": 1,
+      "ice-1.ogg": 1,
+      "coin-1.ogg": 1,
+      "monster-1.ogg": 1
     },
     "errors": 0,
-    "decodedBytes": 6762736
+    "maxDecodes": 4,
+    "decodedBytes": 30684544,
+    "decodeBudget": 41943040
   },
   "cache": {
-    "n": 73,
+    "n": 362,
     "controlled": true
   },
   "offline": {
-    "files": 73,
-    "ready": 73,
+    "files": 362,
+    "ready": 362,
     "pending": 0,
     "failed": [],
     "voices": 0,
@@ -554,8 +1829,11 @@
     "maxVoices": 0,
     "per": {},
     "slots": {},
+    "takes": {},
     "errors": 0,
-    "decodedBytes": 6762736
+    "maxDecodes": 4,
+    "decodedBytes": 30684544,
+    "decodeBudget": 41943040
   },
   "offlinePlay": true,
   "errors": []

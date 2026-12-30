@@ -1,6 +1,6 @@
 # Sound effect slots (D-24)
 
-Verified: **73 sampled files**, 537,420 runtime bytes, 63 distinct CC0 inputs. Shared one-shots, not one duplicate for every logical ID. See SOUND.md and www/snd/provenance.json.
+Current SFX-2: **362 files**, 3,070,821 runtime bytes, 195 distinct CC0 inputs. 289 new distinct recipes, preserving 73 existing clips. See SOUND.md and www/snd/provenance.json. Tables below retain family fallbacks; exact skill/signature/weapon slot files now take precedence.
 
 ## Actual arena weapon routing
 
@@ -148,4 +148,18 @@ Verified: **73 sampled files**, 537,420 runtime bytes, 63 distinct CC0 inputs. S
 - Character hurt and effort: non-verbal male/female variants; neutral hit fallback.
 - Legacy UI/system/hero cues all mapped (synthetic fallback when samples not ready or unavailable).
 
-No unassigned gameplay sound slots are waiting at this first coverage level. Future work: specific new events from the director, deeper per-signature treatment if requested, town/biome ambience distinct from soundtrack, and mix refinement after an actual Android listening test.
+## SFX-2 exact event coverage
+
+| Native slot | Coverage |
+|---|---:|
+| `swing.<weapon>` | 16/16 weapons; two takes each |
+| `skill.<element>.<id>` | 54/54 active skills |
+| `sig.<family>.<id>` | 54/54 signatures incl. 15 gate lords |
+| `syn.<sorted pair>` | 28/28 automatic bursts |
+| `town.<trade>` | 7/7 service actions; two takes each |
+| `beast.gate.<kind>` | six native base enemies; two takes each |
+| `wpn.<type>.<family>` | ten formation-specific takes |
+| `voice.<sex>.<action>` | 4 families × eight takes |
+| `gate.open/close/lord`, `duel.open` | 4 distinct scene cues |
+
+No known assigned exact event is missing. Ambience loops are not implemented; mix on physical Android, distinct new director events and further ambience are possible follow-ups. No new game state or soundtrack modifications.

@@ -56,6 +56,10 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
 
+### Sound-production refinement (owner, 30 December 2026)
+
+D-24 expanded: "Seeing as you were so efficient, I think you can add diversity and volume to the amount of sounds, go ahead." Dot has authority to deepen distinct effects and multiple real takes, while respecting the same no-credit, CC0, native event and mobile performance constraints. The soundtrack remains separate.
+
 ## Waiting for their moment
 
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
@@ -84,6 +88,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: Owner authorised more numerous and diverse sound effects (D-24). (Dot)
 
 - 2026-12-30: The owner: trim the handoff, retire the old screens; a rock-paper-scissors dynamic between troop kinds, with tier mattering; synergies as passives with an automatic active effect. (Director)
 
