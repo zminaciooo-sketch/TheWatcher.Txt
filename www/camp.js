@@ -39,7 +39,7 @@ function mkParty(o){const cp=S.camp,id='p'+(cp.nid++),p=Object.assign({id,k:'ban
 const parties=()=>Object.values(S.camp.parties),pStr=p=>stStr(p.tr)+(p.lead&&C(p.lead)?.alive?power(C(p.lead))*3:0)+(p.k==='cal'?power(C(p.lead))*8:0),
  pName=p=>p.k==='lord'?C(p.lead)?.name||'A lord':p.name,pN=p=>stN(p.tr)+(p.lead?1:0),
  pSpd=p=>Math.max(22,({lord:37,bandit:40,mon:39,caravan:27,cal:16}[p.k]||34)-stN(p.tr)*.1),
- mySpd=()=>{const p=S.p,n=troopN(),cav=p.tr.reduce((s,x)=>s+(TR[x.id].t==='cav'?x.n:0),0);return Math.max(26,46-n*.13+(n?cav/n*7:3))*(p.mor<25?.85:1)*(p.pris.length?.95:1)};
+ mySpd=()=>{const p=S.p,n=troopN(),cav=p.tr.reduce((s,x)=>s+(TR[x.id].t==='cav'?x.n:0),0);return Math.max(26,46-n*.13+(n?cav/n*7:3))*(p.mor<25?.85:1)*(p.pris.length?.95:1)*(p.vilFast>S.camp.d?1.12:1)};
 function delParty(p){const cp=S.camp;delete cp.parties[p.id];for(const q of parties())if(q.chase===p.id)q.chase=null;if(cp.pp.dest?.k==='party'&&cp.pp.dest.id===p.id){cp.pp.dest=null;cp.pp.path=null}}
 const lordSize=(c,f)=>Math.round(12+lands(f)*2.5+Math.min(28,power(c)/30)+(f.leader===c.id?16:0)),lordQ=c=>clamp(.25+power(c)/1600,.25,.8);
 function pGo(p,x,y){p.path=route(p.x,p.y,x,y);p.in=null}

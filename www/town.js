@@ -150,7 +150,7 @@ SH.site=function(sh){const s=site(sh.id),cp=S.camp,m=me(),p=S.p,g=S.regions[s.re
  const head=`${sceneArt(t&&SCN[t]?t:s.kind)}`,tour=cp.tour&&cp.tour.site===s.id;
  if(s.kind==='village'){const base=CULT[cultOf(f)]?.[1]||'f1',c=Math.round(trCost(base)*(p.sk.some(x=>x.id==='haggle')?.8:1));
   return[s.n,`${head}<p>A village of ${esc(cap(g.n))}${f?`, paying its tithes to the ${esc(f.name)}`:''}. ${st.raid>0?'It has been raided. Smoke still hangs over the barns, and nobody will meet your eye.':'Chickens, a well, and people who stop talking when armed strangers ride in.'}</p>
-  <h3>Volunteers <small>company ${troopN()+1} of ${partyCap()+1}</small></h3>${hos?'<p class="dim">Nobody here will follow an enemy of their lord.</p>':st.rec>0&&st.raid<=0?ch(`Recruit ${st.rec} ${esc(TR[base].n)}${st.rec>1?'s':''}`,`${c} gold each. They will need training, wages and food`,'recruit','go')+ch('Take one',`${c} gold`,'recruit1'):'<p class="dim">No more young fools this week. Come back in a few days.</p>'}
+  <h3>Volunteers <small>company ${troopN()+1} of ${partyCap()+1}</small></h3>${hos?'<p class="dim">Nobody here will follow an enemy of their lord.</p>':st.rec>0&&st.raid<=0?ch(`Recruit ${st.rec} ${esc(st.rec>1?TR[base].n.replace(/([^aeiou])y$/,'$1ie')+'s':TR[base].n)}`,`${c} gold each. They will need training, wages and food`,'recruit','go')+ch('Take one',`${c} gold`,'recruit1'):'<p class="dim">No more young fools this week. Come back in a few days.</p>'}
   <h3>Supplies <small>${p.food.toFixed(0)} food, ${foodDays().toFixed(0)} days</small></h3>${st.raid>0?'<p class="dim">There is nothing left to sell.</p>':ch('Buy grain and salt pork',`Ten food for ${Math.round(10*foodPrice(s))} gold`,'food:10')+ch('Fill the wagons',`Forty food for ${Math.round(40*foodPrice(s))} gold`,'food:40')}
   <h3>Other business</h3>${ch('Make camp on the green','Rest a day. Wounds mend faster under a roof','rest')}${st.raid>0?'':ch('Raid the village','Take food and coin by force. Its lord will hear of it','raid','bad')}
   ${here.length?`<h3>Here now</h3>${here.slice(0,6).map(c=>person(c)).join('')}`:''}`]}
@@ -293,7 +293,7 @@ const peaceCost=f=>Math.max(150,Math.round(-((S.p.fh||{})[f.id]||0)*8*GM[S.p.tie
 /* a faction you struck sends someone (cycle 52). Hostile lords already ran you down if you came within a day's ride; from far off nobody ever came.
    Once a week, for each faction you struck in the last thirty days, its nearest lord afield within 120 who rates you a clear win rides for you for twelve days,
    and you are told. One hunter at a time. Being in a town, buying peace or time passing all end it, through the chase rules that were already there */
-function sendHunters(){const p=S.p,cp=S.camp;if(!p||!p.fh||p.jail>0)return;
+function sendHunters(){const p=S.p,cp=S.camp;if(!p||!p.fh||p.jail>0)return;if(p.vilHide>cp.d)return;/* the charcoal burners' paths (towns.js) */
  for(const fid in p.fh){if(p.fh[fid]>-40||cp.d-((p.fhT||{})[fid]??-99)>30)continue;const L=parties().filter(q=>q.k==='lord'&&q.fac===fid&&C(q.lead)&&C(q.lead).alive);if(L.some(q=>q.hunt>cp.d))continue;
   const q=L.filter(q=>!q.in&&!q.sg&&dist(q,cp.pp)<120&&fightRate(q)<.87).sort((a,b)=>dist(a,cp.pp)-dist(b,cp.pp))[0];if(!q)continue;q.hunt=cp.d+12;q.chase='me';q.goal=null;q.rest=0;
   note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}}

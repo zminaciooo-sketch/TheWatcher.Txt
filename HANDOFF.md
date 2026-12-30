@@ -271,7 +271,7 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 ### First minutes of a life (cycle 67)
 
 - `become` (`town.js`): a life starts with `pp.in` set to its home site, so the bottom button reads "Enter", not "Make camp".
-- `openShow` (`opening.js`): `co` is shown as soon as `p.tr` has an entry, `bag` as soon as `p.inv` has one, whatever the opening stage.
+- `openShow` (`opening.js`): `co` is shown as soon as `p.tr` has an entry, whatever the opening stage. (A like rule for `bag` was taken back in cycle 69: some lives begin with an item, and it made the first-morning smoke check fail on those worlds.)
 - Seen and not fixed, by harm: the fight card is untested against monsters and bandits (one case rated "they have the edge" was won easily); on the plan screen at 360 px high the third plan and the captains switch are below the fold; what-beats-what is not shown on the plan screen; creation page says "blue hair" beside a white-haired portrait.
 - Scratch play-through scripts: `first67.js` to `first67f.js` (title, creation, first scene, map, town, fight card, plan, battle, result, village, company).
 
@@ -284,4 +284,13 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - Scratch: `card68.js mon|bandit`.
 - `btCtl` plan phase: the Plans row comes first, the what-beats-what line sits under the orders, the opening hint is one line.
 - Duels: reason (`dlReason`), band (`dlZone`), breath at distance (`DL_FAR`), slips (`dg`, `dgI`), and "Offer single combat" before a battle are all present and each has a smoke check.
+
+### Villages differ (cycle 69)
+
+`towns.js`, before the ways-out block:
+- `VIL_KIND` (eight livings: orchard, sheep, bees, river, charcoal, shrine, horses, hops), each `[living, sentence, offer, what it says, gain]`. `vilKind(s)` picks by the village's name where it suggests one, else by hash of id, name and seed.
+- `siteRule(function siteVillage…)` replaces the stock sentence and adds an "Only in <name>" card before Supplies. `A.vil` does it; `vilWhy(s)` says why not (raided, once a week via `sst(s.id).vilD`, cannot pay, nobody wounded, not hurt); `vilCost(k)` scales with tier.
+- Gains: `mor` +10 morale; `food` +6; `wound` two wounded back; `heal` a fifth of health; `speed` sets `p.vilFast` (read in `mySpd`, `camp.js`, ×1.12 for three days); `hide` sets `p.vilHide` (read at the top of `sendHunters`, `town.js`, for a week).
+- Art: villages still share one picture. If Dot wants one per living, the natural slot key would be `site/village-<kind>`; not registered yet.
+- Castles are still bare. Two towns of one trade share the trade paragraph and the maker's offer.
 

@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 69, 30 December 2026: villages were all one sentence
+
+**A failed check first.** One of the two automatic play-test runs for the last version failed, the other passed, on the same code. The cause was mine, from cycle 67: I had made the Bag button appear as soon as a new life carries anything, and some lives begin carrying something, so on those worlds the first morning showed a button it is meant to hide. I took that half back. The Company button still appears once you have a soldier.
+
+**Towns, as they are.** I visited four towns, a castle and two villages in one world and read each page.
+- Towns already differ more than I remembered: each has a trade with its own paragraph and prices, a tavern with its own name and mood, a named maker with one offer, and one sight with one thing to do there. Two towns of the same trade share the paragraph and the maker's offer and differ in the tavern and the sight.
+- Villages did not differ at all. Every one read "Chickens, a well, and people who stop talking when armed strangers ride in."
+- Castles are bare: a yard, a keep, a barracks.
+
+**Built: villages.** Each village now lives by something (orchards, sheep, bees, the river, charcoal, a shrine, horses, hops), says so in its own sentence, and sells one thing of its own once a week: cider or a barrel for morale, mutton or smoked eel for cheap food, honey that puts two wounded back in the ranks, an offering that mends a fifth of your health, a farrier who makes the company faster for three days, and charcoal burners whose paths keep a faction's hunter off your trail for a week. A raided village sells nothing. In the world I looked at, 23 villages fell into seven of the eight kinds. I tried each offer and looked at the page.
+
+Also fixed in passing: "Recruit 2 Halvern Levys" now reads "Levies".
+
+**Doubts.**
+- The offers are small and their prices are guesses (7 to 14 gold at the first tier). Not balanced against anything.
+- "Faster for three days" is 12%; I did not check that a player would notice.
+- The kind is drawn from the village's name where the name suggests one, otherwise by chance, so shrine villages were the commonest (6 of 23).
+- What the owner said about towns was mostly about the pictures all being in one style. That is art and not mine to draw; in the town I saw, a smith's-quarter picture was already in place.
+- Castles are still bare, and two towns of one trade still share most of a page.
+
+**Not done.** Castles; the creation page's hair colour; monsters on the card.
+
 ## Cycle 68, 30 December 2026: the card was blind to a beginner's first fights
 
 The automatic runs for the last version (cdc3984) were green, play test and Android.
@@ -81,7 +103,7 @@ The automatic runs for the last version were green. After nine cycles of battle 
 
 | Direction | State |
 |---|---|
-| Towns each with their own feel | Partly: pages differ by trade and services (cycles 43 to 45); the pictures are shared |
+| Towns each with their own feel | Towns: done in words and offers (trade, tavern, maker, sight). Villages: done in cycle 69. Castles: bare. Pictures are the art worker's |
 | Duels need a reason; a sweet spot for where you stand; duellists and bosses dodge | Done, and checked by the play test on every run (confirmed in cycle 68) |
 | Unique skills for bosses; more items; art slots mapped | Done (cycles 38 to 41); the art worker has since filled many slots |
 | Bigger battles in squads | Done: squads of ten or fewer, reserves, plans, captains with tempers |

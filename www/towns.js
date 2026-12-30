@@ -108,6 +108,32 @@ siteRule(function siteTown(sh,r){const s=site(sh.id),t=townOf(s);if(!t||!r||type
    outCharm: your Charm against the lord's Wit. outSlip: your Agility against theirs, harder with a large company. outNight: Agility against the number of guards.
    The thieves' guild (S.p.thief) adds fifteen to the last two. Confessing is offered when the lord's host would crush you */
 /* square roots, so a beginner facing a great lord has a poor chance and not none */
+/* ---------- villages: each has a living and one thing only it sells (cycle 69) ----------
+   [what the place lives by, the sentence on its page, the offer, what the offer says, kind of gain]. Chosen by the village's name, so it never changes. */
+const VIL_KIND={
+ orchard:['orchards','Apple trees right up to the doors, and a press that has not been dry since harvest.','A cask of cider for the company','gold. Morale, at once','mor'],
+ sheep:['sheep','Dry-stone walls, more sheep than people, and dogs that watch you the whole way in.','Mutton for the road','gold. Six days of food, cheaper than grain','food'],
+ bees:['bees','Straw hives along every south wall. The honey is famous and so is the mead.','Honey for the wounded','gold. Up to two of your wounded return to the ranks','wound'],
+ river:['the river','Eel traps and flat boats. The smokehouse is the biggest building in the place.','Smoked eel by the string','gold. Six days of food, cheaper than grain','food'],
+ charcoal:['charcoal','Stacks smouldering in the trees and a whole village with soot to the elbows.','Sit with the burners','Half a day. They know every path: no hunter finds your trail for a week','hide'],
+ shrine:['a shrine','A stone older than the village with fresh flowers on it every morning.','Leave an offering','gold. A fifth of your health back, and you ride on lighter','heal'],
+ horses:['horses','Paddocks, a farrier, and children who ride before they walk.','Have the farrier look at the mounts','gold. Your company rides faster for three days','speed'],
+ hops:['hops','Poles in rows up the hillside and a brewhouse that scents the whole valley.','A barrel from the brewhouse','gold. Morale, at once','mor']};
+const vilKind=s=>{const n=s.n||'',k=/apple|orchard|cider/i.test(n)?'orchard':/wool|sheep|ewe|wether|down\b/i.test(n)?'sheep':/bee|honey|mead/i.test(n)?'bees':/brook|ford|water|river|mere|bridge/i.test(n)?'river':/ash|wood|oak|coal|cinder/i.test(n)?'charcoal':/stone|holy|saint|stead|cross/i.test(n)?'shrine':/horse|colt|mare|stall/i.test(n)?'horses':/hop|ale|brew/i.test(n)?'hops':null;return k||Object.keys(VIL_KIND)[twnHash(s.id+'|'+n+'|'+S.seed)%8]};
+const vilCost=k=>Math.round(({mor:10,food:7,wound:14,hide:0,heal:8,speed:12})[VIL_KIND[k][4]]*GM[S.p.tier-1]);
+function vilWhy(s){const k=vilKind(s),e=VIL_KIND[k][4],st=sst(s.id),p=S.p,m=me();if(st.raid>0)return'Nobody will sell to you here';if(!twnWeek(st,'vilD'))return'Once a week';if(m.gold<vilCost(k))return'You cannot pay';if(e==='wound'&&!twnWounded())return'Nobody is wounded';if(e==='heal'&&m.hp>=m.mhp)return'You are not hurt';return''}
+siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village'||!r||typeof r[1]!=='string')return r;const k=vilKind(s),d=VIL_KIND[k],st=sst(s.id),why=vilWhy(s),c=vilCost(k);
+ r[1]=r[1].replace('Chickens, a well, and people who stop talking when armed strangers ride in.',d[1]);
+ const card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[2]}<small>${c?c+' ':''}${c?d[3]:d[3]}${why?'. '+why:''}</small>`,'vil','go','choice',why?'disabled':'')}`,i=r[1].indexOf('<h3>Supplies');r[1]=i>=0?r[1].slice(0,i)+card+r[1].slice(i):r[1]+card;return r});
+A.vil=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='village'||busy()||vilWhy(s))return;const k=vilKind(s),d=VIL_KIND[k],e=d[4],st=sst(s.id),c=vilCost(k);m.gold-=c;st.vilD=cp.d;let t='';
+ if(e==='mor'){p.mor=Math.min(100,p.mor+10);t='The company drinks to you, and means it.'}
+ else if(e==='food'){p.food+=6;t='Six days of food on the wagons.'}
+ else if(e==='wound'){let n=2;for(const h of p.tr){while(n>0&&(h.w||0)>0){h.w--;n--}}t='Honey on the dressings. Some of your wounded are on their feet.'}
+ else if(e==='heal'){m.hp=Math.min(m.mhp,m.hp+m.mhp*.2);t='You leave the stone feeling lighter than you came.'}
+ else if(e==='hide'){p.vilHide=cp.d+7;if(typeof passNow==='function')passNow(.5);t='They draw you a map in the ash. For a week nobody will pick up your trail.'}
+ else if(e==='speed'){p.vilFast=cp.d+3;t='Every hoof seen to. The company will ride faster for a few days.'}
+ sfx('coin');note(t,'up');UI.toast(t);keepSheet()};
+
 const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x=>Math.round(clamp(x,5,90)),
  outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10))},
  outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
