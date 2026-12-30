@@ -147,7 +147,7 @@ function doQuest(i){const p=S.p,m=me(),q=p.quests[i];if(!q||p.acts<1)return;p.ac
  else{const d=ri(8,20);m.hp=Math.max(1,m.hp-Math.round(m.mhp*d/100));sfx('bad');note(q.t+'. '+pick(QBAD),'bad');res('Quest failed',pick(QBAD),`Health -${d}%`)}prog()}
 const questOdds=q=>oddsRaw(q.stat,QN[S.p.tier-1]*(1+q.hard*.3));
 function genShop(){const p=S.p,t=p.tier;p.shop=[mkUse('potion'),mkUse('gift'),mkItem(clamp(t-1+ri(-1,1),0,5)),mkItem(clamp(t-1+ri(0,1),0,5)),mkUse('tome',pick(skPool(['D','C','B','A','S'][clamp(t-1+ri(-1,0),0,4)])))];if(rnd()<.5)p.shop.push(mkUse('elixir'));if(t>=3&&rnd()<.35)p.shop.push(mkUse('feather'))}
-const price=it=>Math.round(it.v*(typeof guildK==='function'?guildK('buy'):1)*(it.k==='eq'?1:GM[S.p.tier-1]**.5)*(S.p.sk.some(x=>x.id==='haggle')?.8:1)*(S.om&&S.om[year()]==='plenty'?.75:1));
+let price=it=>Math.round(it.v*(typeof guildK==='function'?guildK('buy'):1)*(it.k==='eq'?1:GM[S.p.tier-1]**.5)*(S.p.sk.some(x=>x.id==='haggle')?.8:1)*(S.om&&S.om[year()]==='plenty'?.75:1));
 function buy(i){const p=S.p,m=me(),it=p.shop[i];if(!it||m.gold<price(it))return UI.toast('Not enough gold');m.gold-=price(it);p.shop.splice(i,1);addItem(it);sfx('coin');prog()}
 function sell(i){const p=S.p,it=p.inv[i];if(!it)return;me().gold+=Math.round(it.v*.5);if(it.k==='use'&&it.q>1)it.q--;else p.inv.splice(i,1);sfx('coin')}
 function equip(i){const p=S.p,it=p.inv[i];if(!it||it.k!=='eq')return;const old=p.eq[it.slot];p.eq[it.slot]=it;p.inv.splice(i,1);if(old)p.inv.push(old);sfx('tap');prog()}

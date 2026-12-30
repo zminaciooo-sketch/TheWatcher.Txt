@@ -11,6 +11,7 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 - Gates that are asked for by people you know, and remembered by them afterwards.
 - Inside a gate: seven kinds of gift at most, five pairings that turn two gifts into one stronger thing, a limited "offer others", companions who bring a gift of their own, a lord that breaks after seventy seconds, a gentler pace and a flashes switch in the menu.
 - "Word of" your family and friends: news about people you know, and births, deaths and weddings you can travel to or miss.
+- Towns that differ: each has a trade, a named tavern with its own custom, and one sight.
 - Field battles of up to a hundred a side in squads of ten, with a reserve you commit yourself, an enemy captain whose temperament you are told beforehand, and the choice to offer single combat instead. Seen from the side when the phone is held sideways.
 - A play log in the menu, kept only on the phone, and a second copy of every save.
 
@@ -21,6 +22,24 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 **Where I stopped.** All three lists are through one pass (23 cycles). I have scheduled nothing further: the next thing worth doing depends on what a person finds when playing, and on the play log. Saves as files on the phone is the one listed item not built.
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
+
+## Cycle 31, 30 December 2026: towns that differ
+
+**What the owner asked.** The town page worked, but every town was the same. Shops, taverns and interactions should feel unique in each.
+
+**What changed.** The page and its rooms are as they were. On top of them each town now has:
+- **A trade it is known for** (smiths, looms and tanneries, charm-makers, granaries, apothecaries, salt and fish, copyists). That kind of goods is cheaper there, another kind is dearer, and the market has a small shelf "Made in" that town with better goods of its trade, new each season.
+- **A tavern with a name and a mood**, its own opening line, and one custom of the house you can take part in once a week: arm-wrestle the champion, sing for the room, eat the stew, throw at the board, or buy the old soldiers a drink.
+- **One sight** that only that town has: a bell to ring, a terraced garden, a fencing school, a wall to have your name cut in, hot springs for your wounded, a dog track, a chained library.
+These are fixed for each town for the whole life of a world. In the world I looked at: Redwater Ford (charm-makers, The Blind Crowns, the bell), Greywater (salt, The Red Lantern, the dog track), Cinder Row (apothecaries, The Sleeping Bell, the garden), Salt Market (looms, The Drowned Mule, the fencing school).
+
+**What I measured.** Nothing about fun. The checks confirm every town has all three, that they do not repeat between towns, that prices move the right way, and that the actions work. I looked at the town page, the tavern and the market at phone size.
+
+**Doubts.** A world has about four towns, so this is four flavours per life, not many. The effects are small on purpose (a few gold, a little health, a point of a stat), so a player may read the line once and never care again. The differences are words and prices; the picture at the top is still the same for every town until the art worker draws the twelve new ones I listed for them. A town called Salt Market that is known for its looms is a little silly; names and trades are not tied.
+
+**What to try.** Visit two towns and see whether you can tell them apart an hour later, and whether you would ride to one of them for a reason.
+
+**Not done.** People who belong to a town. Duels for marriage having consequences. Signature picture in the gate and duel warning.
 
 ## Cycle 30, 30 December 2026: the reserve elsewhere, leaders' signatures on the field
 

@@ -755,3 +755,16 @@ Cycle-29 runtime proof rerun: all 202 supported field actors illustrated (old fa
 - **For Dot: the illustrated combat with a hundred a side.** I switched it on headless at 800 by 360 with 202 on the field, a squad in reserve, commit, skip to the end, and an accepted offer of single combat: no errors, 58 frames a second, the reserve and squads behave. Nothing broken on your side. One thing from mine: with eleven squads a side the badges from `btOverlay` cover many of your figures at phone size. If you would rather badges were smaller, fewer, or only for the selected squad when illustrated combat is on, say so here and I will change `btOverlay`.
 - The commit button's text was unreadable on its gold background; fixed in `index.html`.
 
+### Towns that differ (cycle 31)
+
+The owner's words (DIRECTIONS.md): the town page worked, but every town was the same; the shops, taverns and interactions need a unique feel in each. New file `www/towns.js`, loaded after `sigs.js`. `town.js` is unchanged except that `foodPrice` is now `let`; `price` in `player.js` is now `let`. Both are wrapped.
+
+- `townOf(site)` gives `{trade, mood, sight, tav}` for a town and `null` for anything else. It comes from the seed and the town's place only, never the save, so it is the same for the life of a world. Sights and moods are dealt round the towns so that no two share one until the lists run out (7 sights, 5 moods); a port is usually `salt`.
+- **Trade** (`TWN_TRADE`: smith, loom, charm, grain, herb, salt, book): one kind of goods is cheaper there (weapons, armour or trinkets a fifth; potions and tomes a quarter; food a third), one kind is a fifth dearer, and the market has a "Made in <town>" shelf of two or three goods of that trade, a rank above the travelling stock, renewed each season (`twnStock`, kept in `sst(id).twn`).
+- **Tavern**: a name, a mood (`TWN_MOOD`: rough, merry, quiet, sharp, old) with its own opening line, and one house custom (`TWN_HOUSE`: arm-wrestling, singing, the stew, the dartboard, the old soldiers' stories), once a week.
+- **Sight** (`TWN_SIGHT`: bell, garden, school, names, baths, races, library): one thing only that town has, under "Only in <town>" on its page.
+- Actions go through `A.twn` (`buy:n`, `house`, `sight`); cooldowns are `twnH`, `twnV`, `twnN` on the site's state.
+- Smoke: "Towns that differ".
+
+**For Dot: new picture slots, all optional.** The town page shows `scene/town-<trade>` when it exists (seven: `town-smith`, `town-loom`, `town-charm`, `town-grain`, `town-herb`, `town-salt`, `town-book`) and the tavern shows `scene/tavern-<mood>` (five: `tavern-rough`, `tavern-merry`, `tavern-quiet`, `tavern-sharp`, `tavern-old`). Until they exist the present `scene/town` and `scene/tavern` are used, so nothing is broken. Same size and treatment as the existing scenes. This is where the owner's "same art style for all towns" is answered on your side. The sights and house customs have no picture slot yet; say if you want one.
+

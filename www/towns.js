@@ -1,0 +1,73 @@
+/* Every town is its own place. The page and its rooms stay as they were (town.js); this file gives each town a trade it is
+   known for (what is cheap, what is dear, and a few goods found only there), a tavern with a name, a mood and one thing to do
+   that other taverns do not have, and one sight. All of it is fixed per town for the life of a world: it comes from the seed
+   and the town's place, never from the save. Pictures: scene/town-<trade>, scene/tavern-<mood> are used when drawn. */
+const TWN_TRADE={
+ smith:['its smiths','Hammers from first light. Half the swords in the realm were born in this smoke.','w','food',1,'Blades and hafts are a fifth cheaper here. Food costs more: nobody farms.'],
+ loom:['its looms and tanneries','The river runs three colours below the dye works, and the whole town smells of oak bark.','a','w',1,'Armour and coats are a fifth cheaper here. Weapons are brought in, and cost it.'],
+ charm:['its charm-makers','Every second door has a bead curtain and somebody behind it who can fix your luck for a price.','t','a',1,'Trinkets are a fifth cheaper here. Armour is dear.'],
+ grain:['its granaries','Wagons queue at the weigh-house from dawn. Bread here is the cheapest you will ever eat.','food','t',0,'Food is a third cheaper here. Trinkets are a luxury, and priced like one.'],
+ herb:['its apothecaries','Drying racks on every roof, and a smell that is half kitchen and half sickroom.','potion','food',0,'Potions are a quarter cheaper here. Food costs more.'],
+ salt:['its salt pans and fish sheds','Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted.','food','a',0,'Food is a third cheaper here. Armour rusts on the shelf and is priced for the trouble.'],
+ book:['its copyists','Quiet streets, ink-stained thumbs, and more people who can read than anywhere else you have been.','tome','potion',0,'Skill tomes are a quarter cheaper here. Potions are dear.']};
+const TWN_TAV1=['Drowned','Three','Laughing','Blind','Gilded','Crooked','Last','Honest','Black','Sleeping','Red','Seventh'],TWN_TAV2=['Mule','Crowns','Widow','Heron','Anchor','Lantern','Ox','Pilgrim','Goose','Hound','Bell','Sister'];
+const TWN_MOOD={
+ rough:['Sawdust, a cracked mirror, and a landlord who keeps a cudgel where you can see it.','arm'],
+ merry:['A fiddle that never stops, a fire too big for the room, and somebody always halfway through a song.','song'],
+ quiet:['Low voices, high-backed settles, and a pot of something that has been on the fire since last winter.','stew'],
+ sharp:['Clean tables, quick eyes, and a board by the hearth with a knife stuck in the middle of it.','darts'],
+ old:['Smoke-black beams and a corner by the fire that belongs to whoever has the longest story.','tales']};
+const TWN_HOUSE={arm:['Arm-wrestle the house champion','Strength. A purse if you put them down','str'],song:['Sing for the room','Charm. Renown if they cheer, and they tell you if they do not','cha'],stew:['Eat the house stew','gold. A quarter of your health back, and three food for the road',''],darts:['Throw at the board','Agility. A purse if you beat the room','agi'],tales:['Buy the old ones a drink','gold. Your company hears the stories and marches better for it','']};
+const TWN_SIGHT={
+ bell:["The Founders' Bell",'It hangs in the square and anyone may ring it, once, for a coin.','Ring the bell','gold. Your company takes heart'],
+ garden:['The Terraced Garden','Somebody rich built it and somebody stubborn has kept it alive.','Walk the terraces','Half a day. A fifth of your health back'],
+ school:['The Fencing School','A long room with a chalked floor and a master who has never once said well done.','Take a lesson','gold and a day. A little strength or agility, whichever is behind'],
+ names:['The Wall of Names','Everyone who did something worth remembering here has their name cut in it.','Have your name cut','gold. Renown. Once only'],
+ baths:['The Hot Springs','Stone pools above the town, older than the walls.','Send the wounded up','Half a day. Up to four of your wounded return to the ranks'],
+ races:['The Dog Track','A dirt oval outside the gate and more shouting than a battle.','Put coin on a dog','gold. Even odds, double or nothing'],
+ library:['The Chained Library','Every book is locked to its shelf and the librarian still watches your hands.','Read for a day','gold and a day. A little wit or magic, whichever is behind']};
+const twnHash=s=>{let h=2166136261;for(const ch of String(s))h=Math.imul(h^ch.charCodeAt(0),16777619);return h>>>0};
+/* what a town is. Sights and moods are dealt round the towns of a world so neighbours differ; the trade follows the land */
+function townOf(s){if(!s||s.kind!=='town')return null;const C0=townOf.c&&townOf.seed===S.seed?townOf.c:(townOf.seed=S.seed,townOf.c={});if(C0[s.id])return C0[s.id];
+ const T=campSites().filter(x=>x.kind==='town'),i=T.indexOf(s),r=mulberry(S.seed^0x70c5),sh=L=>{const a=[...L];for(let k=a.length-1;k>0;k--){const j=Math.floor(r()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a},
+  sights=sh(Object.keys(TWN_SIGHT)),moods=sh(Object.keys(TWN_MOOD)),inland=sh(['smith','loom','charm','grain','herb','book']),g=S.regions[s.reg],h=twnHash(S.seed+s.id);
+ const port=g.kind==='port',used=T.slice(0,i).filter(x=>S.regions[x.reg].kind!=='port').length;
+ return C0[s.id]={trade:port&&h%3?'salt':inland[used%inland.length],mood:moods[i%moods.length],sight:sights[i%sights.length],tav:'The '+TWN_TAV1[h%TWN_TAV1.length]+' '+TWN_TAV2[(h>>>8)%TWN_TAV2.length]}}
+const twnHere=()=>{const cp=S&&S.camp,id=cp&&cp.pp&&cp.pp.in;return id?townOf(site(id)):null};
+/* the kind of thing an item is, for the purposes of a town's trade */
+const twnCat=it=>it.k==='eq'?it.slot:it.id==='tome'||it.k==='tome'||/tome/i.test(it.n||'')?'tome':/potion|draught|elixir/i.test(it.n||'')||it.id==='potion'?'potion':'';
+const twnK=cat=>{const t=twnHere();if(!t||!cat)return 1;const d=TWN_TRADE[t.trade];return cat===d[2]?(cat==='food'?.67:d[4]?.8:.75):cat===d[3]?1.2:1};
+{const p0=price;price=it=>Math.max(1,Math.round(p0(it)*twnK(twnCat(it))));const f0=foodPrice;foodPrice=s=>f0(s)*(s.kind==='town'&&townOf(s)?(()=>{const d=TWN_TRADE[townOf(s).trade];return d[2]==='food'?.67:d[3]==='food'?1.2:1})():1)}
+/* goods found only in that town: three of its own trade, a rank better than the travelling stock, renewed each season */
+function twnStock(s){const t=townOf(s),st=sst(s.id),d=TWN_TRADE[t.trade],T=S.p.tier;if(st.twnS===S.tick&&st.twn)return st.twn;st.twnS=S.tick;const c=d[2];
+ st.twn=c==='food'?[]:c==='potion'?[mkUse('potion'),mkUse('potion'),mkUse('potion')]:c==='tome'?[0,1].map(()=>mkUse('tome',pick(skPool(['D','C','B','A','S'][clamp(T-1+ri(0,1),0,4)])))):[0,1,2].map(()=>mkItem(clamp(T+ri(0,1),0,5),c));return st.twn}
+const twnWeek=(st,k)=>!(st[k]!==undefined&&S.camp.d-st[k]<7);
+A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=townOf(s),m=me(),p=S.p;if(!t||busy())return;const st=sst(s.id),T=p.tier-1,G=n=>Math.round(n*GM[T]),say=(tx,k)=>{UI.toast(tx);note(tx,k)};
+ if(a==='buy'){const L=twnStock(s),it=L[+v];if(!it)return;if(m.gold<price(it))return UI.toast('Not enough gold');m.gold-=price(it);L.splice(+v,1);addItem(it);sfx('coin');return keepSheet()}
+ if(a==='house'){if(!twnWeek(st,'twnH'))return UI.toast('Once a week is enough for the house.');const k=TWN_MOOD[t.mood][1];
+  if(k==='stew'){if(m.gold<G(8))return UI.toast('Not enough gold');m.gold-=G(8);m.hp=Math.min(m.mhp,m.hp+m.mhp*.25);p.food+=3;say(`The stew at ${t.tav} is as old as the pot, and better than it has any right to be.`,'up')}
+  else if(k==='tales'){if(m.gold<G(15))return UI.toast('Not enough gold');m.gold-=G(15);p.mor=Math.min(99,p.mor+8);m.fame+=1;say(`An evening of old wars at ${t.tav}. Your company walks out taller.`,'up')}
+  else{const sk=TWN_HOUSE[k][2],need=10+T*14+ri(0,10+T*8),ok=m.stats[sk]+ri(0,12)>=need;
+   if(k==='song'){if(ok){m.fame+=3;p.mor=Math.min(99,p.mor+3);say(`You sing at ${t.tav} and they shout for another.`,'up')}else say(`You sing at ${t.tav}. Somebody claps, slowly.`,'')}
+   else if(ok){m.gold+=G(35);say(k==='arm'?`You put the champion of ${t.tav} down. ${G(35)} gold, and a nod from the landlord.`:`Three in the ring at ${t.tav}. ${G(35)} gold off the board.`,'up')}
+   else{m.gold=Math.max(0,m.gold-G(10));if(k==='arm')m.hp=Math.max(1,m.hp-m.mhp*.05);say(k==='arm'?`The champion of ${t.tav} has not lost in nine years, and does not start tonight. ${G(10)} gold.`:`The board at ${t.tav} is not where you thought it was. ${G(10)} gold.`,'')}}
+  st.twnH=cp.d;passNow(.25);return keepSheet()}
+ if(a==='sight'){const k=t.sight,nm=TWN_SIGHT[k][0];if(k==='names'){if(st.twnN)return UI.toast('Your name is already there.')}else if(!twnWeek(st,'twnV'))return UI.toast('Come back in a few days.');
+  const pay=n=>{if(m.gold<n){UI.toast('Not enough gold');return false}m.gold-=n;return true},low=(a,b)=>m.stats[a]<=m.stats[b]?a:b,up=k2=>{const d=Math.max(1,Math.round(m.stats[k2]*.03));m.stats[k2]+=d;return d};let days=.25;
+  if(k==='bell'){if(!pay(G(10)))return;p.mor=Math.min(99,p.mor+7);say(`You ring ${nm}. The whole square turns to look, and your people stand straighter.`,'up')}
+  else if(k==='garden'){m.hp=Math.min(m.mhp,m.hp+m.mhp*.2);days=.5;say(`Half a day on the terraces at ${s.n}. Nothing happens, which is the point.`,'up')}
+  else if(k==='school'||k==='library'){if(!pay(G(45)))return;const sk=k==='school'?low('str','agi'):low('wit','mag'),d=up(sk);days=1;say(k==='school'?`A day on the chalked floor. ${STATS[sk]} +${d}. The master says nothing, which you are told is praise.`:`A day in the Chained Library. ${STATS[sk]} +${d}.`,'up')}
+  else if(k==='names'){if(!pay(G(60)))return;st.twnN=1;m.fame+=6;say(`Your name is cut into the wall at ${s.n}. It will be there after you are not.`,'up')}
+  else if(k==='baths'){let n=0;for(const x of p.tr){const h=Math.min(x.w||0,4-n);if(h>0){x.w-=h;n+=h}}days=.5;say(n?`${n} of your wounded come down from the springs on their own feet.`:'Nobody in your company needed the springs. They went anyway.','up')}
+  else if(k==='races'){const bet=G(30);if(!pay(bet))return;if(rnd()<.5){m.gold+=bet*2;say(`Your dog wins by a nose. ${bet} gold up.`,'up')}else say(`Your dog stops to look at something. ${bet} gold down.`,'')}
+  st.twnV=cp.d;passNow(days);return keepSheet()}};
+/* the page */
+{const s0=SH.site;SH.site=function(sh){const s=site(sh.id),t=townOf(s),r=s0(sh);if(!t||!r||typeof r[1]!=='string')return r;const d=TWN_TRADE[t.trade],tt=sh.t||'',st=sst(s.id),T=S.p.tier-1,G=n=>Math.round(n*GM[T]),bt=(a,b2,x,c='',dis='')=>b(`${a}<small>${b2}</small>`,'twn',x,'choice '+c,dis);
+ const pic=(key,old)=>{const u=artUrl('scene/'+key);if(u&&r[1].startsWith('<div class="scene"'))r[1]=`<div class="scene" style="background-image:url(${u})"></div>`+r[1].slice(r[1].indexOf('</div>')+6)};
+ if(tt===''&&r[0]===s.n&&r[1].includes("data-a=\"sgo\"")){pic('town-'+t.trade);const sg=TWN_SIGHT[t.sight],done=t.sight==='names'?st.twnN:!twnWeek(st,'twnV');
+  r[1]=r[1].replace('</p>',`</p><p class="twn">${esc(s.n)} is known for ${d[0]}. ${d[1]}</p>`).replace('>Visit the tavern<small>','>'+esc(t.tav)+'<small>The tavern. ').replace('>Walk the market<small>','>Walk the market<small>'+esc(cap(d[0].replace(/^its /,'')))+'. ');
+  r[1]+=`<h3>Only in ${esc(s.n)}</h3><p class="dim">${esc(sg[0])}. ${sg[1]}</p>${bt(sg[2],sg[3].replace(/^gold/,G({bell:10,school:45,library:45,names:60,races:30}[t.sight]||0)+' gold'),'sight','',done?'disabled':'')}`}
+ else if(tt==='tavern'){pic('tavern-'+t.mood);const k=TWN_MOOD[t.mood][1],h=TWN_HOUSE[k];r[0]=t.tav+', '+s.n;r[1]=r[1].replace('Low beams, loud dice, and a dozen conversations that stop for exactly one breath when you come in.',TWN_MOOD[t.mood][0])
+   .replace('<h3>The common room</h3>',`<h3>The common room</h3>${bt(h[0],h[1].replace(/^gold/,G(k==='stew'?8:15)+' gold'),'house','',twnWeek(st,'twnH')?'':'disabled')}`)}
+ else if(tt==='market'){const L=twnStock(s),m=me();r[1]=r[1].replace('<h3>Arms and curios</h3>',`<p class="twn">${d[5]}</p>${L.length?`<h3>Made in ${esc(s.n)}</h3>${L.map((i,n)=>b(`<strong style="color:${i.k==='eq'?RARC[i.r]:'inherit'}">${esc(i.n)}</strong><b>${price(i)} gold</b><small>${esc(i.d||'')}</small>`,'twn','buy:'+n,'choice',m.gold<price(i)?'disabled':'')).join('')}`:''}<h3>Arms and curios</h3>`)}
+ return r}}

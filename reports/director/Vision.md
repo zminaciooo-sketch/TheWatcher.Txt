@@ -113,3 +113,11 @@ What I built toward: a battle should be two or three decisions that matter, each
 
 Not done, and why: no new drawing of any kind (the art style is changing and the art worker owns the field's look); no change to ranges, speeds or sizes (their brief asks for that); sieges keep their old shape apart from squads.
 
+## Towns (cycle 31, on the owner's order)
+
+The owner's words: the town page worked; every town looked and felt the same; shops, taverns and interactions should feel unique in each.
+
+A town should be somewhere you go for a reason and remember by name. So each town gets three things that are true only of it and that you can use: a trade (what is cheap there, what is dear, and a few goods made nowhere else), a tavern (a name, a mood, one custom of the house), and a sight (one thing to do that only that town has). The page keeps its rooms. Pictures per trade and per tavern mood are slots for the art worker.
+
+Not yet: people who belong to one town (a landlord, a smith you come to know), news that is about that town, and a reason to choose between two towns on a journey beyond price.
+

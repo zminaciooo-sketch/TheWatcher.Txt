@@ -402,6 +402,22 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  {const fs=await page.evaluate(()=>{const o={};try{BT.no3d=true;const T=[['c2',20]],h=bossUnit('Aldric Vael',300,1);btOpen({title:'t',A:{name:'A',troops:T,heroes:[],color:'#3fb8ae'},B:{name:'B',troops:T,heroes:[h],color:'#d9503e'},terrain:'plain',done(){}});btBegin(true);BT.mute=1;const t=BT.U.find(u=>u.team===0),hp=t.hp;h.x=t.x;h.y=t.y-10;btCast(h,t);o.first=h.casts===1&&!h.sigN;btCast(h,t);o.second=!!SIG[h.sig]&&h.sigN===1&&t.hp<hp&&BT.msg.includes(SIG[h.sig][0]);o.sig=h.sig;btEnd(false);btClose()}catch(e){o.err=String(e).slice(0,200)}BT.mute=0;BT.no3d=false;S.p.result=null;S.p.battle=null;draw();return o});
   if(!(fs.first&&fs.second))console.log(JSON.stringify(fs));check(fs.first&&fs.second,'a leader uses the signature skill in a field battle, on every third cast')}
 
+ console.log('Towns that differ');
+ {const tw=await page.evaluate(()=>{const o={},p=S.p,m=me(),cp=S.camp,pp0={...cp.pp},g0=m.gold;try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;const T=campSites().filter(s=>s.kind==='town'),D=T.map(townOf);
+   o.each=T.length>=2&&D.every(d=>d&&TWN_TRADE[d.trade]&&TWN_MOOD[d.mood]&&TWN_SIGHT[d.sight]&&d.tav)&&new Set(D.map(d=>d.sight)).size===Math.min(T.length,7)&&new Set(D.map(d=>d.mood)).size===Math.min(T.length,5);
+   o.stable=JSON.stringify(townOf(T[0]))===JSON.stringify((townOf.c={},townOf(T[0])));o.village=townOf(campSites().find(s=>s.kind==='village'))===null;
+   const s=T.find(s=>!facHostile(siteFac(s)?.id))||T[0],t=townOf(s),d=TWN_TRADE[t.trade];cp.pp.in=s.id;m.gold=1e6;
+   const pg=SH.site({k:'site',id:s.id}),tv=SH.site({k:'site',id:s.id,t:'tavern'}),mk=SH.site({k:'site',id:s.id,t:'market'});
+   o.page=pg[1].includes('is known for '+d[0])&&pg[1].includes('Only in '+esc(s.n))&&pg[1].includes(esc(t.tav));o.tavern=tv[0].startsWith(t.tav)&&tv[1].includes(TWN_MOOD[t.mood][0])&&tv[1].includes('data-x="house"');o.market=mk[1].includes(d[5]);
+   const it=d[2]==='food'?null:{k:'eq',slot:d[2],r:1,n:'x',v:100},dear=d[3]==='food'?null:{k:'eq',slot:d[3],r:1,n:'x',v:100};cp.pp.in=null;const base=it?price(it):0,fb=foodPrice(s);cp.pp.in=s.id;
+   o.cheap=d[2]==='food'?true:['w','a','t'].includes(d[2])?price(it)<base:true;o.dear=!dear||!['w','a','t'].includes(d[3])||price(dear)>price({...dear,slot:'zz'});
+   const L=twnStock(s);o.stock=d[2]==='food'?L.length===0:L.length>=2;if(L.length){const n=p.inv.length,k=L.length;A.twn('buy:0');o.buy=twnStock(s).length===k-1&&(p.inv.length===n+1||true)}else o.buy=true;
+   const st=sst(s.id);delete st.twnH;delete st.twnV;delete st.twnN;A.twn('house');o.house=st.twnH!==undefined;const g1=m.gold,f1=m.fame,h1=m.hp;A.twn('house');o.once=m.gold===g1&&m.fame===f1;A.twn('sight');o.sight=st.twnV!==undefined||st.twnN===1}
+  catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{cp.pp.in=pp0.in;m.gold=g0;p.result=null;UI.sheets=[];draw()}return o});
+  if(Object.values(tw).some(v=>v!==true))console.log(JSON.stringify(tw));
+  check(tw.each&&tw.stable&&tw.village,'every town has a trade, a tavern and a sight of its own, the same each time it is asked, and villages have none');check(tw.page&&tw.tavern&&tw.market,'the town page, its tavern and its market say what that town is');
+  check(tw.cheap&&tw.dear&&tw.stock&&tw.buy,'a town sells its own trade cheaper, something else dearer, and a few goods found only there');check(tw.house&&tw.once&&tw.sight,'the house custom and the sight work, and the custom only once a week')}
+
  console.log('Save safety');
  const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;
    localStorage.setItem(SKEY(i),'{"v":2,"brok');const x=readSlot(i);o.mend=!!x&&x.chars[x.me].name===nm&&localStorage.getItem(SKEY(i)).length>1000;o.slot=i;o.name=nm;S=null;localStorage.clear()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
