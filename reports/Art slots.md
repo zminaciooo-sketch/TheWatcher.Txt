@@ -321,20 +321,20 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 
 | File | Scene brief | Drawn |
 |---|---|---|
-| `scene/town-smith.jpg` | its smiths. Hammers from first light. Half the swords in the realm were born in this smoke. |  |
-| `scene/town-loom.jpg` | its looms and tanneries. The river runs three colours below the dye works, and the whole town smells of oak bark. |  |
-| `scene/town-charm.jpg` | its charm-makers. Every second door has a bead curtain and somebody behind it who can fix your luck for a price. |  |
-| `scene/town-grain.jpg` | its granaries. Wagons queue at the weigh-house from dawn. Bread here is the cheapest you will ever eat. |  |
-| `scene/town-herb.jpg` | its apothecaries. Drying racks on every roof, and a smell that is half kitchen and half sickroom. |  |
-| `scene/town-salt.jpg` | its salt pans and fish sheds. Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted. |  |
-| `scene/town-book.jpg` | its copyists. Quiet streets, ink-stained thumbs, and more people who can read than anywhere else you have been. |  |
-| `scene/tavern-rough.jpg` | Sawdust, a cracked mirror, and a landlord who keeps a cudgel where you can see it. |  |
-| `scene/tavern-merry.jpg` | A fiddle that never stops, a fire too big for the room, and somebody always halfway through a song. |  |
-| `scene/tavern-quiet.jpg` | Low voices, high-backed settles, and a pot of something that has been on the fire since last winter. |  |
-| `scene/tavern-sharp.jpg` | Clean tables, quick eyes, and a board by the hearth with a knife stuck in the middle of it. |  |
-| `scene/tavern-old.jpg` | Smoke-black beams and a corner by the fire that belongs to whoever has the longest story. |  |
+| `scene/town-smith.jpg` | its smiths. Hammers from first light. Half the swords in the realm were born in this smoke. | yes |
+| `scene/town-loom.jpg` | its looms and tanneries. The river runs three colours below the dye works, and the whole town smells of oak bark. | yes |
+| `scene/town-charm.jpg` | its charm-makers. Every second door has a bead curtain and somebody behind it who can fix your luck for a price. | yes |
+| `scene/town-grain.jpg` | its granaries. Wagons queue at the weigh-house from dawn. Bread here is the cheapest you will ever eat. | yes |
+| `scene/town-herb.jpg` | its apothecaries. Drying racks on every roof, and a smell that is half kitchen and half sickroom. | yes |
+| `scene/town-salt.jpg` | its salt pans and fish sheds. Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted. | yes |
+| `scene/town-book.jpg` | its copyists. Quiet streets, ink-stained thumbs, and more people who can read than anywhere else you have been. | yes |
+| `scene/tavern-rough.jpg` | Sawdust, a cracked mirror, and a landlord who keeps a cudgel where you can see it. | yes |
+| `scene/tavern-merry.jpg` | A fiddle that never stops, a fire too big for the room, and somebody always halfway through a song. | yes |
+| `scene/tavern-quiet.jpg` | Low voices, high-backed settles, and a pot of something that has been on the fire since last winter. | yes |
+| `scene/tavern-sharp.jpg` | Clean tables, quick eyes, and a board by the hearth with a knife stuck in the middle of it. | yes |
+| `scene/tavern-old.jpg` | Smoke-black beams and a corner by the fire that belongs to whoever has the longest story. | yes |
 
-**0/12 location scene variations drawn.**
+**12/12 location scene variations drawn.**
 
 ## In battle
 

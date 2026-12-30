@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "slot": "scene/town-smith",
+      "source": "towns-a-source.png",
+      "crop": [
+        0,
+        0,
+        1092,
+        480
+      ],
+      "sourceCropSize": [
+        1092,
+        480
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 179684,
+      "sha256": "2fb2b74f678eaae9c16d6d1422399bffe3a8f391b419e3a3f622eb9158252158"
+    },
+    {
+      "slot": "scene/town-loom",
+      "source": "towns-a-source.png",
+      "crop": [
+        0,
+        480,
+        1092,
+        960
+      ],
+      "sourceCropSize": [
+        1092,
+        480
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 186755,
+      "sha256": "2b6fb7672d770f6d9dac07947ab147a9cfba457489afc4e50b9e9b9f90fea7c2"
+    },
+    {
+      "slot": "scene/town-charm",
+      "source": "towns-a-source.png",
+      "crop": [
+        0,
+        960,
+        1092,
+        1440
+      ],
+      "sourceCropSize": [
+        1092,
+        480
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 192359,
+      "sha256": "767d6d2b99380901df1bfedc12ebf68a3bb0655a7abe1fc044e34139611b8483"
+    },
+    {
+      "slot": "scene/town-grain",
+      "source": "towns-b-source.png",
+      "crop": [
+        0,
+        0,
+        1024,
+        384
+      ],
+      "sourceCropSize": [
+        1024,
+        384
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 187151,
+      "sha256": "1ee549e3604821d5ef4577e86f2d6d6d85714d3f57bfe3eceaff450f2df2611f"
+    },
+    {
+      "slot": "scene/town-herb",
+      "source": "towns-b-source.png",
+      "crop": [
+        0,
+        384,
+        1024,
+        768
+      ],
+      "sourceCropSize": [
+        1024,
+        384
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 200917,
+      "sha256": "9a6e62d767ee1da2163e06c7fbbe5e3d70b92b4e7a87932481041bdd46270944"
+    },
+    {
+      "slot": "scene/town-salt",
+      "source": "towns-b-source.png",
+      "crop": [
+        0,
+        768,
+        1024,
+        1152
+      ],
+      "sourceCropSize": [
+        1024,
+        384
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 180850,
+      "sha256": "00416773c248a8734d47913262ec63c11e9f4c370f719d1607330e2db1887ffa"
+    },
+    {
+      "slot": "scene/town-book",
+      "source": "town-book-refined-source.png",
+      "crop": [
+        0,
+        0,
+        2048,
+        768
+      ],
+      "sourceCropSize": [
+        2048,
+        768
+      ],
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 221390,
+      "sha256": "ab0689d633e0233c0c312a13003aea7b4c6bdba897007f1d1dd27f4b1d47f84b"
+    }
+  ],
+  "distinct": 7,
+  "runtimeTest": "not performed in staged artwork-only directory",
+  "validation": "RGB JPEG decoding, dimensions, crop and center-third visual review"
+}

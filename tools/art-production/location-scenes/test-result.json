@@ -1,0 +1,386 @@
+{
+  "fixture": {
+    "town": "Greywater",
+    "trades": [
+      "smith",
+      "loom",
+      "charm",
+      "grain",
+      "herb",
+      "salt",
+      "book"
+    ],
+    "moods": [
+      "rough",
+      "merry",
+      "quiet",
+      "sharp",
+      "old"
+    ]
+  },
+  "results": [
+    {
+      "kind": "town",
+      "id": "smith",
+      "initial": {
+        "initial": "",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-smith.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-smith.jpg\")"
+      }
+    },
+    {
+      "kind": "town",
+      "id": "loom",
+      "initial": {
+        "initial": "url(\"art/scene/town.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-loom.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-loom.jpg\")"
+      }
+    },
+    {
+      "kind": "town",
+      "id": "charm",
+      "initial": {
+        "initial": "url(\"art/scene/town.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-charm.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-charm.jpg\")"
+      }
+    },
+    {
+      "kind": "town",
+      "id": "grain",
+      "initial": {
+        "initial": "url(\"art/scene/town.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-grain.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-grain.jpg\")"
+      }
+    },
+    {
+      "kind": "town",
+      "id": "herb",
+      "initial": {
+        "initial": "url(\"art/scene/town.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-herb.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-herb.jpg\")"
+      }
+    },
+    {
+      "kind": "town",
+      "id": "salt",
+      "initial": {
+        "initial": "url(\"art/scene/town.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-salt.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-salt.jpg\")"
+      }
+    },
+    {
+      "kind": "town",
+      "id": "book",
+      "initial": {
+        "initial": "url(\"art/scene/town.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/town-book.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/town.jpg\")",
+        "restored": "url(\"art/scene/town-book.jpg\")"
+      }
+    },
+    {
+      "kind": "tavern",
+      "id": "rough",
+      "initial": {
+        "initial": "",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/tavern-rough.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/tavern.jpg\")",
+        "restored": "url(\"art/scene/tavern-rough.jpg\")"
+      }
+    },
+    {
+      "kind": "tavern",
+      "id": "merry",
+      "initial": {
+        "initial": "url(\"art/scene/tavern.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/tavern-merry.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/tavern.jpg\")",
+        "restored": "url(\"art/scene/tavern-merry.jpg\")"
+      }
+    },
+    {
+      "kind": "tavern",
+      "id": "quiet",
+      "initial": {
+        "initial": "url(\"art/scene/tavern.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/tavern-quiet.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/tavern.jpg\")",
+        "restored": "url(\"art/scene/tavern-quiet.jpg\")"
+      }
+    },
+    {
+      "kind": "tavern",
+      "id": "sharp",
+      "initial": {
+        "initial": "url(\"art/scene/tavern.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/tavern-sharp.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/tavern.jpg\")",
+        "restored": "url(\"art/scene/tavern-sharp.jpg\")"
+      }
+    },
+    {
+      "kind": "tavern",
+      "id": "old",
+      "initial": {
+        "initial": "url(\"art/scene/tavern.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/tavern-old.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360
+      },
+      "stable": {
+        "sameState": true,
+        "sameArt": true
+      },
+      "missing": {
+        "fallback": "url(\"art/scene/tavern.jpg\")",
+        "restored": "url(\"art/scene/tavern-old.jpg\")"
+      }
+    }
+  ],
+  "requests": [
+    "scene/town-smith.jpg",
+    "scene/town-loom.jpg",
+    "scene/town-charm.jpg",
+    "scene/town-grain.jpg",
+    "scene/town-herb.jpg",
+    "scene/town-salt.jpg",
+    "scene/town-book.jpg",
+    "scene/tavern-rough.jpg",
+    "scene/tavern-merry.jpg",
+    "scene/tavern-quiet.jpg",
+    "scene/tavern-sharp.jpg",
+    "scene/tavern-old.jpg"
+  ],
+  "errors": []
+}

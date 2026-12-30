@@ -1,0 +1,414 @@
+{
+  "offline": {
+    "version": "ww-66",
+    "manifest": 962,
+    "weaponLayers": 66,
+    "uncached": []
+  },
+  "online": false,
+  "results": [
+    {
+      "id": "oathkeeper",
+      "base": "Longsword",
+      "armor": "Plate",
+      "family": "directional",
+      "fixture": {
+        "weapon": "Longsword",
+        "id": "oathkeeper",
+        "kit": "heavy",
+        "selected": "oathkeeper",
+        "before": {
+          "size": 0,
+          "hits": 0,
+          "builds": 0,
+          "evictions": 0
+        }
+      },
+      "settle": {
+        "size": 1,
+        "hits": 57,
+        "builds": 1,
+        "evictions": 0,
+        "weaponPlanQueries": 3,
+        "weaponLayerQueries": 6,
+        "weaponBuilds": 1,
+        "faceBuilds": 1,
+        "frontBuilds": 1,
+        "weaponCacheHits": 57
+      },
+      "check": {
+        "unchanged": true,
+        "hashEqual": true,
+        "before": {
+          "size": 1,
+          "hits": 58,
+          "builds": 1,
+          "evictions": 0,
+          "weaponPlanQueries": 3,
+          "weaponLayerQueries": 6,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1,
+          "weaponCacheHits": 58
+        },
+        "after": {
+          "size": 1,
+          "hits": 82,
+          "builds": 1,
+          "evictions": 0,
+          "weaponPlanQueries": 3,
+          "weaponLayerQueries": 6,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1,
+          "weaponCacheHits": 82
+        },
+        "evicted": [
+          "combat/no-weapon-directional-front-red",
+          "combat/identity-no-weapon-directional-front"
+        ],
+        "draws": 24,
+        "stillReleased": true
+      }
+    },
+    {
+      "id": "gatefang",
+      "base": "Spear",
+      "armor": "Gambeson",
+      "family": "levy-spear",
+      "fixture": {
+        "weapon": "Spear",
+        "id": "gatefang",
+        "kit": "light",
+        "selected": "gatefang",
+        "before": {
+          "size": 1,
+          "hits": 82,
+          "builds": 1,
+          "evictions": 0,
+          "weaponPlanQueries": 3,
+          "weaponLayerQueries": 6,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1,
+          "weaponCacheHits": 82
+        }
+      },
+      "settle": {
+        "size": 2,
+        "hits": 140,
+        "builds": 2,
+        "evictions": 0,
+        "weaponPlanQueries": 5,
+        "weaponLayerQueries": 12,
+        "weaponBuilds": 2,
+        "faceBuilds": 2,
+        "frontBuilds": 2,
+        "weaponCacheHits": 140
+      },
+      "check": {
+        "unchanged": true,
+        "hashEqual": true,
+        "before": {
+          "size": 2,
+          "hits": 141,
+          "builds": 2,
+          "evictions": 0,
+          "weaponPlanQueries": 5,
+          "weaponLayerQueries": 12,
+          "weaponBuilds": 2,
+          "faceBuilds": 2,
+          "frontBuilds": 2,
+          "weaponCacheHits": 141
+        },
+        "after": {
+          "size": 2,
+          "hits": 165,
+          "builds": 2,
+          "evictions": 0,
+          "weaponPlanQueries": 5,
+          "weaponLayerQueries": 12,
+          "weaponBuilds": 2,
+          "faceBuilds": 2,
+          "frontBuilds": 2,
+          "weaponCacheHits": 165
+        },
+        "evicted": [
+          "combat/no-weapon-levy-spear-front-red",
+          "combat/identity-no-weapon-levy-spear-front",
+          "combat/weapon-foreground-levy-spear-front"
+        ],
+        "draws": 24,
+        "stillReleased": true
+      }
+    },
+    {
+      "id": "stairbrand",
+      "base": "Glaive",
+      "armor": "Battle Robe",
+      "family": "robe-line-glaive",
+      "fixture": {
+        "weapon": "Glaive",
+        "id": "stairbrand",
+        "kit": "robe",
+        "selected": "stairbrand",
+        "before": {
+          "size": 2,
+          "hits": 165,
+          "builds": 2,
+          "evictions": 0,
+          "weaponPlanQueries": 5,
+          "weaponLayerQueries": 12,
+          "weaponBuilds": 2,
+          "faceBuilds": 2,
+          "frontBuilds": 2,
+          "weaponCacheHits": 165
+        }
+      },
+      "settle": {
+        "size": 3,
+        "hits": 223,
+        "builds": 3,
+        "evictions": 0,
+        "weaponPlanQueries": 7,
+        "weaponLayerQueries": 18,
+        "weaponBuilds": 3,
+        "faceBuilds": 3,
+        "frontBuilds": 3,
+        "weaponCacheHits": 223
+      },
+      "check": {
+        "unchanged": true,
+        "hashEqual": true,
+        "before": {
+          "size": 3,
+          "hits": 224,
+          "builds": 3,
+          "evictions": 0,
+          "weaponPlanQueries": 7,
+          "weaponLayerQueries": 18,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 3,
+          "weaponCacheHits": 224
+        },
+        "after": {
+          "size": 3,
+          "hits": 248,
+          "builds": 3,
+          "evictions": 0,
+          "weaponPlanQueries": 7,
+          "weaponLayerQueries": 18,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 3,
+          "weaponCacheHits": 248
+        },
+        "evicted": [
+          "combat/no-weapon-robe-line-glaive-front-red",
+          "combat/identity-no-weapon-robe-line-glaive-front",
+          "combat/weapon-foreground-robe-line-glaive-front"
+        ],
+        "draws": 24,
+        "stillReleased": true
+      }
+    },
+    {
+      "id": "heartstring",
+      "base": "War Bow",
+      "armor": "Plate",
+      "family": "heavy-ranged-bow",
+      "fixture": {
+        "weapon": "War Bow",
+        "id": "heartstring",
+        "kit": "heavy",
+        "selected": "heartstring",
+        "before": {
+          "size": 3,
+          "hits": 248,
+          "builds": 3,
+          "evictions": 0,
+          "weaponPlanQueries": 7,
+          "weaponLayerQueries": 18,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 3,
+          "weaponCacheHits": 248
+        }
+      },
+      "settle": {
+        "size": 4,
+        "hits": 306,
+        "builds": 4,
+        "evictions": 0,
+        "weaponPlanQueries": 9,
+        "weaponLayerQueries": 24,
+        "weaponBuilds": 4,
+        "faceBuilds": 4,
+        "frontBuilds": 4,
+        "weaponCacheHits": 306
+      },
+      "check": {
+        "unchanged": true,
+        "hashEqual": true,
+        "before": {
+          "size": 4,
+          "hits": 307,
+          "builds": 4,
+          "evictions": 0,
+          "weaponPlanQueries": 9,
+          "weaponLayerQueries": 24,
+          "weaponBuilds": 4,
+          "faceBuilds": 4,
+          "frontBuilds": 4,
+          "weaponCacheHits": 307
+        },
+        "after": {
+          "size": 4,
+          "hits": 331,
+          "builds": 4,
+          "evictions": 0,
+          "weaponPlanQueries": 9,
+          "weaponLayerQueries": 24,
+          "weaponBuilds": 4,
+          "faceBuilds": 4,
+          "frontBuilds": 4,
+          "weaponCacheHits": 331
+        },
+        "evicted": [
+          "combat/no-weapon-heavy-ranged-bow-front-red",
+          "combat/identity-no-weapon-heavy-ranged-bow-front",
+          "combat/weapon-foreground-heavy-ranged-bow-front"
+        ],
+        "draws": 24,
+        "stillReleased": true
+      }
+    },
+    {
+      "id": "bow",
+      "base": "War Bow",
+      "armor": "Plate",
+      "family": "heavy-ranged-bow",
+      "fixture": {
+        "weapon": "War Bow",
+        "id": "bow",
+        "kit": "heavy",
+        "selected": "bow",
+        "before": {
+          "size": 4,
+          "hits": 331,
+          "builds": 4,
+          "evictions": 0,
+          "weaponPlanQueries": 9,
+          "weaponLayerQueries": 24,
+          "weaponBuilds": 4,
+          "faceBuilds": 4,
+          "frontBuilds": 4,
+          "weaponCacheHits": 331
+        }
+      },
+      "settle": {
+        "size": 6,
+        "hits": 389,
+        "builds": 6,
+        "evictions": 0,
+        "weaponPlanQueries": 12,
+        "weaponLayerQueries": 33,
+        "weaponBuilds": 5,
+        "faceBuilds": 6,
+        "frontBuilds": 6,
+        "weaponCacheHits": 388
+      },
+      "check": {
+        "unchanged": true,
+        "hashEqual": true,
+        "before": {
+          "size": 6,
+          "hits": 390,
+          "builds": 6,
+          "evictions": 0,
+          "weaponPlanQueries": 12,
+          "weaponLayerQueries": 33,
+          "weaponBuilds": 5,
+          "faceBuilds": 6,
+          "frontBuilds": 6,
+          "weaponCacheHits": 389
+        },
+        "after": {
+          "size": 6,
+          "hits": 414,
+          "builds": 6,
+          "evictions": 0,
+          "weaponPlanQueries": 12,
+          "weaponLayerQueries": 33,
+          "weaponBuilds": 5,
+          "faceBuilds": 6,
+          "frontBuilds": 6,
+          "weaponCacheHits": 413
+        },
+        "evicted": [
+          "combat/no-weapon-heavy-ranged-bow-front-red",
+          "combat/identity-no-weapon-heavy-ranged-bow-front",
+          "combat/weapon-foreground-heavy-ranged-bow-front"
+        ],
+        "draws": 24,
+        "stillReleased": true
+      }
+    }
+  ],
+  "beforeClose": {
+    "loaded": 10,
+    "estimatedBytes": 15073280,
+    "cap": 58720256,
+    "evicted": 0,
+    "idleSweeps": 0
+  },
+  "reopened": {
+    "loaded": 10,
+    "estimatedBytes": 15073280,
+    "cap": 58720256,
+    "evicted": 0,
+    "idleSweeps": 0
+  },
+  "activeAfter": {
+    "on": true,
+    "info": {
+      "loaded": 10,
+      "estimatedBytes": 15073280,
+      "cap": 58720256,
+      "evicted": 0,
+      "idleSweeps": 0
+    }
+  },
+  "saturated": {
+    "before": {
+      "loaded": 79,
+      "estimatedBytes": 174571520,
+      "cap": 58720256,
+      "evicted": 0,
+      "idleSweeps": 0
+    },
+    "closed": true
+  },
+  "idle": {
+    "loaded": 36,
+    "estimatedBytes": 57212928,
+    "cap": 58720256,
+    "evicted": 43,
+    "idleSweeps": 1
+  },
+  "requests": [
+    "combat/no-weapon-directional-front-red.png",
+    "combat/identity-no-weapon-directional-front.png",
+    "combat/no-weapon-levy-spear-front-red.png",
+    "combat/identity-no-weapon-levy-spear-front.png",
+    "combat/weapon-foreground-levy-spear-front.png",
+    "combat/no-weapon-robe-line-glaive-front-red.png",
+    "combat/identity-no-weapon-robe-line-glaive-front.png",
+    "combat/weapon-foreground-robe-line-glaive-front.png",
+    "combat/no-weapon-heavy-ranged-bow-front-red.png",
+    "combat/identity-no-weapon-heavy-ranged-bow-front.png",
+    "combat/weapon-foreground-heavy-ranged-bow-front.png"
+  ],
+  "errors": []
+}

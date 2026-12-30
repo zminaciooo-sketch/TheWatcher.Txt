@@ -1,0 +1,77 @@
+{
+  "rough": {
+    "source": "tools/art-production/tavern-moods/source/tavern-rough.png",
+    "sourceSHA256": "128944072d080e2b978434cc3d01cdc62a227efc9ec27dd3bf16b444a14147f1",
+    "sourceSize": [
+      2048,
+      768
+    ],
+    "asset": "www/art/scene/tavern-rough.jpg",
+    "assetSHA256": "ab22ebdc0367c9afcd44ba17a9d64489090d6f34e05746335e761b5367be9384",
+    "assetSize": [
+      1200,
+      450
+    ],
+    "assetBytes": 161830
+  },
+  "merry": {
+    "source": "tools/art-production/tavern-moods/source/tavern-merry.png",
+    "sourceSHA256": "db1cd8e2901f60ca701f300c30a76853b7341164f68a68f627c620ec40a66e96",
+    "sourceSize": [
+      2048,
+      768
+    ],
+    "asset": "www/art/scene/tavern-merry.jpg",
+    "assetSHA256": "17776cf9f74a402204b19e872eb559382552ea88962bce9d48dff37567277f29",
+    "assetSize": [
+      1200,
+      450
+    ],
+    "assetBytes": 182295
+  },
+  "quiet": {
+    "source": "tools/art-production/tavern-moods/source/tavern-quiet.png",
+    "sourceSHA256": "77139913c5b21fa40a38adc4538a803841bccaae635a6cd0fde51d9be4de832f",
+    "sourceSize": [
+      2048,
+      768
+    ],
+    "asset": "www/art/scene/tavern-quiet.jpg",
+    "assetSHA256": "408a916c3740a46d3defcbfb8b7afc21358d911f23cf5d0de378e7eeaa7f1225",
+    "assetSize": [
+      1200,
+      450
+    ],
+    "assetBytes": 136240
+  },
+  "sharp": {
+    "source": "tools/art-production/tavern-moods/source/tavern-sharp.png",
+    "sourceSHA256": "32c93e5ca297e9504855f6969ce4797cc9d317ddc5917f3452ffff7f6e7657b0",
+    "sourceSize": [
+      2048,
+      768
+    ],
+    "asset": "www/art/scene/tavern-sharp.jpg",
+    "assetSHA256": "46e3ee12aa3d5793dbac155347441e20b0b74ee47cdae8a7c97e54596c4758d2",
+    "assetSize": [
+      1200,
+      450
+    ],
+    "assetBytes": 166181
+  },
+  "old": {
+    "source": "tools/art-production/tavern-moods/source/tavern-old.png",
+    "sourceSHA256": "0a941395961f62dd3604570525ea7af7fe222ae344b78d08ea49a9bf1143b566",
+    "sourceSize": [
+      2048,
+      768
+    ],
+    "asset": "www/art/scene/tavern-old.jpg",
+    "assetSHA256": "18c0b3a06841c005ed7c2ea33e85a4b6a9206dcd8b9c400ec06f2a8ac3e93020",
+    "assetSize": [
+      1200,
+      450
+    ],
+    "assetBytes": 162768
+  }
+}
