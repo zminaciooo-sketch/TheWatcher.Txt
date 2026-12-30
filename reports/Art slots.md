@@ -58,12 +58,12 @@ Shown on the skill tree and wherever a skill is listed. Square, one bold shape o
 | `skill/gale.png` | Tailwind | Wind #9fe3d0 | greater support | The wind is at your company's back. They strike half again as fast. | yes |
 | `skill/tempest.png` | Tempest | Wind #9fe3d0 | ultimate strike | A storm of edges across the whole field in front of you. | yes |
 | `skill/eye.png` | Eye of the Storm | Wind #9fe3d0 | ultimate support | Calm falls over your side of the field. Nobody runs, and blows land soft. | yes |
-| `skill/iron.png` | Iron Skin | none (grey) | lesser support | Shrug off most of the next blow. |  |
-| `skill/mark.png` | Hunter's Mark | none (grey) | lesser strike | Mark a foe. Everything hits it a third harder for ten seconds. |  |
-| `skill/mist.png` | Mist Veil | none (grey) | greater support | Vanish, then cut from the fog. |  |
-| `skill/volley.png` | Loose! | none (grey) | greater strike | Every archer and mage you have fires at once at your target. |  |
-| `skill/grave.png` | Grave Whisper | none (grey) | greater strike | The dead hold them still. |  |
-| `skill/exec.png` | Headsman's Stroke | none (grey) | greater strike | A killing blow. Far stronger against the wounded. |  |
+| `skill/iron.png` | Iron Skin | none (grey) | lesser support | Shrug off most of the next blow. | yes |
+| `skill/mark.png` | Hunter's Mark | none (grey) | lesser strike | Mark a foe. Everything hits it a third harder for ten seconds. | yes |
+| `skill/mist.png` | Mist Veil | none (grey) | greater support | Vanish, then cut from the fog. | yes |
+| `skill/volley.png` | Loose! | none (grey) | greater strike | Every archer and mage you have fires at once at your target. | yes |
+| `skill/grave.png` | Grave Whisper | none (grey) | greater strike | The dead hold them still. | yes |
+| `skill/exec.png` | Headsman's Stroke | none (grey) | greater strike | A killing blow. Far stronger against the wounded. | yes |
 
 ## Item icons: `item/<key>.png`, 256 × 256
 
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**48 of 171 slots drawn.**
+**54 of 171 slots drawn.**

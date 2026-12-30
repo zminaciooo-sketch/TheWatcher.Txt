@@ -10,7 +10,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 48/54 | 6 |
+| 5. Skill icons | 54/54 | 0 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
 
@@ -206,23 +206,23 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/drain.png`
 - [x] `skill/drum.png`
 - [x] `skill/ember.png`
-- [ ] `skill/exec.png`
+- [x] `skill/exec.png`
 - [x] `skill/eye.png`
 - [x] `skill/frenzy.png`
 - [x] `skill/frost.png`
 - [x] `skill/gale.png`
 - [x] `skill/glory.png`
-- [ ] `skill/grave.png`
+- [x] `skill/grave.png`
 - [x] `skill/hex.png`
-- [ ] `skill/iron.png`
+- [x] `skill/iron.png`
 - [x] `skill/judg.png`
 - [x] `skill/kindle.png`
-- [ ] `skill/mark.png`
+- [x] `skill/mark.png`
 - [x] `skill/memory.png`
 - [x] `skill/mend.png`
 - [x] `skill/miasma.png`
 - [x] `skill/mirror.png`
-- [ ] `skill/mist.png`
+- [x] `skill/mist.png`
 - [x] `skill/pact.png`
 - [x] `skill/phoenix.png`
 - [x] `skill/plague.png`
@@ -245,7 +245,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/unmake.png`
 - [x] `skill/veil.png`
 - [x] `skill/venom.png`
-- [ ] `skill/volley.png`
+- [x] `skill/volley.png`
 - [x] `skill/ward.png`
 - [x] `skill/whirl.png`
 - [x] `skill/winter.png`

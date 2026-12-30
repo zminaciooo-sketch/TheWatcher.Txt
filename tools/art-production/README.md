@@ -84,3 +84,7 @@ Original `batch5-fire-ice-sheet.png` extracted with `extract-skill-icons.py` usi
 ## Skill icon batch 5D
 
 `batch5-steel-wind-sheet.png` extracted with the shared skill extractor using silver and mint rows. All twelve real icon loads and 40px/80px presentation reviewed in `batch5-steel-wind-rendered.jpg`.
+
+## Skill icon batch 5E and full verification
+
+Final six grey skills in `batch5-grey-sheet.png` use `extract-skill-icons.py --rows 2 --clear-pale-matte` to remove residual bright transparent matte. Reviewed `batch5-grey-rendered.jpg`; `batch5-all-skills-rendered.jpg` is the full real-game 54-icon verification gallery at 40px and 80px. All distinct and no fallbacks.
