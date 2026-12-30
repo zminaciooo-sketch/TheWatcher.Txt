@@ -863,3 +863,10 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - `www/town.js` encounter card: with a lord and odds of 0.95 or worse, one more sentence about single combat, depending on `power(me()) >= power(lord)*.6`.
 - Company page help: one sentence on where bows and horse come from.
 
+### Soak test; even squads (cycle 42)
+
+- `www/battle.js` `btDeploy`: squads of one kind are even (`round(n/sq)` squads of `ceil(n/squads)`), so nine soldiers are three threes, not four, four and one.
+- `www/items.js` `itemLine`: adds ", tempered" for a weapon with `tmp`.
+- Saves: every field added since cycle 26 (`sst().twnVis/twnLast/twnDay/twnG`, `S.p.twnCharm`, `S.p.strag`, `S.p.dlNo`, item `tmp`, party `war`) survives a reload, and a save without them loads.
+- The director is now waiting on the owner (hero strength on the field; a hands-on test) and only checks hourly.
+

@@ -57,7 +57,7 @@ function grantRelic(id,why){const R=RELIC[id];if(!R||!S.p)return null;if(relicHa
 {const m0=mkItem;mkItem=function(r,slot){const it=m0(Math.min(Math.round(r),RARE_MAX),slot),T=S&&S.p?S.p.tier-1:0;it.b=itemBase(it);it.pw=Math.max(1,Math.round(PW_STAGE[T]*PW_SHARE[it.r]*(.85+rnd()*.3)));it.v=Math.round(it.v*GM[T]);return it}}
 itemFx=function(it){const o={};if(!it||it.k!=='eq')return o;const R=relicOf(it);if(R)return Object.assign(o,R[5]);const f=IFX[itemBase(it)];if(!f)return o;const s=RSC[Math.min(it.r||0,RARE_MAX)];for(const k in f)o[k]=f[k]*(f[k]<0?1:s);return o};
 const itemPw=it=>it.pp?Math.round(basePower(gearWho())*it.pp):it.pw,
- itemLine=it=>{const R=relicOf(it),fx=R?relicText(it.rid):itemFxText(it);return`${RAR[it.r]} ${SLOT[it.slot].toLowerCase()}${R?' · relic':''}, power +${num(itemPw(it))}${fx?'. '+fx:''}`};
+ itemLine=it=>{const R=relicOf(it),fx=R?relicText(it.rid):itemFxText(it);return`${RAR[it.r]} ${SLOT[it.slot].toLowerCase()}${R?' · relic':''}, power +${num(itemPw(it))}${it.tmp?', tempered':''}${fx?'. '+fx:''}`};
 {const s0=sell;sell=function(i){const it=S.p.inv[i];if(it&&it.rid)return UI.toast('Nobody alive could pay what this is worth');s0(i)}}
 /* ---------- companions wear gear too ----------
    Each of the three in your party has the same three slots. A piece does for them what it does for you: its power, its

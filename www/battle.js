@@ -27,7 +27,7 @@ function btOpen(spec){if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!
  for(const team of[0,1]){const mk=(id,k,units,i,of)=>{for(const u of units)u.sq=id;BT.G[team][id]={id,k,team,order:'hold',form:k==='cav'?'wedge':k==='rng'?'loose':'line',ax:0,ay:0,fx:0,fy:team?1:-1,units,wp:null,fire:true,i,of,res:false}};
   /* a small company is split finer, so that twenty soldiers still give you squads to place and one to hold back */
   const all=BT.U.filter(u=>u.team===team&&!u.hero&&!u.boss).length,sq=all<8?SQ:all<16?4:all<30?5:all<60?8:SQ;
-  for(const k of['inf','rng','cav']){const L=BT.U.filter(u=>u.team===team&&u.grp===k).sort((a,b)=>b.tier-a.tier||(a.tid<b.tid?-1:1)),n=Math.max(1,Math.ceil(L.length/sq));for(let i=0;i<n;i++)mk(i?k+(i+1):k,k,L.slice(i*sq,(i+1)*sq),i,n)}
+  for(const k of['inf','rng','cav']){const L=BT.U.filter(u=>u.team===team&&u.grp===k).sort((a,b)=>b.tier-a.tier||(a.tid<b.tid?-1:1)),n=Math.max(1,Math.round(L.length/sq)),per=Math.ceil(L.length/n);/* even squads: nine soldiers are three threes, not four, four and one */for(let i=0;i<n;i++)mk(i?k+(i+1):k,k,L.slice(i*per,(i+1)*per),i,n)}
   mk('hero','hero',BT.U.filter(u=>u.team===team&&u.grp==='hero'),0,1)}
  BT.temper=btTemper();/* with everyone on the field at once a big battle would be over in a minute; blows are scaled so it lasts long enough to be commanded */
  BT.pace=BT.duel||BT.wall?1:clamp(110/Math.max(1,BT.U.length),.55,1);

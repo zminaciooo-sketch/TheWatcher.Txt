@@ -431,7 +431,10 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    p.tr=[{id:'f1',n:20}];p.strag=null;BT.res={win:false,fled:false};const r=coLosses({f1:16});o.strag=!!p.strag&&Object.values(p.strag.L).reduce((x,y)=>x+y,0)>0&&r[0]>=0;const n1=stN(p.tr),k=p.strag?p.strag.L.f1:0;cp.d=p.strag.d-1;const dd=cp.d;campDaily();o.back=stN(p.tr)===n1+k&&p.strag===null;BT.res={win:true};p.tr=[{id:'f1',n:40}];coLosses({f1:10});o.won=!p.strag}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{p.tr=JSON.parse(keep);p.strag=st;cp.d=d0;BT.res=res;p.result=null}return o});
   if(Object.values(fr).some(v=>v!==true))console.log(JSON.stringify(fr));check(fr.spear&&fr.fewer&&fr.same&&fr.rank&&fr.lord&&fr.words,'the odds you are told follow how soldiers really fight: spearmen below swordsmen, ten sergeants above forty recruits, a strong lord alone above forty militia');check(fr.strag&&fr.back&&fr.won,'after a defeat some of the lost scatter and come back within the week; not after a victory')}
 
- console.log('Towns that differ');
+ console.log('Even squads')
+  const ev=await page.evaluate(()=>{BT.no3d=true;S.p.result=null;btOpen({title:'t',A:{name:'A',color:'#3fb8ae',heroes:[],troops:[['f1',9]],mul:1},B:{name:'B',color:'#d9503e',heroes:[],troops:[['b1',9]],mul:1},terrain:'plain',done(){}});const n=Object.values(BT.G[0]).filter(g=>g.k==='inf').map(g=>g.n);btClose();S.p.result=null;return{n,line:itemLine({k:'eq',slot:'w',n:'x',b:'Saber',r:0,v:1,pw:5,tmp:1})}})
+  check(Math.min(...ev.n)>=3&&/tempered/.test(ev.line),'nine soldiers make even squads, and a tempered weapon says so')
+  console.log('Towns that differ');
  {const tw=await page.evaluate(()=>{const o={},p=S.p,m=me(),cp=S.camp,pp0={...cp.pp},g0=m.gold;try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;const T=campSites().filter(s=>s.kind==='town'),D=T.map(townOf);
    o.each=T.length>=2&&D.every(d=>d&&TWN_TRADE[d.trade]&&TWN_MOOD[d.mood]&&TWN_SIGHT[d.sight]&&d.tav)&&new Set(D.map(d=>d.sight)).size===Math.min(T.length,7)&&new Set(D.map(d=>d.mood)).size===Math.min(T.length,5);
    o.stable=JSON.stringify(townOf(T[0]))===JSON.stringify((townOf.c={},townOf(T[0])));o.village=townOf(campSites().find(s=>s.kind==='village'))===null;

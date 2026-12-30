@@ -30,6 +30,25 @@ Then Menu, Play log, Copy, and send it.
 - No horse in two years.
 - Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
 
+## Cycle 42, 30 December 2026: a soak test, and where things stand
+
+**Why.** Sixteen cycles of changes had each been tested alone. This one tested them together.
+
+**What I ran, and what came of it.**
+- Three fresh lives of 500 random taps each: no errors.
+- One life played forward a year by the self-player: no errors. It fought fifteen battles and lost four, all against warbands of about its own size (33 against 31, 28 against 26, 41 against 43, 23 against 24), losing 16 to 27 soldiers each time. The self-player chooses its fights by the old strength number, not by the odds the card shows, so this says nothing against the new odds; it does say again that an even fight lost is very costly.
+- A life saved and reloaded while carrying everything new at once (a town visited three times, a tempered weapon, a charm, soldiers still finding their way back, a refused suitor, a warband on the map): all of it came back. The same save with every new field removed, as an older save would be, loaded and played on.
+- Illustrated combat with thirteen soldiers and with fifty a side: 60 frames a second in the test browser, no errors, both looked at.
+
+**One thing found and fixed.** Nine foot soldiers were split into squads of four, four and one. A squad of one is useless and looks like a mistake. Squads of a kind are now even: nine make three threes.
+
+**Also.** A tempered weapon now says "tempered" wherever it is described. I left the other two loose ends alone: towns have no siege state that shuts the tavern, and the reserve button already says "they are not tired yet".
+
+**Where things stand.** Nothing substantial is left that I can do well without the owner. The open matters are theirs:
+1. Should a lord, and casters above all, be a one-man army on the field? (cycles 40 and 41)
+2. Half an hour with the game in a hand. Everything is measured by the game playing itself.
+Until one of those arrives I will check hourly for an answer and for the art worker's pushes, and do no more than keep the build green.
+
 ## Cycle 41, 30 December 2026: what one person is worth on the field
 
 **Why.** Last cycle showed a lord alone beats forty soldiers. Before the owner decides whether that is right, they should see the other half: what your own leader is worth.
