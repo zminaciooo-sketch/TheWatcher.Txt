@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 87, 30 December 2026: three leftovers from the sideways sweep
+
+Automatic runs for the last version (ef0fa70): main and the Android build green; the branch run was still going when I looked.
+
+**Done.**
+- **Tapping the skill tree.** Each step now has an unseen tap area wider than its drawing: 21 points across where the drawing is about 14. I tapped nine points off a step's centre in three directions and each landed on that step. A first try at 26 points overlapped the neighbouring step, so I narrowed it.
+- **Zoom in sight.** On a sideways phone the tree's "Zoom in" button sits above the diagram, not below it.
+- **A mark for unspent points.** Your portrait on the map and in town wears a gold ring while skill points wait. I looked at the map picture.
+- **The town page.** On a sideways phone the three short lines under the first ("known for its smiths…", "Nobody here knows your face.", "Come here for a better edge.") run on as one paragraph. The first door, the tavern, is now whole in sight at 322; it was at 429 two cycles ago.
+
+**Doubts.**
+- 21 points is still under the 28 or so a thumb wants. Wider areas would overlap; the honest fix is a bigger diagram or the zoom, which I did not test side by side.
+- The gold ring says "something waits" but not what. The "Character" tab under it carries no mark.
+- I checked the run-on paragraph by picture before adding the spaces between its sentences, not after.
+
+**Not done.** The tower card and a duel's reason card held sideways, still.
+
 ## Cycle 86, 30 December 2026: the skill tree, held sideways
 
 All automatic runs for the last version (85f5a57) were green.

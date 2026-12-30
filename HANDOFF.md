@@ -378,3 +378,9 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 - `ui.js` `SH.path`: while `treePts()>0`, a `choice go` button "N skill points to spend" follows the rank line.
 - Smoke: the pre-save clean-up loops until no battle and no card is open (closing an ambush card can start a fight).
 
+### Cycle 87: tap areas, a ring for unspent points, town lines
+
+- `skills.js` `treeSvg`: each step's group starts with a transparent circle `r+10` as its tap area.
+- `ui.js` / `town.js` top bar: the portrait button gets class `pts` while `treePts()>0` (`#top .av.pts` gold ring in `index.html`).
+- `index.html`, short screens only: the tree's zoom row is ordered above the diagram; `.sheet p.twn` paragraphs are inline so a town's short lines run on.
+
