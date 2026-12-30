@@ -316,3 +316,8 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - `trPl(name,n)` (`town.js`, beside `stText`): plural of a soldier's name. Used by `stText`, the tavern's hire list and a village's recruit button. Smoke checks every `TR` name.
 - `tip(id)` (`guide.js`) returns without marking the tip seen while `S.camp.enc` is set, so it shows at the next call instead of over the meeting.
 
+### Helmets carry the side's colour (cycle 74)
+
+- `bt3Add` (`battle3d.js`): `helm1..3` are steel mixed half with the team colour (heroes keep plain steel or gold); pauldrons stay steel. From the battle camera a low-rank soldier is mostly helmet, and both sides were the same grey. If the art style changes, keep some team colour on whatever is seen from above.
+- `coLosses` (`town.js`) only sets `p.strag` when somebody did scatter. The smoke check for stragglers retries up to eight times, since chance decides who scatters.
+

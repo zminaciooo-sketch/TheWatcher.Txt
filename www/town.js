@@ -277,7 +277,7 @@ function fightRate(q){if(!q||q.k==='cal')return myStr()/Math.max(1,pStr(q));retu
 function fewTilt(q){const a=stN(S.p.tr)+myUnits().length,b=stN(q.tr)+(q.lead&&C(q.lead)&&C(q.lead).alive?1:0);return a<b?clamp(Math.pow(a/b,.2),.75,1):1}
 /* a beaten company is not all dead: of those who would have been lost in a defeat, some scatter and find their way back within the week */
 {const c0=coLosses;coLosses=function(lost,share){const p=S.p,beaten=BT.res&&!BT.res.win&&!BT.res.fled&&!BT.wall,before=beaten?p.tr.map(x=>[x.id,x.n]):null,r=c0(lost,share);
-  if(beaten){const S2=p.strag||(p.strag={d:0,L:{}});let n=0;for(const[id,n0]of before){const h=p.tr.find(x=>x.id===id),gone=n0-(h?h.n:0);for(let i=0;i<gone;i++)if(rnd()<.4){S2.L[id]=(S2.L[id]||0)+1;n++}}if(n){S2.d=S.camp.d+3+ri(0,3);r[0]-=n;p.stragN=n}}return r};
+  if(beaten){const S2=p.strag||{d:0,L:{}};let n=0;for(const[id,n0]of before){const h=p.tr.find(x=>x.id===id),gone=n0-(h?h.n:0);for(let i=0;i<gone;i++)if(rnd()<.4){S2.L[id]=(S2.L[id]||0)+1;n++}}if(n){p.strag=S2;S2.d=S.camp.d+3+ri(0,3);r[0]-=n;p.stragN=n}}return r};
  dayRule(function dayStragglers(){const p=S.p;if(!p||!S.me||!p.strag||S.camp.d<p.strag.d)return;let n=0;for(const id in p.strag.L){if(!TR[id])continue;const k=Math.max(0,Math.min(p.strag.L[id],partyCap()-troopN()));if(k>0){stAdd(p.tr,id,k);const h=p.tr.find(x=>x.id===id);h.w=Math.min(h.n,(h.w||0)+Math.ceil(k/2));n+=k}}p.strag=null;if(n){note(`${n} of your people, scattered in the rout, find their way back to the company. Half of them are hurt.`,'up');UI.toast(`${n} stragglers rejoin you`)}})}
 
 

@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 74, 30 December 2026: a beginner's first battle, watched
+
+**A failed run first.** For the last version one of the two automatic play-test runs failed and the other passed. The failing check was an old one of mine: "after a defeat some of the lost scatter and come back". Chance decides who scatters, and now and then nobody does; the check assumed somebody always would, and a second check failed after it because the first left the calendar wrong. The check now tries again when nobody scattered. I also found the game left an empty "scattered" record behind in that case, and stopped it. The game itself was not broken for a player.
+
+**The battle.** Five militia and the hero against six Mountain Reavers and a looter, rated "even" on the card. I looked at pictures at the plan, 5, 15 and 30 seconds, and the end.
+- **It lasted about 40 seconds** and was won both times I ran it, with 2 or 3 of my 6 standing.
+- **The result card is clear:** "Victory. Your losses: 4 of 5. Theirs: 6 of 7, 1 fled."
+- **You could not tell your own from the enemy.** Seen from above, a low-rank soldier is mostly a wide steel helmet, and both sides wore the same grey. The fight was a heap of grey discs. Helmets now carry half their side's colour: mine teal, the bandits' a dull brown. I looked again and the two sides read apart.
+- **Twelve figures in one knot is small on the field.** It reads as a scuffle, not a battle. That is honest for six against seven, and the camera does close in, but there is no line, no flank, nothing for a plan to do.
+- **The hero's portrait sits on top of the fight** at this size, covering the top third of the knot.
+
+**The first fight on offer.** In the one world I measured, with five militia, the eight nearest bands rated 1.05, 3.01, 0.79, 1.12, 0.87, 1.55, 0.84, 2.41: five of eight even or better. So a fair first fight is usually within reach, and last cycle's worry (that the first fight is one to walk away from) came from the bands that chase you, not from what is there to choose. Nothing changed.
+
+**Doubts.**
+- One world for the bands; two runs of one battle.
+- The helmet tint is judged from one picture with teal against brown. Two factions with close colours will still be hard to tell apart; the rings and banners are what should carry that, and at this rank there are none.
+- "Won with 4 of 5 lost" on an even fight is a costly first victory for someone who has just spent all their gold on those five. I did not look at how many of the four come back wounded.
+
+**Not done.** Why every new character has Wit highest; the portrait covering a small fight; what a beginner has left after a first even fight.
+
 ## Cycle 73, 30 December 2026: the road after the first job
 
 All three automatic runs for the last version (798e399) were green.

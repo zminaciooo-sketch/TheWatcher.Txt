@@ -148,7 +148,7 @@ function bt3Add(u){const t=BT.three,T=t.T;if(t.n>=t.cap)return;u.i3=t.n++;const 
  const dk=tc.clone().multiplyScalar(.72).getHex(),sl=u.hero?'#c4cad2':B3SLEEVE[tier],steel=tier>=5||u.hero?'#e8c860':tier>=3?'#c9ced6':'#9a9da2';
  set('torso',u.c3);set('robe',dk);set('cape',dk);set('plume',u.hero?'#f4efe0':u.c3);set('hood',dk);set('hat',dk);set('cloth',u.c3);set('shieldR',u.c3);set('shieldK',u.c3);
  for(let j=0;j<2;j++){set('arm',ty==='mag'||ty==='arc'?dk:sl,j);set('leg',u.hero?'#6e7379':B3LEG[tier],j)}
- set('head',B3SKIN[u.idx%5]);set('hair',B3HAIR[(u.idx*7)%5]);for(const k of['helm1','helm2','helm3','pauld'])set(k,steel);set('sword','#e2e6ea');set('spear','#8a6a44');set('staff','#6b4a2a');set('bow','#7a5632');set('quiver','#6b4a30');
+ set('head',B3SKIN[u.idx%5]);set('hair',B3HAIR[(u.idx*7)%5]);{const helm=u.hero?steel:new T.Color(steel).lerp(tc,.5).getHex();/* cycle 74: seen from above a soldier is mostly helmet, and plain steel made both sides the same grey */for(const k of['helm1','helm2','helm3'])set(k,helm);set('pauld',steel)}set('sword','#e2e6ea');set('spear','#8a6a44');set('staff','#6b4a2a');set('bow','#7a5632');set('quiver','#6b4a30');
  set('orb',u.team?'#ff8a5c':'#c59bff');const coat=B3COAT[u.idx%5];set('horse',coat);for(let j=0;j<4;j++)set('hleg',coat,j);
  u.b3=u.boss?0x6a3048:u.tid==='m2'?0x8a4a30:u.tid==='m5'?0x8a8a74:0x5a4470;set('beast',u.b3);set('eyes',u.boss?'#ff5a3c':'#ffd24a');
  if(u.h3){const H=u.h3,wc=H.wr>=2&&typeof RARC!=='undefined'?mix('#e2e6ea',RARC[H.wr],.55):'#e2e6ea';if(H.fit)u.c3=new T.Color(H.fit).getHex();set('torso',u.c3);set('robe',H.fit?dark(H.fit,.22):dk);set('head',H.skin);
