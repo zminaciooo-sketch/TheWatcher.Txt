@@ -829,3 +829,10 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - Measured: a held squad helps from about 16 a side and hurts below it (see Journal, cycle 36).
 - Smoke: one check for the split and the cap.
 
+### Bands sized to the player (cycle 37)
+
+- `www/camp.js` `spawnRover`: when the player leads 12 or more (`stN(S.p.tr)`), 40% of new bandit bands (not gate-spawn, not the bands made at world start) get `mine*(.45 to 1.05)` extra soldiers, capped at 90.
+- `www/battle.js`: the squad hint warns that a reserve does not pay under sixteen soldiers.
+- Measured in played lives (scratch script, not in the repo): company at its cap within a month, 56 after two years, gold never short; see Journal cycle 37.
+- Smoke: one check for band sizes.
+

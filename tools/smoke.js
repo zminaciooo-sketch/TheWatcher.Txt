@@ -422,6 +422,9 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    const a=sq(6),b=sq(8),c=sq(20),d=sq(100);o.tiny=a.length===1;o.small=b.length===2&&b[0]===4;o.mid=c.length===4&&c[0]===5;o.big=d.length===10&&d[0]===10;o.cap=partyCap()>=24}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
   if(Object.values(sm).some(v=>v!==true))console.log(JSON.stringify(sm));check(sm.tiny&&sm.small&&sm.mid&&sm.big&&sm.cap,'a small company is split into finer squads, a large one into tens, and a new life can lead twenty-four')}
 
+ {const bd=await page.evaluate(()=>{const o={},p=S.p,keep=JSON.stringify(p.tr||[]),ids=new Set(Object.keys(S.camp.parties));try{p.tr=[{id:'c1',n:40}];let big=0,all=0;for(let i=0;i<60;i++){const q=spawnRover();if(!q)continue;if(q.k==='bandit'){all++;if(stN(q.tr)>=18)big++}}o.some=big>=6&&big<all*.75;p.tr=[{id:'c1',n:6}];let b2=0;for(let i=0;i<40;i++){const q=spawnRover();if(q&&q.k==='bandit'&&stN(q.tr)>=18)b2++}o.none=b2===0}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{p.tr=JSON.parse(keep);for(const id of Object.keys(S.camp.parties))if(!ids.has(id))delete S.camp.parties[id]}return o});
+  if(Object.values(bd).some(v=>v!==true))console.log(JSON.stringify(bd));check(bd.some&&bd.none,'once you lead a company, some bands on the map are raised to its size; a small company meets only small bands')}
+
  console.log('Towns that differ');
  {const tw=await page.evaluate(()=>{const o={},p=S.p,m=me(),cp=S.camp,pp0={...cp.pp},g0=m.gold;try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;const T=campSites().filter(s=>s.kind==='town'),D=T.map(townOf);
    o.each=T.length>=2&&D.every(d=>d&&TWN_TRADE[d.trade]&&TWN_MOOD[d.mood]&&TWN_SIGHT[d.sight]&&d.tav)&&new Set(D.map(d=>d.sight)).size===Math.min(T.length,7)&&new Set(D.map(d=>d.mood)).size===Math.min(T.length,5);

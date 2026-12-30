@@ -25,11 +25,32 @@ Then Menu, Play log, Copy, and send it.
 
 **Open doubts.**
 - Everything is measured by the game playing itself, on a simulated 800 by 360 screen. Nobody has held this in a hand.
-- Battle numbers are from even armies of the same troops with fixed plans. Real armies in a life are small and uneven for a long time; most players will not see a hundred a side early.
+- Battle numbers are from even armies of the same troops with fixed plans. In a played life (cycle 37) the company reaches 25 to 30 in a month and 56 in two years, all on foot unless you promote, and until cycle 37 met nothing larger than 18.
 - A well-timed reserve is a clear gain in big battles. It may be so clear that it is a routine.
 - Towns differ in words, prices and small favours. The pictures are still shared until the art worker draws the twelve I listed.
 - The people in towns are names, not people.
 - I cannot test saves as files on a phone.
+
+## Cycle 37, 30 December 2026: two years of a life, played forward
+
+**Why.** Last cycle I guessed that money was what kept a company small. This cycle I had the game play five lives forward for one or two years, through the real actions only: close gates of its rank, take postings, recruit in villages when three weeks of wages were covered, buy food, fight bands the game rated weaker, rest when hurt.
+
+**What it showed. My guess was wrong.**
+- Money is easy. The first gate pays about 120 gold. After one month a life had 330 to 680 gold and a company of 25 to 31, which was the limit. After two years: 56 soldiers, 1,200 to 2,000 gold, wages of about 112 a week paid without trouble. Gates brought in about 2,200 gold over two years, battles 1,100 to 1,600, postings 250 to 900.
+- The company is always at its limit. The limit, not gold, sets its size.
+- **The opposition was the problem.** Bands on the map were 4 to 18 strong for the whole two years, while the company grew from 23 to 56. All 38 field battles in the three two-year lives were won. They were walkovers: 35 against 8.
+- Every soldier was still on foot after two years. Bows and horse come only from promoting, which my player never did; a person would, but nothing pushes them to.
+- The lives stayed at tier 1 throughout. One life in five died (in a gate).
+
+**What changed.**
+- Once you lead twelve or more, four in ten of the new bands on the map are raised to something like your own size (half to about the same). A small company still meets only small bands. After the change, the same player met bands of 28 and 32 against its 36 and 58, alongside the small ones.
+- The deployment hint now says plainly that with fewer than sixteen soldiers, holding a squad back costs more than it gives (measured last cycle).
+
+**Doubts.** My player only attacks what it is told is weaker, so it still won everything; I have not measured an even fight inside a played life. Bands stronger than you come after you; I did not check how that feels at fifty soldiers. The second life after the change fought only three battles in two years, so the map is not full of fights either way. Staying at tier 1 for two years may be a fault of my player (it never trains) or of the game; I do not know which.
+
+**What to try.** Play a life to thirty soldiers and say whether there is anything on the map worth being afraid of.
+
+**Not done.** A nudge to promote soldiers so that bows and horse appear. Looking at why a life sits at tier 1. Lords' armies as opponents in a played life.
 
 ## Cycle 36, 30 December 2026: how long until a real battle
 
