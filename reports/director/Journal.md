@@ -12,7 +12,7 @@ Newest entry first. One entry per work cycle. Written for the owner to read on a
 
 **Departed from.** Nothing.
 
-**What to try.** A build was started: see the run number below.
+**What to try.** A build was started: Actions run 52642857777 ("Android APK") on `claude/director-vision`; the debug APK is in its artifacts once it finishes.
 1. Get into any field battle with the phone sideways. Can you see both armies before you press Begin?
 2. Place a group by tapping inside the yellow band. Does it go where your finger was?
 3. During the fight, are the soldiers too small to tell apart? (This is my main doubt: the whole field in view makes each figure about a fifth of an inch tall.)
