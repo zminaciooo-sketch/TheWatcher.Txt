@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 107, 30 December 2026: a correction: sparring is already in the ring
+
+All automatic runs for the last version (b2f06d0) were green except one still running when I looked.
+
+**I told the owner something untrue last cycle.** I said sparring still opens the old card fight. It does not. Every single fight, sparring included, is sent to the ring when the page is drawn. My script pressed buttons of the old card, which still exists unseen under the ring, and I read its text as the screen. This is the same mistake as cycle 93 (pressing map buttons under the gate), made again.
+
+**What sparring is** (two new lives, kin, by picture this time):
+- The ring opens with the person's name and how they fight: "Liora. Keeps away and strikes where you are standing. Do not stand still."
+- Losing: "Beaten. Liora Ryu helps you up and tells you, in detail, what you did wrong. Health low." Health 20 of 100, the person alive, still kin, bond unchanged.
+- I did not get a win by picture: the stand-in lost one bout at 85 seconds and my other run stood still on purpose.
+
+**Every caller of the old fight function** (`startB`): sparring, Tower floors, gate rooms, the tribulation, fights from scenes, the usurper's challenge, a strike on a host, the calamity, the gods. All of them pass through the same door, which opens the ring for one against one and the battlefield otherwise. I found no place where a player meets the old card.
+
+**Changed.** Nothing in the game. The cycle 106 entry and the handoff note are corrected.
+
+**Lesson, written down again.** Read the screen from a picture or from what is on top, never from buttons found anywhere in the page.
+
 ## Cycle 106, 30 December 2026: a first companion, sparring, and "Edit everything"
 
 All automatic runs for the last version (c65c551) were green.
@@ -46,7 +63,7 @@ So a companion on day 1 is easy and the game says what happened at every step.
 
 **Help.** "You solve a problem Gwen Ashdown was too proud to mention. Bond +18 · Owes you 1 · Karma +4."
 
-**Spar.** It opens the old turn-by-turn card fight (Strike, Guard, Feint, "Your opponent raises a careful guard"), not the ring. It reads clearly and ends kindly ("A good bout. Strength +4 · Bond +12", or "helps you up and tells you, in detail, what you did wrong"). But the owner's direction was that single combat uses the ring, and that old screens be retired. Sparring is the one place I have found where the old fight is still what the player gets.
+**Spar.** *Corrected in cycle 107: what I wrote here was wrong.* Sparring opens the ring, as the owner asked. My script pressed the buttons of the old card, which sits unseen underneath the ring, and I took its text for what the player sees. The results are real: "A good bout. Strength +4 · Bond +12", or "helps you up and tells you, in detail, what you did wrong".
 
 **"Edit everything".** It is on every person's page while playing a life, beside "Follow", and opens a form of number boxes and sliders for that person. I did not press save. For the Watcher this is the point of the game; for a player living one life it is a rewrite of anyone, one tap from every page. Whether it should show while playing a life is the owner's call.
 

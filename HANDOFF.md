@@ -449,5 +449,6 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 ### Cycle 106
 
 - `ui.js` person page: disabled gift button reads "Give a gift / You carry none".
-- Found, not changed: `soc('spar')` still calls `startB(c,{spar:1})`, the old card fight, not the duel ring. "Edit everything" (`SH.edit`) is offered on every person's page while playing a life.
+- Found, not changed: "Edit everything" (`SH.edit`) is offered on every person's page while playing a life.
+- Corrected in cycle 107: sparring is NOT on the old card fight. `startB` only sets `S.p.battle`; `draw()` (wrapper in `town.js`) then calls `fightOpen()`, which opens the ring for any one-against-one fight (`dlIs`). The old card's markup still exists under the ring; tests must not press its buttons.
 
