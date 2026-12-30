@@ -517,6 +517,9 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   check(wy.ways&&wy.rules,'five ways of life of eight lasting gifts each, priced so an even split holds no ultimate and four ultimates leave points over');
   check(wy.price&&wy.pcap&&wy.seal,'a way\'s gifts are felt outside battle, and its tip counts toward the four ultimates');
   check(wy.drawn&&wy.elems,'the tree page shows the ways on a wheel of their own and the elements on theirs');
+  const he=await page.evaluate(()=>{const e=P=>heroEase({pw:P,team:0});return{v:[200,700,2000,5500,9000].map(e),foe:heroEase({pw:5500,team:1}),boss:heroEase({pw:5500,team:0,boss:1})}});
+  console.log('  crowd rules fade with power (200, 700, 2000, 5500, 9000): '+he.v.map(x=>x.toFixed(2)).join(', '));
+  check(he.v[0]===0&&he.v[3]===1&&he.v[4]===1&&he.v[1]<=he.v[2]&&he.v[2]<he.v[3]&&he.foe===.5&&he.boss===0,'the rules that keep a hero mortal in a crowd fade with power, and only half as far for the other side');
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

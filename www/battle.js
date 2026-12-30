@@ -10,7 +10,8 @@ const ORD={hold:'Hold',advance:'Advance',charge:'Charge',flankL:'Flank left',fla
    So the share that counts above 120 rises from seven tenths at power 250 (the second rank) to all of it at 5500 (the last): about .84 of full at 250, .83 at 700, .91 at 2000, 1 at 5500 */
 const heroRate=P=>.7+.3*clamp(Math.log(Math.max(1,P)/250)/Math.log(5500/250),0,1),heroP=P=>P>120?120+(P-120)*heroRate(P):P;
 /* D-28, second half (cycle 114). Two older rules kept every hero mortal in a crowd whatever their power: a hero's blow could take at most 55% of a soldier's health, and a soldier's blow always took a share of the hero's. Measured: a lone hero of 5,700 power fell to 28 raiders in 15 s. Both rules now fade on the same curve as the nerf: full below the second rank, gone at the last. */
-const heroEase=u=>u&&u.pw>0&&!u.boss?clamp((heroRate(u.pw)-.7)/.3,0,1):0;
+/* the far side gets half the lift: the owner asked for the player's one-man army, and a lone enemy lord of the last rank was measured killing forty of the player's soldiers */
+const heroEase=u=>u&&u.pw>0&&!u.boss?clamp((heroRate(u.pw)-.7)/.3,0,1)*(u.team===1?.5:1):0;
 /* heroUnit gives full strength, because gates and duels build on it too; heroField() applies the field scale-down once, when a unit joins a battle or is rated for one */
 function heroField(u){if(u&&u.hero&&!u.boss&&u.pw>0&&!u.fs){const k=heroP(u.pw)/u.pw;u.mhp=Math.max(1,Math.round(u.mhp*k));if(u.hp!=null)u.hp=Math.min(u.mhp,u.hp*k);u.atk*=k;u.str=heroP(u.pw)*1.2;u.fs=1}return u}
 function heroUnit(c,team){const P=power(c),isMe=c.id===S.me,role=isMe?(['arcanist','saint'].includes(S.p.cls)?'caster':S.p.cls==='shadow'?'striker':S.p.cls?'tank':'striker'):roleOf(c),R=ROLE[role];

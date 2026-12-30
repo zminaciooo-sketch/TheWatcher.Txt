@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 115, 30 December 2026: the enemy's one-man army, six companions, battle length
+
+All automatic runs for the last version (2567635) were green.
+
+**An enemy lord against the player's soldiers.** Last cycle's change applied to both sides. I put a lone enemy lord (with five guards) against a hero of 700 and 40 soldiers.
+- Lord of 750 or 2,050 power: the player won all four battles, losing 0 to 8 soldiers.
+- Lord of 5,650 power, full lift: the player lost both battles; all 40 soldiers down in 46 seconds, the lord at about two-thirds health.
+- Decision: the enemy side now gets half the lift. The owner asked for the player's one-man army (D-28); nothing said an enemy lord should erase a company alone.
+- After that change, in three fresh worlds (two battles each): one world lost all 40 in 16 seconds with the lord untouched; two worlds won, losing 1 to 25. The worlds differ in the lord's kind and the soldiers' kind, so I cannot say what the half lift changed. A fair comparison needs the same world twice. Owed.
+
+**Six companions.** With the whole Fellowship way, a party of six: the battle plan shows all seven heroes and the plan buttons stay reachable (names crowd each other on the left). The Bonds page said "6 of 3"; it now shows the real limit. Not looked at: a gate with six.
+
+**Battle length** (owed since cycle 111). Twenty against twenty raiders: 27 to 30 seconds at the longer pace, 24 to 25 without it. About four seconds longer. "Slightly longer", as the owner asked (D-26), but only slightly.
+
+**Added to the play test.** The fade of the crowd rules: none at power 200, a third at 700, two thirds at 2,000, full at 5,500; half for the other side.
+
+**Not done.** Figures for selling, land income and the slip and talk gifts. The ways named on the Character page.
+
+**Doubts.**
+- A last-rank enemy lord may still wipe a company. If the owner wants that (a world where the strongest people are armies), the half lift should go back to full; if not, it may need to be less than half.
+- Four seconds on a 25-second battle may be less than the owner meant by "slightly longer".
+
 ## Cycle 114, 30 December 2026: the one-man army was impossible; now it is not
 
 All automatic runs for the last version (1c388de) were green.

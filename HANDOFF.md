@@ -488,3 +488,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - Party limit is `3+wayK('pcap')` in cast.js and player.js too. `SH.tree` hides the loadout section on the ways wheel.
 - Test trap: `fightParty(q)` pulls in same-kind parties within 7 of `q`; delete scratch parties between test battles.
 
+### Cycle 115
+
+- `battle.js` `heroEase`: team 1 gets half. Smoke checks the curve. `ui.js` Bonds header shows `3+wayK('pcap')`.
+- Measured: 20 v 20 lasts 27-30 s at `BT_LONG` .82, 24-25 s at 1. Lord tests are world-dependent (lord role, troop kind); compare within one world.
+
