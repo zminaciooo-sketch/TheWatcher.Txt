@@ -20,7 +20,7 @@ Read `DIRECTIONS.md` first: it holds the owner's standing indications, and every
 - Before reporting done: `node --check` on changed scripts, `node tools/code-check.js` (one second), `node tools/smoke.js` (about four minutes; must print "All checks passed"; also runs on every push).
 - A new script must be added to `www/index.html` and to the list in `www/sw.js`; bump the cache name in `www/sw.js` on every change to `www/`.
 - Do not wrap a function that already has four wrappers. The passing of a day and a site's page are lists now: `dayRule(function name(){...})`, `siteRule(function name(sh,r){...return r})`.
-- Every battle test must press the `auto` plan or give orders. A line left on "hold" with no orders measures a passive player, and misled two cycles of work.
+- Every battle test must give its side a plan. There is no `auto` preset button: a battle opens on "advance in line" (`PRESET.line`), and the captains are switched on with `[data-bt=auto]` ("Let the captains lead"). A line left on "hold" with no orders measures a passive player, and misled two cycles of work.
 - Saves: one version number; add new fields with defaults where they are read. The play test loads an old save every run.
 
 **Retired, do not rebuild:** the walkable streets of towns (`walk.js`, removed 30 December; entering a place opens its page). A player's single combat is always the arena (`duel.js`); the flat one-against-one mode in `battle.js` (`BT.duel`) remains only for fights the Watcher watches.

@@ -32,6 +32,37 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 62, 30 December 2026: three things measured, one change tried and withdrawn
+
+No code changed this cycle. The automatic runs for the last version (eb810b9) were green, play test and Android.
+
+**The card after the last three changes.** Real lords, 72 battles: "an even fight" won 13 of 24, "you have the edge" 21 of 24, "no match for you" 24 of 24. Left alone.
+
+**Squads heading for the kind they beat.** I made every squad, on both sides, prefer an enemy of the kind it beats when one was nearly as close as the nearest. In a mirror match (ten swords, eight spears, six bows, four horse a side) battles got longer, 66 to 95 seconds on the default plan and 96 to 112 with captains leading, and the player's side did no better: 11 of 24 before, 5 of 24 after. Squads crossed in front of each other to reach their favourite. I took it out. Each soldier already picks his own target by the table, and that is enough.
+
+**What a mixed army does** (default plan, same rank, eight battles each):
+
+| Your army | Their army | Won |
+|---|---|---|
+| 18 swords, 6 bows | 18 spears, 6 bows | 8 of 8 |
+| 18 spears, 6 bows | 18 swords, 6 bows | 0 of 8 |
+| 12 horse, 8 swords | 14 bows, 8 swords | 8 of 8 |
+| 18 spears, 6 bows | 12 horse, 8 swords | 2 of 8 |
+| 18 swords, 6 bows | 12 horse, 8 swords | 0 of 8 |
+| 18 spears, 6 bows | 14 bows, 8 swords | 0 of 8 |
+
+So what you bring matters a great deal. Spears alone do not answer a horse army that also has swords: the swords cut the spears down. That is the table working, but it means spears are the weakest thing to lean on.
+
+**Enemy lords do not run ahead and die.** Six real lords with their real hosts, six battles each: none fell within six seconds of the lines meeting. No change.
+
+**Two things I must correct.**
+1. Since cycle 47 I have written that my battle tests press the "auto" plan. The button my scripts looked for does not exist, so the press did nothing and every test ran the plan a battle opens with: "advance in line". That is active play, not the passive wall that misled cycles 40 and 41, so the conclusions stand; but "auto" was the wrong word. The real switch is "Let the captains lead".
+2. In the mirror match the default plan won 3 of 12 against the enemy captain, and "Let the captains lead" won 8 of 12. A player who presses Begin without orders is at a disadvantage against an equal army. The card is fitted to that plan, so its words stay true, but it suggests the opening plan could be better.
+
+**Doubts.** Twelve battles a cell is few; the mirror numbers swing. Against single lords rated "even" the results ran from 0 of 6 to 6 of 6: the card is right on average and wrong lord by lord, the strongest lords being harder than it says.
+
+**Not done.** Making the opening plan as good as the captains; the card lord by lord.
+
 ## Cycle 61, 30 December 2026: why the hero fell, and a clock that was never reset
 
 **Why.** Last cycle's test showed the hero falling in every battle, synergy or not.
