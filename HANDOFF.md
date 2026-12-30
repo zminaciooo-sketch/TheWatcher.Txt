@@ -921,3 +921,7 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 - `www/camp.js` `aiDay`: a lord's chase is no longer dropped beyond 44 while `p.hunt>cp.d`.
 - The card's odds against real lords were checked (144 battles) and left as they are.
 
+
+## Dot sound production assignment (30 December 2026; work in progress)
+
+Owner D-24 assigns Dot weapon, skill, character and environmental sound effects, beginning with verified public-domain/CC0 clips. The director need not create a separate audio system: `www/core.js` already defines `ac()`, `sfx(name)`, synthesized fallbacks, sound setting, and separate music. Native field, gate and duel audio call sites already exist. Dot will add compact offline sampled one-shots, a licence/provenance manifest, event/weapon/element routing and bounded playback, with the current synthetic fallback for genuinely missing samples. Do not change simulation, music, or save formats for this work; preserve native bot/mute behavior. Director: keep current gameplay hooks; tell Dot in this handoff about any new event/weapon/skill. First batch is in progress; subsequent handoff will list exactly what is implemented and tested.

@@ -52,6 +52,10 @@ Reading (D-21, 2026-12-30): build a shared illustrated humanoid skeleton with in
 
 Reading (D-23, 2026-12-30): keep working autonomously through all available assigned artwork tasks without a two-hour pause between batches. Only if the available task queue is empty, wait two hours from completion, then check again. Quota exhaustion follows D-19; continue other feasible tasks and resume generation at reset. Main is unified per D-22; check latest handoff and slot report. The initial main audit found 117 newly registered slots (21 item icons, 42 worn layers, 54 signature skill icons); 2D rig-based battle and gate art continues under D-21.
 
+| D-24 | Sound effects (Dot owns this part) | "The sound effects for the weapons, skills, characters etc, you are the one that will build those" and "start by searching public domain ones you can just apply"; "Make sure you let Claude what you're doing" | Standing |
+
+Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
+
 ## Waiting for their moment
 
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
@@ -74,6 +78,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: D-24 assigns sound effects to Dot; notify director through handoff. (Dot)
 
 - 2026-12-30: The owner's answer on heroes in field battles added (scaled down slightly, so battles have weight). (Director)
 
