@@ -31,6 +31,27 @@ Then Menu, Play log, Copy, and send it.
 - The people in towns are names, not people.
 - I cannot test saves as files on a phone.
 
+## Cycle 34, 30 December 2026: people fight differently in a duel
+
+**Why.** The owner asked for lords and duellists to dodge rather than only come at you, and for different weapons to give different attacks. I went to see what was already there before adding anything.
+
+**What I found.** Both exist in part, from cycle 24. A duellist already slips blows (the blue pips over their head), circles, and keeps you out of your best distance; a gate lord slips with one pip. Your own sixteen weapons already strike in four shapes (a sweep, a thrust, arrows, bolts) with different reach and rhythm. What was missing was the other side: every person in the world fought a duel with the same three attacks and the same three pips.
+
+**What changed.** A duellist now fights by what they are.
+- The quick (agility their best): four pips and they come back fast, quick on their feet, short thrusts in pairs and thrown knives.
+- The strong: two pips that come back slowly, slow on their feet, a very wide swing, a broad thrust, and a leap onto where you stand. Wide and slow, so there is time to step in after.
+- The gifted: stand off a little further and put circles where you are standing, three in a row, or a wide fan.
+- Anyone with no clear best fights as before.
+You are told which in a line when the duel opens. About a quarter of the people in a world fall in each group.
+
+**Measured** (the game playing itself, an equal opponent, twelve duels each, four weapon shapes): it wins all of them against every style, in 33 to 83 seconds; against the old way of fighting it took 37 to 62. Against the gifted with a sword it finishes with about a third of its health, against the others with most of it. So nothing has become a chase. The self-player dodges every warning perfectly, which a thumb will not, so these say the duels can be won, not how hard they feel.
+
+**Doubts.** The strong may be too easy and the gifted the only dangerous one. Gate lords still mostly walk at you between attacks; they slip one blow and have their own skill, but I did not change how they move this cycle. What people fight with is decided by their strengths, not by a weapon they own, because people in the world do not carry items.
+
+**What to try.** Duel three different people and say whether you could tell them apart without reading the line.
+
+**Not done.** Gate lords moving more cleverly. A reason to choose between towns.
+
 ## Cycle 33, 30 December 2026: playing it through, and what a duel settles
 
 **Played through.** Two headless runs. One clicked at random for five hundred taps across every page it could reach: no errors. One was led by the hand: the opening, into a town, a field battle against a real lord on the map (91 against 51, a bold captain, a squad held back and sent in, won with 43 lost), the scene afterwards, and a person's page. No errors and no dead ends. I had forgotten that entering a town first shows the walking view, and the town page is behind its Menu button; the new town words are on that page and its rooms, not on the walking view.

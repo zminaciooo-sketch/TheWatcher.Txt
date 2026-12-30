@@ -412,6 +412,12 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    [w,x,h].forEach((c,i)=>c.rel=JSON.parse(sv[i]));m.rel=JSON.parse(ms)}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{m.fame=f0;p.battle=keep.battle;p.result=keep.result;p.dlNo=keep.dlNo}return o});
   if(Object.values(dq).some(v=>v!==true))console.log(JSON.stringify(dq));check(dq.reason&&dq.handWon&&dq.handLost,'a duel for a hand: winning ends the rival\'s suit and the one fought over has an opinion; losing bars you for a year');check(dq.honour&&dq.shame&&dq.hate,'a duel for honour ends the contempt or costs renown, and a duel of hatred spends it')}
 
+ {const ds=await page.evaluate(()=>{const o={},p=S.p,keep={battle:p.battle,result:p.result};try{const mk=(s,a,g)=>({stats:{str:s,agi:a,mag:g}});o.style=dlStyle(mk(90,30,30))==='heavy'&&dlStyle(mk(30,90,30))==='quick'&&dlStyle(mk(30,30,90))==='gift'&&dlStyle(mk(50,52,50))==='plain'&&dlStyle(null)==='plain';
+   const c=alive().find(c=>c!==me()&&dlStyle(c)==='quick'&&c.age>=18),H=myUnits()[0];SV.bot=true;btOpen({title:c.name,A:{name:'me',heroes:[H],troops:[]},B:{name:c.name,heroes:[Object.assign(heroUnit(c,1),{id:c.id})],troops:[]},done(){}});const b=SV.boss;
+   o.open=!!SV.duel&&b.sty==='quick';dlHit(b);o.pips=b.dgM===4;const seen=new Set();for(const sty of['quick','heavy','gift']){b.sty=sty;b.step=0;SV.TG.length=0;SV.B.length=0;for(let i=0;i<3;i++)dlAct(b);seen.add(sty+':'+SV.TG.length+':'+SV.B.length+':'+SV.TG.map(g=>g.k[0]).join(''))}o.differ=seen.size===3;
+   dlFinish('leave');SV.bot=false}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{p.battle=keep.battle;p.result=keep.result}return o});
+  if(Object.values(ds).some(v=>v!==true))console.log(JSON.stringify(ds));check(ds.style&&ds.open&&ds.pips&&ds.differ,'a duellist fights by what they are: the quick slip more, and the quick, the strong and the gifted attack differently')}
+
  console.log('Towns that differ');
  {const tw=await page.evaluate(()=>{const o={},p=S.p,m=me(),cp=S.camp,pp0={...cp.pp},g0=m.gold;try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;const T=campSites().filter(s=>s.kind==='town'),D=T.map(townOf);
    o.each=T.length>=2&&D.every(d=>d&&TWN_TRADE[d.trade]&&TWN_MOOD[d.mood]&&TWN_SIGHT[d.sight]&&d.tav)&&new Set(D.map(d=>d.sight)).size===Math.min(T.length,7)&&new Set(D.map(d=>d.mood)).size===Math.min(T.length,5);

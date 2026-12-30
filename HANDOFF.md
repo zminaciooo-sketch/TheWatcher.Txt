@@ -809,3 +809,9 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - Smoke: two checks under "Signature skills and more items"/"Towns" area, named for the duel reasons.
 - The "State of the game" section at the top of `reports/director/Journal.md` is rewritten and is the quickest way to see where the game stands.
 
+### Duelling styles (cycle 34)
+
+- `www/duel.js`: `DL_STY` (`quick`, `heavy`, `gift`, `plain`: name, slip pips, seconds per pip, speed, seconds between attacks, opening line) and `dlStyle(character)` from their best stat (plain unless it is 12% above their average). `dlOpen` sets `SV.boss.sty` and speed; `dlHit` and the pip refill read the style; `dlAct` has one three-attack cycle per style; `dlMove` keeps the gifted a little further off. `spec.plain` on a duel turns styles off.
+- **For Dot's illustrated renderer:** nothing new to draw is required. What the simulation exposes for a duellist or lord `b=SV.boss`: `b.sty` (style), `b.dg`/`b.dgM` (slips left / most), `b.dgI>0` (in the middle of a slip, about 0.28 s; the body has just jumped sideways), `dlIsOpen(b)` (open after its own attack), and the warnings in `SV.TG` (`k:'circ'|'line'`, `t` of `T` remaining). A slip pose, an open pose and a style-specific stance would all read from these.
+- Smoke: one check, "a duellist fights by what they are".
+

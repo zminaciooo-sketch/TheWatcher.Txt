@@ -3,21 +3,28 @@
    The foe tries to keep you out of it, slips blows while it has the wind to (the pips over its head), and is open for a moment after its own attack.
    Gate lords use the same slip and the same opening, with one pip. */
 const DL_R=360,DL_OPEN=1.3,DL_HP=60,DL_FAR=2.5;
+/* how someone fights, from what they are: the quick slip more and strike in short pairs, the strong barely slip and hit wide and slow,
+   the gifted keep their distance and put the danger where you stand. [name, pips, seconds to get one back, speed, seconds between attacks, line] */
+const DL_STY={quick:['quick',4,2.6,.68,2.1,'Light on their feet. Hard to pin, easy to hurt once you do.'],heavy:['strong',2,4.2,.5,2.9,'Slow and wide. Stay out of the swing and step in after it.'],gift:['gifted',3,3.2,.56,2.5,'Keeps away and strikes where you are standing. Do not stand still.'],plain:['steady',3,3.2,.6,2.5,'']};
+const dlStyle=c=>{if(!c||!c.stats)return'plain';const{str,agi,mag}=c.stats,t=Math.max(str,agi,mag);return t<1.12*((str+agi+mag)/3)?'plain':t===agi?'quick':t===str?'heavy':'gift'};
 const dlBand=()=>{const w=SV.w,R=w.R*svReach();return w.kind==='arc'?[R*.45,R*.95]:w.kind==='line'?[R*.5,R*.98]:[150,250]};
 const dlZone=e=>{const d=Math.hypot(SV.P.x-e.x,SV.P.y-e.y),[lo,hi]=dlBand();return d<lo?-1:d>hi?1:0};
 const dlIsOpen=e=>SV.t>=(e.oa??1e9)&&SV.t<e.oa+DL_OPEN;
 /* called for every blow that would land on a lord or a duellist: 0 means it was slipped, otherwise what to multiply the blow by */
 function dlHit(e,o){const duel=!!SV.duel,z=duel?dlZone(e):0;let k=duel?(z===0?1.25:z<0?.6:.45):1;
  if(dlIsOpen(e))return k*(duel?1.5:1.25);
- if(e.dgM===undefined){e.dgM=duel?3:1;e.dg=e.dgM;e.dgI=0}
+ if(e.dgM===undefined){e.dgM=duel?DL_STY[e.sty||'plain'][1]:1;e.dg=e.dgM;e.dgI=0}
  if(e.dgI>0)return 0;const cost=duel&&z===0?2:1;
  if(e.dg>=cost&&!(o&&o.sure)){e.dg-=cost;e.dgI=.28;const P=SV.P,dx=e.x-P.x,dy=e.y-P.y,d=Math.hypot(dx,dy)||1,s=Math.random()<.5?1:-1,st=duel?64:46;e.x=clamp(e.x-dy/d*s*st+dx/d*10,30,SV_W-30);e.y=clamp(e.y+dx/d*s*st+dy/d*10,30,SV_H-30);
   svFx({k:'num',x:e.x,y:e.y-e.r-6,t:.6,v:'slips',c:'#9fd8ff'});svTick(880,.02,.04);return 0}
  return k}
 /* how a duellist moves: it wants to stand just outside your band, and circles */
-function dlMove(e,dx,dy,d,sp,dt){const[lo,hi]=dlBand(),melee=SV.w.kind==='arc'||SV.w.kind==='line',want=melee?hi+8:Math.max(40,lo-24);if(!e.sd||Math.random()<dt*.35)e.sd=Math.random()<.5?1:-1;
+function dlMove(e,dx,dy,d,sp,dt){const[lo,hi]=dlBand(),melee=SV.w.kind==='arc'||SV.w.kind==='line',want=melee?hi+(e.sty==='gift'?34:8):e.sty==='gift'?Math.max(60,lo-10):Math.max(40,lo-24);if(!e.sd||Math.random()<dt*.35)e.sd=Math.random()<.5?1:-1;
  const r=d>want+12?1:d<want-12?-1:0,tx=-dy/d*e.sd,ty=dx/d*e.sd,k=r?0.45:1;e.x+=(dx/d*r+tx*k)*sp*dt;e.y+=(dy/d*r+ty*k)*sp*dt}
-function dlAct(b){const P=SV.P,dm=P.mhp*.15*clamp(SV.q,.6,1.8),qs=clamp(Math.sqrt(SV.q),.85,1.3),k=b.step++%3,a=Math.atan2(P.y-b.y,P.x-b.x);
+function dlAct(b){const P=SV.P,dm=P.mhp*.15*clamp(SV.q,.6,1.8),qs=clamp(Math.sqrt(SV.q),.85,1.3),k=b.step++%3,a=Math.atan2(P.y-b.y,P.x-b.x),sty=b.sty||'plain',T=(k,x,y,o)=>SV.TG.push(Object.assign({k,x,y},o)),ln=(q,L,w,t,d)=>T('line',b.x,b.y,{x2:b.x+Math.cos(q)*L,y2:b.y+Math.sin(q)*L,w,t:t/qs,T:t/qs,d,mover:b});
+ if(sty==='quick'){if(k===0){ln(a,230,24,.5,dm);b.oa=SV.t+.5/qs}else if(k===1){ln(a-.3,210,22,.5,dm*.9);ln(a+.3,210,22,.7,dm*.9);b.oa=SV.t+.75/qs}else{for(let i=-1;i<=1;i++){const q=a+i*.16;SV.B.push({x:b.x,y:b.y,vx:Math.cos(q)*240,vy:Math.sin(q)*240,r:6,d:dm*.45,life:2.6})}b.oa=SV.t+.3}b.cd=(b.hp<b.mhp*.4?1.6:2.1);return}
+ if(sty==='heavy'){if(k===0){T('circ',b.x,b.y,{r:150,t:1/qs,T:1/qs,d:dm*1.4});b.oa=SV.t+1/qs}else if(k===1){ln(a,270,48,.95,dm*1.5);b.oa=SV.t+.95/qs}else{T('circ',P.x,P.y,{r:92,t:1.05/qs,T:1.05/qs,d:dm*1.3});b.oa=SV.t+1.05/qs}b.cd=(b.hp<b.mhp*.4?2.3:2.9);return}
+ if(sty==='gift'){if(k===0){T('circ',P.x,P.y,{r:78,t:.85/qs,T:.85/qs,d:dm*.8});b.oa=SV.t+.85/qs}else if(k===1){for(let i=-3;i<=3;i++){const q=a+i*.2;SV.B.push({x:b.x,y:b.y,vx:Math.cos(q)*170,vy:Math.sin(q)*170,r:7,d:dm*.35,life:3.4})}b.oa=SV.t+.35}else{for(let i=0;i<3;i++){const q=a+2.094*i+1;T('circ',P.x+Math.cos(q)*70,P.y+Math.sin(q)*70,{r:62,t:(.8+i*.18)/qs,T:(.8+i*.18)/qs,d:dm*.6})}b.oa=SV.t+1.16/qs}b.cd=(b.hp<b.mhp*.4?1.9:2.5);return}
  if(k===0){const L=300;SV.TG.push({k:'line',x:b.x,y:b.y,x2:b.x+Math.cos(a)*L,y2:b.y+Math.sin(a)*L,w:34,t:.8/qs,T:.8/qs,d:dm*1.2,mover:b});b.oa=SV.t+.8/qs}
  else if(k===1){SV.TG.push({k:'circ',x:b.x,y:b.y,r:124,t:.75/qs,T:.75/qs,d:dm});b.oa=SV.t+.75/qs}
  else{for(let i=-2;i<=2;i++){const q=a+i*.22;SV.B.push({x:b.x,y:b.y,vx:Math.cos(q)*190,vy:Math.sin(q)*190,r:7,d:dm*.5,life:3.2})}b.oa=SV.t+.35}
@@ -36,11 +43,11 @@ const dlIs=spec=>spec&&!spec.watch&&spec.A&&spec.B&&spec.A.heroes.length===1&&sp
 function dlOpen(spec){const m=me(),a=spec.A.heroes[0],b=spec.B.heroes[0],q=clamp(Math.sqrt((b.mhp*b.atk)/Math.max(1,a.mhp*a.atk))*((spec.B.mul||1)/(spec.A.mul||1)),.4,3);if(UI.auto)stopAuto();MV.run=false;
  const run={kind:'duel',rank:0,red:false,room:1,rooms:1,loot:[],gold:0,name:spec.title||b.name,base:power(m)*q,len:1e9,cur:{t:'surv',mon:[b.name,'person']},done:false};
  SV.duel={spec,far:0,told:0};svOpen(run);const P=SV.P;SV.E.length=0;SV.G.length=0;SV.chests=[];SV.secrets=[];SV.pals=[];svPalGifts();SV.bossAt=1e9;SV.q=q;P.hp=P.mhp*clamp(a.hp/a.mhp||1,.2,1);
- const hp=P.atk*DL_HP*q;SV.bossT=0;SV.boss=svSpawn('boss',P.x+170,P.y,{hp,mhp:hp,n:b.name,cd:1.6,step:0,r:16,sp:P.sp*.6});SV.boss.duel=1;
- svSay(`${b.name}. Stand where the ring is bright and your blows land in full.`);svHud(true)}
+ const hp=P.atk*DL_HP*q;SV.bossT=0;SV.boss=svSpawn('boss',P.x+170,P.y,{hp,mhp:hp,n:b.name,cd:1.6,step:0,r:16,sp:P.sp*.6});SV.boss.duel=1;if(!spec.plain){const sty=dlStyle(b.id&&C(b.id));SV.boss.sty=sty;SV.boss.sp=P.sp*DL_STY[sty][3]}
+ svSay(`${b.name}. ${DL_STY[SV.boss.sty||'plain'][5]||'Stand where the ring is bright and your blows land in full.'}`);svHud(true)}
 {const b0=btOpen;btOpen=function(spec){if(dlIs(spec)){if(SV.on&&SV.duel)return;return dlOpen(spec)}return b0(spec)};
  const e0=svEnd;svEnd=function(how){if(SV.duel)return dlFinish(how);return e0(how)};
- const s0=svStep;svStep=function(dt){s0(dt);const b=SV.boss;if(b&&b.dgM!==undefined){b.dgI-=dt;b.dg=Math.min(b.dgM,b.dg+dt/(SV.duel?3.2:6))}const d=SV.duel;if(!d||!SV.on)return;const P=SV.P,cx=SV_W/2,cy=SV_H/2;
+ const s0=svStep;svStep=function(dt){s0(dt);const b=SV.boss;if(b&&b.dgM!==undefined){b.dgI-=dt;b.dg=Math.min(b.dgM,b.dg+dt/(SV.duel?DL_STY[b.sty||'plain'][2]:6))}const d=SV.duel;if(!d||!SV.on)return;const P=SV.P,cx=SV_W/2,cy=SV_H/2;
   for(const o of[P,b])if(o){const dx=o.x-cx,dy=o.y-cy,dd=Math.hypot(dx,dy),R=DL_R-o.r;if(dd>R){o.x=cx+dx/dd*R;o.y=cy+dy/dd*R}}
   if(b&&SV.phase==='run'){if(dlZone(b)>0){d.far+=dt;if(d.far>DL_FAR){b.hp=Math.min(b.mhp,b.hp+b.mhp*.02*dt);if(!d.told){d.told=1;svSay('Kept at a distance, they get their breath back.')}}}else{d.far=0;d.told=0}}};
  const m0=svBotMove;svBotMove=function(){if(!SV.duel||!SV.boss)return m0();const P=SV.P,b=SV.boss,[lo,hi]=dlBand(),mid=(lo+hi)/2,dx=P.x-b.x,dy=P.y-b.y,d=Math.hypot(dx,dy)||1;let x=dx/d*(mid-d)/40,y=dy/d*(mid-d)/40;
