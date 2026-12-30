@@ -16,9 +16,29 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 
 **What to test first, in this order.** (1) Start a new life with the one-tap button and play ten minutes without reading anything here. Where did you not know what to do? (2) Two or three gates at "Hard": do the gifts feel like choices, does the lord's end feel sharp? (3) Answer one piece of news and ignore another. (4) One field battle held sideways. Then open Menu, Play log, Copy, and send me the text: it replaces most of my guessing.
 
-**Open doubts.** All balance was measured with a stand-in that dodges perfectly and never gets bored; a person will find gates harder and some gifts duller than my tables say. Companion gifts are not measured at all. Second breath is still the safest gift. I have not seen any of this on a real phone: every picture I looked at came from a simulated 800 by 360 screen. One automatic check of the art worker's (portrait modes) fails about one run in ten for reasons I did not find.
+**Open doubts.** All balance was measured with a stand-in that dodges perfectly and never gets bored; a person will find gates harder and some gifts duller than my tables say. Companion gifts are measured only with that stand-in. I have not seen any of this on a real phone: every picture I looked at came from a simulated 800 by 360 screen. One automatic check of the art worker's (portrait modes) fails about one run in ten for reasons I did not find.
+
+**Where I stopped.** All three lists are through one pass (23 cycles). I have scheduled nothing further: the next thing worth doing depends on what a person finds when playing, and on the play log. Saves as files on the phone is the one listed item not built.
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
+
+## Cycles 21 to 23, 30 December 2026: measuring what I shipped on a guess
+
+**What I did.** Three things from the third list. (1) I taught the gate simulator to bring companions, and found a real fault that was there before me: companions hit with their full strength, so three strong ones killed a gate's lord in about twelve seconds and the gate was no contest. A companion now strikes at most seven tenths as hard as you. (2) Second breath now mends only after four seconds without being hit, so it rewards staying clear instead of soaking damage. (3) In battle, group badges no longer sit on top of each other, and a tap on an enemy soldier says what the group is, how many stand, and what it is weak to.
+
+**Why.** Each was something I had shipped without a measurement, or listed as a doubt. The companion fault matters most: bringing friends should help, not end the game.
+
+**Measured.** Stand-in, rank E, ten gates each. At 1.4 times your power: alone, 4 won; with one companion, 8; with three, 9, and the lord lasts about a minute instead of twelve seconds. At equal power everything is won either way. Favouring the companions' own gifts: 9 of 10. Second breath favoured: 9 of 12, beside Stone skin's 10 and random picks' 6; before it was 11 or 12. All automatic checks pass, four new. Android run 52652588282 (cycle 20) succeeded.
+
+**Departed from.** Nothing. D-08 kept: companions still matter, measurably.
+
+**What to try.** A hard gate alone, then the same kind with two companions. Is the second clearly easier without being a walkover?
+
+**Not done or not sure.** In the real game a gate's strength may or may not already account for your party; the simulator sets it from you alone. If gates turn out too hard with the cap, raise `SV_PALCAP`.
+
+**Usage.** See the line at the end of the State of the game section.
+
+**Next.** Nothing scheduled. The third list is done; the next useful input is the owner's play log.
 
 ## Cycle 20, 30 December 2026: one thing at a time, and a wider play log
 

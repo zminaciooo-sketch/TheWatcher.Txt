@@ -14,7 +14,7 @@ const SV={on:false,phase:'',raf:0,last:0,el:null,keys:{},joy:null,bot:false,rate
   dash:{sp:64,hp:2.6,dm:1.6,r:13,xp:3,col:'#c0563e'},elite:{sp:50,hp:42,dm:2.4,r:26,xp:30,col:'#b04ad0'},boss:{sp:62,hp:1,dm:3,r:44,xp:0,col:'#e0443a'}},
  /* gifts of a level. They end when you leave the gate */
  SVU={might:['Might','Your blows and skills hit 20% harder',5],haste:['Quick hands','You strike 12% more often',5],reach:['Long reach','Everything you do reaches 15% further',5],swift:['Fleet','You move 10% faster',4],
-  vigor:['Vigour','Health +20%, and you are healed that much',5],mend:['Second breath','You mend a little every second',4],magnet:['Gathering','Shards come to you from further away',3],guard:['Thick hide','Blows hurt 8% less',5],
+  vigor:['Vigour','Health +20%, and you are healed that much',5],mend:['Second breath','You mend every second, once four seconds have passed without being hit',4],magnet:['Gathering','Shards come to you from further away',3],guard:['Thick hide','Blows hurt 8% less',5],
   keen:['Keen eye','Critical hits +10%, and they hit harder',5],multi:['Twin stroke','Your weapon strikes once more each time',3],orbit:['Circling blades','A blade circles you and cuts what it touches. One more each level',4],
   storm:['Calling storm','Lightning falls on something near you. One more bolt each level',4],nova:['Winter ring','A ring of cold bursts from you, hurting and slowing',4],arcane:['Open channels','Your battle skills come 15% sooner',4]},
  /* a run holds six kinds of gift. Two held gifts at rank three open a pairing, which changes a rule instead of a number
@@ -36,7 +36,7 @@ function svOpen(run,back){const p=S.p,m=me(),U=heroUnit(m,0),T=p.tier-1,wb=p.eq.
   P:{x:SV_W/2,y:SV_H/2,r:12,mhp:U.mhp,hp:Math.max(U.mhp*.35,U.mhp*(m.hp/m.mhp)),atk:U.atk,crit:U.crit||.04,def:Math.min(.6,U.def||0),sp:165*clamp((U.spd||50)/50,.8,1.4),fx:1,fy:0,inv:0,sh:0,slowT:0},
   w:{kind:W[0],iv:W[1]*clamp((U.iv||1),.6,1.4),R:W[2],dm:W[3],t:.4,name:wb},orbA:0,stormT:1.5,novaT:3,
   sk:(typeof skLoad==='function'?skLoad():[]).filter(id=>SK[id]&&skCat(id)).map(id=>{const k=SK[id],x=p.sk.find(z=>z.id===id);return{id,n:k.n,dmg:skCat(id)==='dmg',rk:svRank(k.r),pw:(k.p||20)*(1+(x?x.lv:0)*.15)*(U.skp||1),cd:Math.max(3,k.cd*4*(U.cdr||1)*1.4),t:3+Math.random()*3,col:typeof skElem==='function'&&skElem(id)?ELEM[skElem(id)][1]:'#e8dcc0'}}),
-  pals:p.party.map(C).filter(c=>c&&c.alive).map((c,i)=>({n:c.name.split(' ')[0],kind:['mage','scholar','arcanist'].includes(c.cls)?'blast':['priest','monk','saint'].includes(c.cls)?'ward':'shot',atk:heroUnit(c,0).atk*.8,x:SV_W/2-24*(i+1),y:SV_H/2+20,t:.5+i*.3})),gold:Math.round(2*GM[T]*(1+run.rank*.3))});
+  pals:p.party.map(C).filter(c=>c&&c.alive).map((c,i)=>({n:c.name.split(' ')[0],kind:['mage','scholar','arcanist'].includes(c.cls)?'blast':['priest','monk','saint'].includes(c.cls)?'ward':'shot',atk:Math.min(heroUnit(c,0).atk*.8,U.atk*SV_PALCAP),x:SV_W/2-24*(i+1),y:SV_H/2+20,t:.5+i*.3})),gold:Math.round(2*GM[T]*(1+run.rank*.3))});
  /* chests far from the door, secrets anywhere */
  const far=(d0)=>{for(let i=0;i<60;i++){const x=140+Math.random()*(SV_W-280),y=140+Math.random()*(SV_H-280);if(Math.hypot(x-SV_W/2,y-SV_H/2)>d0&&!SV.chests.some(c=>Math.hypot(c.x-x,c.y-y)<500)&&!SV.secrets.some(c=>Math.hypot(c.x-x,c.y-y)<400))return{x,y}}return{x:300+Math.random()*(SV_W-600),y:300}};
  SV.chests=[];SV.secrets=[];for(let i=0,n=2+Math.min(2,Math.floor(run.rank/3));i<n;i++)SV.chests.push(Object.assign(far(650),{c:0,open:false}));
@@ -65,7 +65,7 @@ function svHp(k){const P=SV.P,m=svM(),g=1+m*.3+m*m*.02;return P.atk*1.15*SV.q*SV
 function svSpawn(k,x,y,o){const K=SVK[k],hp=(o&&o.hp)||svHp(k);const e=Object.assign({k,x,y,r:K.r,hp,mhp:hp,sp:K.sp*(.9+Math.random()*.2),dm:K.dm,hitT:0,oT:0,slow:0,cd:1+Math.random()*2,st:0},o||{});SV.E.push(e);return e}
 function svRing(k,n,d){const P=SV.P;for(let i=0;i<n&&SV.E.length<SV_CAP+40;i++){const a=i/n*6.283;svSpawn(k,clamp(P.x+Math.cos(a)*d,30,SV_W-30),clamp(P.y+Math.sin(a)*d,30,SV_H-30))}}
 function svKind(){const m=svM(),r=Math.random();if(m>8&&r<.08)return'dash';if(m>5&&r<.2)return'spit';if(m>3&&r<.32)return'brute';if(m>1&&r<.6)return'fast';return'grunt'}
-function svHurt(d,src){const P=SV.P;if(P.inv>0||SV.phase!=='run')return;d*=SV.dif*(1-P.def)*(1-.08*svUp('guard'))*(P.sh>0?.4:1);P.hp-=d;P.inv=.5;if(svEvo('bulwark'))svBoom(P.x,P.y,140*svReach(),P.atk*2.5,'#e8dcc0',{nocrit:1});svFx({k:'hit',x:P.x,y:P.y,t:.25});svJolt(.4);SV.hurtT=.45;SV.stop=.06;svSnd('hurt');svBuzz(25);if(P.hp<=0){P.hp=0;SV.dead=true;SV.phase='end';svSnd('death');svHud(true)}}
+function svHurt(d,src){const P=SV.P;if(P.inv>0||SV.phase!=='run')return;d*=SV.dif*(1-P.def)*(1-.08*svUp('guard'))*(P.sh>0?.4:1);P.hp-=d;P.inv=.5;P.calm=SV_CALM;if(svEvo('bulwark'))svBoom(P.x,P.y,140*svReach(),P.atk*2.5,'#e8dcc0',{nocrit:1});svFx({k:'hit',x:P.x,y:P.y,t:.25});svJolt(.4);SV.hurtT=.45;SV.stop=.06;svSnd('hurt');svBuzz(25);if(P.hp<=0){P.hp=0;SV.dead=true;SV.phase='end';svSnd('death');svHud(true)}}
 function svHit(e,d,o){if(e.hp<=0)return;const P=SV.P,crit=!(o&&o.nocrit)&&Math.random()<P.crit+.1*svUp('keen');d*=svMight()*(crit?1.8+.1*svUp('keen'):1)*(svEvo('reaper')&&e.mhp&&e.hp<e.mhp/3?2:1)*(e.k==='boss'?1+svRage()/30:1);e.hp-=d;e.fl=.09;if(e.k!=='boss'&&e.k!=='elite'){const dx=e.x-P.x,dy=e.y-P.y,dd=Math.hypot(dx,dy)||1,kb=Math.min(14,90/e.r);e.x+=dx/dd*kb;e.y+=dy/dd*kb}if(crit||e.k==='boss'||e.k==='elite')svFx({k:'num',x:e.x,y:e.y-e.r,t:.6,v:Math.round(d),c:crit?'#ffe27a':'#fff'});
  if(e.hp<=0)svKill(e)}
 function svKill(e){SV.kills++;const K=SVK[e.k];if(e.k==='boss'){SV.boss=null;svJolt(.8);svSnd('big');svBuzz(50);return svBossDown(e)}
@@ -74,6 +74,7 @@ function svKill(e){SV.kills++;const K=SVK[e.k];if(e.k==='boss'){SV.boss=null;svJ
  if(e.k==='elite'){SV.G.push({k:'heart',x:e.x+14,y:e.y+6});if(e.altar){const it=runLoot();SV.run.loot.push(it);svSay(`The thing the altar called is dead. It carried ${it.n}.`);e.altar.done=true;svHud(true)}}}
 function svXp(v){SV.xp+=v;while(SV.xp>=SV.need){SV.xp-=SV.need;SV.lv++;SV.need=Math.round(6+SV.lv*4.2+SV.lv**1.6*.6);svOffer()}}
 /* each companion beside you brings one gift of their own into the offers. It is theirs, so it takes no slot. */
+const SV_PALCAP=.7,SV_CALM=4;
 const SV_PALG={shot:n=>[`${n}'s aim`,`${n} looses a third more often, and each arrow passes through one more enemy`,3],blast:n=>[`${n}'s fire`,`${n}'s bolts burst where they land, wider each rank, and come a third more often`,3],ward:n=>[`${n}'s care`,`Every few seconds ${n} mends you a little and throws a short ward over you`,3]};
 function svPalGifts(){for(const k in SVU)if(k.startsWith('pal'))delete SVU[k];(SV.pals||[]).forEach((c,i)=>{SVU['pal'+i]=(SV_PALG[c.kind]||SV_PALG.shot)(c.n);c.w=c.w||0})}
 function svOffer(again){const full=svHeld().length>=SV_SLOTS,L=Object.keys(SVU).filter(k=>svUp(k)<SVU[k][2]&&(!full||svUp(k)>0||k.startsWith('pal'))),ev=Object.keys(SVE).filter(id=>!svEvo(id)&&svUp(SVE[id][0])>=SV_PAIR&&svUp(SVE[id][1])>=SV_PAIR);if(!L.length&&!ev.length){SV.P.hp=Math.min(SV.P.mhp,SV.P.hp+SV.P.mhp*.15);return}const pk=ev.slice(0,1);if(again&&SV.picks){const rest=L.filter(k=>!SV.picks.includes(k));if(rest.length>=3-pk.length)L.splice(0,L.length,...rest)}while(pk.length<3&&L.length)pk.push(L.splice(Math.floor(Math.random()*L.length),1)[0]);
@@ -105,7 +106,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  /* you */
  let vx=(K.r?1:0)-(K.l?1:0),vy=(K.d?1:0)-(K.u?1:0);if(SV.joy){vx=SV.joy.dx;vy=SV.joy.dy}else if(SV.grace>0&&SV.gv){SV.grace-=dt;vx=SV.gv[0];vy=SV.gv[1]}else if(vx||vy){const d=Math.hypot(vx,vy);vx/=d;vy/=d}if(SV.bot)[vx,vy]=svBotMove();
  if(vx||vy){P.x=clamp(P.x+vx*P.sp*dt,P.r,SV_W-P.r);P.y=clamp(P.y+vy*P.sp*dt,P.r,SV_H-P.r);const d=Math.hypot(vx,vy);P.fx=vx/d;P.fy=vy/d}
- if(svUp('mend'))P.hp=Math.min(P.mhp,P.hp+P.mhp*.0035*svUp('mend')*dt);
+ P.calm=Math.max(0,(P.calm||0)-dt);if(svUp('mend')&&!P.calm)P.hp=Math.min(P.mhp,P.hp+P.mhp*.005*svUp('mend')*dt);
  /* what comes */
  if(!SV.boss){const m=svM();let mult=1;
   if(!SV.deep){const AL=SV.len/SV_ACTS,a=svActN(),rem=(a+1)*AL-SV.t,last=a===SV_ACTS-1,lull=last?8:10,pk=clamp(AL*.22,20,50);
