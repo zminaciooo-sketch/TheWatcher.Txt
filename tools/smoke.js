@@ -495,6 +495,9 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   console.log('Militia and the broker')
   const mb=await page.evaluate(()=>({mil:trPl('Militia',5),kn:trPl('Hedge Knight',2),pk:trPl('Pikeman',2)}))
   check(mb.mil==='Militia'&&mb.kn==='Hedge Knights'&&mb.pk==='Pikemen','five militia are not "Militias"')
+  console.log('Wage advice from the sums')
+  const pa=await page.evaluate(()=>{const p=S.p,m=me(),keep={g:m.gold,tr:JSON.stringify(p.tr),pr:JSON.stringify(p.pris)},o={};try{p.pris=[];p.tr=[{id:'f2',n:5,w:0,up:0}];m.gold=weekWage()-5;o.small=payAdvice();p.tr=[{id:'f4',n:80,w:0,up:0}];m.gold=0;o.big=payAdvice()}catch(e){o.err=String(e)}finally{m.gold=keep.g;p.tr=JSON.parse(keep.tr);p.pris=JSON.parse(keep.pr)}return o})
+  check(!pa.err&&/job pays/.test(pa.small)&&!/ransom/.test(pa.small)&&/won fight/.test(pa.big)&&/That covers/.test(pa.small),'the wage warning names only what would cover the shortfall')
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

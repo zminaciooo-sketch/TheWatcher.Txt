@@ -392,3 +392,8 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 
 `town.js`: `trPl` leaves Militia, Cavalry and Infantry unchanged in the plural; the tavern's ransom broker (`a==='pris'`) now shows a toast and writes a chronicle note with the sum paid.
 
+### Cycle 91
+
+- `town.js` `A.site`: `food`, `recruit`/`recruit1`, `merc` and `heal` now end with a `UI.toast` naming what changed (gold, count, new weekly wage).
+- `troops.js` `payAdvice()`: the Company page's wage warning sentence, built from the shortfall, the tier's Simple job pay, `prisWorth()` and the fewest dismissals that would cover it.
+

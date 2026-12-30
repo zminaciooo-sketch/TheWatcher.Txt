@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 91, 30 December 2026: buttons that said nothing
+
+All automatic runs for the last version (226d8b6) were green.
+
+**Why.** Last cycle the ransom broker turned out to pay without a word. I read the rest of the town buttons for the same fault.
+
+**Silent before, now they say what changed.**
+- **Hiring in a tavern:** "4 Sworn Swords hired for 264 gold. Wages are now 35 a week".
+- **Recruiting volunteers:** the same, with the new weekly wage.
+- **Buying food:** "10 food bought for 18 gold. 22 days in the wagons".
+- **The healers:** "The healers put 2 wounded back on their feet for 6 gold".
+
+I pressed each and read the line. Village and castle specials already said what they did.
+
+**The wage warning tells the truth about the sums.** It used to say "A job, a ransom or a dismissal would cover it" whatever the numbers. Now it is built from them:
+- "A simple job pays about 55. That covers the 5 you lack."
+- "A simple job pays about 55, and your prisoners' ransom is 29. Either covers the 15 you lack."
+- "No single job or ransom covers the 480 you lack. Only a won fight would." (or "Dismissing 12 of the costliest would, or a won fight.")
+
+**Doubts.**
+- The hire line names the new wage because that is the cost a new player does not see coming. It makes the line long; on an upright phone it may wrap to three lines. Not looked at.
+- "A simple job pays about 55" is the Simple posting's pay at the player's tier; harder postings pay more and the board may not have a Simple one today.
+- I read the town's buttons, not the market stalls for gear, the arena, the temple offering or the back alley; some of those may be silent too.
+
 ## Cycle 90, 30 December 2026: the second week
 
 Automatic runs for the last version (1cb2ef2) were green.
