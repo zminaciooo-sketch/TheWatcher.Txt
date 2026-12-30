@@ -546,3 +546,7 @@ All in `www/surv.js`.
 - `navigator.storage.persist()` is asked for once, after the first save. The answer is in `SAFE.persist`; nothing depends on it.
 - Not done: moving saves to a native file (`@capacitor/filesystem`), which is the stronger fix R15 recommends; it needs a real device to verify. IndexedDB lives in the same WebView profile, so "Clear data" in Android settings still removes both copies. The save code in the Menu remains the way to carry a life elsewhere.
 - Smoke: the "Save safety" block at the very end (it reloads the page, so add new blocks before it).
+
+### Arena speed (cycle 15)
+
+No code change. `tools/arena-speed.js N` measures one frame of the arena (step and drawing) with 230 enemies on a processor slowed N times. At 6: step 0.6 ms middle, 7.2 worst; drawing 0.7 middle, 6.3 worst. The second work list is at the end of `reports/director/Vision.md`.

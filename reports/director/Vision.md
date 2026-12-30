@@ -75,6 +75,18 @@ Most valuable first. Each is small enough to build and verify in one cycle. The 
 
 I expect to reorder this after the owner has held a build. Items 1 to 3 are one piece of play made good; I will ask for a test after them.
 
+## The second list (30 December 2026, after cycles 3 to 15)
+
+All thirteen items above have had one pass each; the journal says what each pass did and did not do. No one has yet held a build, so this list comes from what building and measuring showed, not from play. It is ordered the same way: most valuable to the player first, each small enough for one cycle.
+
+1. **News you can answer.** Tidings arrive but nothing can be done about them. When the news is heavy and close (a death, a wedding, a birth, a feud in your family or among companions), it becomes something to go to: the line on the map points home, arriving within the season plays a scene with the people who are there, and not arriving is remembered by them. This is the same loop as a gate asked by someone, pointed at the rest of life (R5, R6).
+2. **The lord at hard odds.** Measured in cycle 11: at 1.5 times your power the lord lasted five to ten minutes in a six-minute gate. A fight that is decided but not finished is the dullest thing a gate can do (R9). Cap how long the lord can last by making it press harder over time, so it ends one way or the other.
+3. **Gifts, measured again.** Re-run the gift table with pairings in; bring Second breath back among the rest; give the weakest gifts something visible. Then let a companion in the gate add one gift of their own to the offers (R12: the pool should follow what the character brings).
+4. **Reading the battle at phone size.** Larger and clearer unit markers when the view pulls back, a button to hand the camera back, and the same check as the gate: can each kind be told apart by shape at the size it is drawn (R4, R9).
+5. **One thing at a time, continued.** After the first gate everything appears at once. Company should appear with the first recruit, the Bag with the first item, ambitions after the first town, each with one line where it appears (R3, R14).
+6. **The play log, widened.** Battles, the opening (how far a new life gets and how fast), and where sessions end.
+7. **Saves as files.** The native plugin route from R15, only once someone can test it on a device.
+
 ## Where this departs from the owner's directions
 
 - **D-04** (boss at the 15-minute mark): only the strongest gates keep fifteen minutes. Reason and evidence above. Everything else in D-04 (secrets, chests, different enemies, a lord whose attacks can be dodged) stays and is strengthened.

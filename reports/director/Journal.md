@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 15, 30 December 2026: arena speed measured, and a second list
+
+**What I did.** The last item on the first list was to make the gate arena faster. I measured before touching it, with a new tool (`tools/arena-speed.js`): 230 enemies alive, blades, storm and ring all running, on a processor slowed six times to stand in for a modest phone. One frame took about 1.3 ms in the middle case and 13.5 ms at the very worst, against the 16.7 ms a frame has. So I changed nothing. The long frame I saw on the first day did not come back in 900 measured frames; it was my own measuring.
+
+Then I wrote the second work list at the end of `reports/director/Vision.md`. In order: news you can answer; the lord at hard odds; gifts measured again and a companion's gift; reading the battle at phone size; revealing systems one at a time after the first gate; a wider play log; saves as real files when a device is at hand.
+
+**Why.** "Measure, then pool" was the plan, and the measurement said the work was not needed. Spending a cycle making fast code faster would have been for me, not for the player. A real phone may still disagree, most likely through the drawing and not the arithmetic, so the tool stays in the repository.
+
+**Measured.** As above. Android run 52646620798 (cycles 12 to 14) succeeded.
+
+**Departed from.** Nothing.
+
+**What to try.** In a long gate with the screen full of enemies, does the picture stutter on your phone? If yes, say roughly when; that is the one thing this measurement cannot see.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** Second list, item 1: news you can answer.
+
 ## Cycle 14, 30 December 2026: a second copy of every save
 
 **What I did.** A life used to exist as one string in the part of the phone's web storage that is smallest (about 5 MB) and that Android may clear when the device runs short of space. Now every save is also written to a second, much larger store on the same device, with one older state per slot kept as well. If the first copy is missing or damaged when you tap your save, the game uses the second and repairs the first. If the phone has cleared the first store altogether, the title screen puts your saves back by itself and says so. The game also asks the system, once, to treat its storage as not-to-be-cleared.
