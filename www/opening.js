@@ -39,7 +39,9 @@ function threadGate(){const p=S.p,m=me();if(!p||!m)return-1;const f=openGateI();
  const c0=A.choose;A.choose=function(i){const home=S.p&&S.p.scene&&S.p.scene.gen==='home';c0(i);const p=S.p;if(!home||!p)return;
   if(p.flags.toGate===2){p.flags.toGate=0;p.result=null;openGateSheet();draw()}};
  const n0=A.cont;A.cont=function(){const p=S.p,go=p&&p.flags.toGate===1;n0();if(go&&S.p){S.p.flags.toGate=0;if(!busy())openGateSheet();draw()}};
- const e0=enterGate;enterGate=function(i){const g=S.p.gates[i],first=g&&g.first;e0(i);const r=S.p.run;if(first&&r&&r.kind==='gate'){r.first=1;r.base=Math.min(r.base,Math.max(20,power(me())*OPEN_Q));if(SV.on&&SV.run===r){SV.q=clamp(r.base/Math.max(1,power(me())),.35,3.5);SV.msg='Drag to move. You strike by yourself.';SV.msgT=9}}};
+ const e0=enterGate;enterGate=function(i){const g=S.p.gates[i],first=g&&g.first;e0(i);const r=S.p.run;if(first&&r&&r.kind==='gate'){r.first=1;r.base=Math.min(r.base,Math.max(20,power(me())*OPEN_Q));if(SV.on&&SV.run===r){SV.q=clamp(r.base/Math.max(1,power(me())),.35,3.5);SV.msg='Drag to move. You strike by yourself.';SV.msgT=9;SV.aim=1}}};
+ /* the first gate also says what it wants, once the first hint has gone */
+ {const s0=svStep;svStep=function(dt){s0(dt);if(SV.aim&&SV.on&&SV.phase==='run'&&SV.t>9.5&&!(SV.msgT>0)){SV.aim=0;SV.msg='Outlast the clock and the lord of this gate comes. Chests are marked at the edge.';SV.msgT=9}}}
  const f0=finishRun;finishRun=function(clear){const first=S.p.run&&S.p.run.first;f0(clear);if(first)openDone()};
  const v0=svEnd;svEnd=function(how){const first=SV.run&&SV.run.first&&S.p.run===SV.run;v0(how);if(first&&S.p&&!S.p.run)openDone()};
  const o0=botV;botV=function(){let h=o0();if(me()){if(!openShow('co'))h=h.replace(/<button[^>]*data-x="people"[^>]*>.*?<\/button>/g,'');if(!openShow('bag'))h=h.replace(/<button[^>]*data-x="bag"[^>]*>.*?<\/button>/g,'')}return h};

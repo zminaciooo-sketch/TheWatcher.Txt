@@ -401,3 +401,7 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 
 `player.js` `buy` / `sell` and `town.js` `A.dismiss` end with a `UI.toast` naming the item or soldier, the gold, and (dismiss) the new weekly wage. Tavern hire toast reads "N X join for G gold. Wages are now W a week".
 
+### Cycle 94
+
+`opening.js`: in a new life's first gate, `svStep` is wrapped so that once the first hint has faded (after 9.5 s, flag `SV.aim`) a second line is shown: "Outlast the clock and the lord of this gate comes. Chests are marked at the edge."
+

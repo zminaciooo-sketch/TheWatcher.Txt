@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 94, 30 December 2026: the gate says what it wants
+
+Automatic runs for the last version (a73c2c9) were green.
+
+**What ends a gate, from the code's own notes.** Things come in three acts, then the lord of the gate arrives when the clock runs out. What you carry is made safe at the end of each act. Chests are marked at the screen's edge; secrets are not.
+
+**Added.** In a new life's first gate, once "Drag to move. You strike by yourself." has gone (about ten seconds in), a second line says: "Outlast the clock and the lord of this gate comes. Chests are marked at the edge." I looked at the picture: it sits under the top line and is readable.
+
+**The red edges are right.** They flash when the hero has just been hurt and stay on below three tenths health. Last cycle's picture caught a hit.
+
+**The fall screen.** I ran the first gate fast with a stand-in that only circles. It fell at 1:59, in the second act, at level 9 with 297 killed. The screen reads "You fall. Level 9, 1:59 inside, 297 killed. You keep what was safe: 0 things and 8 gold. The rest stays in there." and the card after: "You wake outside, on the grass… Petra sat by you the whole night". Both read well, and the loss is small.
+
+**Doubt, and the next thing.** A stand-in that circles without looking dies two minutes into a first gate rated "an even fight". It does not step out of the marks drawn on the floor, which a person would, so this is not proof the gate is too hard. But I do not know how a real beginner fares, and the earlier measurements of the first gate were made before several changes. To measure next: the game's own practised stand-in over several first gates.
+
+**Not reached.** The act's end, the lord and a won result.
+
 ## Cycle 93, 30 December 2026: the first gate's first minute
 
 All automatic runs for the last version (aa53871) were green. No game file changed this cycle.
