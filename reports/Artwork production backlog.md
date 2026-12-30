@@ -10,9 +10,9 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 54/54 | 0 |
-| 6. Items and relics | 39/39 | 0 |
-| 7. Worn gear | 78/78 | 0 |
+| 5. Skill icons | 78/108 | 30 |
+| 6. Items and relics | 60/60 | 0 |
+| 7. Worn gear | 120/120 | 0 |
 
 ## Exact registered filenames
 
@@ -230,6 +230,60 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/rebirth.png`
 - [x] `skill/rime.png`
 - [x] `skill/rlance.png`
+- [ ] `skill/sig-aldric.png`
+- [x] `skill/sig-antler.png`
+- [x] `skill/sig-archmage.png`
+- [ ] `skill/sig-bastien.png`
+- [x] `skill/sig-bowshadow.png`
+- [x] `skill/sig-breathin.png`
+- [x] `skill/sig-brine.png`
+- [ ] `skill/sig-c_any.png`
+- [ ] `skill/sig-c_farmer.png`
+- [ ] `skill/sig-c_hunter.png`
+- [ ] `skill/sig-c_mage.png`
+- [ ] `skill/sig-c_monk.png`
+- [ ] `skill/sig-c_noble.png`
+- [ ] `skill/sig-c_priest.png`
+- [ ] `skill/sig-c_rogue.png`
+- [ ] `skill/sig-c_scholar.png`
+- [ ] `skill/sig-c_smith.png`
+- [ ] `skill/sig-c_sword.png`
+- [ ] `skill/sig-cassian.png`
+- [x] `skill/sig-castellan.png`
+- [ ] `skill/sig-corvin.png`
+- [ ] `skill/sig-dorian.png`
+- [x] `skill/sig-everyeye.png`
+- [x] `skill/sig-firstsmith.png`
+- [x] `skill/sig-flies.png`
+- [x] `skill/sig-footfall.png`
+- [x] `skill/sig-galelost.png`
+- [ ] `skill/sig-garrick.png`
+- [x] `skill/sig-graveless.png`
+- [ ] `skill/sig-hyerin.png`
+- [ ] `skill/sig-jaeho.png`
+- [ ] `skill/sig-kael.png`
+- [ ] `skill/sig-kestrel.png`
+- [x] `skill/sig-lastverse.png`
+- [x] `skill/sig-lightsout.png`
+- [ ] `skill/sig-liora.png`
+- [ ] `skill/sig-lucan.png`
+- [ ] `skill/sig-matthias.png`
+- [x] `skill/sig-oathbound.png`
+- [x] `skill/sig-oathiron.png`
+- [x] `skill/sig-oru.png`
+- [x] `skill/sig-planting.png`
+- [x] `skill/sig-portcullis.png`
+- [ ] `skill/sig-ravenna.png`
+- [ ] `skill/sig-rurik.png`
+- [x] `skill/sig-secondself.png`
+- [x] `skill/sig-selvane.png`
+- [x] `skill/sig-shatter.png`
+- [x] `skill/sig-toground.png`
+- [x] `skill/sig-undertow.png`
+- [ ] `skill/sig-vesna.png`
+- [ ] `skill/sig-veyra.png`
+- [ ] `skill/sig-watcher.png`
+- [ ] `skill/sig-ysolde.png`
 - [x] `skill/slash.png`
 - [x] `skill/smite.png`
 - [x] `skill/smoke.png`
@@ -256,39 +310,60 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `item/amulet.png`
 - [x] `item/ashenmantle.png`
 - [x] `item/battlerobe.png`
+- [x] `item/beads.png`
 - [x] `item/bow.png`
 - [x] `item/bracer.png`
+- [x] `item/brigandine.png`
+- [x] `item/brooch.png`
 - [x] `item/calamityheart.png`
 - [x] `item/chainmail.png`
+- [x] `item/charm.png`
+- [x] `item/circlet.png`
+- [x] `item/compass.png`
+- [x] `item/crossbow.png`
 - [x] `item/daggers.png`
 - [x] `item/deeproad.png`
+- [x] `item/duelcoat.png`
 - [x] `item/earring.png`
 - [x] `item/emptythrone.png`
 - [x] `item/fan.png`
 - [x] `item/firstsilence.png`
+- [x] `item/gambeson.png`
 - [x] `item/gatefang.png`
 - [x] `item/glaive.png`
+- [x] `item/greataxe.png`
+- [x] `item/halberd.png`
+- [x] `item/hammer.png`
 - [x] `item/heartstring.png`
+- [x] `item/hide.png`
 - [x] `item/hollowshroud.png`
+- [x] `item/horn.png`
 - [x] `item/kingsseal.png`
+- [x] `item/knives.png`
+- [x] `item/lamellar.png`
 - [x] `item/lanternheart.png`
 - [x] `item/laststair.png`
 - [x] `item/leathers.png`
 - [x] `item/longsword.png`
 - [x] `item/oathkeeper.png`
+- [x] `item/pilgrimcoat.png`
 - [x] `item/plate.png`
 - [x] `item/prayerspear.png`
+- [x] `item/rapier.png`
 - [x] `item/ring.png`
 - [x] `item/saber.png`
 - [x] `item/scale.png`
 - [x] `item/seal.png`
+- [x] `item/signet.png`
 - [x] `item/skysplitter.png`
 - [x] `item/spear.png`
 - [x] `item/staff.png`
 - [x] `item/stairbrand.png`
 - [x] `item/talisman.png`
+- [x] `item/wand.png`
 - [x] `item/wardeneye.png`
 - [x] `item/wardenplate.png`
+- [x] `item/whip.png`
 - [x] `item/windreaver.png`
 - [x] `item/worldsedge.png`
 - [x] `item/wrap.png`
@@ -296,80 +371,122 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 ### 7. Worn gear
 - [x] `part/v2/f/fit/ashenmantle.png`
 - [x] `part/v2/f/fit/battlerobe.png`
+- [x] `part/v2/f/fit/brigandine.png`
 - [x] `part/v2/f/fit/chainmail.png`
 - [x] `part/v2/f/fit/deeproad.png`
+- [x] `part/v2/f/fit/duelcoat.png`
 - [x] `part/v2/f/fit/firstsilence.png`
+- [x] `part/v2/f/fit/gambeson.png`
+- [x] `part/v2/f/fit/hide.png`
 - [x] `part/v2/f/fit/hollowshroud.png`
+- [x] `part/v2/f/fit/lamellar.png`
 - [x] `part/v2/f/fit/leathers.png`
+- [x] `part/v2/f/fit/pilgrimcoat.png`
 - [x] `part/v2/f/fit/plate.png`
 - [x] `part/v2/f/fit/scale.png`
 - [x] `part/v2/f/fit/wardenplate.png`
 - [x] `part/v2/f/fit/wrap.png`
 - [x] `part/v2/f/trk/amulet.png`
+- [x] `part/v2/f/trk/beads.png`
 - [x] `part/v2/f/trk/bracer.png`
+- [x] `part/v2/f/trk/brooch.png`
 - [x] `part/v2/f/trk/calamityheart.png`
+- [x] `part/v2/f/trk/charm.png`
+- [x] `part/v2/f/trk/circlet.png`
+- [x] `part/v2/f/trk/compass.png`
 - [x] `part/v2/f/trk/earring.png`
 - [x] `part/v2/f/trk/emptythrone.png`
+- [x] `part/v2/f/trk/horn.png`
 - [x] `part/v2/f/trk/kingsseal.png`
 - [x] `part/v2/f/trk/lanternheart.png`
 - [x] `part/v2/f/trk/laststair.png`
 - [x] `part/v2/f/trk/ring.png`
 - [x] `part/v2/f/trk/seal.png`
+- [x] `part/v2/f/trk/signet.png`
 - [x] `part/v2/f/trk/talisman.png`
 - [x] `part/v2/f/trk/wardeneye.png`
 - [x] `part/v2/f/wpn/bow.png`
+- [x] `part/v2/f/wpn/crossbow.png`
 - [x] `part/v2/f/wpn/daggers.png`
 - [x] `part/v2/f/wpn/fan.png`
 - [x] `part/v2/f/wpn/gatefang.png`
 - [x] `part/v2/f/wpn/glaive.png`
+- [x] `part/v2/f/wpn/greataxe.png`
+- [x] `part/v2/f/wpn/halberd.png`
+- [x] `part/v2/f/wpn/hammer.png`
 - [x] `part/v2/f/wpn/heartstring.png`
+- [x] `part/v2/f/wpn/knives.png`
 - [x] `part/v2/f/wpn/longsword.png`
 - [x] `part/v2/f/wpn/oathkeeper.png`
 - [x] `part/v2/f/wpn/prayerspear.png`
+- [x] `part/v2/f/wpn/rapier.png`
 - [x] `part/v2/f/wpn/saber.png`
 - [x] `part/v2/f/wpn/skysplitter.png`
 - [x] `part/v2/f/wpn/spear.png`
 - [x] `part/v2/f/wpn/staff.png`
 - [x] `part/v2/f/wpn/stairbrand.png`
+- [x] `part/v2/f/wpn/wand.png`
+- [x] `part/v2/f/wpn/whip.png`
 - [x] `part/v2/f/wpn/windreaver.png`
 - [x] `part/v2/f/wpn/worldsedge.png`
 - [x] `part/v2/m/fit/ashenmantle.png`
 - [x] `part/v2/m/fit/battlerobe.png`
+- [x] `part/v2/m/fit/brigandine.png`
 - [x] `part/v2/m/fit/chainmail.png`
 - [x] `part/v2/m/fit/deeproad.png`
+- [x] `part/v2/m/fit/duelcoat.png`
 - [x] `part/v2/m/fit/firstsilence.png`
+- [x] `part/v2/m/fit/gambeson.png`
+- [x] `part/v2/m/fit/hide.png`
 - [x] `part/v2/m/fit/hollowshroud.png`
+- [x] `part/v2/m/fit/lamellar.png`
 - [x] `part/v2/m/fit/leathers.png`
+- [x] `part/v2/m/fit/pilgrimcoat.png`
 - [x] `part/v2/m/fit/plate.png`
 - [x] `part/v2/m/fit/scale.png`
 - [x] `part/v2/m/fit/wardenplate.png`
 - [x] `part/v2/m/fit/wrap.png`
 - [x] `part/v2/m/trk/amulet.png`
+- [x] `part/v2/m/trk/beads.png`
 - [x] `part/v2/m/trk/bracer.png`
+- [x] `part/v2/m/trk/brooch.png`
 - [x] `part/v2/m/trk/calamityheart.png`
+- [x] `part/v2/m/trk/charm.png`
+- [x] `part/v2/m/trk/circlet.png`
+- [x] `part/v2/m/trk/compass.png`
 - [x] `part/v2/m/trk/earring.png`
 - [x] `part/v2/m/trk/emptythrone.png`
+- [x] `part/v2/m/trk/horn.png`
 - [x] `part/v2/m/trk/kingsseal.png`
 - [x] `part/v2/m/trk/lanternheart.png`
 - [x] `part/v2/m/trk/laststair.png`
 - [x] `part/v2/m/trk/ring.png`
 - [x] `part/v2/m/trk/seal.png`
+- [x] `part/v2/m/trk/signet.png`
 - [x] `part/v2/m/trk/talisman.png`
 - [x] `part/v2/m/trk/wardeneye.png`
 - [x] `part/v2/m/wpn/bow.png`
+- [x] `part/v2/m/wpn/crossbow.png`
 - [x] `part/v2/m/wpn/daggers.png`
 - [x] `part/v2/m/wpn/fan.png`
 - [x] `part/v2/m/wpn/gatefang.png`
 - [x] `part/v2/m/wpn/glaive.png`
+- [x] `part/v2/m/wpn/greataxe.png`
+- [x] `part/v2/m/wpn/halberd.png`
+- [x] `part/v2/m/wpn/hammer.png`
 - [x] `part/v2/m/wpn/heartstring.png`
+- [x] `part/v2/m/wpn/knives.png`
 - [x] `part/v2/m/wpn/longsword.png`
 - [x] `part/v2/m/wpn/oathkeeper.png`
 - [x] `part/v2/m/wpn/prayerspear.png`
+- [x] `part/v2/m/wpn/rapier.png`
 - [x] `part/v2/m/wpn/saber.png`
 - [x] `part/v2/m/wpn/skysplitter.png`
 - [x] `part/v2/m/wpn/spear.png`
 - [x] `part/v2/m/wpn/staff.png`
 - [x] `part/v2/m/wpn/stairbrand.png`
+- [x] `part/v2/m/wpn/wand.png`
+- [x] `part/v2/m/wpn/whip.png`
 - [x] `part/v2/m/wpn/windreaver.png`
 - [x] `part/v2/m/wpn/worldsedge.png`
 
@@ -377,5 +494,5 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - Existing title, active scenes, map icons, troop cards and battle ground: already shipped per ART.md.
 - Victory, defeat and captive banners: reserved; do not generate unless used.
 - Element and synergy icon slots are reserved, not currently shown; see Art slots.md.
-- Named cast appearance presets, guilds, settlement tiles and gate enemies: review latest handoff and renderer for registered slots before creating; not counted as production-ready. Graphics explicitly parked in HANDOFF.md; do not invent artwork locations or change gameplay.
+- Named cast appearance presets, guilds, settlement tiles and gate enemies: review latest handoff and renderer for registered slots before creating; not counted as production-ready. Active 2D rig-based combat art is tracked separately in reports/2D combat art and animation brief.md; gate style-pending slots remain excluded until specifications are agreed.
 - Optional tint masks beyond required iris and cloth pairs depend on the chosen art and renderer.

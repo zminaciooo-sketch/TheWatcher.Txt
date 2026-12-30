@@ -1,0 +1,139 @@
+{
+  "count": 12,
+  "dimension_check": true,
+  "all_unique": true,
+  "icons": [
+    {
+      "id": "footfall",
+      "file": "sig-footfall.png",
+      "sha256": "2a2ec07e2fd077dd4605696f96148418dcd9aa89a4f449e231a76e5eb56a4af1",
+      "bytes": 85988,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.346
+    },
+    {
+      "id": "undertow",
+      "file": "sig-undertow.png",
+      "sha256": "5943aec5bea73e1bad19bf16d08e9ac72b27ff9c87ec4a5967ceb2fc7cf9eb0e",
+      "bytes": 93948,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.317
+    },
+    {
+      "id": "breathin",
+      "file": "sig-breathin.png",
+      "sha256": "88f2e46acfbec9d94884df335f551474eb53025a154bd92ae6830b0081fedb54",
+      "bytes": 91822,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.321
+    },
+    {
+      "id": "oathbound",
+      "file": "sig-oathbound.png",
+      "sha256": "9f72ca4d7df5d619f8452cad540c24d02dc446f66ed4c35ed56d7d225a710a70",
+      "bytes": 88954,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.334
+    },
+    {
+      "id": "galelost",
+      "file": "sig-galelost.png",
+      "sha256": "ffd68c132e3b56ea88b81f8e9a8582b49125dac7788ccb44e64b673b4f9456ca",
+      "bytes": 87285,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.514
+    },
+    {
+      "id": "bowshadow",
+      "file": "sig-bowshadow.png",
+      "sha256": "c79415fa9b9c83f12333454e07848754c8c55502ee159f5a1852dbaaf13066e8",
+      "bytes": 84136,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.378
+    },
+    {
+      "id": "archmage",
+      "file": "sig-archmage.png",
+      "sha256": "a4e1be13d92bceb1a7edad4a68779deb08637cd910de71cf3aec86020f534121",
+      "bytes": 86521,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.321
+    },
+    {
+      "id": "castellan",
+      "file": "sig-castellan.png",
+      "sha256": "eb06406f56dc4e2c98312d5162337951d1bdb3a119cd82eaec2a4958155a1e74",
+      "bytes": 90370,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.339
+    },
+    {
+      "id": "graveless",
+      "file": "sig-graveless.png",
+      "sha256": "8e6fdce00ea17fbd9ebff5aaca6d14f616a34d16ae2f62652eb1ab5f4546e6a2",
+      "bytes": 92546,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.51
+    },
+    {
+      "id": "firstsmith",
+      "file": "sig-firstsmith.png",
+      "sha256": "e328524ac9d2771292c87b3a9af458feb3abc13c55765b673d74543ff7d8e35c",
+      "bytes": 84772,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.251
+    },
+    {
+      "id": "oru",
+      "file": "sig-oru.png",
+      "sha256": "0b446c3c5a7ab6960d374308539e71bcfe3748c13c45264420a140c6fb2ebeb6",
+      "bytes": 84647,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.394
+    },
+    {
+      "id": "selvane",
+      "file": "sig-selvane.png",
+      "sha256": "4ab0673611fab299cb7544cd3979d4124273c6dc5759926d32351f40d7f50710",
+      "bytes": 98030,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.507
+    }
+  ]
+}
