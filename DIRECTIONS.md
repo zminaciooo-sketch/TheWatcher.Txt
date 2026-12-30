@@ -45,6 +45,8 @@ Reading (D-18–19, 2026-12-29): generate reusable layered assets and spriteshee
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
 
 - Skills will get artwork and, later, animation.
+- 2026-12-30, to the director, as the next thing to do: "first order of business is a detail, expanding the slots for artwork and unique skills. Certain characters, especially bosses should have at least one unique skill. Expanding the items we need a lot more items and mapping where the artwork of all of this goes. If you go and see what chat gpt has completed in terms of artwork, you'll see where we're lacking."
+- 2026-12-30, to the director: "before the battles, we were thinking of changing the art style, so don't spend too long on graphics (that's also the reason why the dungeons have the graphics that they have)"
 - 2026-12-30, said to the director, as thinking and not yet as an order: "I think the different systems can work well if the game has a real incentive for it. Which is why I think the towns will be scratched."
 - 2026-12-30, same: "I also think duels should just use the skeleton of gates but then I think bosses in both gates and people in duels need to try and dodge our attacks too, instead of just coming after us like all other enemies."
 - 2026-12-30, same, on battles: "It's clear they are flawed as is. I think you should be able to position your troops in a strategy phase and then use some simplified rts buttons to say when and how they attack. This way the player has more control over the battle, can save their best troops etc. The cpu also implements strategy, tho they should have a couple of modes like aggressive, cautious, kite, etc."

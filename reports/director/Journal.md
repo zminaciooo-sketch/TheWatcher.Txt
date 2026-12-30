@@ -22,6 +22,22 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 24, 30 December 2026: single combat
+
+**What I did, on the owner's words.** A duel is now fought in the gate's arena, not on the battlefield: you and one foe in a ring nobody can leave. Your weapon has a band of distance where blows land in full, drawn round the foe; too close or too far they land weak, and a foe you run from gets its breath back. The foe slips blows while it has wind (three pips over its head), finds that harder when you stand in the band, and cannot slip just after its own attack. Gate lords slip too, a little. And you can no longer challenge anyone just because: there must be contempt, a wrong done to your family, a rival for someone's hand, or nothing left between you.
+
+**Measured.** Stand-in, eight fights each: against a foe of equal strength a duel lasts about 46 seconds (34 at 0.7 times your strength, 65 at 1.4); with bow and spear 48 and 52. The stand-in wins every one because it never gets hit, so how hard this is for a person I do not know. All automatic checks pass, seven new.
+
+**Also.** The owner said: one version of the game, mine is the main one (D-20); bigger battles, towns kept as a page but each different, and art style may change so do not spend long on graphics. All in DIRECTIONS.md in their words. I looked at the artwork: every one of the 171 registered skill and item slots is drawn. What is missing is slots.
+
+**What to try.** Spar with someone (no reason needed). Can you feel the band? Is the foe's slipping readable or annoying?
+
+**Not done.** "A duel offered in place of a battle" belongs with the battle rework. A marriage duel does not yet change anything with the person it was over. Skills and weapon-specific attacks in the arena are the next step toward duels not feeling alike.
+
+**Usage.** Weekly, this model: 9%. Weekly, all models: 17% at the last figure (01:59 UTC).
+
+**Next.** The owner's first order of business: unique skills (bosses and named people at least one each), many more items, and the picture slots for all of it.
+
 ## Cycles 21 to 23, 30 December 2026: measuring what I shipped on a guess
 
 **What I did.** Three things from the third list. (1) I taught the gate simulator to bring companions, and found a real fault that was there before me: companions hit with their full strength, so three strong ones killed a gate's lord in about twelve seconds and the gate was no contest. A companion now strikes at most seven tenths as hard as you. (2) Second breath now mends only after four seconds without being hit, so it rewards staying clear instead of soaking damage. (3) In battle, group badges no longer sit on top of each other, and a tap on an enemy soldier says what the group is, how many stand, and what it is weak to.

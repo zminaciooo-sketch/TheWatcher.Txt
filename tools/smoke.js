@@ -141,7 +141,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    SV.up={storm:3,keen:2};SV.evo={};SV.picks=null;SV.phase='run';svOffer();o.notyet=!SV.picks.includes('tempest');SV.up.keen=3;SV.picks=null;SV.phase='run';svOffer();o.offered=SV.picks[0]==='tempest';const card=document.querySelector('#svpanel .pair');o.card=!!card&&card.textContent.includes('Tempest');
    svAct('pick:tempest');o.taken=svEvo('tempest')&&SV.phase==='run'&&SV.up.storm===3;SV.picks=null;svOffer();o.once=!SV.picks.includes('tempest');const b0=SV.picks.slice(),r0=SV.rr;svAct('reroll');o.reroll=SV.rr===r0-1&&SV.phase==='pick'&&SV.picks.every(k=>!b0.includes(k));SV.rr=0;svHud(true);o.spent=!document.querySelector('#svpanel [data-x="reroll"]');
    SV.up={might:1,multi:2};SV.picks=['might','swift','keen'];svHud(true);o.hint=/With Twin stroke: Reaping/.test(document.querySelector('#svpanel .opts').textContent);
-   {SV.up={};SV.evo={};SV.E.length=0;SV.t=Math.max(SV.t,5);svBoss();const b=SV.boss;b.hp=b.mhp=1e9;svHit(b,100,{nocrit:1});const d0=1e9-b.hp;SV.t=SV.bossT+SV_RAGE+60;b.hp=1e9;svHit(b,100,{nocrit:1});const d1=1e9-b.hp;o.rage=svRage()===60&&Math.abs(d1/d0-3)<.01;SV.E.length=0;SV.boss=null;SV.bossT=0;SV.phase='run'}
+   {SV.up={};SV.evo={};SV.E.length=0;SV.t=Math.max(SV.t,5);svBoss();const b=SV.boss;b.hp=b.mhp=1e9;svHit(b,100,{nocrit:1,sure:1});const d0=1e9-b.hp;SV.t=SV.bossT+SV_RAGE+60;b.hp=1e9;svHit(b,100,{nocrit:1,sure:1});const d1=1e9-b.hp;o.rage=svRage()===60&&Math.abs(d1/d0-3)<.01;SV.E.length=0;SV.boss=null;SV.bossT=0;SV.phase='run'}
    SV.evo={tempest:1,bulwark:1};SV.rr=1;svSnap(false);const sn=p.run.snap;svClose();svOpen(p.run,true);o.kept=svEvo('bulwark')&&svEvo('tempest')&&SV.rr===1;SV.phase='run';SV.picks=null;const n0=SV.fx?SV.fx.length:0,e={k:'grunt',x:SV.P.x+60,y:SV.P.y,hp:1e9,mhp:1e9,r:10,sp:0,oT:0};SV.E.push(e);SV.P.inv=0;svHurt(1);o.bulwark=e.hp<1e9;
   }catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{SV.bot=false;if(SV.on)svClose();p.run=null;p.result=null;p.gates=keep.gates;p.inv=keep.inv;m.gold=keep.gold;m.hp=m.mhp;draw()}return o});
  if(!(gf.slots&&gf.notyet&&gf.offered&&gf.card&&gf.taken&&gf.once&&gf.reroll&&gf.spent&&gf.hint&&gf.kept&&gf.bulwark))console.log(JSON.stringify(gf));
@@ -219,7 +219,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
 
  console.log('Items, relics and legends');
  const items=await page.evaluate(async()=>{const p=S.p,m=me(),wait=ms=>new Promise(r=>setTimeout(r,ms)),o={},keep={tier:p.tier,gold:m.gold,stats:clone(m.stats),tower:p.tower,inv:p.inv.slice(),eq:Object.assign({},p.eq)};
-  const winFight=async()=>{for(let i=0;i<40&&!BT.on;i++)await wait(50);if(!BT.on)return false;if(BT.phase!=='run')btBegin(true);for(const u of BT.U)if(u.team===1&&u.st<2)btDown(u);BT.rsv[1]=[];btStep(.05);await wait(60);document.querySelector('[data-bt=close]')?.click();await wait(120);return true};
+  const winFight=async()=>{for(let i=0;i<40&&!BT.on&&!(SV.on&&SV.duel);i++)await wait(50);if(SV.on&&SV.duel){SV.won=true;dlFinish('win');await wait(60);return true}if(!BT.on)return false;if(BT.phase!=='run')btBegin(true);for(const u of BT.U)if(u.team===1&&u.st<2)btDown(u);BT.rsv[1]=[];btStep(.05);await wait(60);document.querySelector('[data-bt=close]')?.click();await wait(120);return true};
   const clear=()=>{p.result=null;p.scene=null;p.boon=null;p.evolve=false;p.cpick=null;p.battle=null;UI.sheets=[];S.camp.enc=null;m.hp=m.mhp};
   try{MV.run=false;p.tier=4;m.gold=1e6;for(const k in m.stats)m.stats[k]=5000;m.hp=m.mhp;
    o.cap=[5,4,9].every(r=>mkItem(r).r<=3);o.scaled=mkItem(3,'w').pw>mkItem(0,'w').pw*3;
@@ -338,6 +338,28 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    pp.in=null;const h=campSites().find(x=>regAt(x.x,x.y)!==far);pp.x=h.x;pp.y=h.y;S.tick+=3;const n0=p.life.length;callDaily();S.tick-=3;o.missed=p.calls.length===0&&rel(m,sib).v===v1-4&&p.life.length===n0+1&&/wedding went by without you/.test(p.life.at(-1).t);
    say(`${other.name} buys a goat.`,1,[other.id]);o.small=p.calls.length===0;draw()}catch(e){o.err=String(e&&e.stack||e).slice(0,400)}return o});
  if(!cl.skip){if(!(cl.made&&cl.chip&&cl.rides&&cl.scene&&cl.came&&cl.wed&&cl.missed&&cl.small))console.log(JSON.stringify(cl));check(cl.made&&cl.chip&&cl.rides,'a death in the family becomes somewhere to go, and the map takes you');check(cl.scene&&cl.came,'arriving plays it out with those who are there, and they are closer for it');check(cl.wed&&cl.missed&&cl.small,'a wedding you stay away from is remembered, and small news asks nothing')}
+
+ console.log('Single combat');
+ const dl=await page.evaluate(()=>{const p=S.p,m=me(),o={};try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;UI.sheets=[];m.hp=m.mhp;SV.bot=true;const a=heroUnit(m,0),b=Object.assign({},a,{id:null,name:'Foe'});let res=null;
+   btOpen({title:'t',flee:true,A:{name:'You',heroes:[a],troops:[]},B:{name:'Foe',heroes:[b],troops:[]},done(r){res=r}});const f=SV.boss,P=SV.P;o.open=SV.on&&!!SV.duel&&!BT.on&&!!f&&f.duel===1&&SV.E.length===1&&!SV.chests.length&&!SV.pals.length;
+   const[lo,hi]=dlBand(),put=d=>{P.x=f.x-d;P.y=f.y};f.cd=99;f.oa=undefined;
+   const hit=(d,sure)=>{put(d);f.hp=f.mhp=1e9;f.dgM=3;f.dg=sure?0:f.dgM;f.dgI=0;svHit(f,100,{nocrit:1});return Math.round(1e9-f.hp)};
+   o.band=hit((lo+hi)/2,1)===125&&hit(lo-10,1)===60&&hit(hi+60,1)===45;
+   f.dgM=3;const x0=f.x,y0=f.y;put(hi+60);f.hp=1e9;f.dg=3;f.dgI=0;svHit(f,100,{nocrit:1});o.slip=f.hp===1e9&&f.dg===2&&(f.x!==x0||f.y!==y0);put((lo+hi)/2);f.dg=1.5;f.dgI=0;f.hp=1e9;svHit(f,100,{nocrit:1});o.pinned=f.hp<1e9;
+   f.dg=3;f.dgI=0;f.oa=SV.t;f.hp=1e9;put((lo+hi)/2);svHit(f,100,{nocrit:1});o.opening=Math.round(1e9-f.hp)===188;f.oa=undefined;
+   P.x=SV_W/2+900;f.cd=99;svStep(1/30);o.ring=Math.hypot(P.x-SV_W/2,P.y-SV_H/2)<=DL_R;
+   f.hp=f.mhp=1000;f.hp=500;put(hi+150);SV.duel.far=DL_FAR+1;P.inv=9;svStep(1/30);o.breath=f.hp>500;
+   f.dg=0;f.oa=SV.t;f.hp=1;put((lo+hi)/2);svHit(f,100,{nocrit:1,sure:1});o.won=!!res&&res.win&&!res.fled&&!SV.on&&!SV.duel;
+   const c=alive().find(c=>c!==m&&c.age>=18&&!p.fam.includes(c.id)),r0=m.rel[c.id],r1=c.rel[m.id];m.rel[c.id]={v:0,t:''};c.rel[m.id]={v:0,t:''};for(const f2 of p.fam.map(C))if(f2&&f2.rel[c.id])f2.rel[c.id].v=Math.max(f2.rel[c.id].v,0);const lov=Object.keys(c.rel).filter(i=>c.rel[i].t==='lover');for(const i of lov)c.rel[i].t='';
+   o.none=dlReason(c)===null;c.rel[m.id].v=-40;o.honour=dlReason(c).k==='honour';c.rel[m.id].v=0;m.rel[c.id].v=-70;o.hate=dlReason(c).k==='hate';m.rel[c.id].v=0;p.acts=5;soc('duel',c.id);o.refused=!p.battle&&!SV.on;p.result=null;p.scene=null;
+   for(const i of lov)c.rel[i].t='lover';if(r0)m.rel[c.id]=r0;else delete m.rel[c.id];if(r1)c.rel[m.id]=r1;else delete c.rel[m.id];
+   p.gates=[{rank:0,reg:m.loc,rooms:3,red:false}];const pg=p.gates;A.gate(0);svBoss();const L=SV.boss;L.hp=L.mhp=1e9;svHit(L,100,{nocrit:1});o.lord=L.dgM===1&&L.hp===1e9;L.dgI=0;svHit(L,100,{nocrit:1});o.lord=o.lord&&L.hp<1e9;svClose();p.run=null}
+  catch(e){o.err=String(e&&e.stack||e).slice(0,400)}finally{SV.bot=false;SV.duel=null;if(SV.on)svClose();p.run=null;p.result=null;p.battle=null;m.hp=m.mhp;draw()}return o});
+ if(Object.values(dl).some(v=>v!==true))console.log(JSON.stringify(dl));
+ check(dl.open&&dl.ring,'a fight of one against one opens the arena, in a ring nobody leaves');check(dl.band,'blows land in full only at the right distance for your weapon');
+ check(dl.slip&&dl.pinned&&dl.opening,'the foe slips blows while it has the wind to, less easily when you stand right, and never just after its own attack');
+ check(dl.breath,'a foe kept at a distance gets its breath back');check(dl.won,'winning ends it and reports the result');
+ check(dl.none&&dl.honour&&dl.hate&&dl.refused,'a duel to the end needs a reason');check(dl.lord,'a gate lord slips a blow now and then');
 
  console.log('Save safety');
  const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;
