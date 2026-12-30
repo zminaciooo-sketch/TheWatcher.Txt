@@ -1,0 +1,123 @@
+{
+  "base": "c3d7ab8",
+  "viewport": {
+    "width": 360,
+    "height": 800
+  },
+  "towns": 4,
+  "result": [
+    {
+      "mood": "rough",
+      "id": "m10",
+      "size": [
+        1200,
+        450
+      ],
+      "background": "url(\"http://127.0.0.1:38661/art/scene/tavern-rough.jpg\")",
+      "rect": [
+        326,
+        116
+      ],
+      "description": true,
+      "house": true,
+      "registered": true,
+      "fixtureMood": false
+    },
+    {
+      "mood": "merry",
+      "id": "m4",
+      "size": [
+        1200,
+        450
+      ],
+      "background": "url(\"http://127.0.0.1:38661/art/scene/tavern-merry.jpg\")",
+      "rect": [
+        326,
+        116
+      ],
+      "description": true,
+      "house": true,
+      "registered": true,
+      "fixtureMood": false
+    },
+    {
+      "mood": "quiet",
+      "id": "m2",
+      "size": [
+        1200,
+        450
+      ],
+      "background": "url(\"http://127.0.0.1:38661/art/scene/tavern-quiet.jpg\")",
+      "rect": [
+        326,
+        116
+      ],
+      "description": true,
+      "house": true,
+      "registered": true,
+      "fixtureMood": true
+    },
+    {
+      "mood": "sharp",
+      "id": "m2",
+      "size": [
+        1200,
+        450
+      ],
+      "background": "url(\"http://127.0.0.1:38661/art/scene/tavern-sharp.jpg\")",
+      "rect": [
+        326,
+        116
+      ],
+      "description": true,
+      "house": true,
+      "registered": true,
+      "fixtureMood": false
+    },
+    {
+      "mood": "old",
+      "id": "m14",
+      "size": [
+        1200,
+        450
+      ],
+      "background": "url(\"http://127.0.0.1:38661/art/scene/tavern-old.jpg\")",
+      "rect": [
+        326,
+        116
+      ],
+      "description": true,
+      "house": true,
+      "registered": true,
+      "fixtureMood": false
+    }
+  ],
+  "fallback": true,
+  "requests": [
+    {
+      "path": "scene/tavern.jpg",
+      "status": 200
+    },
+    {
+      "path": "scene/tavern-rough.jpg",
+      "status": 200
+    },
+    {
+      "path": "scene/tavern-merry.jpg",
+      "status": 200
+    },
+    {
+      "path": "scene/tavern-quiet.jpg",
+      "status": 200
+    },
+    {
+      "path": "scene/tavern-sharp.jpg",
+      "status": 200
+    },
+    {
+      "path": "scene/tavern-old.jpg",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

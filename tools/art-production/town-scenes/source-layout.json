@@ -1,0 +1,74 @@
+{
+  "panels": [
+    {
+      "trade": "smith",
+      "source": "towns-a-source.png",
+      "box": [
+        0,
+        0,
+        1092,
+        480
+      ]
+    },
+    {
+      "trade": "loom",
+      "source": "towns-a-source.png",
+      "box": [
+        0,
+        480,
+        1092,
+        960
+      ]
+    },
+    {
+      "trade": "charm",
+      "source": "towns-a-source.png",
+      "box": [
+        0,
+        960,
+        1092,
+        1440
+      ]
+    },
+    {
+      "trade": "grain",
+      "source": "towns-b-source.png",
+      "box": [
+        0,
+        0,
+        1024,
+        384
+      ]
+    },
+    {
+      "trade": "herb",
+      "source": "towns-b-source.png",
+      "box": [
+        0,
+        384,
+        1024,
+        768
+      ]
+    },
+    {
+      "trade": "salt",
+      "source": "towns-b-source.png",
+      "box": [
+        0,
+        768,
+        1024,
+        1152
+      ]
+    },
+    {
+      "trade": "book",
+      "source": "town-book-refined-source.png",
+      "box": [
+        0,
+        0,
+        2048,
+        768
+      ]
+    }
+  ]
+}

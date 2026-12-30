@@ -13,7 +13,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 5. Skill icons | 108/108 | 0 |
 | 6. Items and relics | 60/60 | 0 |
 | 7. Worn gear | 120/120 | 0 |
-| 8. Town and tavern scene variations | 0/12 | 12 |
+| 8. Town and tavern scene variations | 12/12 | 0 |
 
 ## Exact registered filenames
 
@@ -492,18 +492,18 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/m/wpn/worldsedge.png`
 
 ### 8. Town and tavern scene variations
-- [ ] `scene/tavern-merry.jpg`
-- [ ] `scene/tavern-old.jpg`
-- [ ] `scene/tavern-quiet.jpg`
-- [ ] `scene/tavern-rough.jpg`
-- [ ] `scene/tavern-sharp.jpg`
-- [ ] `scene/town-book.jpg`
-- [ ] `scene/town-charm.jpg`
-- [ ] `scene/town-grain.jpg`
-- [ ] `scene/town-herb.jpg`
-- [ ] `scene/town-loom.jpg`
-- [ ] `scene/town-salt.jpg`
-- [ ] `scene/town-smith.jpg`
+- [x] `scene/tavern-merry.jpg`
+- [x] `scene/tavern-old.jpg`
+- [x] `scene/tavern-quiet.jpg`
+- [x] `scene/tavern-rough.jpg`
+- [x] `scene/tavern-sharp.jpg`
+- [x] `scene/town-book.jpg`
+- [x] `scene/town-charm.jpg`
+- [x] `scene/town-grain.jpg`
+- [x] `scene/town-herb.jpg`
+- [x] `scene/town-loom.jpg`
+- [x] `scene/town-salt.jpg`
+- [x] `scene/town-smith.jpg`
 
 ## Deferred or unregistered work
 - Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8.

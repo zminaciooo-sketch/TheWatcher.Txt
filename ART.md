@@ -197,3 +197,5 @@ Exact weapon layer milestone: all eight actual weapon relics plus five base item
 ## Town and tavern variation scenes (cycle 31)
 
 Seven trade scenes (`scene/town-{smith,loom,charm,grain,herb,salt,book}.jpg`) and five mood scenes (`scene/tavern-{rough,merry,quiet,sharp,old}.jpg`) are now active optional picture slots via actual TWN_TRADE and TWN_MOOD tables. 1200×450 JPEG landscape banners, same illustrated treatment as original town/tavern. Original scene images remain fallback until each variation loads. No pictures yet assigned for sights or house customs. The generated Art slots and Artwork production backlog reports track these separately from legacy skill/item/arena slots.
+
+The 12 town/tavern variants are now all present (seven trades/five moods), reviewed and tested in the actual 360px game UI including original fallback. See tools/art-production/town-scenes, tavern-moods and location-scenes; original source sheets, prompts and reproducible conversions included. Updated manifest holds 974 pictures.

@@ -9,20 +9,22 @@ const clip={idle:12,walk:16,attack:16};
 // ART is intentionally shared with menus/portraits. Bound only decoded combat atlases that
 // have not been used recently. Never evict active-frame or pending assets, and keep GPU frame
 // cost proportional to visible art; local assets can be decoded again if the player returns.
-const artTouch=new Map(),artCap=56*1024*1024;let artSweep=-Infinity,artEvicted=0;
+const artTouch=new Map(),artCap=56*1024*1024;let artSweep=-Infinity,artEvicted=0,artIdleSweeps=0,artIdleTimer=0;
 const artBytes=im=>((im?.naturalWidth||im?.width||0)*(im?.naturalHeight||im?.height||0)*4);
-P.assetCacheInfo=()=>{const keys=Object.keys(ART.img).filter(k=>k.startsWith('combat/'));return{loaded:keys.length,estimatedBytes:keys.reduce((n,k)=>n+artBytes(ART.img[k]),0),cap:artCap,evicted:artEvicted}};
-function pruneArt(now){
- if(now-artSweep<900)return;artSweep=now;const keys=Object.keys(ART.img).filter(k=>k.startsWith('combat/'));
+P.assetCacheInfo=()=>{const keys=Object.keys(ART.img).filter(k=>k.startsWith('combat/'));return{loaded:keys.length,estimatedBytes:keys.reduce((n,k)=>n+artBytes(ART.img[k]),0),cap:artCap,evicted:artEvicted,idleSweeps:artIdleSweeps}};
+function pruneArt(now,idle=false){
+ if(!idle&&now-artSweep<900)return;artSweep=now;const keys=Object.keys(ART.img).filter(k=>k.startsWith('combat/'));
  for(const k of keys)if(!artTouch.has(k))artTouch.set(k,now);
  let n=keys.reduce((v,k)=>v+artBytes(ART.img[k]),0);
  if(n<=artCap)return;
  for(const k of keys.sort((a,b)=>(artTouch.get(a)||0)-(artTouch.get(b)||0))){
-  if(n<=artCap)break;if(now-(artTouch.get(k)||now)<5000||ART.st[k]!==2)continue;
+  if(n<=artCap)break;if((!idle&&now-(artTouch.get(k)||now)<5000)||ART.st[k]!==2)continue;
   n-=artBytes(ART.img[k]);delete ART.img[k];delete ART.st[k];artTouch.delete(k);artEvicted++;
  }
 }
 const get=k=>{const full='combat/'+k,im=artImg(full),now=performance.now();if(im)artTouch.set(full,now);pruneArt(now);return im};
+// get() no longer runs after returning to menus, so settle any soft-cap overshoot once the combat view has been idle.
+function scheduleArtIdleSweep(){clearTimeout(artIdleTimer);if(!P.assetCacheInfo().loaded)return;artIdleTimer=setTimeout(()=>{if(BT.on||SV.on)return;artIdleSweeps++;pruneArt(performance.now(),true)},5300)}
 const direction=a=>Math.sin(a)<0?'rear':'front';
 const packKey=(family,a,kit)=>[family,direction(a),kit].join('-');
 const frameIndex=(action,t,swing,idx,n)=>action==='attack'?Math.min(n-1,Math.floor((1-Math.min(1,swing/.32))*n)):Math.floor((t*(action==='walk'?14:8)+(idx||0)*1.71)%n);
@@ -229,14 +231,14 @@ const identityWeaponSpec=(actor,source)=>{
  if(!actor||!source)return null;const m=source.match(/^(.*)-(front|rear)-red$/),family=m&&WEAPON_LAYER_FAMILY[m[1]];if(!family)return null;
  const eq=actor.id===S.me?S.p?.eq:(S.p?.party||[]).includes(actor.id)?actor.eq:null,weap=eq?.w,id=itemKey(weap),layout=WEAPON_LAYER_DATA.items[id];
  if(!layout||layout[0]!==family||WEAPON_NATIVE_FAMILY[itemBase(weap)]!==family)return null;
- return{id,family,view:m[2],body:'no-weapon-'+source,mask:'identity-no-weapon-'+source.replace(/-red$/,''),foreground:family==='sword'?null:'weapon-foreground-'+source.replace(/-red$/,''),anchors:layout.slice(1,5),bowBottom:family==='bow'?layout.slice(5,7):null,poses:WEAPON_LAYER_DATA.positions[family][m[2]]}
+ return{id,family,view:m[2],body:'no-weapon-'+source,mask:'identity-no-weapon-'+source.replace(/-red$/,''),foreground:family==='sword'?null:'weapon-foreground-'+source.replace(/-red$/,''),layout,poses:WEAPON_LAYER_DATA.positions[family][m[2]]}
 };
 P.identityWeaponId=(actor,source)=>identityWeaponSpec(actor,source)?.id||null;
-const identityWeaponPlan=(actor,source)=>{
- const spec=identityWeaponSpec(actor,source);if(!spec)return null;
+const identityWeaponPlan=spec=>{
+ if(!spec)return null;P.identityStats.weaponPlanQueries=(P.identityStats.weaponPlanQueries||0)+1;P.identityStats.weaponLayerQueries=(P.identityStats.weaponLayerQueries||0)+2+(spec.foreground?1:0);
  const image=artImg('item/'+spec.id),body=get(spec.body),mask=get(spec.mask),foreground=spec.foreground&&get(spec.foreground);
  if(!image||!body||!mask||body.width!==mask.width||body.height!==mask.height||spec.foreground&&!foreground)return null;
- return{...spec,image,bodyImage:body,maskImage:mask,foregroundImage:foreground}
+ return{...spec,anchors:spec.layout.slice(1,5),bowBottom:spec.family==='bow'?spec.layout.slice(5,7):null,image,bodyImage:body,maskImage:mask,foregroundImage:foreground}
 };
 // Native bowstring is articulated separately; remove the exact stock/relic icon's static
 // chord corridor (same isolation rule as the original ranged rig) before placing the bow.
@@ -258,11 +260,15 @@ const identityComposeWeapon=(tile,plan)=>{
 };
 const identityAtlas=(k,actor,baseImage,teamColor)=>{
  if(!k||!actor?.look||actor.cal)return baseImage;
- const nativeSource=k.replace(/-blue$/,'-red'),weaponPlan=identityWeaponPlan(actor,nativeSource),source=weaponPlan?weaponPlan.body:nativeSource,maskKey=weaponPlan?weaponPlan.mask:'identity-'+source.replace(/-red$/,'');
+ const nativeSource=k.replace(/-blue$/,'-red'),weaponSpec=identityWeaponSpec(actor,nativeSource);
  const L=actor.look;if(!identityHex(L.skin)||!identityHex(L.hair))return baseImage;
  const cloth=identityHex(L.fitc)?L.fitc:identityHex(S.facs[actor.fac]?.color)?S.facs[actor.fac].color:identityHex(teamColor)?teamColor:'#8a3345';
  const hair=actor.age>58&&!L.ageless?mix(L.hair,'#d9d9de',clamp((actor.age-58)/24,0,.85)):L.hair;
- const rear=source.includes('-rear-'),parts=identityHeadParts(L,actor,rear),shape=parts.front==='bald'?null:identityShape(L),shapeKey=identityShapeKey(shape,actor),shapeImg=shapeKey&&artImg(shapeKey),key=[source,L.skin,hair,cloth,shapeImg?shapeKey:'base',parts.front==='bald'?'bald':parts.frontImg?parts.keys.front:'base',parts.accImg?parts.keys.acc:'none',parts.headImg?parts.keys.head:'none',...['face','eyes','brow','mark','beard','ears'].map(f=>parts[f+'Img']?parts.keys[f]:'none'),weaponPlan?.id||'base-weapon'].join(':');
+ const rear=nativeSource.includes('-rear-'),parts=identityHeadParts(L,actor,rear),shape=parts.front==='bald'?null:identityShape(L),shapeKey=identityShapeKey(shape,actor),shapeImg=shapeKey&&artImg(shapeKey),lookKey=[L.skin,hair,cloth,shapeImg?shapeKey:'base',parts.front==='bald'?'bald':parts.frontImg?parts.keys.front:'base',parts.accImg?parts.keys.acc:'none',parts.headImg?parts.keys.head:'none',...['face','eyes','brow','mark','beard','ears'].map(f=>parts[f+'Img']?parts.keys[f]:'none')].join(':');
+ const exactKey=weaponSpec?weaponSpec.body+':'+lookKey+':'+weaponSpec.id:null;
+ // A composited exact weapon atlas does not need its decoded source layers again; avoid touching/pinning them on every draw.
+ if(exactKey&&identityCache.has(exactKey)){const hit=identityCache.get(exactKey);identityCache.delete(exactKey);identityCache.set(exactKey,hit);P.identityStats.hits++;P.identityStats.weaponCacheHits=(P.identityStats.weaponCacheHits||0)+1;return hit}
+ const weaponPlan=identityWeaponPlan(weaponSpec),source=weaponPlan?weaponPlan.body:nativeSource,maskKey=weaponPlan?weaponPlan.mask:'identity-'+source.replace(/-red$/,''),key=weaponPlan?exactKey:source+':'+lookKey+':base-weapon';
  if(identityCache.has(key)){const hit=identityCache.get(key);identityCache.delete(key);identityCache.set(key,hit);P.identityStats.hits++;return hit}
  const img=weaponPlan?weaponPlan.bodyImage:get(source),mask=weaponPlan?weaponPlan.maskImage:get(maskKey);if(!img||!mask||img.width!==mask.width||img.height!==mask.height)return baseImage;
  // A bounded LRU plus a creation rate limit prevents large battles from rebuilding many atlases per frame.
@@ -379,7 +385,7 @@ btOpen=function(spec){
  catch(e){restore();throw e}
 };
 function restore(){
- if(!P.session)return;clearTroopTint();const p=P.prev;P.active=P.session=false;P.cam=null;BT.no3d=p.no3d;BT.cam=p.cam;btPoint=p.point
+ if(!P.session)return;clearTroopTint();scheduleArtIdleSweep();const p=P.prev;P.active=P.session=false;P.cam=null;BT.no3d=p.no3d;BT.cam=p.cam;btPoint=p.point
 }
 btClose=function(){if(!P.session)return base.close();restore();return base.close()};
 // An accepted single-combat offer leaves the field directly (without btClose).
@@ -389,6 +395,8 @@ bt2Draw=function(){
  try{return P.draw()}catch(e){console.warn('Illustrated combat fallback',e);P.active=false;btPoint=P.prev.point;BT.cam=P.prev.cam;BT.ctx?.setTransform(BT.dpr,0,0,BT.dpr,0,0);return base.draw()}
 };
 btCam=(dx,dy,z)=>P.active?P.camMove(dx,dy,z):base.cam(dx,dy,z);
+
+const nativeSvClose=svClose;svClose=function(){try{return nativeSvClose()}finally{scheduleArtIdleSweep()}};
 
 // Gate hooks paint only if the matching image has loaded. All vanilla collision, effects and warning geometry remain.
 P.gateFloorKey=()=>{const type=SV.run?.cur?.mon?.[1];return !SV.deep&&!SV.duel&&['beast','wraith','wyrm','demon'].includes(type)?'gate-floor-'+type:'gate-floor'};

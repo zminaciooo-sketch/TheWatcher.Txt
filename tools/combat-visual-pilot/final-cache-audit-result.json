@@ -1,0 +1,1470 @@
+{
+  "offlineCache": {
+    "version": "ww-63",
+    "versions": [
+      "ww-63"
+    ],
+    "manifestCount": 896,
+    "cacheEntries": 945,
+    "missing": [],
+    "combat": 311,
+    "sample": [
+      "combat/cloth-mounted-lance-front-blue.png",
+      "combat/cloth-mounted-lance-front-red.png",
+      "combat/cloth-mounted-lance-rear-blue.png",
+      "combat/cloth-mounted-lance-rear-red.png",
+      "combat/cloth-mounted-sword-front-blue.png",
+      "combat/cloth-mounted-sword-front-red.png",
+      "combat/cloth-mounted-sword-rear-blue.png",
+      "combat/cloth-mounted-sword-rear-red.png"
+    ]
+  },
+  "offlineDecode": {
+    "online": false,
+    "decoded": [
+      {
+        "key": "combat/cloth-mounted-lance-front-blue.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-lance-front-red.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-lance-rear-blue.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-lance-rear-red.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-sword-front-blue.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-sword-front-red.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-sword-rear-blue.png",
+        "state": 2,
+        "width": 384
+      },
+      {
+        "key": "combat/cloth-mounted-sword-rear-red.png",
+        "state": 2,
+        "width": 384
+      }
+    ]
+  },
+  "field": {
+    "actors": 208,
+    "heroes": [
+      {
+        "name": "Corin Blackwater",
+        "kit": "light",
+        "hair": "ponytail",
+        "front": "spiky"
+      },
+      {
+        "name": "Aldric Vael",
+        "kit": "light",
+        "hair": "none",
+        "front": "messy"
+      },
+      {
+        "name": "Ysolde Vael",
+        "kit": "heavy",
+        "hair": "cascade",
+        "front": "swept"
+      },
+      {
+        "name": "Emeric Vael",
+        "kit": "light",
+        "hair": "none",
+        "front": "short"
+      },
+      {
+        "name": "Odile Sterling",
+        "kit": "light",
+        "hair": "long",
+        "front": "fringe"
+      },
+      {
+        "name": "Garrick Hale",
+        "kit": "heavy",
+        "hair": "none",
+        "front": "short"
+      },
+      {
+        "name": "Maren Vael",
+        "kit": "light",
+        "hair": "wavy",
+        "front": "messy"
+      },
+      {
+        "name": "Tamsin Oake",
+        "kit": "light",
+        "hair": "bob",
+        "front": "curtain"
+      }
+    ],
+    "initial": {
+      "asset": {
+        "loaded": 8,
+        "estimatedBytes": 12976128,
+        "cap": 58720256,
+        "evicted": 0
+      },
+      "identity": {
+        "size": 0,
+        "hits": 0,
+        "builds": 0,
+        "evictions": 0
+      },
+      "tint": {
+        "size": 0,
+        "max": 24,
+        "builds": 0,
+        "hits": 0,
+        "deferred": 0,
+        "capped": 0
+      },
+      "estimatedCombatCanvasBytes": 0,
+      "portraitDecoded": 23,
+      "portraitCache": 1
+    }
+  },
+  "warm": {
+    "unchanged": true,
+    "stats": {
+      "asset": {
+        "loaded": 37,
+        "estimatedBytes": 57360384,
+        "cap": 58720256,
+        "evicted": 8
+      },
+      "identity": {
+        "size": 8,
+        "hits": 1432,
+        "builds": 8,
+        "evictions": 0,
+        "frontBuilds": 8,
+        "shapeBuilds": 5,
+        "ornamentBuilds": 1
+      },
+      "tint": {
+        "size": 13,
+        "max": 24,
+        "builds": 13,
+        "hits": 24836,
+        "deferred": 211,
+        "capped": 0
+      },
+      "estimatedCombatCanvasBytes": 34062336,
+      "portraitDecoded": 60,
+      "portraitCache": 1
+    },
+    "illustrated": 208,
+    "median": 39.80000000074506,
+    "p95": 60.200000000186265
+  },
+  "active": {
+    "unchanged": true,
+    "stats": {
+      "asset": {
+        "loaded": 37,
+        "estimatedBytes": 57360384,
+        "cap": 58720256,
+        "evicted": 12
+      },
+      "identity": {
+        "size": 8,
+        "hits": 2552,
+        "builds": 8,
+        "evictions": 0,
+        "frontBuilds": 8,
+        "shapeBuilds": 5,
+        "ornamentBuilds": 1
+      },
+      "tint": {
+        "size": 15,
+        "max": 24,
+        "builds": 15,
+        "hits": 44413,
+        "deferred": 212,
+        "capped": 0
+      },
+      "estimatedCombatCanvasBytes": 37306368,
+      "portraitDecoded": 60,
+      "portraitCache": 1
+    },
+    "illustrated": 208,
+    "median": 47.40000000037253,
+    "p95": 69.90000000037253
+  },
+  "closeField": {
+    "asset": {
+      "loaded": 37,
+      "estimatedBytes": 57360384,
+      "cap": 58720256,
+      "evicted": 12
+    },
+    "identity": {
+      "size": 8,
+      "hits": 2552,
+      "builds": 8,
+      "evictions": 0,
+      "frontBuilds": 8,
+      "shapeBuilds": 5,
+      "ornamentBuilds": 1
+    },
+    "tint": {
+      "size": 0,
+      "max": 24,
+      "builds": 0,
+      "hits": 0,
+      "deferred": 0,
+      "capped": 0
+    },
+    "estimatedCombatCanvasBytes": 12976128,
+    "portraitDecoded": 60,
+    "portraitCache": 2
+  },
+  "gate": [
+    {
+      "name": "Saber",
+      "kit": "heavy",
+      "heroDraws": 40,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 32.299999999813735,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 57393152,
+              "cap": 58720256,
+              "evicted": 17
+            },
+            "identity": {
+              "size": 12,
+              "hits": 2620,
+              "builds": 12,
+              "evictions": 0,
+              "frontBuilds": 12,
+              "shapeBuilds": 7,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 19464192,
+            "portraitDecoded": 62,
+            "portraitCache": 6
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 39,
+              "estimatedBytes": 59015168,
+              "cap": 58720256,
+              "evicted": 17
+            },
+            "identity": {
+              "size": 13,
+              "hits": 2698,
+              "builds": 13,
+              "evictions": 0,
+              "frontBuilds": 13,
+              "shapeBuilds": 8,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 21086208,
+            "portraitDecoded": 62,
+            "portraitCache": 6
+          }
+        }
+      ]
+    },
+    {
+      "name": "Longsword",
+      "kit": "robe",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.7000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 42,
+              "estimatedBytes": 63307776,
+              "cap": 58720256,
+              "evicted": 17
+            },
+            "identity": {
+              "size": 14,
+              "hits": 2776,
+              "builds": 14,
+              "evictions": 0,
+              "frontBuilds": 14,
+              "shapeBuilds": 9,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 22708224,
+            "portraitDecoded": 64,
+            "portraitCache": 7
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.599999999627471,
+          "stats": {
+            "asset": {
+              "loaded": 39,
+              "estimatedBytes": 58441728,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 15,
+              "hits": 2854,
+              "builds": 15,
+              "evictions": 0,
+              "frontBuilds": 15,
+              "shapeBuilds": 10,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 24330240,
+            "portraitDecoded": 64,
+            "portraitCache": 7
+          }
+        }
+      ]
+    },
+    {
+      "name": "Twin Daggers",
+      "kit": "light",
+      "heroDraws": 39,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 1.2000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 41,
+              "estimatedBytes": 61112320,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 16,
+              "hits": 2932,
+              "builds": 16,
+              "evictions": 0,
+              "frontBuilds": 16,
+              "shapeBuilds": 11,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 25952256,
+            "portraitDecoded": 66,
+            "portraitCache": 8
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.599999999627471,
+          "stats": {
+            "asset": {
+              "loaded": 43,
+              "estimatedBytes": 64356352,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 17,
+              "hits": 3010,
+              "builds": 17,
+              "evictions": 0,
+              "frontBuilds": 17,
+              "shapeBuilds": 12,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 27574272,
+            "portraitDecoded": 66,
+            "portraitCache": 8
+          }
+        }
+      ]
+    },
+    {
+      "name": "Iron Fan",
+      "kit": "heavy",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 46,
+              "estimatedBytes": 68648960,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 18,
+              "hits": 3088,
+              "builds": 18,
+              "evictions": 0,
+              "frontBuilds": 18,
+              "shapeBuilds": 13,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 29196288,
+            "portraitDecoded": 67,
+            "portraitCache": 9
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 48,
+              "estimatedBytes": 71892992,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 19,
+              "hits": 3166,
+              "builds": 19,
+              "evictions": 0,
+              "frontBuilds": 19,
+              "shapeBuilds": 14,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 30818304,
+            "portraitDecoded": 67,
+            "portraitCache": 9
+          }
+        }
+      ]
+    },
+    {
+      "name": "Spear",
+      "kit": "robe",
+      "heroDraws": 36,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 1.2999999998137355,
+          "stats": {
+            "asset": {
+              "loaded": 50,
+              "estimatedBytes": 75137024,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3244,
+              "builds": 20,
+              "evictions": 0,
+              "frontBuilds": 20,
+              "shapeBuilds": 15,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 68,
+            "portraitCache": 10
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.7000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 52,
+              "estimatedBytes": 78381056,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3320,
+              "builds": 21,
+              "evictions": 1,
+              "frontBuilds": 21,
+              "shapeBuilds": 16,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 68,
+            "portraitCache": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "Glaive",
+      "kit": "light",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.900000000372529,
+          "stats": {
+            "asset": {
+              "loaded": 54,
+              "estimatedBytes": 81625088,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3398,
+              "builds": 22,
+              "evictions": 2,
+              "frontBuilds": 22,
+              "shapeBuilds": 17,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 69,
+            "portraitCache": 11
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 2.699999999254942,
+          "stats": {
+            "asset": {
+              "loaded": 56,
+              "estimatedBytes": 84869120,
+              "cap": 58720256,
+              "evicted": 22
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3476,
+              "builds": 23,
+              "evictions": 3,
+              "frontBuilds": 23,
+              "shapeBuilds": 18,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 69,
+            "portraitCache": 11
+          }
+        }
+      ]
+    },
+    {
+      "name": "War Bow",
+      "kit": "heavy",
+      "heroDraws": 39,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 1.2000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 39,
+              "estimatedBytes": 59506688,
+              "cap": 58720256,
+              "evicted": 41
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3554,
+              "builds": 24,
+              "evictions": 4,
+              "frontBuilds": 24,
+              "shapeBuilds": 19,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 70,
+            "portraitCache": 12
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.599999999627471,
+          "stats": {
+            "asset": {
+              "loaded": 39,
+              "estimatedBytes": 59506688,
+              "cap": 58720256,
+              "evicted": 41
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3633,
+              "builds": 25,
+              "evictions": 5,
+              "frontBuilds": 25,
+              "shapeBuilds": 20,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 70,
+            "portraitCache": 12
+          }
+        }
+      ]
+    },
+    {
+      "name": "Staff",
+      "kit": "robe",
+      "heroDraws": 37,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 1.400000000372529,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 57884672,
+              "cap": 58720256,
+              "evicted": 44
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3711,
+              "builds": 26,
+              "evictions": 6,
+              "frontBuilds": 26,
+              "shapeBuilds": 21,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 71,
+            "portraitCache": 13
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 7.599999999627471,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61128704,
+              "cap": 58720256,
+              "evicted": 44
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3788,
+              "builds": 27,
+              "evictions": 7,
+              "frontBuilds": 27,
+              "shapeBuilds": 22,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 71,
+            "portraitCache": 13
+          }
+        }
+      ]
+    },
+    {
+      "name": "War Hammer",
+      "kit": "light",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.8000000007450581,
+          "stats": {
+            "asset": {
+              "loaded": 42,
+              "estimatedBytes": 64372736,
+              "cap": 58720256,
+              "evicted": 44
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3866,
+              "builds": 28,
+              "evictions": 8,
+              "frontBuilds": 28,
+              "shapeBuilds": 23,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 72,
+            "portraitCache": 14
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 2.2999999998137355,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 57884672,
+              "cap": 58720256,
+              "evicted": 50
+            },
+            "identity": {
+              "size": 20,
+              "hits": 3944,
+              "builds": 29,
+              "evictions": 9,
+              "frontBuilds": 29,
+              "shapeBuilds": 24,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 72,
+            "portraitCache": 14
+          }
+        }
+      ]
+    },
+    {
+      "name": "Halberd",
+      "kit": "heavy",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61128704,
+              "cap": 58720256,
+              "evicted": 50
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4022,
+              "builds": 30,
+              "evictions": 10,
+              "frontBuilds": 30,
+              "shapeBuilds": 25,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 73,
+            "portraitCache": 15
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.7999999998137355,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 57884672,
+              "cap": 58720256,
+              "evicted": 54
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4100,
+              "builds": 31,
+              "evictions": 11,
+              "frontBuilds": 31,
+              "shapeBuilds": 26,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 73,
+            "portraitCache": 15
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rapier",
+      "kit": "robe",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.7000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61128704,
+              "cap": 58720256,
+              "evicted": 54
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4178,
+              "builds": 32,
+              "evictions": 12,
+              "frontBuilds": 32,
+              "shapeBuilds": 27,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 74,
+            "portraitCache": 16
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 58458112,
+              "cap": 58720256,
+              "evicted": 58
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4256,
+              "builds": 33,
+              "evictions": 13,
+              "frontBuilds": 33,
+              "shapeBuilds": 28,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 74,
+            "portraitCache": 16
+          }
+        }
+      ]
+    },
+    {
+      "name": "Crossbow",
+      "kit": "light",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.8999999994412065,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61702144,
+              "cap": 58720256,
+              "evicted": 58
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4334,
+              "builds": 34,
+              "evictions": 14,
+              "frontBuilds": 34,
+              "shapeBuilds": 29,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 75,
+            "portraitCache": 17
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 17.700000000186265,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 58458112,
+              "cap": 58720256,
+              "evicted": 62
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4412,
+              "builds": 35,
+              "evictions": 15,
+              "frontBuilds": 35,
+              "shapeBuilds": 30,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 75,
+            "portraitCache": 17
+          }
+        }
+      ]
+    },
+    {
+      "name": "Throwing Knives",
+      "kit": "heavy",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.8000000007450581,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61702144,
+              "cap": 58720256,
+              "evicted": 62
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4490,
+              "builds": 36,
+              "evictions": 16,
+              "frontBuilds": 36,
+              "shapeBuilds": 31,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 76,
+            "portraitCache": 18
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 42,
+              "estimatedBytes": 64946176,
+              "cap": 58720256,
+              "evicted": 62
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4568,
+              "builds": 37,
+              "evictions": 17,
+              "frontBuilds": 37,
+              "shapeBuilds": 32,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 76,
+            "portraitCache": 18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wand",
+      "kit": "robe",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.7000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 58458112,
+              "cap": 58720256,
+              "evicted": 68
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4646,
+              "builds": 38,
+              "evictions": 18,
+              "frontBuilds": 38,
+              "shapeBuilds": 33,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 77,
+            "portraitCache": 19
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.7999999998137355,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61702144,
+              "cap": 58720256,
+              "evicted": 68
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4724,
+              "builds": 39,
+              "evictions": 19,
+              "frontBuilds": 39,
+              "shapeBuilds": 34,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 77,
+            "portraitCache": 19
+          }
+        }
+      ]
+    },
+    {
+      "name": "Greataxe",
+      "kit": "light",
+      "heroDraws": 36,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 8.099999999627471,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 58458112,
+              "cap": 58720256,
+              "evicted": 72
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4802,
+              "builds": 40,
+              "evictions": 20,
+              "frontBuilds": 40,
+              "shapeBuilds": 35,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 78,
+            "portraitCache": 20
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.7000000001862645,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61702144,
+              "cap": 58720256,
+              "evicted": 72
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4878,
+              "builds": 41,
+              "evictions": 21,
+              "frontBuilds": 41,
+              "shapeBuilds": 36,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 78,
+            "portraitCache": 20
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chain Whip",
+      "kit": "heavy",
+      "heroDraws": 38,
+      "views": [
+        {
+          "fy": -1,
+          "unchanged": true,
+          "p95": 0.5,
+          "stats": {
+            "asset": {
+              "loaded": 38,
+              "estimatedBytes": 58458112,
+              "cap": 58720256,
+              "evicted": 76
+            },
+            "identity": {
+              "size": 20,
+              "hits": 4956,
+              "builds": 42,
+              "evictions": 22,
+              "frontBuilds": 42,
+              "shapeBuilds": 37,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 79,
+            "portraitCache": 21
+          }
+        },
+        {
+          "fy": 1,
+          "unchanged": true,
+          "p95": 0.900000000372529,
+          "stats": {
+            "asset": {
+              "loaded": 40,
+              "estimatedBytes": 61702144,
+              "cap": 58720256,
+              "evicted": 76
+            },
+            "identity": {
+              "size": 20,
+              "hits": 5034,
+              "builds": 43,
+              "evictions": 23,
+              "frontBuilds": 43,
+              "shapeBuilds": 38,
+              "ornamentBuilds": 2
+            },
+            "tint": {
+              "size": 0,
+              "max": 24,
+              "builds": 0,
+              "hits": 0,
+              "deferred": 0,
+              "capped": 0
+            },
+            "estimatedCombatCanvasBytes": 32440320,
+            "portraitDecoded": 79,
+            "portraitCache": 21
+          }
+        }
+      ]
+    }
+  ],
+  "afterClose": {
+    "before": {
+      "asset": {
+        "loaded": 40,
+        "estimatedBytes": 61702144,
+        "cap": 58720256,
+        "evicted": 76
+      },
+      "identity": {
+        "size": 20,
+        "hits": 5034,
+        "builds": 43,
+        "evictions": 23,
+        "frontBuilds": 43,
+        "shapeBuilds": 38,
+        "ornamentBuilds": 2
+      },
+      "tint": {
+        "size": 0,
+        "max": 24,
+        "builds": 0,
+        "hits": 0,
+        "deferred": 0,
+        "capped": 0
+      },
+      "estimatedCombatCanvasBytes": 32440320,
+      "portraitDecoded": 79,
+      "portraitCache": 21
+    },
+    "afterIdle": {
+      "asset": {
+        "loaded": 40,
+        "estimatedBytes": 61702144,
+        "cap": 58720256,
+        "evicted": 76
+      },
+      "identity": {
+        "size": 20,
+        "hits": 5034,
+        "builds": 43,
+        "evictions": 23,
+        "frontBuilds": 43,
+        "shapeBuilds": 38,
+        "ornamentBuilds": 2
+      },
+      "tint": {
+        "size": 0,
+        "max": 24,
+        "builds": 0,
+        "hits": 0,
+        "deferred": 0,
+        "capped": 0
+      },
+      "estimatedCombatCanvasBytes": 32440320,
+      "portraitDecoded": 79,
+      "portraitCache": 21
+    }
+  },
+  "errors": []
+}
