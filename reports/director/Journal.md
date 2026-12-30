@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 128, 30 December 2026: a day at home before the gate (D-38)
+
+Owner: "the best tutorials are show not tell, in our game it'll be the introduction: family life, small quests like training, trading for food and sparing with our dad. Without a de facto tutorial the relationships we build with our family should be this introduction. (by choosing to skip the introduction, which should be an option, you skip the tasks but still have a initial time of getting to know them, especially because we should have a couple different options for who and how out parents are)".
+
+**Before.** One tap began a life. A family member woke you: a gate had opened past the far field. Then the first gate, then the testing in town. Nothing was done with the family before the gate.
+
+**Now, "The day before".** The first card names the family at home and offers "Spend the day with them" or "Skip to the evening".
+1. The yard. A parent sets you to work: split wood (Strength), chase goats (Agility), or the book and candle (Magic). The stat rises through the game's own training, and the result says training can be done any season.
+2. The larder. The other parent shows the empty flour bin and gives 15 gold for the market. The village page opens; buying any food finishes the errand. A marker on the map leads back if the page is closed. (Or let them go: food arrives anyway.)
+3. Before supper. The father, or whoever raised you, throws a practice sword. A real duel, weak opponent, and health is whole again afterwards whatever happens. Nobody can die.
+4. Supper. Everyone at one table by name; the bout is mentioned if you won or lost. Bonds with all of them rise.
+Then the night, and the old scene: the gate past the far field.
+- Skip goes straight to supper, then the gate scene.
+- The gate marker on the map and the map hint stay hidden until supper is over.
+
+**Seen.** Played by taps from a fresh life with a picture at each step. The first card, the yard, the result, the larder, the market, the bout and supper all appeared in order. The stand-in won the bout in 29 seconds. First run showed three faults, fixed: the market page stayed up after buying; a line said "four days of food" when there were 48; the gate marker and the map hint showed over the bout and supper.
+
+**Not done: who the parents are.** The owner asked for "a couple different options for who and how out parents are". Today the family comes from the origin (farmers; foster couple; one surviving kin; a distant noble house; a mother alone). The scenes use whoever is there. A choice of parents' trade and temper at creation is the next cycle.
+
+**Correction to cycle 127 (land).** The play test failed on my own land check in a world with poor towns: a town there paid under what forty soldiers cost. Two faults: the check asked this of whichever world it got, and the town figure was too low for "a small army". Towns now pay 450 plus 6 per point of wealth (about 630 to 850, price about 2,500 to 3,400), and the check asks the question of a land of middling wealth, the same every run.
+
+**Doubts.**
+- The village page is the full one: recruits, raiding, everything. A newcomer sent for flour sees "Raid the village". Honest, but busy.
+- The yard task is a card, not the training page itself. It is the weakest "show" of the four.
+- A person did not play the bout; I do not know if a first-time player wins it or how it feels to lose.
+- Origins with no living parent (the fallen house) run the same scenes with a sibling. Read once in the play test, not by picture.
+
 ## Cycle 127, 30 December 2026: land pays by its importance (D-36)
 
 Owner: "depending on the land it should pay accordingly. By itself: small amount/importance of should be enough to never have to worry about food and start gathering a small amount of low tier troops / companions. Medium amount/importance means you can upkeep a small army. High means you're probably reaching the end game, by high I mean like a whole kingdom. Price and diffulty to obtain land should be balanced."

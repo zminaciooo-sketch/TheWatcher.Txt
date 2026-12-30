@@ -36,7 +36,7 @@ function mk(o={}){const sex=['f','m','n'].includes(o.sex)?o.sex:pick(['f','f','f
 function mkFac(n,color,kind){const id='f'+(S.nid++);S.facs[id]={id,name:String(n).slice(0,40),color:okHex(color)?color:'#e68aa5',kind:String(kind||'faction').slice(0,30),leader:null,gold:200,host:{},war:null};
  for(const g of facs())if(g.id!==id)g.host[id]=S.facs[id].host[g.id]=ri(8,50);return S.facs[id]}
 /* D-36: land pays by its importance. Wild land feeds a hero and about ten low soldiers, a keep about twenty, a town about forty; eight mixed lands keep a hundred. Figures per season, set against measured wages and food (cycle 127). */
-const landYield=r=>Math.round(r.kind==='town'||r.kind==='port'?350+r.w*6:r.kind==='keep'?250+r.w*4:70+r.w*1.5),landPrice=r=>Math.round(landYield(r)*.4)*10,landsYield=f=>S.regions.filter(r=>r.o===f.id).reduce((s,r)=>s+landYield(r),0),
+const landYield=r=>Math.round(r.kind==='town'||r.kind==='port'?450+r.w*6:r.kind==='keep'?250+r.w*4:70+r.w*1.5),landPrice=r=>Math.round(landYield(r)*.4)*10,landsYield=f=>S.regions.filter(r=>r.o===f.id).reduce((s,r)=>s+landYield(r),0),
  landSay=r=>{const y=landYield(r);return y>=560?'keeps a small army of about forty':y>=330?'keeps about twenty soldiers':'feeds you and pays about ten spears'},
  nextLand=near=>{const w=S.regions.filter(r=>!r.o);if(!w.length)return null;const a=near?w.filter(r=>r.adj.some(j=>S.regions[j].o===near)):[];return(a.length?a:w).sort((x,y)=>landPrice(x)-landPrice(y))[0]};
 function freeRegion(near){const w=S.regions.map((r,i)=>r.o?-1:i).filter(i=>i>=0);if(!w.length)return-1;if(near){const a=w.filter(i=>S.regions[i].adj.some(j=>S.regions[j].o===near));if(a.length)return pick(a)}return pick(w)}

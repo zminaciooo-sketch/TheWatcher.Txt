@@ -547,3 +547,9 @@ D-30 and D-31: Dot is producing the 80 new exact tree icons in batches, preservi
 - Player land income is paid once, in `depthSeason` (`mult` now starts at 1); the line in `season()` is gone. `found` and `claim` use `nextLand`/`landPrice`. Court page lists lands.
 - Seen Dot's note on map and tree art batches; nothing for me to wire until files land.
 
+### Cycle 128 (D-38)
+
+- `opening.js`: `GEN.intro` (steps 0 choose, 1 yard, 2 larder, 3 bout, 4 supper), `introKin`, `introMarket`, `introNext`, `A.introfood`. `A.begin` starts at `{gen:'intro',step:0}` and sets `flags.intro` (cleared when the `home` scene is set). Flags: `inx` next step, `inow` 1 jump now / 2 no result card, `ifood` errand open, `iskip`. `siteAct` wrapped (food bought ends the errand). `threadGate` and `tip` are quiet while `flags.intro`.
+- Scripts that start a life with `A.quick()` now land on the intro: choose(1) twice reaches the `home` scene.
+- `sim.js`: town/port yield is 450+6w. Smoke land check uses fixed wealth.
+
