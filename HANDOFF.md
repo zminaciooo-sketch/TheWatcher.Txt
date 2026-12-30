@@ -401,6 +401,24 @@ Twelve illustrated 256×256 icons installed at `www/art/skill/{memory,rally,whir
 
 220/343 artwork files present; 123 remain. Skills 48/54. All eight elemental schools complete. Next six grey skills, then item inventory and worn gear. No gameplay changes.
 
+## All skill icon artwork complete (30 December 2026)
+
+Final six non-elemental icons installed in `www/art/skill/{iron,mark,mist,volley,grave,exec}.png`. Original atlas `tools/art-production/batch5-grey-sheet.png`; pale matte removed using the shared extractor's `--clear-pale-matte` option so the pewter subjects sit on the same dark ground as other skills. Reviewed `batch5-grey-rendered.jpg`; all six actual 40px/80px render checks passed. The full 54-icon actual game verification and contact sheet `batch5-all-skills-rendered.jpg` confirm unique 256×256 art loads, actual `skIcon()` rendering and zero fallback for every defined skill. Cache ww-33. No gameplay changes.
+
+226/343 registered artwork files present; 117 remain (39 item/relic inventory icons and 78 worn gear layers). Portraits 172/172 and skills 54/54 complete. Next inventory items in reusable thematic atlases. Items themselves should use neutral steel, leather and cloth with no rarity-colored glow (the game supplies rarity borders). Save original atlases; for worn weapons and trinkets reuse the matching item art where practical, register visible over-shoulder/throat/ear areas on both v2 templates, and separately draw fitted armour overlay as needed.
+
+## Inventory icon batch 6A: base weapons (30 December 2026)
+
+Eight original 256×256 transparent neutral-material inventory icons installed in `www/art/item/{saber,spear,longsword,daggers,bow,staff,glaive,fan}.png`. Original reusable complete weapon silhouettes in `tools/art-production/batch6-weapons-sheet.png`; `extract-item-icons.py` removes detached matte fragments, preserves transparent backgrounds and modestly lifts dark material mids for thumbnail readability. `verify-item-icons.js` validates the real `itemIcon()` at 40px and 80px with common and epic rarity frames, no fallback, correct dimensions and distinct images. Gallery reviewed at `batch6-weapons-rendered.jpg`; bow and long hafts are naturally slender at 40px, with recognizable separate tip designs. Cache ww-34.
+
+234/343 artwork files present; 109 remain. Inventory 8/39. Next six base armour and six trinket icons, then all legendary/mythic relic inventory icons. Use original weapon sprites later for 512px worn layers on both portraits, behind shoulders. No gameplay changes.
+
+## Inventory icon batch 6B: base armour and trinkets (30 December 2026)
+
+Twelve illustrated 256×256 transparent items added at `www/art/item/{leathers,chainmail,scale,battlerobe,plate,wrap,ring,amulet,talisman,bracer,earring,seal}.png`. Original `tools/art-production/batch6-armour-trinkets-sheet.png` keeps front-facing torso armour and distinct trinkets for later reuse on portraits. Optional pale-matte removal added to item extractor, preserving opaque material and clean transparency. Actual `itemIcon()` 40px/80px common/epic frames checked with no fallbacks and visually reviewed in `batch6-armour-trinkets-rendered.jpg`; all 12 are differentiated. Cache ww-35. Worn armour will need separate collar/shoulder registration and neck aperture masking; these files are inventory only.
+
+246/343 registered files present, 97 remain. All 20 ordinary inventory types complete (20/39); next 19 unique legendary/mythic relic inventory designs, then 78 worn layers. No gameplay changes.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
 A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.

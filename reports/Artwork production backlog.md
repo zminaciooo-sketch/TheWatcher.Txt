@@ -10,8 +10,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 48/54 | 6 |
-| 6. Items and relics | 0/39 | 39 |
+| 5. Skill icons | 54/54 | 0 |
+| 6. Items and relics | 20/39 | 19 |
 | 7. Worn gear | 0/78 | 78 |
 
 ## Exact registered filenames
@@ -206,23 +206,23 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/drain.png`
 - [x] `skill/drum.png`
 - [x] `skill/ember.png`
-- [ ] `skill/exec.png`
+- [x] `skill/exec.png`
 - [x] `skill/eye.png`
 - [x] `skill/frenzy.png`
 - [x] `skill/frost.png`
 - [x] `skill/gale.png`
 - [x] `skill/glory.png`
-- [ ] `skill/grave.png`
+- [x] `skill/grave.png`
 - [x] `skill/hex.png`
-- [ ] `skill/iron.png`
+- [x] `skill/iron.png`
 - [x] `skill/judg.png`
 - [x] `skill/kindle.png`
-- [ ] `skill/mark.png`
+- [x] `skill/mark.png`
 - [x] `skill/memory.png`
 - [x] `skill/mend.png`
 - [x] `skill/miasma.png`
 - [x] `skill/mirror.png`
-- [ ] `skill/mist.png`
+- [x] `skill/mist.png`
 - [x] `skill/pact.png`
 - [x] `skill/phoenix.png`
 - [x] `skill/plague.png`
@@ -245,7 +245,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/unmake.png`
 - [x] `skill/veil.png`
 - [x] `skill/venom.png`
-- [ ] `skill/volley.png`
+- [x] `skill/volley.png`
 - [x] `skill/ward.png`
 - [x] `skill/whirl.png`
 - [x] `skill/winter.png`
@@ -253,45 +253,45 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `skill/zero.png`
 
 ### 6. Items and relics
-- [ ] `item/amulet.png`
+- [x] `item/amulet.png`
 - [ ] `item/ashenmantle.png`
-- [ ] `item/battlerobe.png`
-- [ ] `item/bow.png`
-- [ ] `item/bracer.png`
+- [x] `item/battlerobe.png`
+- [x] `item/bow.png`
+- [x] `item/bracer.png`
 - [ ] `item/calamityheart.png`
-- [ ] `item/chainmail.png`
-- [ ] `item/daggers.png`
+- [x] `item/chainmail.png`
+- [x] `item/daggers.png`
 - [ ] `item/deeproad.png`
-- [ ] `item/earring.png`
+- [x] `item/earring.png`
 - [ ] `item/emptythrone.png`
-- [ ] `item/fan.png`
+- [x] `item/fan.png`
 - [ ] `item/firstsilence.png`
 - [ ] `item/gatefang.png`
-- [ ] `item/glaive.png`
+- [x] `item/glaive.png`
 - [ ] `item/heartstring.png`
 - [ ] `item/hollowshroud.png`
 - [ ] `item/kingsseal.png`
 - [ ] `item/lanternheart.png`
 - [ ] `item/laststair.png`
-- [ ] `item/leathers.png`
-- [ ] `item/longsword.png`
+- [x] `item/leathers.png`
+- [x] `item/longsword.png`
 - [ ] `item/oathkeeper.png`
-- [ ] `item/plate.png`
+- [x] `item/plate.png`
 - [ ] `item/prayerspear.png`
-- [ ] `item/ring.png`
-- [ ] `item/saber.png`
-- [ ] `item/scale.png`
-- [ ] `item/seal.png`
+- [x] `item/ring.png`
+- [x] `item/saber.png`
+- [x] `item/scale.png`
+- [x] `item/seal.png`
 - [ ] `item/skysplitter.png`
-- [ ] `item/spear.png`
-- [ ] `item/staff.png`
+- [x] `item/spear.png`
+- [x] `item/staff.png`
 - [ ] `item/stairbrand.png`
-- [ ] `item/talisman.png`
+- [x] `item/talisman.png`
 - [ ] `item/wardeneye.png`
 - [ ] `item/wardenplate.png`
 - [ ] `item/windreaver.png`
 - [ ] `item/worldsedge.png`
-- [ ] `item/wrap.png`
+- [x] `item/wrap.png`
 
 ### 7. Worn gear
 - [ ] `part/v2/f/fit/ashenmantle.png`
