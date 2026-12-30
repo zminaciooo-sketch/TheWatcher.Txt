@@ -32,6 +32,44 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 77, 30 December 2026: beasts on the odds card, and where the first ten minutes stand
+
+All automatic runs for the last two versions (fddee2c, 8683a7c) were green. No code changed this cycle.
+
+**Beasts on the odds card: tried, measured, taken back.** Monster packs in the world are small (5 to 10 beasts), so a company sized to be "even" with one is two to eight soldiers and the hero.
+- Before any change: packs rated 0.87 to 1.23 were beaten 23 times in 24; packs rated 0.60 were lost 8 times in 8. So the card understates your chances a little against beasts.
+- I rated beasts lower by one number. The result was worse: a pack rated 1.48 was lost 4 in 4, one rated 1.80 was won 9 in 12, another rated 0.83 won 2 in 4.
+- The reason is the size, not the number: with two soldiers the fight is the hero's, and the hero lives or dies by chance. No single figure fits that. I took the change back and left the card as it was.
+
+**A new player's first ten minutes, as they stand.** From pictures and pages I have looked at in cycles 67 to 76:
+
+| Step | State | Note |
+|---|---|---|
+| Creation page | Clear | Hair and eye words now match the portrait. Starts on the same origin every time |
+| Opening scene | Rough | Three answers, one visible without scrolling (seen in cycle 67, not fixed) |
+| First gate | Clear to play, plain to look at | Instruction shows; arrows are labelled; level-up choice is good. The field is dots; art is waiting on the owner's style change |
+| Home, the map | Clear | A life starts inside its town; buttons appear as they are needed |
+| Town page | Clear | One line says where to start |
+| Job board | Clear | The first posting suits the reader (84 to 95%) |
+| Job result | Clear | Says what was gained |
+| Tavern, hiring | Clear | Price and wage on each line |
+| Market, temple, arena, guilds | Clear by text | Not looked at as pictures |
+| Meeting a band | Clear | Odds in words; tips no longer cover it |
+| Battle plan | Clear | With a tiny company, plans mean little |
+| Small battle | Readable | Sides tell apart; portrait out of the way; about 40 seconds |
+| Result | Clear | Dead and wounded separated |
+| Village, castle | Clear by text | Each has its own offer; one picture of each seen |
+
+The one rough step I have not fixed is the opening scene's answers needing a scroll.
+
+**Next larger piece of work, and why.** The owner asked for four larger things; where each stands:
+- **Unique skills for bosses and named characters:** exist (54 signatures in `sigs.js`, with sounds).
+- **Duels with a sweet spot and a reason:** exist with checks.
+- **Synergies as passives with an automatic burst:** exist; the numbers are a first guess.
+- **Bigger battles, 100 a side in squads of ten:** exist, but I have only ever measured them, mostly without the picture. After this run of cycles on the first half hour I know what a 6-against-7 looks like and not what a 100-against-100 looks like on a phone.
+
+So next: look at a full-size battle the way I looked at the small one (plan, 5, 15, 30, 60 seconds, the end), and judge whether a player can tell what is happening and whether their orders visibly matter.
+
 ## Cycle 76, 30 December 2026: three play tests in a row, and the gate's first seconds
 
 **Chance-dependent checks.** Two had been found by failed automatic runs. I ran the whole play test three times in a row here: all three passed. That is three runs, so a check that fails one time in twenty could still be hiding; none showed.
