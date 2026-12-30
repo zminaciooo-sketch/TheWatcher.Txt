@@ -1,0 +1,16 @@
+{
+  "result": {
+    "actors": 76,
+    "met": 97,
+    "simulationUnchanged": true,
+    "drawSubmissionMedian": 0.20000000018626451,
+    "drawSubmissionP95": 0.5,
+    "battleTime": 3.266666666666665
+  },
+  "gateStress": {
+    "syntheticActors": 230,
+    "median": 0.6999999997206032,
+    "p95": 3
+  },
+  "errors": []
+}

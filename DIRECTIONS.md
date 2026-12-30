@@ -40,15 +40,20 @@ Status is one of: **Standing** (applies from now on), **Open** (to be done once,
 
 Reading (D-18–19, 2026-12-29): generate reusable layered assets and spritesheets, verify real renders, keep the exact backlog and handoff current after each vetted batch, pause only on actual quota or intervention. No changes to gameplay, no overwriting other contributors, no duplicate generation.
 
-| D-21 | Deciding where work goes, and what any worker reads first | One version of the game, not two. The director's is "the de facto main one, and the main one is based around the handoff, cause chat gpt also takes their indicatives from it." The director has "full authority"; working in parallel was the director's choice, not the owner's. Keep `HANDOFF.md` current, because every worker starts from it. | Standing |
+| D-21 | Battle and gate visuals (Dot owns this part) | "Making them 2d but with good animation and artwork and effects"; "For the concept you can definitely go for the generic troops, as long as they're constructed the same way"; "all swordsmen will have those animations, daggers will have others, spears and so on. But for now prove the concept" | Standing |
 
 Reading (D-20, 2026-12-30): Dot checks the shared branch handoff, art backlog and assigned tasks every two hours; publishes verified assigned work and updates the handoff, stays quiet if no new task, and keeps checking even when the backlog is empty. Battle/gate graphics are being considered for a change; await an agreed brief or specific assignment before replacing them.
+
+| D-22 | Deciding where work goes, and what any worker reads first | One version of the game, not two. The director's is "the de facto main one, and the main one is based around the handoff, cause chat gpt also takes their indicatives from it." The director has "full authority"; working in parallel was the director's choice, not the owner's. Keep `HANDOFF.md` current, because every worker starts from it. | Standing |
+
+Reading (D-21, 2026-12-30): build a shared illustrated humanoid skeleton with interchangeable customisation and weapon-family motion sets. Prove a one-weapon generic troop pilot before expanding. Dot owns battle/gate graphics and effects, including test-only visual integration; preserve gameplay mechanics and avoid duplicate work with Claude. D-06 remains valid for other new gameplay features; D-21 supersedes the earlier hold on battle/gate graphics. See `reports/2D combat art and animation brief.md`.
 
 ## Waiting for their moment
 
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
 
 - Skills will get artwork and, later, animation.
+- 2026-12-30, to the director: "go ahead with the battle rework, take into consideration the testing chat gpt is doing for the graphics"
 - 2026-12-30, to the director, as the next thing to do: "first order of business is a detail, expanding the slots for artwork and unique skills. Certain characters, especially bosses should have at least one unique skill. Expanding the items we need a lot more items and mapping where the artwork of all of this goes. If you go and see what chat gpt has completed in terms of artwork, you'll see where we're lacking."
 - 2026-12-30, to the director: "before the battles, we were thinking of changing the art style, so don't spend too long on graphics (that's also the reason why the dungeons have the graphics that they have)"
 - 2026-12-30, said to the director, as thinking and not yet as an order: "I think the different systems can work well if the game has a real incentive for it. Which is why I think the towns will be scratched."
@@ -64,8 +69,9 @@ Things the owner has said that are not work yet. Move one up into the table when
 
 Newest first. One line each: date, what was added or changed, by whom.
 
+- 2026-12-30: D-21 added; owner assigned Dot the 2D rig-based battle and gate artwork, prove concept first. (Dot)
 - 2026-12-30: The owner said "Yes, make it main": main was moved up to the director's branch. (Director)
-- 2026-12-30: D-21 added: one version, the director's is the main one, built around the handoff. (Director)
+- 2026-12-30: D-22 (first written as D-21; renumbered because Dot added a D-21 the same hour): one version, the director's is the main one, built around the handoff. (Director)
 - 2026-12-30: Three ideas from the owner (towns scratched, duels on the gate skeleton with foes that dodge, battles with a strategy phase and simple orders) added under "Waiting for their moment". (Director)
 - 2026-12-30: D-20 added; Dot checks for assigned repository tasks every two hours. (Dot)
 
