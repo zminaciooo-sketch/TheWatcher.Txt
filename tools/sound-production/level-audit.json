@@ -2170,5 +2170,89 @@
     "peak": 0.674,
     "rms": 0.094,
     "decoded_seconds": 0.489
+  },
+  {
+    "clip": "town.village.orchard",
+    "peak": 0.685,
+    "rms": 0.094,
+    "decoded_seconds": 0.853
+  },
+  {
+    "clip": "town.village.sheep",
+    "peak": 0.652,
+    "rms": 0.076,
+    "decoded_seconds": 0.504
+  },
+  {
+    "clip": "town.village.bees",
+    "peak": 0.665,
+    "rms": 0.113,
+    "decoded_seconds": 0.47
+  },
+  {
+    "clip": "town.village.river",
+    "peak": 0.681,
+    "rms": 0.082,
+    "decoded_seconds": 0.739
+  },
+  {
+    "clip": "town.village.charcoal",
+    "peak": 0.688,
+    "rms": 0.241,
+    "decoded_seconds": 1.35
+  },
+  {
+    "clip": "town.village.shrine",
+    "peak": 0.639,
+    "rms": 0.044,
+    "decoded_seconds": 0.483
+  },
+  {
+    "clip": "town.village.horses",
+    "peak": 0.803,
+    "rms": 0.143,
+    "decoded_seconds": 0.826
+  },
+  {
+    "clip": "town.village.hops",
+    "peak": 0.68,
+    "rms": 0.099,
+    "decoded_seconds": 0.62
+  },
+  {
+    "clip": "town.castle.yard",
+    "peak": 0.69,
+    "rms": 0.084,
+    "decoded_seconds": 0.438
+  },
+  {
+    "clip": "town.castle.armoury",
+    "peak": 0.651,
+    "rms": 0.086,
+    "decoded_seconds": 0.503
+  },
+  {
+    "clip": "town.castle.table",
+    "peak": 0.783,
+    "rms": 0.16,
+    "decoded_seconds": 0.673
+  },
+  {
+    "clip": "town.castle.chapel",
+    "peak": 0.66,
+    "rms": 0.06,
+    "decoded_seconds": 0.501
+  },
+  {
+    "clip": "town.castle.stables",
+    "peak": 0.548,
+    "rms": 0.047,
+    "decoded_seconds": 0.411
+  },
+  {
+    "clip": "town.castle.watch",
+    "peak": 0.675,
+    "rms": 0.115,
+    "decoded_seconds": 0.474
   }
 ]

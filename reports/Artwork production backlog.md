@@ -14,6 +14,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 6. Items and relics | 60/60 | 0 |
 | 7. Worn gear | 120/120 | 0 |
 | 8. Town and tavern scene variations | 12/12 | 0 |
+| 9. Village and castle scene variations | 14/14 | 0 |
 
 ## Exact registered filenames
 
@@ -505,8 +506,24 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `scene/town-salt.jpg`
 - [x] `scene/town-smith.jpg`
 
+### 9. Village and castle scene variations
+- [x] `scene/castle-armoury.jpg`
+- [x] `scene/castle-chapel.jpg`
+- [x] `scene/castle-stables.jpg`
+- [x] `scene/castle-table.jpg`
+- [x] `scene/castle-watch.jpg`
+- [x] `scene/castle-yard.jpg`
+- [x] `scene/village-bees.jpg`
+- [x] `scene/village-charcoal.jpg`
+- [x] `scene/village-hops.jpg`
+- [x] `scene/village-horses.jpg`
+- [x] `scene/village-orchard.jpg`
+- [x] `scene/village-river.jpg`
+- [x] `scene/village-sheep.jpg`
+- [x] `scene/village-shrine.jpg`
+
 ## Deferred or unregistered work
-- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8.
+- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8, villages/castles in batch 9.
 - Victory, defeat and captive banners: reserved; do not generate unless used.
 - Element and synergy icon slots are reserved, not currently shown; see Art slots.md.
 - Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications.

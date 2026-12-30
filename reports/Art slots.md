@@ -315,9 +315,9 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 | `gate/pair-reaper.png` | Pairing: Reaping. Blows hit twice as hard against anything under a third of its health | `skill/exec.png` | illustrated |
 | `gate/pair-bulwark.png` | Pairing: Bulwark. When you are hurt, the blow bursts back at everything near you | `gate/pair-bulwark.png` | illustrated |
 
-## Town and tavern scenes (assigned optional variations)
+## Location scenes (towns, taverns, villages, castles)
 
-1200 × 450 JPG, consistent with the existing scene/town and scene/tavern illustrations. Runtime falls back to the original generic scenes when missing. These newly assigned slots are counted separately from 288 skill/item/worn slots.
+1200 × 450 JPG, consistent with the existing scene/town and scene/tavern illustrations. Cycles 69–70 exposed eight village livelihoods and six castle identities. Each route uses its native stable key, with generic fallback if missing or the location is raided/hostile. These newly assigned slots are counted separately from 288 skill/item/worn slots.
 
 | File | Scene brief | Drawn |
 |---|---|---|
@@ -333,8 +333,22 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 | `scene/tavern-quiet.jpg` | Low voices, high-backed settles, and a pot of something that has been on the fire since last winter. | yes |
 | `scene/tavern-sharp.jpg` | Clean tables, quick eyes, and a board by the hearth with a knife stuck in the middle of it. | yes |
 | `scene/tavern-old.jpg` | Smoke-black beams and a corner by the fire that belongs to whoever has the longest story. | yes |
+| `scene/village-orchard.jpg` | Apple trees right up to the doors, and a press that has not been dry since harvest. | yes |
+| `scene/village-sheep.jpg` | Dry-stone walls, more sheep than people, and dogs that watch you the whole way in. | yes |
+| `scene/village-bees.jpg` | Straw hives along every south wall. The honey is famous and so is the mead. | yes |
+| `scene/village-river.jpg` | Eel traps and flat boats. The smokehouse is the biggest building in the place. | yes |
+| `scene/village-charcoal.jpg` | Stacks smouldering in the trees and a whole village with soot to the elbows. | yes |
+| `scene/village-shrine.jpg` | A stone older than the village with fresh flowers on it every morning. | yes |
+| `scene/village-horses.jpg` | Paddocks, a farrier, and children who ride before they walk. | yes |
+| `scene/village-hops.jpg` | Poles in rows up the hillside and a brewhouse that scents the whole valley. | yes |
+| `scene/castle-yard.jpg` | The yard is never empty. Somebody is always being knocked down in it, and somebody else is always laughing. | yes |
+| `scene/castle-armoury.jpg` | The armourer here will tell you what is wrong with your company's kit before you have dismounted. | yes |
+| `scene/castle-table.jpg` | The hall keeps an open table, and a seat at it says a good deal about where you stand. | yes |
+| `scene/castle-chapel.jpg` | A chapel is cut into the rock under the keep, cold in summer and quiet always. | yes |
+| `scene/castle-stables.jpg` | The stables are finer than the hall, and the grooms know it. | yes |
+| `scene/castle-watch.jpg` | From the watchtower you can see two days' ride in every direction, and the watch misses nothing. | yes |
 
-**12/12 location scene variations drawn.**
+**26/26 location scene variations drawn.**
 
 ## In battle
 

@@ -1,7 +1,7 @@
 {
   "load": {
-    "files": 362,
-    "ready": 362,
+    "files": 376,
+    "ready": 376,
     "pending": 0,
     "failed": [],
     "voices": 0,
@@ -14,7 +14,7 @@
     "takes": {},
     "errors": 0,
     "maxDecodes": 4,
-    "decodedBytes": 30684544,
+    "decodedBytes": 31808560,
     "decodeBudget": 41943040
   },
   "initial": {
@@ -148,7 +148,7 @@
       "c_farmer": "sig-rush",
       "c_any": "sig-rush"
     },
-    "gender": "m"
+    "gender": "f"
   },
   "direct": {
     "weapons": [
@@ -1562,7 +1562,7 @@
     "warnings": 8
   },
   "hurt": {
-    "v": "male-hurt",
+    "v": "female-hurt",
     "played": true
   },
   "synergyGate": {
@@ -1607,7 +1607,7 @@
   },
   "parity": {
     "a": {
-      "hp": 9990.57,
+      "hp": 9990.685,
       "calls": 1,
       "fx": [
         [
@@ -1618,7 +1618,7 @@
       ]
     },
     "b": {
-      "hp": 9990.57,
+      "hp": 9990.685,
       "calls": 1,
       "fx": [
         [
@@ -1647,8 +1647,8 @@
     "played": true
   },
   "stress": {
-    "files": 362,
-    "ready": 362,
+    "files": 376,
+    "ready": 376,
     "pending": 0,
     "failed": [],
     "voices": 7,
@@ -1662,7 +1662,7 @@
       "horn": 2,
       "dagger-swing": 3,
       "sword-swing": 3,
-      "male-effort": 9,
+      "female-effort": 8,
       "hit": 19,
       "fan": 1,
       "spear-swing": 4,
@@ -1684,7 +1684,7 @@
       "chaos": 1,
       "sig-area": 3,
       "hurt": 5,
-      "male-hurt": 4,
+      "female-hurt": 4,
       "beast.gate.grunt": 1,
       "beast.gate.fast": 1,
       "beast.gate.brute": 1,
@@ -1693,6 +1693,7 @@
       "beast.gate.elite": 1,
       "sword": 2,
       "coin": 1,
+      "male-effort": 1,
       "monster": 1
     },
     "slots": {
@@ -1701,7 +1702,7 @@
       "gate.open": 1,
       "swing.twin-daggers": 3,
       "swing.saber": 2,
-      "voice.m.effort": 8,
+      "voice.f.effort": 8,
       "hit": 19,
       "swing.longsword": 1,
       "swing.iron-fan": 1,
@@ -1728,7 +1729,7 @@
       "gate.lord": 1,
       "sig.area.shatter": 1,
       "hurt": 5,
-      "voice.m.hurt": 4,
+      "voice.f.hurt": 4,
       "syn.light+poison": 1,
       "beast.gate.grunt": 1,
       "beast.gate.fast": 1,
@@ -1742,8 +1743,8 @@
       "sword": 1,
       "ice": 1,
       "coin": 1,
-      "monster": 1,
-      "male-effort": 1
+      "male-effort": 1,
+      "monster": 1
     },
     "takes": {
       "tap-1.ogg": 2,
@@ -1753,28 +1754,28 @@
       "swing.twin-daggers-1.ogg": 2,
       "swing.twin-daggers-2.ogg": 1,
       "swing.saber-1.ogg": 1,
-      "male-effort-1.ogg": 2,
+      "female-effort-1.ogg": 1,
       "maul-1.ogg": 19,
       "swing.longsword-1.ogg": 1,
-      "male-effort-2.ogg": 1,
+      "female-effort-2.ogg": 1,
       "swing.iron-fan-1.ogg": 1,
       "swing.spear-1.ogg": 1,
-      "male-effort-3.ogg": 1,
+      "female-effort-3.ogg": 1,
       "swing.glaive-1.ogg": 1,
       "swing.war-bow-1.ogg": 1,
-      "male-effort-4.ogg": 1,
+      "female-effort-4.ogg": 1,
       "swing.staff-1.ogg": 1,
       "swing.war-hammer-1.ogg": 1,
-      "male-effort-5.ogg": 1,
+      "female-effort-5.ogg": 1,
       "swing.halberd-1.ogg": 1,
       "swing.rapier-1.ogg": 1,
-      "male-effort-6.ogg": 1,
+      "female-effort-6.ogg": 1,
       "swing.crossbow-1.ogg": 1,
       "swing.throwing-knives-1.ogg": 1,
-      "male-effort-7.ogg": 1,
+      "female-effort-7.ogg": 1,
       "swing.wand-1.ogg": 1,
       "swing.greataxe-1.ogg": 1,
-      "male-effort-8.ogg": 1,
+      "female-effort-8.ogg": 1,
       "swing.chain-whip-1.ogg": 1,
       "skill.fire.ember.ogg": 1,
       "skill.light.storm.ogg": 1,
@@ -1787,18 +1788,18 @@
       "gate.lord.ogg": 1,
       "sig.area.shatter.ogg": 1,
       "thud-1.ogg": 3,
-      "male-hurt-1.ogg": 1,
+      "female-hurt-1.ogg": 1,
       "syn.light+poison.ogg": 1,
       "beast.gate.grunt-1.ogg": 1,
       "thud-2.ogg": 2,
-      "male-hurt-2.ogg": 1,
+      "female-hurt-2.ogg": 1,
       "beast.gate.fast-1.ogg": 1,
       "beast.gate.brute-1.ogg": 1,
-      "male-hurt-3.ogg": 1,
+      "female-hurt-3.ogg": 1,
       "beast.gate.spit-1.ogg": 1,
       "beast.gate.dash-1.ogg": 1,
       "beast.gate.elite-1.ogg": 1,
-      "male-hurt-4.ogg": 1,
+      "female-hurt-4.ogg": 1,
       "swing.saber-2.ogg": 1,
       "wpn.inf.sword-1.ogg": 1,
       "crossbow-1.ogg": 1,
@@ -1806,20 +1807,21 @@
       "sword-1.ogg": 1,
       "ice-1.ogg": 1,
       "coin-1.ogg": 1,
+      "male-effort-1.ogg": 1,
       "monster-1.ogg": 1
     },
     "errors": 0,
     "maxDecodes": 4,
-    "decodedBytes": 30684544,
+    "decodedBytes": 31808560,
     "decodeBudget": 41943040
   },
   "cache": {
-    "n": 362,
+    "n": 376,
     "controlled": true
   },
   "offline": {
-    "files": 362,
-    "ready": 362,
+    "files": 376,
+    "ready": 376,
     "pending": 0,
     "failed": [],
     "voices": 0,
@@ -1832,7 +1834,7 @@
     "takes": {},
     "errors": 0,
     "maxDecodes": 4,
-    "decodedBytes": 30684544,
+    "decodedBytes": 31808560,
     "decodeBudget": 41943040
   },
   "offlinePlay": true,

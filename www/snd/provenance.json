@@ -1561,6 +1561,46 @@
       "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/giant/giant1.wav",
       "license": "CC0-1.0",
       "sha256": "e9aeb6012c03fb426019f8d485d0da8a6aaf2e46499acd3636afe05966cd752e"
+    },
+    "k:rpg-audio_creak2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/creak2.ogg",
+      "source_file": "audio/rpg-audio/creak2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a"
+    },
+    "k:rpg-audio_metalPot2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/metalPot2.ogg",
+      "source_file": "audio/rpg-audio/metalPot2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "8e1f820d217d380fde10e969d109db34303e3f4d11c3951926eddef813d04ae2"
+    },
+    "k:rpg-audio_creak1": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/creak1.ogg",
+      "source_file": "audio/rpg-audio/creak1.ogg",
+      "license": "CC0-1.0",
+      "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e"
+    },
+    "k:rpg-audio_metalPot3": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/metalPot3.ogg",
+      "source_file": "audio/rpg-audio/metalPot3.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d306e5b848f6843332d0ca19f8f7dfe5796aeb56d8273902b085df463273f1dc"
+    },
+    "k:rpg-audio_beltHandle2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/beltHandle2.ogg",
+      "source_file": "audio/rpg-audio/beltHandle2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "f3b692d5c83263c25bce779805b212dbab515d18a603c695fc6a1e8650cf5366"
     }
   },
   "clips": {
@@ -9223,6 +9263,314 @@
           1,
           0,
           0.87,
+          false
+        ]
+      ]
+    },
+    "town.village.orchard": {
+      "file": "town.village.orchard.ogg",
+      "duration": 0.857,
+      "bytes": 9833,
+      "sha256": "91f7337b7c15f9f35b89d12f6e4bd4edac5055e7eeeb8c95612baf2d26da0e99",
+      "layers": [
+        [
+          "k:rpg-audio_creak2",
+          0.88,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_003",
+          0.7,
+          0.2,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.sheep": {
+      "file": "town.village.sheep.ogg",
+      "duration": 0.508,
+      "bytes": 7433,
+      "sha256": "a46374103d64b240ea2bc569eb5269b341533f47be66a6145243528be7e55116",
+      "layers": [
+        [
+          "k:rpg-audio_cloth3",
+          0.88,
+          0,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_footstep_grass_002",
+          0.7,
+          0.14,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.bees": {
+      "file": "town.village.bees.ogg",
+      "duration": 0.44,
+      "bytes": 7720,
+      "sha256": "f705903001a302b9655b7d569b02c203c5cdb072438da9f78f134a65f33170c9",
+      "layers": [
+        [
+          "rpg:inventory/bottle.wav",
+          0.88,
+          0,
+          0.91,
+          false
+        ],
+        [
+          "rpg:inventory/bubble2.wav",
+          0.7,
+          0.1,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.river": {
+      "file": "town.village.river.ogg",
+      "duration": 0.743,
+      "bytes": 10506,
+      "sha256": "0571cf0f81f33b09eb57edc22f76fc11865d87ed965f6cfec7743b4399ae20ad",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_light_002",
+          0.88,
+          0,
+          0.73,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.7,
+          0.13,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.charcoal": {
+      "file": "town.village.charcoal.ogg",
+      "duration": 1.35,
+      "bytes": 14273,
+      "sha256": "7ad606afee50c7762fd503916e23c0064bced02f3157038fd0c7d331a43f64ad",
+      "layers": [
+        [
+          "fs:fire",
+          0.88,
+          0,
+          1.45,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_light_001",
+          0.7,
+          0.1,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.shrine": {
+      "file": "town.village.shrine.ogg",
+      "duration": 0.487,
+      "bytes": 7421,
+      "sha256": "73bed9b038a3a7932871522d27a01c04d17806f1dd160b01a2a72ccd7b09ccc8",
+      "layers": [
+        [
+          "rpg:inventory/beads.wav",
+          0.88,
+          0,
+          1.08,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.7,
+          0.12,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.horses": {
+      "file": "town.village.horses.ogg",
+      "duration": 0.83,
+      "bytes": 10053,
+      "sha256": "438aa9068b83c6a502a4803c08251be9b36fe25fc9bac8a11db86b60be3e3a78",
+      "layers": [
+        [
+          "k:rpg-audio_metalPot2",
+          0.88,
+          0,
+          0.8,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_002",
+          0.7,
+          0.09,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.village.hops": {
+      "file": "town.village.hops.ogg",
+      "duration": 0.624,
+      "bytes": 8188,
+      "sha256": "c56b76005c062abbbb7eae46262bc92d863179781e106da9fa94201c93c3f452",
+      "layers": [
+        [
+          "k:rpg-audio_creak1",
+          0.88,
+          0,
+          0.91,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.7,
+          0.15,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.castle.yard": {
+      "file": "town.castle.yard.ogg",
+      "duration": 0.442,
+      "bytes": 7021,
+      "sha256": "c6cf8e7e9d3fa392423d6dba7b42e8e0d55d53e4889c49b803c798ab4dd80ed9",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.88,
+          0,
+          1.03,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_001",
+          0.7,
+          0.1,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.castle.armoury": {
+      "file": "town.castle.armoury.ogg",
+      "duration": 0.507,
+      "bytes": 7500,
+      "sha256": "ce5de1ef247c9d9ad2ce8468204651a73a7b6ded10cb78a41491242aa488aee4",
+      "layers": [
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.88,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_002",
+          0.7,
+          0.13,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.castle.table": {
+      "file": "town.castle.table.ogg",
+      "duration": 0.677,
+      "bytes": 9731,
+      "sha256": "d457aba76b044d13cb3498a73b4e6c0d15bbf92b9852fc47fc033af7f3d52c95",
+      "layers": [
+        [
+          "k:rpg-audio_metalPot3",
+          0.88,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "rpg:inventory/wood-small.wav",
+          0.7,
+          0.17,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.castle.chapel": {
+      "file": "town.castle.chapel.ogg",
+      "duration": 0.505,
+      "bytes": 7406,
+      "sha256": "0ab41123b31aa5e121b70656fd027d5f36a2b3827d325aeda7dd776b89d98d5f",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_004",
+          0.88,
+          0,
+          0.84,
+          false
+        ],
+        [
+          "rpg:inventory/beads.wav",
+          0.7,
+          0.21,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.castle.stables": {
+      "file": "town.castle.stables.ogg",
+      "duration": 0.415,
+      "bytes": 7344,
+      "sha256": "8bd22ceabc91fd33a8ea05d7cab72491c27e40e2628f03c513c99b31a1487482",
+      "layers": [
+        [
+          "k:rpg-audio_beltHandle2",
+          0.88,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_002",
+          0.7,
+          0.15,
+          1.02,
+          false
+        ]
+      ]
+    },
+    "town.castle.watch": {
+      "file": "town.castle.watch.ogg",
+      "duration": 0.442,
+      "bytes": 6935,
+      "sha256": "6863fcd8f919ebd8a94ff138f2878726be8a409b0e2c5e881ff37ec8f18463c5",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_concrete_002",
+          0.88,
+          0,
+          0.92,
+          false
+        ],
+        [
+          "k:rpg-audio_creak3",
+          0.7,
+          0.13,
+          1.02,
           false
         ]
       ]

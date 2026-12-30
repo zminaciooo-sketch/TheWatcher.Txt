@@ -27,6 +27,7 @@ for match in re.finditer(r'^\| `((?:skill|item|fit|wpn|trk)/[^ `]+\.png)` \|',sl
  elif f.startswith('item/'):add('6. Items and relics',[f])
  else:add('7. Worn gear',[f'part/v2/{s}/{f}' for s in 'mf'])
 for match in re.finditer(r'^\| `(scene/(?:town|tavern)-[^ `]+\.jpg)` \|',slots,re.M):add('8. Town and tavern scene variations',[match.group(1)])
+for match in re.finditer(r'^\| `(scene/(?:village|castle)-[^ `]+\.jpg)` \|',slots,re.M):add('9. Village and castle scene variations',[match.group(1)])
 seen=set()
 md=['# Artwork production backlog','','Source of truth: latest HANDOFF.md, ART.md, reports/Portrait art brief.md, and generated reports/Art slots.md. Run this after rebuilding the manifest. Existing-file status is not a new artistic approval; review all new assets before checking them in.','','Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item/worn art by coverage and current handoff priorities. No duplicate generation, no renderer/gameplay changes without need.','','| Batch | Files present | Remaining |','|---|---:|---:|']
 for g,ss in groups.items():
@@ -38,6 +39,6 @@ for g,ss in groups.items():
  md.append('### '+g)
  for f in sorted(ss):md.append(f'- [{"x" if f in manifest else " "}] `{f}`')
  md.append('')
-md+=['## Deferred or unregistered work','- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8.','- Victory, defeat and captive banners: reserved; do not generate unless used.','- Element and synergy icon slots are reserved, not currently shown; see Art slots.md.','- Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications.','- Optional tint masks beyond required iris and cloth pairs depend on the chosen art and renderer.','']
+md+=['## Deferred or unregistered work','- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8, villages/castles in batch 9.','- Victory, defeat and captive banners: reserved; do not generate unless used.','- Element and synergy icon slots are reserved, not currently shown; see Art slots.md.','- Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications.','- Optional tint masks beyond required iris and cloth pairs depend on the chosen art and renderer.','']
 (root/'reports/Artwork production backlog.md').write_text('\n'.join(md))
 print('Registered requirements:',len(seen),'present',len(seen&manifest))
