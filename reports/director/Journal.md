@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 12, 30 December 2026: a play log that stays on the phone
+
+**What I did.** The game now keeps a small count of how it is actually played: minutes per day and how often it was opened, how each of the last sixty gates ended (closed, fell, left; time, level, which gifts and pairings), and for every gift how often it was offered and how often taken. It is under Menu, "Play log", as plain lines with "Copy as text" and "Clear the log". It lives in the app's own storage on the device. Nothing is sent anywhere, there is no account and no server, and an automatic check now fails if that file ever gains a way to reach the network.
+
+**Why.** Every balance number so far comes from a stand-in that plays by a fixed list. The research on tuning upgrade pools (R12) is that you find false choices by counting offers and picks from real play, and the research on sessions (R1) wants to know how long people actually sit with it. This is the smallest honest way to get that: the owner plays, opens the log, and pastes it to whoever is tuning. It is for making the game play better and for nothing else.
+
+**Measured.** All automatic checks pass, three new. Android run 52644952822 (cycles 10 and 11) succeeded.
+
+**Departed from.** Nothing.
+
+**What to try.** Play a few gates over a day or two, then Menu, Play log, Copy as text, and paste it into a message to the session that is tuning the game. The lines marked "nearly always taken" or "nearly never taken" are the ones to fix.
+
+**Not done or not sure.** It counts gates only; battles, towns and the opening are not in it yet. Time is counted while the app is in front, so a phone left on a table counts.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** Item 11: comfort and accessibility settings (text size, reduced motion, haptics strength, left-handed stick, colour-safe enemy shapes are already in).
+
 ## Cycle 11, 30 December 2026: builds in a gate
 
 **What I did.** Three changes to the gifts you choose from at each level in a gate.

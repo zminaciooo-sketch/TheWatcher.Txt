@@ -300,6 +300,15 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    UI.sheets=[];draw();o.read=tidList(true).length===0&&!document.querySelector('#mvhud .tid')&&tidList(false).length>=1;o.log=SH.log({})[1].includes('data-x="tidings"')}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
  if(!(td.quiet&&td.one&&td.chip&&td.page&&td.read&&td.log))console.log(JSON.stringify(td));check(td.quiet&&td.one,'news is kept only of people you know, and not of what you did yourself');check(td.chip&&td.page&&td.read&&td.log,'the map says there is word of someone, the page shows it, and reading it clears the chip');
 
+ console.log('Play log');
+ const pl=await page.evaluate(()=>{const o={};try{const p=S.p,m=me();A.plclear();for(const k of['result','scene','boon','cpick','battle'])p[k]=null;UI.sheets=[];p.run=null;m.hp=m.mhp;p.gates=[{rank:0,reg:m.loc,rooms:3,red:false}];
+   SV.bot=true;A.gate(0);SV.picks=null;SV.phase='run';svOffer();o.botQuiet=Object.keys(plLoad().gifts).length===0;SV.bot=false;SV.up={};SV.picks=null;SV.phase='run';svOffer();const shown=SV.picks.slice();svAct('reroll');const two=SV.picks.slice();svAct('pick:'+two[0]);
+   const G=plLoad().gifts;o.count=shown.every(k=>G[k].off===1&&G[k].take===0)&&G[two[0]].take===1&&two.every(k=>G[k].off===1)&&PL.rr===1;SV.P.inv=0;svHurt(1e9);A.surv('end');const g=PL.gates.at(-1);o.gate=PL.gates.length===1&&g.end==='fell'&&g.rank===0&&g.up[two[0]]===1;
+   o.stored=JSON.parse(localStorage.getItem('ww-playlog')).gates.length===1;p.result=null;A.sheet('menu');o.menu=!!document.querySelector('[data-a="sheet"][data-x="playlog"]');A.sheet('playlog');const t=document.querySelector('.sheet pre')?.textContent||'';o.page=t.includes('1 fell')&&t.includes('Kept on this device only')&&t.includes(SVU[two[0]][0]);
+   A.plclear();o.clear=PL.gates.length===0&&Object.keys(PL.gifts).length===0;UI.sheets=[];draw()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{SV.bot=false;if(SV.on)svClose()}return o});
+ if(!(pl.botQuiet&&pl.count&&pl.gate&&pl.stored&&pl.menu&&pl.page&&pl.clear))console.log(JSON.stringify(pl));check(pl.botQuiet&&pl.count&&pl.gate&&pl.stored,'the play log counts gifts offered and taken and how each gate ended, for a person and not the stand-in');check(pl.menu&&pl.page&&pl.clear,'it can be read from the menu, and cleared');
+ const net=await page.evaluate(()=>{const src=[...document.scripts].map(s=>s.src).find(s=>s.endsWith('playlog.js'));return fetch(src).then(r=>r.text()).then(t=>!/fetch\(|XMLHttpRequest|sendBeacon|WebSocket|https?:\/\//.test(t))});check(net,'the play log has no way to send anything anywhere');
+
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
 

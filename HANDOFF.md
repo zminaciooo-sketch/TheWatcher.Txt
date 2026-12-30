@@ -502,3 +502,11 @@ All in `www/surv.js`.
 - The stand-in takes a pairing whenever one is offered; `window.SV_BOTPREF` replaces its order of preference.
 - `tools/gift-table.js` plays gates favouring each gift in turn and prints wins, lowest health, how long the lord lasted and kills. `tools/gate-sim.js` now prints pairings taken after the gifts.
 - Smoke: the "Gifts in a gate" block.
+
+### Play log, on the device only (cycle 12)
+
+`www/playlog.js` (loaded after `tidings.js`) keeps counts of real play in one `localStorage` entry, `ww-playlog` (`PL`): minutes and openings per day (last 30 days), the last 60 gates (rank, strength, how it ended, time, level, gifts, pairings), per-gift offered and taken counts, re-offers used, lives begun. The stand-in (`SV.bot`) is never counted. Nothing is sent anywhere, and a smoke check fails if the file ever gains a network call.
+
+- Menu has "Play log", which opens `SH.playlog`: the log as plain lines (`plText()`), "Copy as text" and "Clear the log". Gifts taken 80% or more, or 10% or less, of at least eight offers are flagged.
+- It wraps `svTake`, `svAct`, `svEnd`, `A.begin` and `SH.menu`.
+- The log is separate from saves and from `META`, so it survives deleting a world and is not inside a save code.
