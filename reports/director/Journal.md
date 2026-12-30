@@ -28,7 +28,7 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 
 **Measured.** Stand-in, eight fights each: against a foe of equal strength a duel lasts about 46 seconds (34 at 0.7 times your strength, 65 at 1.4); with bow and spear 48 and 52. The stand-in wins every one because it never gets hit, so how hard this is for a person I do not know. All automatic checks pass, seven new.
 
-**Also.** The owner said: one version of the game, mine is the main one (D-20); bigger battles, towns kept as a page but each different, and art style may change so do not spend long on graphics. All in DIRECTIONS.md in their words. I looked at the artwork: every one of the 171 registered skill and item slots is drawn. What is missing is slots.
+**Also.** The owner said: one version of the game, mine is the main one (D-21); bigger battles, towns kept as a page but each different, and art style may change so do not spend long on graphics. All in DIRECTIONS.md in their words. I looked at the artwork: every one of the 171 registered skill and item slots is drawn. What is missing is slots.
 
 **What to try.** Spar with someone (no reason needed). Can you feel the band? Is the foe's slipping readable or annoying?
 

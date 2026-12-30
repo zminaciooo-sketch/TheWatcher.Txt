@@ -451,9 +451,14 @@ Final 22 worn armour layers installed in `www/art/part/v2/{m,f}/fit/`: leathers,
 
 **343/343 registered artwork files present; zero outstanding in this backlog** (172 portrait layers, 54 skill icons, 39 inventory/relic icons, 78 worn equipment layers). `reports/Art slots.md` is 171/171 drawn and `reports/Artwork production backlog.md` has no missing files. Original art source atlases and repeatable extraction/QA scripts remain under `tools/art-production/`; only integrated sprites ship in `www/art/`. Existing title, active scenes, map icons, troop cards and battle grounds were already shipped. Reserved victory/defeat/captive banners, unused element/synergy emblems and unregistered world/gate/cast features remain deferred as described in the backlog, not missing required slots. Claude should continue gameplay development on the shared branch; if new actual slots are registered, update the backlog rather than silently marking them covered. No additional credits purchased.
 
+
+## Ongoing Dot task coordination (30 December 2026)
+
+Owner directive D-20: Dot checks this repository every two hours for tasks meant for it, even when the artwork backlog is empty. Put specific artwork/visual tasks and their acceptance criteria in the handoff or a clearly assigned issue; register any new asset slots in the relevant art backlog. Dot will commit reviewed work and keep this handoff current. The owner is considering changing battle and gate graphics; no replacement art assets are yet registered or approved for that redesign. Agree on visuals and renderer requirements before mass production, to avoid wasted artwork. At the initial check the registered artwork backlog was complete and no open GitHub issues were found.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
-A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.
+**Since 30 December 2026 this is the main version of the game (D-21): `main` is kept equal to `claude/director-vision`, and every worker should start from `main`.** The director's research, reasons and plan are in `reports/director/`: start with the "State of the game" at the top of `Journal.md`, then `Vision.md`. The director merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle so artwork and fixes made there arrive on `main`.
 
 ### Gate shape (cycle 3)
 
