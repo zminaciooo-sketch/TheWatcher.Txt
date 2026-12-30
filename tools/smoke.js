@@ -470,6 +470,11 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   check(cs.two&&cs.line&&cs.offer&&cs.open&&cs.once&&cs.shut&&!cs.err,'two castles read differently, each has one thing to do once a week, and a faction that hunts you shuts its gate')
   const hn=await page.evaluate(()=>[hueName('#34303c'),hueName('#cfd6e6'),hueName('#c0392b'),hueName('#5a3826')].join(','))
   check(hn==='black,white,red,brown','near-black hair is called black and pale hair white, as the portrait shows them: '+hn)
+  console.log('A first job')
+  const fj=await page.evaluate(()=>{const p=S.p,m=me(),cp=S.camp,keep={q:p.quests,tier:p.tier,tr:p.tr,nq:p.n.quests,in:cp.pp.in,tips:META.set.tips,sc:p.scene,rs:p.result},o={};try{p.scene=null;p.result=null;p.tier=1;let low=100;for(let i=0;i<12;i++){genQuests();low=Math.min(low,questOdds(p.quests[0]))}o.low=low;o.simple=p.quests[0].hard===0;
+    const T=campSites().find(s=>s.kind==='town');cp.pp.in=T.id;p.tr=[];p.n.quests=0;META.set.tips=true;const a=SH.site({k:'site',id:T.id})[1];p.n.quests=1;const b2=SH.site({k:'site',id:T.id})[1];o.word=a.includes('New here?')&&!b2.includes('New here?')}catch(e){o.err=String(e)}finally{p.quests=keep.q;p.tier=keep.tier;p.tr=keep.tr;p.n.quests=keep.nq;cp.pp.in=keep.in;META.set.tips=keep.tips;p.scene=keep.sc;p.result=keep.rs}return o})
+  if(!(fj.low>=60&&fj.simple&&fj.word&&!fj.err))console.log(JSON.stringify(fj))
+  check(fj.low>=60&&fj.simple&&fj.word&&!fj.err,'in the first tier the Simple posting suits the reader, and a new life is told where to start until its first job is done')
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

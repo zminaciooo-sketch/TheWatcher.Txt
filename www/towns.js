@@ -159,6 +159,10 @@ A.cas=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='
   t=L.length?'The watch has seen: '+L.map(q=>`${q.name||'a band'}, about ${stN(q.tr)}, to the ${dir(q)}`).join('; ')+'.':'The watch has seen nothing on the roads worth the telling.'}
  sfx(kind==='up'?'coin':'bad');note(t,kind);UI.toast(t);keepSheet()};
 
+/* ---------- a word at the town gate for a new life (cycle 72) ---------- */
+siteRule(function siteNewHere(sh,r){const s=site(sh.id),p=S.p;if(!s||s.kind!=='town'||(sh.t&&sh.t!=='')||!r||typeof r[1]!=='string'||META.set.tips===false||p.tier>1||p.tr.length||p.n.quests||p.jobSeen)return r;
+ const i=r[1].indexOf('<p>');if(i<0)return r;r[1]=r[1].slice(0,i)+'<p class="newhere"><strong>New here?</strong> The job board pays, and its first posting suits you. The tavern hires swords. The market feeds them.</p>'+r[1].slice(i);return r});
+
 const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x=>Math.round(clamp(x,5,90)),
  outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10))},
  outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},

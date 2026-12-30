@@ -306,3 +306,8 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 
 `hueName` (`core.js`): near-black with little colour is "black" (`l<.24&&s<.3`), and a very pale tint is "white" (`l>.8&&s<.4`), so `lookText` agrees with the portrait. Smoke checks four colours.
 
+### A first job, and a word at the gate (cycle 72)
+
+- `genQuests` (`player.js`): at tier 1 the first (Simple) posting is moved to one whose stat is the character's best (luck left out). Later tiers draw as before.
+- `siteRule(function siteNewHere…)` (`towns.js`): one `<p class="newhere">` line at the top of a town's main page while `tier===1`, no company, `p.n.quests===0`, and tips are on.
+

@@ -32,6 +32,21 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 72, 30 December 2026: a first job that works, and a word at the town gate
+
+All three automatic runs for the last version (35e6f24) were green.
+
+**The first job.** A job's chance comes from one stat. The three postings were drawn at random, so a new character usually got three jobs in stats they are ordinary at. Now, in the first tier only, the posting marked Simple is drawn from the reader's best stat. In five new worlds the Simple posting read 91%, 95%, 95%, 84%, 95% (it was 47% in the world I saw last cycle). The other two are untouched and still read 15% to 42%. I took the job in a town: "Quest complete. Gold +55, Food +10, Fame +5, Wit +2", five days gone.
+
+**The word at the gate.** A new life with no company and no job done sees one line at the top of any town page: "New here? The job board pays, and its first posting suits you. The tavern hires swords. The market feeds them." It goes once a job is done or a soldier hired, and it honours the tips setting. I looked at the picture; it fits in one line at phone size.
+
+**Doubts.**
+- All five new characters had Wit as their best stat, so every first job was a Wit job. That is how the default character is made, not something I changed, but it means the first job is always of the same family.
+- 91 to 95% may be too safe; a beginner's first job is now nearly a gift. I would rather that than three coin tosses, but it is a judgement.
+- 55 gold for the first job is more than half the starting purse. Not changed.
+
+**Not done.** The empty lord's hall in a town nobody holds; monsters on the odds card.
+
 ## Cycle 71, 30 December 2026: the rest of a first visit, and what would make someone stop
 
 All three automatic runs for the last version (fba2d2a) were green.
