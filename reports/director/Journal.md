@@ -32,6 +32,27 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 105, 30 December 2026: a person's page
+
+Both automatic runs for the last version (a6c73eb, journal only) were green.
+
+**Why.** People are a large part of the first hour and I had not read their page as a newcomer on a phone held sideways.
+
+**What I found** (a new life, day 1, the nearest person, 800 by 360):
+- The page is rich and well written: who they are, a line of their story, "You do not know him well enough to have heard more. Ask about his life when you are closer", the people in their life, what they want, "Feels 0 toward you".
+- The things you can do (Talk, Help for 30 gold, Give a gift, Spar, Invite to party, Ask to learn) start 764 points down, more than two screens of scrolling.
+- Talk opens a card with the person's line and four ways to answer. A wrong answer says what it cost: "Bond with Jaeho Kwon −7".
+- Invite to party, refused, says why: "Jaeho is not ready to follow someone he would have to carry".
+- Give a gift is greyed with no reason when the bag holds no gift.
+
+**Fixed.** On a short screen the person's page now keeps a row in sight at the bottom: "Talk", "Invite to party", and "Give a gift" when you carry one. A tall phone does not get the row; the buttons there are reached as before.
+
+**Doubts and not done.**
+- Whether anyone can be persuaded to join on day 1 is not answered. The nearest person was rank S and refused; I did not try others or read what the invitation needs.
+- Help and Spar were not pressed.
+- The greyed gift button still does not say "you carry no gift".
+- "Edit everything" sits beside "Follow" on every person's page. It looks like a maker's tool left in the player's view; I have not checked what it does or whether it is meant to be there.
+
 ## Cycle 104, 30 December 2026: the first duel, with figures for the owner
 
 All automatic runs for the last version (bf55ef7) were green. No game code changed this cycle.

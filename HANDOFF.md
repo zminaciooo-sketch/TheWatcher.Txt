@@ -442,3 +442,7 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `duel.js` step wrapper: a second hint at 6 s ("Red on the ground is their blow coming…"), shown in a life's first three duels (`S.p.flags.dlTip`).
 - Measured: on Tower floor 1 and in the pit, a first-rank hero who holds the band but never steps off an attack falls 6 of 6 in 16 to 22 s. Numbers left for the owner.
 
+### Cycle 105
+
+- `ui.js` `SH.char`: ends with `<div class="pin pinonly">` (Talk, Invite to party, Give a gift when carried) when the hero can act. `index.html`: `.pinonly{display:none}` by default; the compact-landscape `.sheet .pin` rule shows it, sticky at the bottom.
+
