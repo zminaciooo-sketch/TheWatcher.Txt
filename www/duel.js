@@ -29,8 +29,8 @@ function dlFinish(how){const d=SV.duel;if(!d)return;const P=SV.P,win=how==='win'
 /* a duel to the end needs a reason: your honour, someone's hand, or nothing left between you */
 function dlReason(c){const m=me(),p=S.p;if(!c||!m||c.age<18)return null;const mine=rel(m,c).v,theirs=rel(c,m).v,first=c.name.split(' ')[0];
  const kin=(p.fam||[]).map(C).find(f=>f&&f.alive&&rel(f,c).v<=-50);if(theirs<=-35)return{k:'honour',label:'Duel for your honour',why:`${first} speaks of you with contempt, and people have heard it`,line:'for your honour'};
- if(kin)return{k:'honour',label:"Duel for your family's honour",why:`${first} has wronged ${kin.name.split(' ')[0]}`,line:`for what was done to ${kin.name.split(' ')[0]}`};
- const x=Object.keys(c.rel).map(C).find(x=>x&&x.alive&&x.id!==m.id&&c.rel[x.id].t==='lover'&&rel(m,x).v>=30&&(typeof romOK!=='function'||romOK(m,x)));if(x)return{k:'hand',label:`Duel for ${x.name.split(' ')[0]}'s hand`,why:`You and ${first} both want ${x.name.split(' ')[0]}`,line:`over ${x.name.split(' ')[0]}`};
+ if(kin)return{k:'honour',kin:kin.id,label:"Duel for your family's honour",why:`${first} has wronged ${kin.name.split(' ')[0]}`,line:`for what was done to ${kin.name.split(' ')[0]}`};
+ const x=Object.keys(c.rel).map(C).find(x=>x&&x.alive&&x.id!==m.id&&c.rel[x.id].t==='lover'&&rel(m,x).v>=30&&(typeof romOK!=='function'||romOK(m,x)));if(x&&!((p.dlNo||{})[c.id]>year()))return{k:'hand',x:x.id,label:`Duel for ${x.name.split(' ')[0]}'s hand`,why:`You and ${first} both want ${x.name.split(' ')[0]}`,line:`over ${x.name.split(' ')[0]}`};
  if(mine<=-60)return{k:'hate',label:'Duel to the end',why:`There is nothing left between you and ${first} but this`,line:'because there was nothing else left between you'};return null}
 const dlIs=spec=>spec&&!spec.watch&&spec.A&&spec.B&&spec.A.heroes.length===1&&spec.B.heroes.length===1&&!(spec.A.troops||[]).length&&!(spec.B.troops||[]).length&&!BT.no3dDuel;
 function dlOpen(spec){const m=me(),a=spec.A.heroes[0],b=spec.B.heroes[0],q=clamp(Math.sqrt((b.mhp*b.atk)/Math.max(1,a.mhp*a.atk))*((spec.B.mul||1)/(spec.A.mul||1)),.4,3);if(UI.auto)stopAuto();MV.run=false;
@@ -59,3 +59,16 @@ function dlOpen(spec){const m=me(),a=spec.A.heroes[0],b=spec.B.heroes[0],q=clamp
   if(dlIsOpen(b)){g.strokeStyle='#ffe27a';g.lineWidth=3;g.beginPath();g.arc(b.x,b.y,b.r+7,0,7);g.stroke()}
   if(b.dgM!==undefined)for(let i=0;i<b.dgM;i++){g.fillStyle=i<Math.floor(b.dg)?'#9fd8ff':'#0008';g.beginPath();g.arc(b.x+(i-(b.dgM-1)/2)*11,b.y-b.r-16,4,0,7);g.fill()}
   g.restore()}}
+/* what a duel settles. The reason it was fought for is kept on the fight (set in soc('duel')) and paid out when it ends:
+   honour: the contempt stops, or is repeated louder. A hand: the rival steps aside, or you are told not to ask again for a year,
+   and the one it was over has their own opinion of being fought for. Hatred: it is spent, or it is not */
+function dlSettle(b,how){const m=me(),p=S.p,w=C(b.id);if(!b||!b.why||!w||!m)return'';const first=w.name.split(' ')[0],R=(a,c)=>a.rel[c.id]||(a.rel[c.id]={v:0,t:''}),won=how!=='lost',dead=!w.alive;let t='';
+ if(b.why==='honour'){const kin=b.kin&&C(b.kin);if(won){m.fame+=4;if(!dead)R(w,m).v=Math.max(R(w,m).v,-20);if(kin&&kin.alive)bond(kin,m,12);t=dead?`Nobody will repeat what ${first} said.`:`${first} takes it back in front of everyone who heard it.${kin&&kin.alive?` ${kin.name.split(' ')[0]} will not forget that you stood up.`:''}`}
+  else{m.fame=Math.max(0,m.fame-4);t=`What ${first} said about you is repeated louder now, with the fight added to it.`}}
+ else if(b.why==='hand'){const x=C(b.x);if(x&&x.alive){const xf=x.name.split(' ')[0],liked=rel(x,m).v>=20;
+   if(won){if(w.alive){R(w,x).t='';R(x,w).t='';bond(w,x,-15)}bond(x,m,liked?15:-10);m.fame+=3;if(dead){const sn=n=>n.split(' ').slice(-1)[0];for(const f of alive().filter(f=>f!==x&&f!==m&&f!==w&&sn(f.name)===sn(w.name)))bond(f,m,-12)}
+    t=`${dead?first+' is dead, and':first+' steps aside, and'} ${xf} ${liked?'looks at you differently now.':'tells you, coldly, that nobody asked to be fought over.'}${dead?` ${first}'s people will remember how it ended.`:''}`}
+   else{bond(x,m,liked?-6:-12);p.dlNo=p.dlNo||{};p.dlNo[w.id]=year()+1;t=`${xf} goes home on ${first}'s arm. You will not be heard on this again for a year.`}}}
+ else if(b.why==='hate'){if(won&&!dead){R(m,w).v=Math.max(R(m,w).v,-30);R(w,m).v=Math.max(R(w,m).v,-30);m.fame+=2;t=`It is spent. You and ${first} will never be friends, but there is nothing left to fight about.`}else if(won){t=`It ended the only way it could.`}else{t=`${first} is not finished with you, and now knows how it goes.`}}
+ if(t){note(t,won?'up':'bad');if(p.result&&typeof p.result.text==='string')p.result.text+=' '+t}return t}
+{const e0=endB;endB=function(a){const b=S.p&&S.p.battle,r=e0(a);if(b&&b.why)dlSettle(b,'won');return r};const l0=lose;lose=function(){const b=S.p&&S.p.battle,r=l0();if(b&&b.why&&S.p&&me()&&me().alive)dlSettle(b,'lost');return r}}

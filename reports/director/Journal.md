@@ -2,26 +2,50 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
-## State of the game, 30 December 2026 (read this first)
+## State of the game, 30 December 2026, after cycle 33 (read this first)
 
-Since the owner's word on 30 December this is the main version: `main` is kept equal to `claude/director-vision`. The research is in `reports/director/`, the plan and its reasons in `Vision.md`, and each change has an entry below, newest first. Both of my lists are now through one pass, except keeping saves as files on the phone, which needs a real device.
+There is one version of the game and it is on `main`. The art worker pushes there too. Each change has an entry below, newest first; the plan and its reasons are in `Vision.md`; what every file does is in `HANDOFF.md`.
 
-**What exists that did not before.**
-- A first five minutes: one tap starts a life, a scene at home, one gentle gate that a relative asks you to close, then the rest of the game arrives a piece at a time.
-- Gates that are asked for by people you know, and remembered by them afterwards.
-- Inside a gate: seven kinds of gift at most, five pairings that turn two gifts into one stronger thing, a limited "offer others", companions who bring a gift of their own, a lord that breaks after seventy seconds, a gentler pace and a flashes switch in the menu.
-- "Word of" your family and friends: news about people you know, and births, deaths and weddings you can travel to or miss.
-- Towns that differ: each has a trade, a named tavern with its own custom, and one sight.
-- Field battles of up to a hundred a side in squads of ten, with a reserve you commit yourself, an enemy captain whose temperament you are told beforehand, and the choice to offer single combat instead. Seen from the side when the phone is held sideways.
-- A play log in the menu, kept only on the phone, and a second copy of every save.
+**What exists now.**
+- A first five minutes: one tap starts a life, a scene at home, one gentle gate a relative asks you to close, then the rest arrives a piece at a time.
+- Gates asked for by people you know. Inside: a small set of gifts, pairings, companions with a gift of their own, a lord that breaks after seventy seconds and has one skill nobody else has.
+- Single combat in the arena, only for a reason (honour, a hand, hatred), with a place to stand that matters, and now a consequence when it ends.
+- Field battles of up to a hundred a side in squads of ten. You are told what kind of captain you face (bold, careful, slippery) and each has a different best answer. You can hold squads in reserve and send them in; when you do it matters. You can offer single combat instead of the battle. Leaders use their signature skill on the field.
+- Towns that differ: a trade with its own prices and goods, a named tavern with its own custom, one sight, a landlord and a maker by name, and a town that remembers how often you have come.
+- "Word of" your family and friends, a play log in the menu, a second copy of every save.
+- The art worker's illustrated combat, off by default: Menu, Illustrated combat.
 
-**What to test first, in this order.** (1) Start a new life with the one-tap button and play ten minutes without reading anything here. Where did you not know what to do? (2) Two or three gates at "Hard": do the gifts feel like choices, does the lord's end feel sharp? (3) Answer one piece of news and ignore another. (4) One field battle held sideways. Then open Menu, Play log, Copy, and send me the text: it replaces most of my guessing.
+**What to test first, in this order.**
+1. A new life with the one-tap button, ten minutes, reading nothing here. Where did you not know what to do?
+2. One field battle with as many soldiers as you can raise. Read the line about their captain. Hold your best squad back and send it in when the button says "now". Did that feel like your decision?
+3. Two towns. An hour later, can you tell them apart, and would you ride to one for a reason?
+4. One duel with a reason. Does what it settles afterwards feel right?
+5. Two or three gates at "Hard".
+Then Menu, Play log, Copy, and send it.
 
-**Open doubts.** All balance was measured with a stand-in that dodges perfectly and never gets bored; a person will find gates harder and some gifts duller than my tables say. Companion gifts are measured only with that stand-in. I have not seen any of this on a real phone: every picture I looked at came from a simulated 800 by 360 screen. One automatic check of the art worker's (portrait modes) fails about one run in ten for reasons I did not find.
+**Open doubts.**
+- Everything is measured by the game playing itself, on a simulated 800 by 360 screen. Nobody has held this in a hand.
+- Battle numbers are from even armies of the same troops with fixed plans. Real armies in a life are small and uneven for a long time; most players will not see a hundred a side early.
+- A well-timed reserve is a clear gain in big battles. It may be so clear that it is a routine.
+- Towns differ in words, prices and small favours. The pictures are still shared until the art worker draws the twelve I listed.
+- The people in towns are names, not people.
+- I cannot test saves as files on a phone.
 
-**Where I stopped.** All three lists are through one pass (23 cycles). I have scheduled nothing further: the next thing worth doing depends on what a person finds when playing, and on the play log. Saves as files on the phone is the one listed item not built.
+## Cycle 33, 30 December 2026: playing it through, and what a duel settles
 
-**Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
+**Played through.** Two headless runs. One clicked at random for five hundred taps across every page it could reach: no errors. One was led by the hand: the opening, into a town, a field battle against a real lord on the map (91 against 51, a bold captain, a squad held back and sent in, won with 43 lost), the scene afterwards, and a person's page. No errors and no dead ends. I had forgotten that entering a town first shows the walking view, and the town page is behind its Menu button; the new town words are on that page and its rooms, not on the walking view.
+
+**What a duel settles** (the owner's reasons for a duel, finished):
+- For honour: win, and the other takes it back in front of those who heard; their contempt ends and a wronged relative warms to you. Lose, and it is repeated louder and you lose renown.
+- For a hand: win, and the rival steps aside; the one it was over either looks at you differently or tells you nobody asked to be fought over, depending on what they thought of you before. Kill the rival and their family remembers. Lose, and you may not raise it again for a year.
+- Out of hatred: win and spare them, and it is spent; you will never be friends but there is nothing left to fight about.
+The line is added to the result you see and to your life's record.
+
+**The top of this journal** is rewritten to be true today.
+
+**Doubts.** The duel consequences are one step deep: nobody else in the world reacts beyond the people named. The led play-through used shortcuts to get to the town and to raise an army, so it does not prove a player gets there.
+
+**Not done.** A marriage following from a won hand. Weapon-specific attacks in duels. Town people as real people.
 
 ## Cycle 32, 30 December 2026: people in the towns, and being known there
 

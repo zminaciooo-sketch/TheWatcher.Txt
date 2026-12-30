@@ -794,3 +794,10 @@ The production reports now derive the 12 new scene names and descriptions from a
 - **Visits.** `twnSeen(s)` counts one visit per day when the town page is opened (`sst(id).twnVis`, `twnDay`); `twnLast` remembers the last thing done there. The page says so: a stranger, half remembered, or known. From the third visit you are a regular (`twnRegular`): a tenth off the "Made in" shelf (items there carry `twn:1` until bought), the paid house customs are free, and a lost contest costs nothing.
 - **Town news.** One line at the top of "Talk of the road" in the tavern that is about that town: a siege, a tournament there, its lord, or its maker (`TWN_NEWS`), changing with the season.
 
+### What a duel settles (cycle 33)
+
+- `dlReason` now returns `x` (whose hand) or `kin` (who was wronged) with the reason. `soc('duel')` in `player.js` copies `why`, `x`, `kin` onto `S.p.battle`.
+- `dlSettle(battle, 'won'|'lost')` in `www/duel.js` pays out, called from wrappers round `endB` and `lose`. Honour: fame +4, the other's regard lifted to at least -20, a wronged relative +12; lost: fame -4. Hand: the lover tie between rival and beloved is cleared, the beloved +15 toward you if they already liked you (20 or more) or -10 if not, fame +3, and the rival's namesakes -12 if the rival was killed; lost: the beloved cools and `S.p.dlNo[rival]` bars a new duel for that hand until next year. Hatred: both regards lifted to at least -30 if the other lives. The line is appended to `S.p.result.text` and noted in the life.
+- Smoke: two checks under "Signature skills and more items"/"Towns" area, named for the duel reasons.
+- The "State of the game" section at the top of `reports/director/Journal.md` is rewritten and is the quickest way to see where the game stands.
+

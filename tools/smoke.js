@@ -402,6 +402,16 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  {const fs=await page.evaluate(()=>{const o={};try{BT.no3d=true;const T=[['c2',20]],h=bossUnit('Aldric Vael',300,1);btOpen({title:'t',A:{name:'A',troops:T,heroes:[],color:'#3fb8ae'},B:{name:'B',troops:T,heroes:[h],color:'#d9503e'},terrain:'plain',done(){}});btBegin(true);BT.mute=1;const t=BT.U.find(u=>u.team===0),hp=t.hp;h.x=t.x;h.y=t.y-10;btCast(h,t);o.first=h.casts===1&&!h.sigN;btCast(h,t);o.second=!!SIG[h.sig]&&h.sigN===1&&t.hp<hp&&BT.msg.includes(SIG[h.sig][0]);o.sig=h.sig;btEnd(false);btClose()}catch(e){o.err=String(e).slice(0,200)}BT.mute=0;BT.no3d=false;S.p.result=null;S.p.battle=null;draw();return o});
   if(!(fs.first&&fs.second))console.log(JSON.stringify(fs));check(fs.first&&fs.second,'a leader uses the signature skill in a field battle, on every third cast')}
 
+ {const dq=await page.evaluate(()=>{const o={},p=S.p,m=me(),f0=m.fame,keep={battle:p.battle,result:p.result,dlNo:p.dlNo};try{const R=(a,c)=>a.rel[c.id]||(a.rel[c.id]={v:0,t:''}),L=alive().filter(c=>c!==m&&c.age>=18&&!c.cal&&!p.party.includes(c.id)&&!(p.fam||[]).includes(c.id)),w=L.find(c=>!(p.fam||[]).map(C).some(f=>f&&f.alive&&rel(f,c).v<=-50)),x=L.find(c=>c!==w&&(typeof romOK!=='function'||romOK(m,c)))||L.find(c=>c!==w),h=L.find(c=>c!==w&&c!==x);
+   const sv=[w,x,h].map(c=>JSON.stringify(c.rel)),ms=JSON.stringify(m.rel);
+   R(w,x).t='lover';R(x,w).t='lover';R(m,x).v=40;R(x,m).v=30;R(w,m).v=0;R(m,w).v=0;const r=dlReason(w);o.reason=(typeof romOK==='function'&&!romOK(m,x))||(!!r&&r.k==='hand'&&r.x===x.id);
+   p.battle={id:w.id,name:w.name,why:'hand',x:x.id};const v0=R(x,m).v;dlSettle(p.battle,'won');o.handWon=R(w,x).t===''&&R(x,w).t===''&&R(x,m).v===v0+15&&m.fame===f0+3;
+   R(w,x).t='lover';R(x,w).t='lover';const v1=R(x,m).v;dlSettle(p.battle,'lost');o.handLost=R(x,m).v<v1&&p.dlNo[w.id]>year()&&dlReason(w)===null;
+   R(h,m).v=-60;p.battle={id:h.id,name:h.name,why:'honour'};const f1=m.fame;dlSettle(p.battle,'won');o.honour=R(h,m).v===-20&&m.fame===f1+4;dlSettle(p.battle,'lost');o.shame=m.fame===f1;
+   R(m,h).v=-80;R(h,m).v=-80;p.battle={id:h.id,name:h.name,why:'hate'};dlSettle(p.battle,'won');o.hate=R(m,h).v===-30&&R(h,m).v===-30;
+   [w,x,h].forEach((c,i)=>c.rel=JSON.parse(sv[i]));m.rel=JSON.parse(ms)}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{m.fame=f0;p.battle=keep.battle;p.result=keep.result;p.dlNo=keep.dlNo}return o});
+  if(Object.values(dq).some(v=>v!==true))console.log(JSON.stringify(dq));check(dq.reason&&dq.handWon&&dq.handLost,'a duel for a hand: winning ends the rival\'s suit and the one fought over has an opinion; losing bars you for a year');check(dq.honour&&dq.shame&&dq.hate,'a duel for honour ends the contempt or costs renown, and a duel of hatred spends it')}
+
  console.log('Towns that differ');
  {const tw=await page.evaluate(()=>{const o={},p=S.p,m=me(),cp=S.camp,pp0={...cp.pp},g0=m.gold;try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;const T=campSites().filter(s=>s.kind==='town'),D=T.map(townOf);
    o.each=T.length>=2&&D.every(d=>d&&TWN_TRADE[d.trade]&&TWN_MOOD[d.mood]&&TWN_SIGHT[d.sight]&&d.tav)&&new Set(D.map(d=>d.sight)).size===Math.min(T.length,7)&&new Set(D.map(d=>d.mood)).size===Math.min(T.length,5);
