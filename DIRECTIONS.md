@@ -152,3 +152,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 30 Dec 2026: D-38 built (cycles 128 and 130): the day at home with a skip, and four houses to grow up in. Open for the owner's eye.
 - 30 Dec 2026: D-39 added from the owner's reply to the cycle 132 proposals: the proposals are approved, and they must be carried by the world (who, why, what is gained), drawn from the cast database; add characters and story lines.
 - 30 Dec 2026: D-39 first applied (cycle 135): the thieves' work rebuilt as the Hollow Court's, nine jobs written from cast stories, three people added to the cast (Halward Pryce, Maud Tarn, Silas Venn). Town orders still to be redone the same way.
+- 30 Dec 2026: D-39 applied to trade (cycle 136): ten orders written from cast stories, Mirae Sterling as the rival trader, Edda Marsh added to the cast.

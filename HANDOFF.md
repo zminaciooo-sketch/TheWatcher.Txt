@@ -602,3 +602,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - Replaces cycle 133's generic jobs. `towns.js`: `TH_JOBS` (authored rows: `k`, `ask`, `who`, `hold`, `fac`, `bribe`, `why`, `win`, `fail`, `gain`, `op`, `owe`, `know`; add a row to add work), `thJobs()` (global per season, 3 +1 at two jobs +1 at seven), `thCard(job,site)`, `thDo(key,how)`, `thPlace(reg)`; site rules `siteCourtWork` (root page of the place where a job is done) and `siteBackRoom`. State: `S.p.thOnce{id}`, `S.p.thDone{season:id}`, `S.p.thJob`; a prisoner has `c.held={site,by,sn}` (cast.js: held people do not move; ui.js: person page says where).
 - `cast-minor.js`: three new people at the end: `halward`, `maud`, `silas`. `node tools/cast-check.js`: no mistakes.
 
+### Cycle 136 (D-39: orders from people, the rival trader)
+
+- `towns.js`: `TR_ORDERS` (authored rows: `ask`, `good`, `n`, `why`, `win`, `gain`, `op`, `fh`, `karma`; add a row to add an order), `trTownOf(person)` (their town or the nearest), `trLimit()` (day Mirae fills: 20, 24 with Edda's regard, 12 in a war, 28 as partner), `trOrders(site[,season])` (authored first, plain town order as fallback; lazily tallies last season's unfilled orders to `S.p.n.mirae`, `S.p.trSeen`), `trCard`, `trFace` (Mirae's offer), `A.twn('deal:partner|war')`, `S.p.trDeal`.
+- `cast-minor.js`: `edda` added at the end.
+

@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 136, 30 December 2026: orders become people's needs; a rival trader (D-39, Trade)
+
+Owner: "who is the merchant? ... What do we gain? Who is he?" and "adding characters and story lines is important".
+
+All automatic runs for the last version were green.
+
+**Before.** "Cinder Row wants 3 sacks of salt." Nobody asked and nothing followed.
+
+**Now ten orders are written from the cast**, each posted in the asker's town, or the nearest town "by carrier" when they live in a keep or on a mountain. Each says who, why, and what is gained. Some of them:
+- **Liora Yoon, the saint of Greywater:** herbs. "A fever on the lower piers is eating feverfew faster than anyone can dry it. She has no money of her own; the dock pays, a copper a head."
+- **Petra Morrow, the widow who keeps the fund:** winter cloth for the forty children the Ford orphaned. She "pays over the price, because she will not have it said that they wore charity."
+- **Tamsin Oake, the king's physician:** "uses more thyme than any kitchen at Halvern Keep. That is what the bill says." (Her secret, in the database, is what it really is.)
+- **Gwen Thornbury, headwoman of the moor:** forty spear-points. "Five banners were sent word and none came in time."
+- **Wynn Ashdown:** new linen for the one room at her inn that she airs and never lets.
+- Also Brannagh Crowe (grain for the Banner), Thessaly Cheon (books for the Spire), Tobias Fairweather (salt for quenching gate-iron), Tam Mosswell (barley), Dahlia Han (honest stock for the shop she may not open).
+Filling one pays the premium and moves a tie: the asker thinks better of you, and four of them move a realm's regard or the hero's karma.
+
+**The rival: Mirae Sterling**, "the heiress buying the island", nine ships. Every order shows: "Mirae Sterling's ship brings it in N days if you do not." On day 20 of the season her ship fills whatever is open; the card then reads "Filled by Mirae Sterling's ship", the asker warms to her, and her greeting counts them: "Her ships have filled 3 orders you left on the board."
+- At the top trader's standing she closes her ledger: "There are two people on this island moving goods worth the name ... with me, or against me?" **With:** orders stay open all season, she takes a tenth of each premium, she thinks better of you. **Against:** premiums a quarter higher, her ships come on day 12, she thinks less of you.
+
+**One person added to the cast: Edda Marsh, harbour clerk of Greywater.** She chalks every order on the board and copies each onto a slip for Mirae's counting-house, "as the harbour has done since the heiress paid for its new crane. Nobody told her to stop, and she has begun to wonder whether anybody ever told her to start." If she likes you (bond 25), the slip is slow: four more days.
+
+**Seen.** By taps: Greywater's market with Liora's request; three sacks delivered for 188 gold against 126 plain, and Liora's regard rose by 12. Jumped to day 21: another town's order read "Filled by Mirae Sterling's ship". Next season her count was 3. As a merchant, in her market: both offers on top, reading well; chose "Against": premium 21 to 26, day 20 to 12, her regard minus 20.
+In that world the four towns each had a named asker; where none fits, the plain town order remains as a fallback.
+
+**Doubts.**
+- Only four towns exist, so ten orders share four markets and three of them go by carrier. The owner offered "map size if need be" (D-35). More towns would give trade routes meaning; that is a larger change I have not made.
+- The gains are regard and standing. No order yet changes the world: Gwen's moor is no better defended with her spear-points, the fever does not end.
+- Edda's four days was not tried by taps. The partnership was not tried by taps (the price war was).
+- Mirae fills everything left, always. She cannot be late, outbid or run short.
+- Ottilie's promised loan is still only a line of speech.
+
 ## Cycle 135, 30 December 2026: the thieves' work, rebuilt out of the people (D-39)
 
 Owner: "The gameplay needs to be supported by a world that has the depth for it, for example: 'who is the merchant? why should we free this prisoner from the keep? What do we gain? Who is he?' ... if the characters have their stories, the world is connected, it feels alive. That's why adding characters and story lines is important. If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct that they'd have high value prisoners from the thieves guild".
