@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 93, 30 December 2026: the first gate's first minute
+
+All automatic runs for the last version (aa53871) were green. No game file changed this cycle.
+
+**What I did.** Played the first gate of a new life on a sideways phone for 48 seconds, circling, and looked at the pictures at 5, 20 and 45 seconds and at each choice.
+
+**What a new player meets.**
+
+| Moment | What happens |
+|---|---|
+| 0 to 5 s | "Drag to move. You strike by yourself." 13 foes on the field, none dead yet |
+| 19 s | Level 2: a card of three gifts with pictures, one line each ("Fleet: you move 10% faster"), and "Offer others (2 left)" |
+| 36 s | Level 3: three more; one is a second level of a gift already held |
+| 45 s | 47 foes down, health 117 of 149, clock at 4:46 of about five and a half minutes |
+
+- The gift card reads well at this size: big name, one plain line, all three in sight with the re-offer button.
+- The top line "Act 1/3 · Chests 0/2 · Secrets 0/2 · Level 3" is small but readable, and an arrow at the edge is labelled "chest".
+- The first choice comes at about 19 seconds, the second at 36. That is quick enough to hold a new player.
+- An "even fight" cost a fifth of the hero's health in 45 seconds of plain circling. Fair.
+
+**Rough, ranked. None fixed.**
+1. Nothing says what the gate wants. The clock counts down and chests and secrets are counted, but a new player is not told whether to survive the clock, find the chests, or kill everything. A one-line aim under the first hint would do it; I did not write it because I have not read what ends an act, and a wrong line is worse than none.
+2. The screen's edges were red at four fifths health. I do not know whether that is a low-health warning shown too early or the field's own border.
+3. I saw under one minute of about five and a half; the act's end card, the lord and the result were not reached.
+
+**A note on my own test.** It took four tries to drive this screen, because buttons of the map underneath count as visible to the test. The working script is scratch gate93.js.
+
 ## Cycle 92, 30 December 2026: the rest of the silent buttons
 
 All automatic runs for the last version (e0ff49e) were green.
