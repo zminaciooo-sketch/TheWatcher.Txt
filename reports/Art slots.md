@@ -22,42 +22,42 @@ Shown on the skill tree and wherever a skill is listed. Square, one bold shape o
 | `skill/ward.png` | Sanctuary | Divinity #fff0b0 | greater support | A wide circle where blows land soft for eight seconds. | yes |
 | `skill/aegis.png` | Heaven's Aegis | Divinity #fff0b0 | ultimate support | Mend almost anything. | yes |
 | `skill/wrath.png` | Wrath of Heaven | Divinity #fff0b0 | ultimate strike | Fire from the sky over a wide circle, and silence after. | yes |
-| `skill/ember.png` | Ember Bolt | Fire #ff8a3c | lesser strike | A dart of fire. |  |
-| `skill/cauter.png` | Cauterize | Fire #ff8a3c | lesser support | Burn the wounds shut. You and those beside you mend. |  |
-| `skill/burn.png` | Wildfire | Fire #ff8a3c | greater strike | Set the ground alight. They burn for six seconds. |  |
-| `skill/kindle.png` | Kindled Blood | Fire #ff8a3c | greater support | Your side of the field hits a quarter harder for fourteen seconds. |  |
-| `skill/sun.png` | Sun Lance | Fire #ff8a3c | ultimate strike | A spear of noon. |  |
-| `skill/phoenix.png` | Phoenix Heart | Fire #ff8a3c | ultimate support | Your whole company is healed and hits harder, wherever they stand. |  |
-| `skill/frost.png` | Frost Lance | Ice #9fd0ff | lesser strike | A spear of ice. What it hits is slowed to a stop for a moment. |  |
-| `skill/rime.png` | Rime Armour | Ice #9fd0ff | lesser support | Ice closes over you and those beside you. Blows glance off. |  |
-| `skill/blizz.png` | Whiteout | Ice #9fd0ff | greater strike | A blizzard over your target. Nobody in it can act. |  |
-| `skill/mirror.png` | Ice Mirror | Ice #9fd0ff | greater support | A wide ring of ice that takes the blows meant for your people. |  |
-| `skill/zero.png` | Absolute Zero | Ice #9fd0ff | ultimate strike | Everything around you stops. Then it breaks. |  |
-| `skill/winter.png` | The Long Winter | Ice #9fd0ff | ultimate support | Every enemy on the field stops where they stand, and breaks more easily while they do. |  |
-| `skill/static.png` | Static Field | Lightning #ffe27a | lesser support | The air bites. Foes around you seize up, and friends slip their blows. |  |
-| `skill/storm.png` | Storm Tongue | Lightning #ffe27a | lesser strike | Speak, and lightning answers. |  |
-| `skill/chain.png` | Chain Lightning | Lightning #ffe27a | greater strike | Leaps from foe to foe, six deep. |  |
-| `skill/spark.png` | Quickening | Lightning #ffe27a | greater support | Your other skills are ready again almost at once, and your hands move faster. |  |
-| `skill/judg.png` | Heaven's Judgment | Lightning #ffe27a | ultimate strike | One bolt, for one enemy, from a clear sky. |  |
-| `skill/surge.png` | Stormcaller's Surge | Lightning #ffe27a | ultimate support | Every skill you carry is ready at once, and the whole company strikes faster. |  |
-| `skill/antid.png` | Leechcraft | Poison #9be36a | lesser support | Bitter medicine. You and those beside you mend. |  |
-| `skill/venom.png` | Venom Edge | Poison #9be36a | lesser strike | One cut that keeps killing for eight seconds. |  |
-| `skill/smoke.png` | Smoke Bomb | Poison #9be36a | greater support | Foes around you lose their footing. Friends slip their blows. |  |
-| `skill/miasma.png` | Miasma | Poison #9be36a | greater strike | A wide cloud that eats at everything in it for nine seconds. |  |
-| `skill/tide.png` | Black Tide | Poison #9be36a | ultimate strike | Drown them. Drink the tide. |  |
-| `skill/plague.png` | The Pale Court | Poison #9be36a | ultimate support | Every enemy on the field sickens. Everything hits them a third harder. |  |
-| `skill/memory.png` | Blade Memory | Steel #c9ced6 | lesser strike | Every duel you have seen, at once. |  |
-| `skill/rally.png` | Rallying Cry | Steel #c9ced6 | lesser support | Those who fled turn back, the wounded take heart, and for a moment everyone hits harder. |  |
-| `skill/whirl.png` | Whirlwind | Steel #c9ced6 | greater strike | Cut down everything around your target. |  |
-| `skill/drum.png` | War Drum | Steel #c9ced6 | greater support | Everyone near you strikes half again as fast for ten seconds. |  |
-| `skill/glory.png` | Glorious Charge | Steel #c9ced6 | ultimate support | The whole company strikes faster and harder, and nobody runs. |  |
-| `skill/thousand.png` | Thousand Cuts | Steel #c9ced6 | ultimate strike | One strike that does not stop until it has visited twelve of them. |  |
-| `skill/slash.png` | Crescent Slash | Wind #9fe3d0 | lesser strike | A fast arc of steel. |  |
-| `skill/veil.png` | Wind Veil | Wind #9fe3d0 | lesser support | A wall of moving air. Blows slide off you and those beside you. |  |
-| `skill/step.png` | Quickstep | Wind #9fe3d0 | greater strike | Slip behind them. They lose their turn. |  |
-| `skill/gale.png` | Tailwind | Wind #9fe3d0 | greater support | The wind is at your company's back. They strike half again as fast. |  |
-| `skill/tempest.png` | Tempest | Wind #9fe3d0 | ultimate strike | A storm of edges across the whole field in front of you. |  |
-| `skill/eye.png` | Eye of the Storm | Wind #9fe3d0 | ultimate support | Calm falls over your side of the field. Nobody runs, and blows land soft. |  |
+| `skill/ember.png` | Ember Bolt | Fire #ff8a3c | lesser strike | A dart of fire. | yes |
+| `skill/cauter.png` | Cauterize | Fire #ff8a3c | lesser support | Burn the wounds shut. You and those beside you mend. | yes |
+| `skill/burn.png` | Wildfire | Fire #ff8a3c | greater strike | Set the ground alight. They burn for six seconds. | yes |
+| `skill/kindle.png` | Kindled Blood | Fire #ff8a3c | greater support | Your side of the field hits a quarter harder for fourteen seconds. | yes |
+| `skill/sun.png` | Sun Lance | Fire #ff8a3c | ultimate strike | A spear of noon. | yes |
+| `skill/phoenix.png` | Phoenix Heart | Fire #ff8a3c | ultimate support | Your whole company is healed and hits harder, wherever they stand. | yes |
+| `skill/frost.png` | Frost Lance | Ice #9fd0ff | lesser strike | A spear of ice. What it hits is slowed to a stop for a moment. | yes |
+| `skill/rime.png` | Rime Armour | Ice #9fd0ff | lesser support | Ice closes over you and those beside you. Blows glance off. | yes |
+| `skill/blizz.png` | Whiteout | Ice #9fd0ff | greater strike | A blizzard over your target. Nobody in it can act. | yes |
+| `skill/mirror.png` | Ice Mirror | Ice #9fd0ff | greater support | A wide ring of ice that takes the blows meant for your people. | yes |
+| `skill/zero.png` | Absolute Zero | Ice #9fd0ff | ultimate strike | Everything around you stops. Then it breaks. | yes |
+| `skill/winter.png` | The Long Winter | Ice #9fd0ff | ultimate support | Every enemy on the field stops where they stand, and breaks more easily while they do. | yes |
+| `skill/static.png` | Static Field | Lightning #ffe27a | lesser support | The air bites. Foes around you seize up, and friends slip their blows. | yes |
+| `skill/storm.png` | Storm Tongue | Lightning #ffe27a | lesser strike | Speak, and lightning answers. | yes |
+| `skill/chain.png` | Chain Lightning | Lightning #ffe27a | greater strike | Leaps from foe to foe, six deep. | yes |
+| `skill/spark.png` | Quickening | Lightning #ffe27a | greater support | Your other skills are ready again almost at once, and your hands move faster. | yes |
+| `skill/judg.png` | Heaven's Judgment | Lightning #ffe27a | ultimate strike | One bolt, for one enemy, from a clear sky. | yes |
+| `skill/surge.png` | Stormcaller's Surge | Lightning #ffe27a | ultimate support | Every skill you carry is ready at once, and the whole company strikes faster. | yes |
+| `skill/antid.png` | Leechcraft | Poison #9be36a | lesser support | Bitter medicine. You and those beside you mend. | yes |
+| `skill/venom.png` | Venom Edge | Poison #9be36a | lesser strike | One cut that keeps killing for eight seconds. | yes |
+| `skill/smoke.png` | Smoke Bomb | Poison #9be36a | greater support | Foes around you lose their footing. Friends slip their blows. | yes |
+| `skill/miasma.png` | Miasma | Poison #9be36a | greater strike | A wide cloud that eats at everything in it for nine seconds. | yes |
+| `skill/tide.png` | Black Tide | Poison #9be36a | ultimate strike | Drown them. Drink the tide. | yes |
+| `skill/plague.png` | The Pale Court | Poison #9be36a | ultimate support | Every enemy on the field sickens. Everything hits them a third harder. | yes |
+| `skill/memory.png` | Blade Memory | Steel #c9ced6 | lesser strike | Every duel you have seen, at once. | yes |
+| `skill/rally.png` | Rallying Cry | Steel #c9ced6 | lesser support | Those who fled turn back, the wounded take heart, and for a moment everyone hits harder. | yes |
+| `skill/whirl.png` | Whirlwind | Steel #c9ced6 | greater strike | Cut down everything around your target. | yes |
+| `skill/drum.png` | War Drum | Steel #c9ced6 | greater support | Everyone near you strikes half again as fast for ten seconds. | yes |
+| `skill/glory.png` | Glorious Charge | Steel #c9ced6 | ultimate support | The whole company strikes faster and harder, and nobody runs. | yes |
+| `skill/thousand.png` | Thousand Cuts | Steel #c9ced6 | ultimate strike | One strike that does not stop until it has visited twelve of them. | yes |
+| `skill/slash.png` | Crescent Slash | Wind #9fe3d0 | lesser strike | A fast arc of steel. | yes |
+| `skill/veil.png` | Wind Veil | Wind #9fe3d0 | lesser support | A wall of moving air. Blows slide off you and those beside you. | yes |
+| `skill/step.png` | Quickstep | Wind #9fe3d0 | greater strike | Slip behind them. They lose their turn. | yes |
+| `skill/gale.png` | Tailwind | Wind #9fe3d0 | greater support | The wind is at your company's back. They strike half again as fast. | yes |
+| `skill/tempest.png` | Tempest | Wind #9fe3d0 | ultimate strike | A storm of edges across the whole field in front of you. | yes |
+| `skill/eye.png` | Eye of the Storm | Wind #9fe3d0 | ultimate support | Calm falls over your side of the field. Nobody runs, and blows land soft. | yes |
 | `skill/iron.png` | Iron Skin | none (grey) | lesser support | Shrug off most of the next blow. |  |
 | `skill/mark.png` | Hunter's Mark | none (grey) | lesser strike | Mark a foe. Everything hits it a third harder for ten seconds. |  |
 | `skill/mist.png` | Mist Veil | none (grey) | greater support | Vanish, then cut from the fog. |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**12 of 171 slots drawn.**
+**48 of 171 slots drawn.**

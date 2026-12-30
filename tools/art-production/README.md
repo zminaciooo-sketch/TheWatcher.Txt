@@ -72,3 +72,15 @@ Original six-cell atlas `batch4-ears-accessory-sheet.png`; `extract-ears-accesso
 ## Skill icon batch 5A
 
 `batch5-chaos-divinity-sheet.png`, `extract-skill-icons.py` (3×4 atlas, row palette arguments), and `verify-skill-icons.js` implement actual 256px loads and 40px/80px game rendering. The reviewed gallery is `batch5-chaos-divinity-rendered.jpg`. Use the same dark radial background process and school color for subsequent atlases.
+
+## Skill icon batch 5B
+
+Original `batch5-fire-ice-sheet.png` extracted with `extract-skill-icons.py` using Fire then Ice palette rows; twelve game icons verified with `verify-skill-icons.js`, reviewed at 40px/80px in `batch5-fire-ice-rendered.jpg`.
+
+## Skill icon batch 5C
+
+`batch5-lightning-poison-sheet.png` extracted with the shared skill extractor using two yellow rows and two lime rows. All twelve real icon loads and 40px/80px presentation reviewed in `batch5-lightning-poison-rendered.jpg`.
+
+## Skill icon batch 5D
+
+`batch5-steel-wind-sheet.png` extracted with the shared skill extractor using silver and mint rows. All twelve real icon loads and 40px/80px presentation reviewed in `batch5-steel-wind-rendered.jpg`.
