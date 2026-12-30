@@ -9,7 +9,7 @@ function openStage(){const p=S&&S.p;if(!p||!p.flags||!p.flags.first||p.flags.g1)
 const openGateI=()=>S&&S.p?S.p.gates.findIndex(g=>g.first):-1;
 function openKin(){const m=me(),L=(S.p.fam||[]).map(C).filter(c=>c&&c.alive);return L.find(c=>(m.par||[]).includes(c.id))||L.find(c=>c.age>=16)||L[0]||null}
 function openDone(){const p=S.p;if(!p||!p.flags.first||p.flags.g1)return;p.flags.g1=1;if(!p.flags.awk){p.flags.awk=1;if(!p.scene)p.scene={gen:'wake'}}
- if(typeof UI!=='undefined'&&UI.toast)setTimeout(()=>{try{UI.toast('Bag and Company are on the bar now')}catch{}},600)}
+ if(typeof UI!=='undefined'&&UI.toast)setTimeout(()=>{try{UI.toast('Bag and Company are open now')}catch{}},600)}
 const HOME={
  warm:['Home, before light',`{Who} is already up, standing in the doorway with a coat on over a nightshirt. "Something tore open past the far field in the night. The dogs will not go near it." A long look, the kind usually kept for weather. "Fifteen is old enough to be told. It is not old enough to be sent. So I am only telling you."`],
  cool:['Home, before light',`{Who} is at the window and does not turn round. "There is a tear in the air past the far field. It came in the night." A pause. "Somebody in this house will have to go and look at it, and I notice you are awake."`],
@@ -20,12 +20,15 @@ GEN.home=function(q){const w=C(q.who),m=me();if(!w||!w.alive||openGateI()<0)retu
   {t:'Sit down and eat first',ok:{text:F(par?`Bread, an egg, and nobody saying what everyone is thinking. {Who} puts a second egg on your plate without being asked.`:`You eat standing up, the two of you, out of the same pan. {Who} keeps looking at the door.`),fx:{bond:4},run(){S.p.food=(S.p.food||0)+3;S.p.flags.toGate=1;return'Food +3'}}},
   {t:'Not today',ok:{text:F(`{Who} nods as though that was the answer expected. The tear will still be there. They do not close on their own.`).replace(/^Your /,'Your '),run(){return''}}}]}};
 GEN.wake=function(){const e=evs().find(v=>v.id==='awake');return e?{...e,text:'Whoever comes out of a gate alive is sent to town to be tested. '+e.text}:null};
-function openGateSheet(){const i=openGateI();if(i<0)return false;UI.sheets=[];open({k:'gate',i});return true}
+function openGateSheet(i=openGateI()){if(i<0||!S.p.gates[i])return false;UI.sheets=[];open({k:'gate',i});return true}
+/* the one thing somebody is waiting on you for: the first gate, else a gate asked by the person closest to you */
+function threadGate(){const p=S.p,m=me();if(!p||!m)return-1;const f=openGateI();if(f>=0)return f;if(openStage()===0||typeof gateAsk!=='function')return-1;let best=-1,bv=-1e9;
+ p.gates.forEach((g,i)=>{const a=gateAsk(g),w=a&&C(a.who);if(!w||!w.alive)return;const v=(m.rel[w.id]?.v||0)+((p.fam||[]).includes(w.id)?60:0)+(p.party.includes(w.id)?40:0)-g.rank*2;if(v>bv){bv=v;best=i}});return bv>=20?best:-1}
 {const b0=A.begin;A.begin=function(){const fresh=!S||(UI.setup&&UI.setup.fresh);b0();const p=S&&S.p,m=me();if(!p||!m||!fresh)return;
   const kin=openKin();if(!kin)return;p.flags.first=1;p.flags.d0=S.camp?S.camp.d:0;p.gates.unshift({rank:0,reg:m.loc,rooms:3,red:false,first:1});
   if(typeof gateAsk==='function'){const a=gateAsk(p.gates[0]);if(a&&a.k==='kin')a.who=kin.id;else p.gates[0].ask={who:kin.id,k:'kin',i:0}}p.scene={gen:'home',who:kin.id};draw()};
  A.quick=function(){const i=META.slots.findIndex(s=>!s);if(i<0)return A.sheet('new');UI.newSlot=i;META.slot=i;newSetup(true);UI.setup.origin='native';UI.sheets=[];A.begin()};
- A.first=function(){if(!busy())openGateSheet();draw()};
+ A.first=function(x){if(!busy())openGateSheet(x===undefined||x===''?threadGate():+x);draw()};
  const c0=A.choose;A.choose=function(i){const home=S.p&&S.p.scene&&S.p.scene.gen==='home';c0(i);const p=S.p;if(!home||!p)return;
   if(p.flags.toGate===2){p.flags.toGate=0;p.result=null;openGateSheet();draw()}};
  const n0=A.cont;A.cont=function(){const p=S.p,go=p&&p.flags.toGate===1;n0();if(go&&S.p){S.p.flags.toGate=0;if(!busy())openGateSheet();draw()}};
@@ -33,6 +36,7 @@ function openGateSheet(){const i=openGateI();if(i<0)return false;UI.sheets=[];op
  const f0=finishRun;finishRun=function(clear){const first=S.p.run&&S.p.run.first;f0(clear);if(first)openDone()};
  const v0=svEnd;svEnd=function(how){const first=SV.run&&SV.run.first&&S.p.run===SV.run;v0(how);if(first&&S.p&&!S.p.run)openDone()};
  const o0=botV;botV=function(){let h=o0();if(me()&&openStage()===0)h=h.replace(/<button[^>]*data-x="(people|bag)"[^>]*>.*?<\/button>/g,'');return h};
- const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!me()||!S.p||openStage())return;for(const c of[...e.querySelectorAll('.chip')])if(/^(Company|Morale|Choose an ambition)/.test(c.textContent))c.remove();
-  const i=openGateI();if(i>=0){const a=S.p.gates[i].ask,w=a&&C(a.who);e.insertAdjacentHTML('beforeend',`<button class="chip warn" data-a="first">The gate near home${w?' · '+esc(w.name.split(' ')[0])+' asked':''}</button>`)}};
+ const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!me()||!S.p)return;const st=openStage();
+  for(const c of[...e.querySelectorAll('.chip')])if(st?/^Morale/.test(c.textContent)&&S.p.mor>=30:/^(Company|Morale|Choose an ambition)/.test(c.textContent))c.remove();
+  const i=threadGate();if(i>=0){const g=S.p.gates[i],a=g.ask,w=a&&C(a.who);e.insertAdjacentHTML('beforeend',`<button class="chip ${st?'':'warn'} thread" data-a="first" data-x="${i}">${g.first?'The gate near home':'Gate at '+esc(S.regions[g.reg].n)}${w?' · '+esc(w.name.split(' ')[0])+' asked':''}</button>`)}};
  const t0=tip;tip=function(id){if(S&&S.p&&me()&&openStage()===0&&id!=='map'&&id!=='gate')return;t0(id)}}

@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 8, 30 December 2026: the line on the map
+
+**What I did.** A small one. When someone close to you (family, a companion, a person you have a real bond with) is waiting on a gate, the map says so in one chip: "Gate at Kingsgrave · Sera asked". Tap it and you are on that gate's page with her words. The lists of gates in Bonds and in Destinations now say who asked for each. The Morale chip left the top of the map unless morale is low, since the bar beside it already shows it.
+
+**Why.** A phone game is opened in gaps, often days apart. The research on returning players (R1, R11) says the first screen should answer "what was I doing, and for whom" without a menu. A stranger's gate does not earn the line; only someone you know does, so it stays rare enough to mean something.
+
+**Measured.** All automatic checks pass, one new. The Android build of cycle 7 (run 52641521036) succeeded; its debug APK is in that run's artifacts.
+
+**Departed from.** Nothing.
+
+**What to try.** After the first gate, wait a season on the map until new gates appear. If one is in your home region, the chip should name a family member.
+
+**Not done or not sure.** The line only knows about gates. Requests from the cast, a companion's trouble, or a promise made in a scene do not appear on it yet; that belongs with item 8 (tidings).
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 15%. Stop line is 75%. (Newest figure issued: 23:39 UTC, 29 December.)
+
+**Next.** Item 7: the battle on a landscape phone. The whole field visible, orders under the thumbs.
+
 ## Cycle 7, 29 December 2026: the opening
 
 **What I did.** A new player now reaches play in three taps. "Begin a life" on the title starts one at once: no slot, no difficulty, no form. You wake at home; your mother (or father, or a sibling if that is who is left) tells you a gate tore open past the far field in the night. Go, eat first, or refuse. Going puts you in a short, gentle first gate with one line of instruction: "Drag to move. You strike by yourself." You come out to that same person's reaction, and then the awakening scene that used to open the game. Until that first gate is over, the map shows only Character, Bonds, the day, your food and one chip: "The gate near home · Liora asked". Company, Bag, morale and ambitions arrive afterwards.
@@ -14,7 +32,7 @@ Newest entry first. One entry per work cycle. Written for the owner to read on a
 
 **Departed from.** Nothing in DIRECTIONS. D-11 (start at fifteen, with a family) is what the opening is built on.
 
-**What to try.** A build was started on this branch; the run is noted in the next entry or in Actions under "Android APK".
+**What to try.** A build was started on this branch: Actions run 52641521036 ("Android APK"), which succeeded.
 1. Clear the app's data or use a phone that has not had it, tap "Begin a life". Count the taps until you are moving in the gate.
 2. Did you know what to do in the gate without being told more?
 3. Come out. Does the family member's reaction, then the awakening, make sense in that order?

@@ -46,6 +46,8 @@ function gateAsk(g){if(!g||!S||!S.p||!me())return null;if(g.ask!==undefined)retu
  const k=fam.includes(c)?'kin':pals.includes(c)?'pal':typeof tend!=='function'?'plain':tend(c,'greed')>=7?'greed':tend(c,'honor')>=7?'honor':tend(c,'warm')>=6?'warm':tend(c,'bold')>=7?'bold':'plain';
  return g.ask={who:c.id,k,i:(h>>>3)%ASK[k].ask.length}}
 function askFill(t,c,reg){const P=sub(c),sib=(S.p.fam||[]).map(C).find(x=>x&&x.alive&&x!==c);return t.replace(/\{N\}/g,first(c)).replace(/\{They\}/g,cap(P[0])).replace(/\{they\}/g,P[0]).replace(/\{their\}/g,P[2]).replace(/\{place\}/g,S.regions[reg]?.n||'the village').replace(/\{Place\}/g,S.regions[reg]?.n||'The village').replace(/\{kin2\}/g,sib?askKin(sib).replace(/^your /,''):'cousin')}
+/* a short tag for lists of gates: who wants this one closed */
+function askTag(g){const a=gateAsk(g),c=a&&C(a.who);return c?` ${esc(first(c))} asked.`:''}
 function askCard(a,reg){const c=a&&C(a.who);if(!c)return'';const A=ASK[a.k],met=!!(me().rel[c.id]);
  return`<div class="where here ask"><strong>${esc(A.src(c))}</strong>${met||a.k==='kin'||a.k==='pal'?'':' <small>· you have not met</small>'}<br>${esc(askFill(A.ask[a.i%A.ask.length],c,reg))}</div>`}
 /* coming out: the person is different because of it, and it is shown where the result is */

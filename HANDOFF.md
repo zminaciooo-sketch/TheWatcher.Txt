@@ -431,3 +431,9 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - **One thing at a time.** `openStage()` is 0 until the first gate is over (won, lost or left) or `OPEN_DAYS` have passed. At 0 the bar has no Company or Bag, the map has no Company, Morale or ambition chips, tips other than the map tip are held back, and a chip "The gate near home · Name asked" (`A.first`) opens the gate sheet from anywhere.
 - **The awakening** scene, which used to open every life, now follows the first gate (`GEN.wake`, the same scene with one bridging sentence). Heirs and rebirths are unchanged.
 - Smoke: "The opening" block at the end.
+
+### The line on the map (cycle 8)
+
+- `threadGate()` in `www/opening.js` picks the one gate somebody close to you is waiting on: the first gate of a new life, otherwise the gate whose asker scores highest on bond, family (+60) and party (+40), and only if that score reaches 20. The map HUD shows it as a chip, "Gate at Place · Name asked" (`.thread`, action `A.first(i)`), which opens that gate's sheet.
+- The Morale chip is no longer on the map HUD unless morale is under 30 (the bar in the side panel already shows it); this made room for the line.
+- `askTag(g)` in `www/asks.js` adds "Name asked." to the gate rows in Bonds and in the map's Destinations list.
