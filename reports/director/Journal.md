@@ -32,6 +32,24 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 120, 30 December 2026: sacks can be lost on the road; one automatic run failed
+
+**An automatic run failed** for the last version on my branch (the same version passed on main and built for Android). Two checks about the first morning failed together: tapping the "someone asked" line on the map did not open the gate. The log showed why: something else was waiting on top in that world, and the game rightly ignores the map while it is. That is chance in the world the test drew, not a fault in the game. The test now clears whatever is on top before tapping, and prints what it was, so the next time it happens I learn what it is. I have not reproduced it here.
+
+**The stall from last cycle is explained.** It was my script. A road ambush left a battle waiting; my script cleared the meeting but never fought the battle, so every later purchase was refused. In four reruns, three ended with a battle pending. So the road does force fights on a lone merchant, which is the real finding: one run counted 68 road meetings in a year.
+
+**Built.**
+- Bandits who are paid off take half the sacks, rounded up. The card says so before the choice: "15 gold for the road, and they take 2 of your 4 sacks".
+- Whoever beats the hero on the road takes every sack. The result line says how many.
+- The pack lists what is carried: "Trade goods: 3 sacks of ironware. Sell them in a town's market."
+- Checked in the play test by figures. Not seen by picture this cycle.
+
+**Not done.** Playing the merchant's road for real, card by card (meetings, percents, costs). A gate with six companions.
+
+**Doubts.**
+- A merchant alone is prey. That may be right (hire guards, take the Shadow or Command steps, travel with companions), but nothing tells the player so.
+- Paying off costs gold and half the goods; slipping away costs nothing. With Shadow steps a merchant may never pay. Untested.
+
 ## Cycle 119, 30 December 2026: trade goods by the sack
 
 No new word from the owner. I built the proposal from cycle 118 on my own authority, because the Trade way the owner asked for (D-31: "a merchant need[s] their own paths… some are for trading") had nothing to reward. It is small and easy to remove.

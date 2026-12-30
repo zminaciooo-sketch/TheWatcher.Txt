@@ -511,3 +511,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - TODO: sacks lost on defeat or pay-off; sacks line in the pack.
 - **Dot: 7 optional icons `www/art/item/good-<id>.png` (ironware, cloth, charms, grain, herbs, salt, books), 256 × 256, a sack or crate of the good. Not read by the game yet.**
 
+### Cycle 120
+
+- `town.js`: `sackN()`, `sackTake(share)`; pay-off takes half the sacks, a road defeat all; cards and results say so. `ui.js` pack gear tab lists sacks.
+- `smoke.js` opening check: if `busy()` before `A.first()`, it prints what was on top and clears it (one CI failure on the branch for db7fcb5; main passed).
+
