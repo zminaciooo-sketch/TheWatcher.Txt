@@ -53,6 +53,8 @@ Then the night, and the old scene: the gate past the far field.
 
 **Correction to cycle 127 (land).** The play test failed on my own land check in a world with poor towns: a town there paid under what forty soldiers cost. Two faults: the check asked this of whichever world it got, and the town figure was too low for "a small army". Towns now pay 450 plus 6 per point of wealth (about 630 to 850, price about 2,500 to 3,400), and the check asks the question of a land of middling wealth, the same every run.
 
+**Art arrived while I worked.** The art worker pushed all 80 tree icons, seven trade-goods icons and the map pieces (six ground textures live; sea, fields, trees, peaks, road and frame supplied but not yet wired by me). Merged; play test passes on the merged game. One picture of the map: painted ground now shows under the old pixel mountains and trees, so the two styles sit side by side until the stamps are wired. I did not look at the tree icons up close this cycle.
+
 **Doubts.**
 - The village page is the full one: recruits, raiding, everything. A newcomer sent for flour sees "Raid the village". Honest, but busy.
 - The yard task is a card, not the training page itself. It is the weakest "show" of the four.

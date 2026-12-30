@@ -15,6 +15,10 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 7. Worn gear | 120/120 | 0 |
 | 8. Town and tavern scene variations | 12/12 | 0 |
 | 9. Village and castle scene variations | 14/14 | 0 |
+| 10. Elemental boons | 40/40 | 0 |
+| 11. Ways of life boons | 40/40 | 0 |
+| 12. Trade goods icons | 7/7 | 0 |
+| 13. World map artwork | 12/12 | 0 |
 
 ## Exact registered filenames
 
@@ -522,9 +526,116 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `scene/village-sheep.jpg`
 - [x] `scene/village-shrine.jpg`
 
+### 10. Elemental boons
+- [x] `tree/chaos.s1.png`
+- [x] `tree/chaos.s2.png`
+- [x] `tree/chaos.t1.png`
+- [x] `tree/chaos.t3.png`
+- [x] `tree/chaos.t5.png`
+- [x] `tree/div.s1.png`
+- [x] `tree/div.s2.png`
+- [x] `tree/div.t1.png`
+- [x] `tree/div.t3.png`
+- [x] `tree/div.t5.png`
+- [x] `tree/fire.s1.png`
+- [x] `tree/fire.s2.png`
+- [x] `tree/fire.t1.png`
+- [x] `tree/fire.t3.png`
+- [x] `tree/fire.t5.png`
+- [x] `tree/ice.s1.png`
+- [x] `tree/ice.s2.png`
+- [x] `tree/ice.t1.png`
+- [x] `tree/ice.t3.png`
+- [x] `tree/ice.t5.png`
+- [x] `tree/light.s1.png`
+- [x] `tree/light.s2.png`
+- [x] `tree/light.t1.png`
+- [x] `tree/light.t3.png`
+- [x] `tree/light.t5.png`
+- [x] `tree/poison.s1.png`
+- [x] `tree/poison.s2.png`
+- [x] `tree/poison.t1.png`
+- [x] `tree/poison.t3.png`
+- [x] `tree/poison.t5.png`
+- [x] `tree/steel.s1.png`
+- [x] `tree/steel.s2.png`
+- [x] `tree/steel.t1.png`
+- [x] `tree/steel.t3.png`
+- [x] `tree/steel.t5.png`
+- [x] `tree/wind.s1.png`
+- [x] `tree/wind.s2.png`
+- [x] `tree/wind.t1.png`
+- [x] `tree/wind.t3.png`
+- [x] `tree/wind.t5.png`
+
+### 11. Ways of life boons
+- [x] `tree/command.s1.png`
+- [x] `tree/command.s2.png`
+- [x] `tree/command.t1.png`
+- [x] `tree/command.t2.png`
+- [x] `tree/command.t3.png`
+- [x] `tree/command.t4.png`
+- [x] `tree/command.t5.png`
+- [x] `tree/command.u.png`
+- [x] `tree/crown.s1.png`
+- [x] `tree/crown.s2.png`
+- [x] `tree/crown.t1.png`
+- [x] `tree/crown.t2.png`
+- [x] `tree/crown.t3.png`
+- [x] `tree/crown.t4.png`
+- [x] `tree/crown.t5.png`
+- [x] `tree/crown.u.png`
+- [x] `tree/fellow.s1.png`
+- [x] `tree/fellow.s2.png`
+- [x] `tree/fellow.t1.png`
+- [x] `tree/fellow.t2.png`
+- [x] `tree/fellow.t3.png`
+- [x] `tree/fellow.t4.png`
+- [x] `tree/fellow.t5.png`
+- [x] `tree/fellow.u.png`
+- [x] `tree/shadow.s1.png`
+- [x] `tree/shadow.s2.png`
+- [x] `tree/shadow.t1.png`
+- [x] `tree/shadow.t2.png`
+- [x] `tree/shadow.t3.png`
+- [x] `tree/shadow.t4.png`
+- [x] `tree/shadow.t5.png`
+- [x] `tree/shadow.u.png`
+- [x] `tree/trade.s1.png`
+- [x] `tree/trade.s2.png`
+- [x] `tree/trade.t1.png`
+- [x] `tree/trade.t2.png`
+- [x] `tree/trade.t3.png`
+- [x] `tree/trade.t4.png`
+- [x] `tree/trade.t5.png`
+- [x] `tree/trade.u.png`
+
+### 12. Trade goods icons
+- [x] `item/good-books.png`
+- [x] `item/good-charms.png`
+- [x] `item/good-cloth.png`
+- [x] `item/good-grain.png`
+- [x] `item/good-herbs.png`
+- [x] `item/good-ironware.png`
+- [x] `item/good-salt.png`
+
+### 13. World map artwork
+- [x] `map/fields.png`
+- [x] `map/frame.png`
+- [x] `map/ground-keep.jpg`
+- [x] `map/ground-peak.jpg`
+- [x] `map/ground-port.jpg`
+- [x] `map/ground-ruin.jpg`
+- [x] `map/ground-sea.jpg`
+- [x] `map/ground-town.jpg`
+- [x] `map/ground-wood.jpg`
+- [x] `map/peaks.png`
+- [x] `map/road.png`
+- [x] `map/trees.png`
+
 ## Deferred or unregistered work
-- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8, villages/castles in batch 9.
+- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8, villages/castles in batch 9; new tree/goods/map batches are listed separately.
 - Victory, defeat and captive banners: reserved; do not generate unless used.
 - Element and synergy icon slots are reserved, not currently shown; see Art slots.md.
-- Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications.
+- Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications. Map prepared files marked ready for wiring in the generated slot report are not claimed live.
 - Optional tint masks beyond required iris and cloth pairs depend on the chosen art and renderer.

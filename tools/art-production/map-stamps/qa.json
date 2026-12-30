@@ -1,0 +1,1187 @@
+[
+  {
+    "atlas": "trees.png",
+    "size": [
+      512,
+      512
+    ],
+    "source": "trees.webp",
+    "sha256": "ea30bbd43f064cc50905c05cc4abebfc8ef64e3dce41d0e193036378ade0e039",
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "source_crop": [
+          0,
+          0,
+          313,
+          313
+        ],
+        "content_bbox": [
+          68,
+          89,
+          260,
+          263
+        ],
+        "alpha_bbox": [
+          11,
+          20,
+          117,
+          116
+        ],
+        "coverage": 0.3952,
+        "sha256": "5c6330c0eaf9ed93c3c10e2bd260091aa8cc604104a45d09f8dafbe76d7bfe40"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "source_crop": [
+          313,
+          0,
+          627,
+          313
+        ],
+        "content_bbox": [
+          66,
+          78,
+          251,
+          263
+        ],
+        "alpha_bbox": [
+          11,
+          10,
+          117,
+          116
+        ],
+        "coverage": 0.3141,
+        "sha256": "58916046518b98feb80a94003308fe0efaff197941af54f9843a7adce9207aa0"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "source_crop": [
+          627,
+          0,
+          940,
+          313
+        ],
+        "content_bbox": [
+          50,
+          84,
+          256,
+          259
+        ],
+        "alpha_bbox": [
+          11,
+          26,
+          117,
+          116
+        ],
+        "coverage": 0.3598,
+        "sha256": "8260286256bb500ca9312f19ecee34c540bf9e5a8362b5ef39be015ce0f716ad"
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "source_crop": [
+          940,
+          0,
+          1254,
+          313
+        ],
+        "content_bbox": [
+          48,
+          67,
+          234,
+          264
+        ],
+        "alpha_bbox": [
+          14,
+          10,
+          114,
+          116
+        ],
+        "coverage": 0.3157,
+        "sha256": "17aa6ad34553feba627deb927efe7166f9fb0b3c7489e92a54165fb90c6ca83f"
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "source_crop": [
+          0,
+          313,
+          313,
+          627
+        ],
+        "content_bbox": [
+          59,
+          62,
+          262,
+          251
+        ],
+        "alpha_bbox": [
+          11,
+          17,
+          117,
+          116
+        ],
+        "coverage": 0.388,
+        "sha256": "7372494e91ffd5a78e20dfa1a738bd5763ce56d5a5c8a146d5072937fbbb3d99"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "source_crop": [
+          313,
+          313,
+          627,
+          627
+        ],
+        "content_bbox": [
+          58,
+          65,
+          258,
+          242
+        ],
+        "alpha_bbox": [
+          11,
+          22,
+          117,
+          116
+        ],
+        "coverage": 0.3937,
+        "sha256": "f4b708aeb87569bd1687b1a00acdcc10ff4d8fa21edfa9e2edc13c3dc87c04d2"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "source_crop": [
+          627,
+          313,
+          940,
+          627
+        ],
+        "content_bbox": [
+          55,
+          51,
+          241,
+          249
+        ],
+        "alpha_bbox": [
+          14,
+          10,
+          114,
+          116
+        ],
+        "coverage": 0.3018,
+        "sha256": "36a17da3b617d61ce4915fac743297a58a4696b862370c5c5b172e60ad8a8ba5"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "source_crop": [
+          940,
+          313,
+          1254,
+          627
+        ],
+        "content_bbox": [
+          55,
+          59,
+          254,
+          248
+        ],
+        "alpha_bbox": [
+          11,
+          15,
+          117,
+          116
+        ],
+        "coverage": 0.402,
+        "sha256": "ac663ee8e3cfb0aadee613e6dab317576118950ff8442bf30d08a38ef62a0bd3"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "source_crop": [
+          0,
+          627,
+          313,
+          940
+        ],
+        "content_bbox": [
+          66,
+          46,
+          256,
+          244
+        ],
+        "alpha_bbox": [
+          13,
+          10,
+          115,
+          116
+        ],
+        "coverage": 0.3171,
+        "sha256": "048074e0247f0ed6e5f2359c49684134f4db0ec0f21addc4bea74da6f6d82c52"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "source_crop": [
+          313,
+          627,
+          627,
+          940
+        ],
+        "content_bbox": [
+          46,
+          63,
+          258,
+          234
+        ],
+        "alpha_bbox": [
+          11,
+          30,
+          117,
+          116
+        ],
+        "coverage": 0.3265,
+        "sha256": "e58e3e4f1a9cb7f2cce296024492ee5f7b675c52641a29f194a9813fc7978f4e"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "source_crop": [
+          627,
+          627,
+          940,
+          940
+        ],
+        "content_bbox": [
+          47,
+          55,
+          254,
+          241
+        ],
+        "alpha_bbox": [
+          11,
+          21,
+          117,
+          116
+        ],
+        "coverage": 0.3597,
+        "sha256": "e0db1bade1a0b2b1c0de692d35f938447d62f23df21e8b5758dd1d95d5a28e97"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "source_crop": [
+          940,
+          627,
+          1254,
+          940
+        ],
+        "content_bbox": [
+          47,
+          50,
+          242,
+          240
+        ],
+        "alpha_bbox": [
+          11,
+          13,
+          117,
+          116
+        ],
+        "coverage": 0.3198,
+        "sha256": "523a6a8a471898917e42a9cfc8087c476da86adea5600537302a7f63a40dd893"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "source_crop": [
+          0,
+          940,
+          313,
+          1254
+        ],
+        "content_bbox": [
+          67,
+          57,
+          271,
+          228
+        ],
+        "alpha_bbox": [
+          11,
+          27,
+          117,
+          116
+        ],
+        "coverage": 0.337,
+        "sha256": "a111b9d2aa496d1c2bf0155b0ea149cb8ed307b360afe09c40e315fba9634873"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "source_crop": [
+          313,
+          940,
+          627,
+          1254
+        ],
+        "content_bbox": [
+          51,
+          53,
+          245,
+          231
+        ],
+        "alpha_bbox": [
+          11,
+          19,
+          117,
+          116
+        ],
+        "coverage": 0.2863,
+        "sha256": "926c3a3d5f02c4dee7bf3048e7aef62b53c9498386868b2ed714536301f31664"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "source_crop": [
+          627,
+          940,
+          940,
+          1254
+        ],
+        "content_bbox": [
+          42,
+          56,
+          262,
+          230
+        ],
+        "alpha_bbox": [
+          11,
+          32,
+          117,
+          116
+        ],
+        "coverage": 0.3184,
+        "sha256": "5b344c628e8d8ec867823c49613259851ffd87928a80829cea7f5802763f11c8"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "source_crop": [
+          940,
+          940,
+          1254,
+          1254
+        ],
+        "content_bbox": [
+          42,
+          53,
+          251,
+          232
+        ],
+        "alpha_bbox": [
+          11,
+          25,
+          117,
+          116
+        ],
+        "coverage": 0.3453,
+        "sha256": "c9bf99869e970eb5cc8efe9ae78d5ef96135158a1f0144e4ff0278b837d99fa0"
+      }
+    ]
+  },
+  {
+    "atlas": "peaks.png",
+    "size": [
+      512,
+      512
+    ],
+    "source": "peaks.webp",
+    "sha256": "3c226dea20157553b1caded1b45d8c0226892a4e882d40682c790585746f8484",
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "source_crop": [
+          0,
+          0,
+          313,
+          313
+        ],
+        "content_bbox": [
+          62,
+          92,
+          278,
+          267
+        ],
+        "alpha_bbox": [
+          11,
+          30,
+          117,
+          116
+        ],
+        "coverage": 0.3161,
+        "sha256": "c3749a99919c485259306579d82c011a7fe8a024db32889a92de845f8622165d"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "source_crop": [
+          313,
+          0,
+          627,
+          313
+        ],
+        "content_bbox": [
+          55,
+          89,
+          259,
+          264
+        ],
+        "alpha_bbox": [
+          11,
+          25,
+          117,
+          116
+        ],
+        "coverage": 0.3113,
+        "sha256": "d89091b048ea7612178fecba79baef4531f81a219ffa1859283facd4b10c4850"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "source_crop": [
+          627,
+          0,
+          940,
+          313
+        ],
+        "content_bbox": [
+          38,
+          87,
+          256,
+          264
+        ],
+        "alpha_bbox": [
+          11,
+          30,
+          117,
+          116
+        ],
+        "coverage": 0.3215,
+        "sha256": "f0b9dc71c5f36eea324a18d324abd06f51323c18ac9feda98944713197545124"
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "source_crop": [
+          940,
+          0,
+          1254,
+          313
+        ],
+        "content_bbox": [
+          37,
+          84,
+          248,
+          263
+        ],
+        "alpha_bbox": [
+          11,
+          26,
+          117,
+          116
+        ],
+        "coverage": 0.2888,
+        "sha256": "39caa59e61e0e2747fc8b95dea849fe43ce38b5fde20b5a18471290bd5ff137e"
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "source_crop": [
+          0,
+          313,
+          313,
+          627
+        ],
+        "content_bbox": [
+          54,
+          65,
+          272,
+          249
+        ],
+        "alpha_bbox": [
+          11,
+          27,
+          117,
+          116
+        ],
+        "coverage": 0.3264,
+        "sha256": "1627d74d0511c2b6306c45e802fa3f7f3096f951f922cffd9640ecc1580a6575"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "source_crop": [
+          313,
+          313,
+          627,
+          627
+        ],
+        "content_bbox": [
+          46,
+          83,
+          272,
+          244
+        ],
+        "alpha_bbox": [
+          11,
+          40,
+          117,
+          116
+        ],
+        "coverage": 0.3069,
+        "sha256": "bb34b324f1ca8d3f1c3a312afd502d280bfd22b1829d8f7a0f7aded14ddca39d"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "source_crop": [
+          627,
+          313,
+          940,
+          627
+        ],
+        "content_bbox": [
+          40,
+          58,
+          257,
+          250
+        ],
+        "alpha_bbox": [
+          11,
+          22,
+          117,
+          116
+        ],
+        "coverage": 0.3029,
+        "sha256": "c41eb029706b20209a8b5f7330930dfc7b5042b3c1d6f2ae05962c9805143ab9"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "source_crop": [
+          940,
+          313,
+          1254,
+          627
+        ],
+        "content_bbox": [
+          36,
+          65,
+          262,
+          250
+        ],
+        "alpha_bbox": [
+          11,
+          29,
+          117,
+          116
+        ],
+        "coverage": 0.326,
+        "sha256": "90f8f1b62e1bef843c7a5bd5756dead253fad81fa781934630005081ebc31493"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "source_crop": [
+          0,
+          627,
+          313,
+          940
+        ],
+        "content_bbox": [
+          58,
+          44,
+          279,
+          242
+        ],
+        "alpha_bbox": [
+          11,
+          21,
+          117,
+          116
+        ],
+        "coverage": 0.2982,
+        "sha256": "869dd42723984a2fbcd241a1c3736d455be82249b33c182b4f5577aa62496a79"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "source_crop": [
+          313,
+          627,
+          627,
+          940
+        ],
+        "content_bbox": [
+          40,
+          62,
+          269,
+          228
+        ],
+        "alpha_bbox": [
+          11,
+          39,
+          117,
+          116
+        ],
+        "coverage": 0.2817,
+        "sha256": "1dad6458a9e499de3c82f57716a42a69f7bcc0dda2b9e7308b4f6120e2b020d2"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "source_crop": [
+          627,
+          627,
+          940,
+          940
+        ],
+        "content_bbox": [
+          35,
+          59,
+          263,
+          235
+        ],
+        "alpha_bbox": [
+          11,
+          34,
+          117,
+          116
+        ],
+        "coverage": 0.2971,
+        "sha256": "b6eb9064488cc32d3de3aee9815d52d322f71893268fbcddf8f9b30371d3b81c"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "source_crop": [
+          940,
+          627,
+          1254,
+          940
+        ],
+        "content_bbox": [
+          29,
+          46,
+          255,
+          234
+        ],
+        "alpha_bbox": [
+          11,
+          28,
+          117,
+          116
+        ],
+        "coverage": 0.2953,
+        "sha256": "d836ef956be2d4c987f273c2573328ce1e755862cf58fe6bc82412984c9a29aa"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "source_crop": [
+          0,
+          940,
+          313,
+          1254
+        ],
+        "content_bbox": [
+          57,
+          70,
+          278,
+          217
+        ],
+        "alpha_bbox": [
+          11,
+          45,
+          117,
+          116
+        ],
+        "coverage": 0.2631,
+        "sha256": "86c78d124f1d3d7f11e8ab7271b26e0eb18a3897293cae00effe084a43db4157"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "source_crop": [
+          313,
+          940,
+          627,
+          1254
+        ],
+        "content_bbox": [
+          47,
+          46,
+          261,
+          217
+        ],
+        "alpha_bbox": [
+          11,
+          31,
+          117,
+          116
+        ],
+        "coverage": 0.2758,
+        "sha256": "fd2131ee9b0baccd789cd64bf42225d2cbd265617f260305fc59b18643e5c11e"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "source_crop": [
+          627,
+          940,
+          940,
+          1254
+        ],
+        "content_bbox": [
+          30,
+          66,
+          258,
+          217
+        ],
+        "alpha_bbox": [
+          11,
+          46,
+          117,
+          116
+        ],
+        "coverage": 0.251,
+        "sha256": "157f5e829b1b6e33e4c4f65500a92c30261b9726fdf9c8e20924d5389d5444ca"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "source_crop": [
+          940,
+          940,
+          1254,
+          1254
+        ],
+        "content_bbox": [
+          29,
+          47,
+          260,
+          216
+        ],
+        "alpha_bbox": [
+          11,
+          38,
+          117,
+          116
+        ],
+        "coverage": 0.2936,
+        "sha256": "f20face02281f12ca3c87684071a89ebcf20fd7500b2aa2d3fb004dc4d1ac118"
+      }
+    ]
+  },
+  {
+    "atlas": "fields.png",
+    "size": [
+      512,
+      512
+    ],
+    "source": "fields.webp",
+    "sha256": "6d9e15cafb640bd94d482a2cb40e89613a753a3beecd7c8150c991839a9384f5",
+    "cells": [
+      {
+        "row": 0,
+        "col": 0,
+        "source_crop": [
+          0,
+          0,
+          313,
+          313
+        ],
+        "content_bbox": [
+          48,
+          104,
+          284,
+          284
+        ],
+        "alpha_bbox": [
+          11,
+          35,
+          117,
+          116
+        ],
+        "coverage": 0.324,
+        "sha256": "a23ff9c9c45349b0f39349c84e2463d23d3ef88ad8717299363acce96216614c"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "source_crop": [
+          313,
+          0,
+          627,
+          313
+        ],
+        "content_bbox": [
+          44,
+          107,
+          278,
+          282
+        ],
+        "alpha_bbox": [
+          11,
+          37,
+          117,
+          116
+        ],
+        "coverage": 0.3184,
+        "sha256": "efb43c952aeea2b53f063181e81bb6828dedd189a7ff5ce9890363e1cd42d629"
+      },
+      {
+        "row": 0,
+        "col": 2,
+        "source_crop": [
+          627,
+          0,
+          940,
+          313
+        ],
+        "content_bbox": [
+          42,
+          108,
+          270,
+          286
+        ],
+        "alpha_bbox": [
+          11,
+          33,
+          117,
+          116
+        ],
+        "coverage": 0.3447,
+        "sha256": "adca100943c5fee134625ff1efa81330b0fc1e3afcc0d1fb484352045ac98154"
+      },
+      {
+        "row": 0,
+        "col": 3,
+        "source_crop": [
+          940,
+          0,
+          1254,
+          313
+        ],
+        "content_bbox": [
+          29,
+          105,
+          268,
+          288
+        ],
+        "alpha_bbox": [
+          11,
+          35,
+          117,
+          116
+        ],
+        "coverage": 0.3174,
+        "sha256": "3030a6f3e4e07ea6a37ff4c8f2d991b4363d12e2f23426f2182153aec338a871"
+      },
+      {
+        "row": 1,
+        "col": 0,
+        "source_crop": [
+          0,
+          313,
+          313,
+          627
+        ],
+        "content_bbox": [
+          44,
+          84,
+          270,
+          267
+        ],
+        "alpha_bbox": [
+          11,
+          30,
+          117,
+          116
+        ],
+        "coverage": 0.351,
+        "sha256": "30445a5b13797210318e8c20c8117bcc37d7f52fc1337ad24248e92180e96e84"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "source_crop": [
+          313,
+          313,
+          627,
+          627
+        ],
+        "content_bbox": [
+          41,
+          87,
+          280,
+          267
+        ],
+        "alpha_bbox": [
+          11,
+          36,
+          117,
+          116
+        ],
+        "coverage": 0.3215,
+        "sha256": "2972c7d47bece3c0fe5a43ccd82e888b7fea55f64dd5f2b7a8d9cfed3b93bd7d"
+      },
+      {
+        "row": 1,
+        "col": 2,
+        "source_crop": [
+          627,
+          313,
+          940,
+          627
+        ],
+        "content_bbox": [
+          36,
+          91,
+          272,
+          265
+        ],
+        "alpha_bbox": [
+          11,
+          38,
+          117,
+          116
+        ],
+        "coverage": 0.3214,
+        "sha256": "8903d660c843cd80caccd421f6da65546f91b88bfeece77b62c6efca824b3e4d"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "source_crop": [
+          940,
+          313,
+          1254,
+          627
+        ],
+        "content_bbox": [
+          30,
+          84,
+          271,
+          270
+        ],
+        "alpha_bbox": [
+          11,
+          34,
+          117,
+          116
+        ],
+        "coverage": 0.3449,
+        "sha256": "7089a79cce22fc4871fbf41549de86ff9a07d62d610cc4eab501dd3a2a8b660f"
+      },
+      {
+        "row": 2,
+        "col": 0,
+        "source_crop": [
+          0,
+          627,
+          313,
+          940
+        ],
+        "content_bbox": [
+          39,
+          67,
+          275,
+          249
+        ],
+        "alpha_bbox": [
+          11,
+          34,
+          117,
+          116
+        ],
+        "coverage": 0.3351,
+        "sha256": "49f11b0261a5efe44396a381f6440ae3128d9d5669ec14c37aa37349ec29cf4d"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "source_crop": [
+          313,
+          627,
+          627,
+          940
+        ],
+        "content_bbox": [
+          39,
+          66,
+          272,
+          246
+        ],
+        "alpha_bbox": [
+          11,
+          34,
+          117,
+          116
+        ],
+        "coverage": 0.3308,
+        "sha256": "75f1ae84e6981df2c2811be0435fd980fa0afdb4bcd36c8d582a0a9efee3deb6"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "source_crop": [
+          627,
+          627,
+          940,
+          940
+        ],
+        "content_bbox": [
+          40,
+          72,
+          272,
+          248
+        ],
+        "alpha_bbox": [
+          11,
+          36,
+          117,
+          116
+        ],
+        "coverage": 0.3318,
+        "sha256": "e16c1023c98cd77559a27a66f33b9ce3fdd6ec8ae0b6a31cb7d8f40b5d959cbc"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "source_crop": [
+          940,
+          627,
+          1254,
+          940
+        ],
+        "content_bbox": [
+          35,
+          66,
+          271,
+          253
+        ],
+        "alpha_bbox": [
+          11,
+          32,
+          117,
+          116
+        ],
+        "coverage": 0.3452,
+        "sha256": "c4479f990ed3dea28ed26eb642d15c1b2637d03cfd072eb325ff3750d079b828"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "source_crop": [
+          0,
+          940,
+          313,
+          1254
+        ],
+        "content_bbox": [
+          49,
+          65,
+          273,
+          241
+        ],
+        "alpha_bbox": [
+          11,
+          33,
+          117,
+          116
+        ],
+        "coverage": 0.3521,
+        "sha256": "260594823ad5ee38ae0396be7f0a08c5a85347ab75a92e953ab9811b3cbf1cd9"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "source_crop": [
+          313,
+          940,
+          627,
+          1254
+        ],
+        "content_bbox": [
+          44,
+          69,
+          268,
+          245
+        ],
+        "alpha_bbox": [
+          11,
+          33,
+          117,
+          116
+        ],
+        "coverage": 0.3339,
+        "sha256": "53c8112715d5bae5ae97941cfb0ae0c6a29098621f2d530156ae900e067ac0dc"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "source_crop": [
+          627,
+          940,
+          940,
+          1254
+        ],
+        "content_bbox": [
+          36,
+          69,
+          271,
+          240
+        ],
+        "alpha_bbox": [
+          11,
+          39,
+          117,
+          116
+        ],
+        "coverage": 0.3116,
+        "sha256": "7b98a9bbdaaccb2b03a768536c088691f9aedeecd8a7a76bd638de415aae549a"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "source_crop": [
+          940,
+          940,
+          1254,
+          1254
+        ],
+        "content_bbox": [
+          40,
+          68,
+          262,
+          235
+        ],
+        "alpha_bbox": [
+          11,
+          36,
+          117,
+          116
+        ],
+        "coverage": 0.3466,
+        "sha256": "ac7535260e02bf351723193cffcd0626daf294a4b01109a29cc9668d34a41835"
+      }
+    ]
+  }
+]

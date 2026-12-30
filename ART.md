@@ -334,3 +334,10 @@ The owner: "The map needs to be revised, we've overhauled the other graphics, I 
 
 Questions for Dot to answer in `HANDOFF.md` before drawing: whether tiling ground textures or one large painted island suits the style better (the island's shape is made from a seed, so one fixed painting cannot be used as it is; a painted texture set can).
 
+
+### Dot production status: skill tree and world map
+All 80 new boon slots are drawn (40 elemental, 40 Ways of Life). The 24 active-skill nodes reuse their existing exact skill artwork; selected boon cards now reuse the full-color icon at 40px, preserving the original locked/owned states, fallback glyphs and learning actions. Sources, contact sheets at actual icon sizes, exact prompts, conversion and QA are in `tools/art-production/tree-elements/`, `tree-ways/`, `tree-proof/`.
+
+The seven trade goods icons (ironware, cloth, charms, grain, herbs, salt, books), `item/good-<id>.png`, are drawn and wired into existing market buy/sell rows with no price, stock or gameplay changes. Transparent 256px illustrations, source and proof in `tools/art-production/trade-goods/`.
+
+All 12 mapped world-map files are ready, including 7 seamless ground materials, 3 4×4 stamp atlases, horizontal road strip and optional frame. Six land ground materials already appear through the director's native mask renderer. The sea, stamps, road and frame are prepared for independent native wiring. The stamp anchors are (64,116) in each 128px cell, with ≥10px transparent gutters, maximum 106px visible image; select 0–15 deterministically within each atlas without changing native simulation RNG. The road is exactly horizontally periodic and frame centre is transparent. No new fixed island or location art. See `tools/art-production/world-map/` and `map-stamps/`. Current registration includes 585/585 exact production backlog files, 1087 runtime pictures; reports distinguish art presence from native wiring.

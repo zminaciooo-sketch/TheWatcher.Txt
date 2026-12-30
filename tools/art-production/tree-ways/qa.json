@@ -1,0 +1,526 @@
+{
+  "count": 40,
+  "circle_safe": true,
+  "ordered_slots": [
+    {
+      "file": "command.t1.png",
+      "name": "Sergeant",
+      "source": "command.webp",
+      "crop": [
+        3,
+        3,
+        441,
+        441
+      ],
+      "sha256": "c6c228c3c0f2d0034e5105b5329822f2c9e0453b962230ebb808bf1e9bc8175c",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "command.t2.png",
+      "name": "Drillmaster",
+      "source": "command.webp",
+      "crop": [
+        447,
+        3,
+        884,
+        441
+      ],
+      "sha256": "372f2d5feb9028b5702e253484fa886c3227b67b7a5b6c0b4ada84f23357196c",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "command.t3.png",
+      "name": "Paymaster",
+      "source": "command.webp",
+      "crop": [
+        890,
+        3,
+        1327,
+        441
+      ],
+      "sha256": "b2bcbde1da230921bf9a0313ede6075bb33b2ea1ed3272002dde60467e4b771a",
+      "thumbnail_contrast": 252
+    },
+    {
+      "file": "command.t4.png",
+      "name": "Standard-bearer",
+      "source": "command.webp",
+      "crop": [
+        1333,
+        3,
+        1771,
+        441
+      ],
+      "sha256": "b4a48cd95508135059d94af40d5c9f4430f5980de42bd22379fc7b7323d27332",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "command.t5.png",
+      "name": "Captain of hundreds",
+      "source": "command.webp",
+      "crop": [
+        3,
+        447,
+        441,
+        884
+      ],
+      "sha256": "bc19010b12ff1b59d98dd3b519484a76cd12ba3f8032d04998504974f25205e5",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "command.s1.png",
+      "name": "Field surgeon",
+      "source": "command.webp",
+      "crop": [
+        447,
+        447,
+        884,
+        884
+      ],
+      "sha256": "a747221d992605c65b8b4373e2532b94d635a4fede2db9d770a209adad42b8b8",
+      "thumbnail_contrast": 245
+    },
+    {
+      "file": "command.s2.png",
+      "name": "Iron discipline",
+      "source": "command.webp",
+      "crop": [
+        890,
+        447,
+        1327,
+        884
+      ],
+      "sha256": "600dee18279615cb70c5ca20e5f03e830caf8df1b15f05989e785f408c1bdafa",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "command.u.png",
+      "name": "Grand Marshal",
+      "source": "command.webp",
+      "crop": [
+        1333,
+        447,
+        1771,
+        884
+      ],
+      "sha256": "aae53b488c984e8f5560f9e211c2793fb35513c6b27a8614ba40c2573ac7a0e6",
+      "thumbnail_contrast": 247
+    },
+    {
+      "file": "trade.t1.png",
+      "name": "Sharp eye",
+      "source": "trade.webp",
+      "crop": [
+        3,
+        3,
+        441,
+        441
+      ],
+      "sha256": "8864875793315a69d68044f0b091af6a1777c3e2c6a985e15aa3989233276023",
+      "thumbnail_contrast": 234
+    },
+    {
+      "file": "trade.t2.png",
+      "name": "Haggler",
+      "source": "trade.webp",
+      "crop": [
+        447,
+        3,
+        884,
+        441
+      ],
+      "sha256": "2312e35686d80d12e857a4ce98df4493bf1e58cf075ef5bdb2517b182eb8cac8",
+      "thumbnail_contrast": 242
+    },
+    {
+      "file": "trade.t3.png",
+      "name": "Ledger",
+      "source": "trade.webp",
+      "crop": [
+        890,
+        3,
+        1327,
+        441
+      ],
+      "sha256": "3d281a1e1577719f215f623206fd1141c28818def00c21fb03ddc83c63807f46",
+      "thumbnail_contrast": 250
+    },
+    {
+      "file": "trade.t4.png",
+      "name": "Caravan friend",
+      "source": "trade.webp",
+      "crop": [
+        1333,
+        3,
+        1771,
+        441
+      ],
+      "sha256": "4385448119d006002cc3797f7da8bb8efa54c463f5f7ec2e5a1fe92efa85a3ba",
+      "thumbnail_contrast": 231
+    },
+    {
+      "file": "trade.t5.png",
+      "name": "Factor",
+      "source": "trade.webp",
+      "crop": [
+        3,
+        447,
+        441,
+        884
+      ],
+      "sha256": "be4dcee2a6fa004db2fe72aa674baf1ce98021200ed14e02a725d86a777f7711",
+      "thumbnail_contrast": 230
+    },
+    {
+      "file": "trade.s1.png",
+      "name": "Trusted customer",
+      "source": "trade.webp",
+      "crop": [
+        447,
+        447,
+        884,
+        884
+      ],
+      "sha256": "157ebc28b05f6171e783380e9d70ce612b9befef9b267d451e04775a82014885",
+      "thumbnail_contrast": 243
+    },
+    {
+      "file": "trade.s2.png",
+      "name": "Silver tongue",
+      "source": "trade.webp",
+      "crop": [
+        890,
+        447,
+        1327,
+        884
+      ],
+      "sha256": "7b7b82c3d3e86e25ab2e54a5882268c1809214a0c862e4be22755ada02d32246",
+      "thumbnail_contrast": 233
+    },
+    {
+      "file": "trade.u.png",
+      "name": "Merchant Prince",
+      "source": "trade.webp",
+      "crop": [
+        1333,
+        447,
+        1771,
+        884
+      ],
+      "sha256": "4a7d7c19f3cd92b2b435f3fc4fc53bc07b7379ed1632899a0417e7e4e299184f",
+      "thumbnail_contrast": 247
+    },
+    {
+      "file": "shadow.t1.png",
+      "name": "Soft step",
+      "source": "shadow.webp",
+      "crop": [
+        3,
+        3,
+        441,
+        441
+      ],
+      "sha256": "6dfcacdbbecb6a3c9af7749bd8cc22815d13aa678c58f7efab0f7a68e0c8fcaf",
+      "thumbnail_contrast": 177
+    },
+    {
+      "file": "shadow.t2.png",
+      "name": "Knife work",
+      "source": "shadow.webp",
+      "crop": [
+        447,
+        3,
+        884,
+        441
+      ],
+      "sha256": "73d780c95d0b12181271d677e860b029e299c29c7439485bc04faeb6faa6d165",
+      "thumbnail_contrast": 167
+    },
+    {
+      "file": "shadow.t3.png",
+      "name": "Liar",
+      "source": "shadow.webp",
+      "crop": [
+        890,
+        3,
+        1327,
+        441
+      ],
+      "sha256": "678e81bb9133fd9125f758694ef2ba48715bd07a4de42e7438e572c59c1408c6",
+      "thumbnail_contrast": 224
+    },
+    {
+      "file": "shadow.t4.png",
+      "name": "Night eyes",
+      "source": "shadow.webp",
+      "crop": [
+        1333,
+        3,
+        1771,
+        441
+      ],
+      "sha256": "26b72a51aca743796961a5dfaad37fa3fdfd8869dfe17c18dd60d68c5a519b68",
+      "thumbnail_contrast": 190
+    },
+    {
+      "file": "shadow.t5.png",
+      "name": "Throat-cutter",
+      "source": "shadow.webp",
+      "crop": [
+        3,
+        447,
+        441,
+        884
+      ],
+      "sha256": "d1c89da6a57be34048c7538fe958943f77884f2cae268954ae7708bc1118fbfc",
+      "thumbnail_contrast": 131
+    },
+    {
+      "file": "shadow.s1.png",
+      "name": "Quick hands",
+      "source": "shadow.webp",
+      "crop": [
+        447,
+        447,
+        884,
+        884
+      ],
+      "sha256": "1e5b6739ecc1200e6e8502d60f9225bf3bb58607e2b5168a86bc8bba9aec4c79",
+      "thumbnail_contrast": 186
+    },
+    {
+      "file": "shadow.s2.png",
+      "name": "Light feet",
+      "source": "shadow.webp",
+      "crop": [
+        890,
+        447,
+        1327,
+        884
+      ],
+      "sha256": "5a7ffeaa1b67c0b247716a108bb7a490429f2a5d0fd8d28ce9b81a9644933e6c",
+      "thumbnail_contrast": 199
+    },
+    {
+      "file": "shadow.u.png",
+      "name": "Unseen",
+      "source": "shadow.webp",
+      "crop": [
+        1333,
+        447,
+        1771,
+        884
+      ],
+      "sha256": "61eaa16c8fe5f3679de325dd57407104a89ccebefd8bc7648f9608fd34edc34d",
+      "thumbnail_contrast": 163
+    },
+    {
+      "file": "crown.t1.png",
+      "name": "Steward's ear",
+      "source": "crown.webp",
+      "crop": [
+        3,
+        3,
+        441,
+        441
+      ],
+      "sha256": "c4d015d20d523a8895d05412c57000dd306f84bda5b9bb70caa01c06ec79a4db",
+      "thumbnail_contrast": 231
+    },
+    {
+      "file": "crown.t2.png",
+      "name": "Banner",
+      "source": "crown.webp",
+      "crop": [
+        447,
+        3,
+        884,
+        441
+      ],
+      "sha256": "dc502db923fe1044475cbe6a0a33ac45d44a5f8ec063b41fbc270f3a1f0e0625",
+      "thumbnail_contrast": 229
+    },
+    {
+      "file": "crown.t3.png",
+      "name": "Tax rolls",
+      "source": "crown.webp",
+      "crop": [
+        890,
+        3,
+        1327,
+        441
+      ],
+      "sha256": "062411d3eef280513ebfb66b9c35ef392998e18f5f70017be3604d8777c6a4fa",
+      "thumbnail_contrast": 235
+    },
+    {
+      "file": "crown.t4.png",
+      "name": "Levy",
+      "source": "crown.webp",
+      "crop": [
+        1333,
+        3,
+        1771,
+        441
+      ],
+      "sha256": "05ecf076b3f8ca36269fe764cf05e8eebc21f1b44cf06cceea1fcb00e8be7f8d",
+      "thumbnail_contrast": 210
+    },
+    {
+      "file": "crown.t5.png",
+      "name": "Granaries",
+      "source": "crown.webp",
+      "crop": [
+        3,
+        447,
+        441,
+        884
+      ],
+      "sha256": "588aebf40c3537a72bdc88cf3f4ffcdd7f4ee7595b9a5632765876e9231f227a",
+      "thumbnail_contrast": 231
+    },
+    {
+      "file": "crown.s1.png",
+      "name": "Presence",
+      "source": "crown.webp",
+      "crop": [
+        447,
+        447,
+        884,
+        884
+      ],
+      "sha256": "ba9ab70c17675040b0bf283672daef4ce6edc837d454b4e9b1434020850b7994",
+      "thumbnail_contrast": 186
+    },
+    {
+      "file": "crown.s2.png",
+      "name": "Household guard",
+      "source": "crown.webp",
+      "crop": [
+        890,
+        447,
+        1327,
+        884
+      ],
+      "sha256": "d72800503c9936acb5639342ca19fc5bfd2b7910fdd44fc412a2b8380ac8cb53",
+      "thumbnail_contrast": 231
+    },
+    {
+      "file": "crown.u.png",
+      "name": "Sovereign",
+      "source": "crown.webp",
+      "crop": [
+        1333,
+        447,
+        1771,
+        884
+      ],
+      "sha256": "3f831381aefd19efebfd7107be9cd34b3dd7b44a36edc57ffc7ac21a2acda368",
+      "thumbnail_contrast": 235
+    },
+    {
+      "file": "fellow.t1.png",
+      "name": "Open hand",
+      "source": "fellow.webp",
+      "crop": [
+        3,
+        3,
+        441,
+        441
+      ],
+      "sha256": "87d527e7cbb36fa2103ffd0769bfcfc53e0e8ad8478839f645f7f1f04b388cda",
+      "thumbnail_contrast": 237
+    },
+    {
+      "file": "fellow.t2.png",
+      "name": "Shared fire",
+      "source": "fellow.webp",
+      "crop": [
+        447,
+        3,
+        884,
+        441
+      ],
+      "sha256": "b3fd04dc1c058af7641c0f604bc7d69b6d3f9b4a9866733313e626925fda7a2d",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "fellow.t3.png",
+      "name": "Shield-mate",
+      "source": "fellow.webp",
+      "crop": [
+        890,
+        3,
+        1327,
+        441
+      ],
+      "sha256": "81e148305b466b5eab353abb14e35c5c9731bcc4f2bacff35618a2bbd42d96cb",
+      "thumbnail_contrast": 204
+    },
+    {
+      "file": "fellow.t4.png",
+      "name": "Second wind",
+      "source": "fellow.webp",
+      "crop": [
+        1333,
+        3,
+        1771,
+        441
+      ],
+      "sha256": "f1b525abc7823d54a33d97439d266d789df80c3108b352773145645584dfa3e2",
+      "thumbnail_contrast": 215
+    },
+    {
+      "file": "fellow.t5.png",
+      "name": "Band of five",
+      "source": "fellow.webp",
+      "crop": [
+        3,
+        447,
+        441,
+        884
+      ],
+      "sha256": "91e8346b32b829e403c9772e910363cca4423aa7a2050bb23ab2d4fcad0cd8e4",
+      "thumbnail_contrast": 170
+    },
+    {
+      "file": "fellow.s1.png",
+      "name": "Good word",
+      "source": "fellow.webp",
+      "crop": [
+        447,
+        447,
+        884,
+        884
+      ],
+      "sha256": "13b84bda1d1a71c55feeb937a76e775e38445cff264ae639aee94b56651239e7",
+      "thumbnail_contrast": 242
+    },
+    {
+      "file": "fellow.s2.png",
+      "name": "Watchful friends",
+      "source": "fellow.webp",
+      "crop": [
+        890,
+        447,
+        1327,
+        884
+      ],
+      "sha256": "f6a6215bf99cbcff644d497243d91f2fff353855e4eddb3d8a8ec0cf597c12b6",
+      "thumbnail_contrast": 255
+    },
+    {
+      "file": "fellow.u.png",
+      "name": "Sworn Company",
+      "source": "fellow.webp",
+      "crop": [
+        1333,
+        447,
+        1771,
+        884
+      ],
+      "sha256": "b812b995c4e6bd893da0a8b743224617676586c45452fefddfae6366ea206ce1",
+      "thumbnail_contrast": 232
+    }
+  ]
+}

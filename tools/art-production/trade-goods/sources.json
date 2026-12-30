@@ -1,0 +1,22 @@
+[
+  {
+    "original_name": "exec-7f65ba76-7896-4421-b6fd-29f899e04f8f.png",
+    "original_sha256": "17bcd5e595ac1d7f6a2b727a346d4f7d2f96fdb2985b24dc0c04fa7aa9b1e3d5",
+    "source": "sheet-1.webp",
+    "source_sha256": "a1e1bbbce16199bf81a982126d30ded42887860a309b356794f9b9c1fa018d4c",
+    "size": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "original_name": "exec-fb3805d0-75af-41b7-a0ec-d9b7f6bfe932.png",
+    "original_sha256": "164adc1ecf2b66434e4f204169abaca6376b13b2d8d59ea17f052130abf6cc94",
+    "source": "sheet-2.webp",
+    "source_sha256": "40dcce22ab613d3d0f508837b8975e86cf86cafc9043b9e43a4913888edd2eca",
+    "size": [
+      1254,
+      1254
+    ]
+  }
+]

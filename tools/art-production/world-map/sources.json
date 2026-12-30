@@ -1,0 +1,68 @@
+[
+  {
+    "file": "land-wood.webp",
+    "png_sha256": "bbaf2cf27d1a7d4f9521cf2decd6d5e40cb1548ec00bad787765319ddb4a782d",
+    "sha256": "2b8e5e08b0a1f1b3e9eaeab3203e2eff9e326e319677e0f7a7f4d4316b4f949c",
+    "size": [
+      1254,
+      1254
+    ],
+    "cells": {
+      "wood": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    },
+    "prompt": "Use case: stylized-concept. A game terrain texture for The Watched World, a hand-painted manhwa medieval fantasy atlas. Exactly one square seamless tiling ground material, for a wooded country, seen DIRECTLY FROM ABOVE (no horizon, no perspective). Quiet desaturated moss-olive green woodland earth and small irregular painted patches of soft grass and faded leaf-litter, subtle forest mulch and scattered fine foliage texture. Painterly gouache/digital brush, subtle warm parchment undertones, soft cel-shaded pigment; not photorealistic. Low contrast (labels, faction tint and separate tree markers will overlay), fairly even color value, muted medium green olive with no dominant dark spots or bright highlights. All four edges must tile with one another; distribution must be even, no central subject, no distinct trees or objects, no roads, no borders, text, frame or watermark. Keep broad soft shapes visible when scaled to 64 pixels. Square image, full bleed."
+  },
+  {
+    "file": "land-and-sea.webp",
+    "png_sha256": "bd43f25bdf389b062ee0192df06a95829536783b70dd3d6ad019b9b929374a8b",
+    "sha256": "b120695652505b9de0ac1a48e80dae54701aaee72fc0e9152e2230185f885829",
+    "size": [
+      1536,
+      1024
+    ],
+    "cells": {
+      "peak": [
+        2,
+        2,
+        510,
+        510
+      ],
+      "ruin": [
+        514,
+        2,
+        1022,
+        510
+      ],
+      "town": [
+        1026,
+        2,
+        1534,
+        510
+      ],
+      "port": [
+        2,
+        514,
+        510,
+        1022
+      ],
+      "keep": [
+        514,
+        514,
+        1022,
+        1022
+      ],
+      "sea": [
+        1026,
+        514,
+        1534,
+        1022
+      ]
+    },
+    "prompt": "Use case: stylized-concept. A production spritesheet of six distinct seamless painted world-map ground textures for one medieval fantasy mobile game. Exact regular 3-column \u00d7 2-row grid of six SQUARE texture tiles, full bleed edge to edge, no gutters, outlines, labels, borders, numbers or objects. Each cell should be a complete square field of pattern seen directly from above, perfectly even lighting and low contrast. Style: hand-painted gouache/digital brush, subdued earth-tones with soft broad pigment shapes, like a beautiful manhwa fantasy atlas. They will be tiny, so clean medium-scale brushwork, not noisy. TOP ROW L-R: (1) highland PEAK ground, pale warm grey and muted stone scree weathered rocky flecks, no mountain symbols; (2) RUIN ground, desaturated brown olive ancient rubble and worn earth with indistinct scattered stone textures, no buildings; (3) TOWN country, fresh warm yellow-green meadow with irregular soft watercolor grass patches and scattered earthy flecks, no town or roads. BOTTOM ROW L-R: (4) PORT country, cooler muted sage grass with sandy pale coastal flecks, no coast line or water; (5) KEEP country, mellow olive-gold dry pasture with sparse scrub and earthy ochre flecks, no castle; (6) SEA ground, desaturated blue-teal water with very subtle small wave brush flecks and no shore, waves quiet and low contrast. All 6 cells same size, each individually seamless on own four edges. Landscape 3:2 sheet. No perspective, no shadows, no highlights, no focal subject. These are terrain materials, not six illustrations or maps."
+  }
+]

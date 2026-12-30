@@ -1,0 +1,12 @@
+[
+  {
+    "sheet":"sheet-1.webp",
+    "reference":"Contact sheet of existing item/beads.png, charm.png, ring.png, horn.png, compass.png, bow.png, brigandine.png, amulet.png",
+    "prompt":"Create one 1024x1024 TRANSPARENT PNG sprite sheet of exactly FOUR isolated hand-painted medieval dark fantasy inventory icons in a rigorously aligned 2x2 grid, centered within each 512x512 cell with generous transparent margins (20% margin all around). Match the attached existing game's warm, restrained weathered colors and detailed illustrative material rendering, subtle natural worn surfaces and fine outlines. Icon objects fill 72-76% of each cell, no text, no borders, no labels, no shadows extending to other quadrants. Top-left: an open rough wooden shipping crate full of assorted medieval forged ironware (horseshoes, nails, a small hammerhead), clearly visible. Top-right: a tied stack of three bolts of woven indigo, ochre and cream cloth. Bottom-left: an open small wooden crate of talisman necklaces with carved wooden charms, beads and little brass amulets. Bottom-right: an open burlap sack of golden wheat kernels with a short bundle of wheat stalks. 3/4 view with readable bold silhouettes at tiny icon size. Exactly 4 distinct goods. Transparent negative space between all icons; no colored ground, no UI."
+  },
+  {
+    "sheet":"sheet-2.webp",
+    "reference":"sheet-1.webp",
+    "prompt":"Create second matching sheet of medieval trade goods icons. Exactly 4 isolated icons in a 2x2 grid with transparent background and wide separation. Match the reference sheet's painterly weathered materials, bold silhouette and slightly elevated 3/4 view, same scale, no labels no backgrounds. Top LEFT: a low wooden crate packed with tied bunches of fresh dark green medicinal herbs and lavender, with a folded cloth lining. Top RIGHT: a rough open burlap sack full of coarse bright white salt crystals (distinctly crystalline white), a weathered short wooden scoop and a couple of granules within the silhouette. Bottom LEFT: a small wooden shipping crate with several thick medieval bound leather books, dark green, brown and red, closed volumes with simple metal clasps. Bottom RIGHT: an unused spare icon of an open crate containing a ceramic flask, not part of game. Isolate all four within separate quadrants with generous transparent margins (no icon touching the borders or another), no text, no decorations outside each icon."
+  }
+]

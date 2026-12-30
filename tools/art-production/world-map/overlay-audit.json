@@ -1,0 +1,20 @@
+{
+  "road": {
+    "size": [
+      256,
+      64
+    ],
+    "alpha_zero_pct": 51.941,
+    "sha256": "ee0ce16c3fe204cf1fe67403650be7e3fbb273b12b577e735a9dfd26204d08b0",
+    "bytes": 14421
+  },
+  "frame": {
+    "size": [
+      1600,
+      720
+    ],
+    "alpha_zero_pct": 89.974,
+    "sha256": "1ca858563e3c348905ac07668189775af1df4ea15e578935ba5bf7d3f0189d23",
+    "bytes": 287975
+  }
+}

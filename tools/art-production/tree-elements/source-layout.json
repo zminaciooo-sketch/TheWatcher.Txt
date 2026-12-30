@@ -1,0 +1,90 @@
+[
+  {
+    "file": "fire-light.webp",
+    "original": "exec-f32d2bde-9906-4d3a-8343-81ad540ca234.png",
+    "elements": [
+      "fire",
+      "light"
+    ],
+    "steps": [
+      "t1",
+      "t3",
+      "t5",
+      "s1",
+      "s2"
+    ],
+    "prompt": "Create an icon sprite sheet for a dark fantasy manhwa game. Reference image defines established skill-icon art treatment: richly painted dramatic metal and magical effects, black charcoal ground, no UI frames. Output a single WIDE precisely aligned contact sheet with 5 equal square columns \u00d7 2 equal square rows, ten distinct illustrated boon icons. Each cell has the same flat near-black background (#100e13), centered main motif strictly inside central 76% diameter so a circular crop never cuts its silhouette. Large vivid bold silhouettes, strong value contrast, no letters or numerals, no borders, no decorative circles, no labels, no white separators, no margins around sheet. The ten icons have distinct shapes and each cell is centered independently. Top row warm fire orange/red, from left to right: (1) muscular clenched fist made of reddish fire (Fire affinity strength); (2) flaming sword blade (Hot blood attack); (3) molten orange heart on an anvil (Forge heart attack); (4) three vivid sharp diagonal fire claw slashes (Searing critical); (5) cluster of glowing ember sparks shaped as a magic burst (Embers skill damage). Bottom row bright lightning yellow-white and electric golden accents, left to right: (1) hand holding a jagged thunderbolt (Lightning affinity); (2) angular charged crystal struck by one lightning bolt; (3) lightning-charged hourglass (Live wire cooldown); (4) brilliant orb exploding with four strong electrical prongs (Overload); (5) forked zigzag electrical flash with two upward prongs (Crackle critical). Exact 5x2 evenly spaced square-cell composition, no captions. Original artwork, same style and color intensity as reference but visually distinct symbols. At icon scale 30 pixels must read.",
+    "original_sha256": "889bab22b696943cee1f5d25296a173a4f24fbc03ac31e825203fffaf6437eb8",
+    "webp_sha256": "c9030244b640c1885b126bdea1cde6f3f7e5c8e1f3ea682070a19aabba9c8544",
+    "size": [
+      1983,
+      793
+    ]
+  },
+  {
+    "file": "wind-div.webp",
+    "original": "exec-0d0e5b7b-0dba-4936-84fb-c09c0da3daa2.png",
+    "elements": [
+      "wind",
+      "div"
+    ],
+    "steps": [
+      "t1",
+      "t3",
+      "t5",
+      "s1",
+      "s2"
+    ],
+    "prompt": "Create an icon sprite sheet for a dark fantasy manhwa game. Reference image defines established skill-icon art treatment: richly painted dramatic metal and magical effects, black charcoal ground, no UI frames. Output a single WIDE precisely aligned contact sheet with 5 equal square columns \u00d7 2 equal square rows, ten distinct illustrated boon icons. Each cell has the same flat near-black background (#100e13), centered main motif strictly inside central 76% diameter so a circular crop never cuts its silhouette. Large vivid bold silhouettes, strong value contrast, no letters or numerals, no borders, no decorative circles, no labels, no white separators, no margins around sheet. The ten icons have distinct shapes and each cell is centered independently. Top row teal/aquamarine Wind palette, left to right: (1) curled wind vortex around a wing (Wind affinity agility); (2) speeding winged boot with sweeping teal wind trail (Fleet movement); (3) gloved hands shaped by twin air currents (Gale hands attack speed); (4) two sharp turquoise crescent air blades (Sharp air critical); (5) floating long feather with wind swirl (Featherstep). Bottom row divine warm luminous ivory and soft gold, left to right: (1) haloed radiant open eye (Divinity affinity charm); (2) glowing ivory heart in a rich gold setting (Blessed health); (3) anointed priestly oil vial with luminous droplets (Anointed damage reduction); (4) pastoral gold shepherd crook shining (Shepherd morale); (5) ivory shield embossed with sun and rays (Vigil soldier health). Exact 5x2 evenly spaced square-cell composition, no captions. Original artwork, same style and color intensity as reference but visually distinct symbols. At icon scale 30 pixels must read.",
+    "original_sha256": "ecdacc6ffd9c494f61735defebee50fa965938da2c31874860e3a596447ea2f2",
+    "webp_sha256": "30b32bfa10b8405d586cebdc9626091194594e3ac99eda62b821afea57419ed7",
+    "size": [
+      1983,
+      793
+    ]
+  },
+  {
+    "file": "ice-steel.webp",
+    "original": "exec-e23a42d1-7c26-4ed4-842c-c3157aa59a24.png",
+    "elements": [
+      "ice",
+      "steel"
+    ],
+    "steps": [
+      "t1",
+      "t3",
+      "t5",
+      "s1",
+      "s2"
+    ],
+    "prompt": "Create an icon sprite sheet for a dark fantasy manhwa game. Reference image defines established skill-icon art treatment: richly painted dramatic metal and magical effects, black charcoal ground, no UI frames. Output a single WIDE precisely aligned contact sheet with 5 equal square columns \u00d7 2 equal square rows, ten distinct illustrated boon icons. Each cell has the same flat near-black background (#100e13), centered main motif strictly inside central 76% diameter so a circular crop never cuts its silhouette. Large vivid bold silhouettes, strong value contrast, no letters or numerals, no borders, no decorative circles, no labels, no white separators, no margins around sheet. The ten icons have distinct shapes and each cell is centered independently. Top row cool crystalline blue ice and frosty whites, left to right: (1) frozen crystal brain surrounded by frosty light (Ice affinity wit); (2) thick crystalline ice gauntlet with icy facets (Cold skin damage reduction); (3) huge angular frozen glacier wall shaped like a shield (Glacier stronger damage reduction); (4) ice heart with three icicles (Winter heart health); (5) ice-encased hourglass with glimmering icy sands (Clear head cooldown). Bottom row bright steel silver and warm muted gunmetal colors, left to right: (1) single heavy steel clenched mailed fist (Steel affinity); (2) two crosswise steel training swords (Drilled soldier attack); (3) ornate durable veteran knight helm (Veterans soldier health); (4) steel-grey bundle of rolled military supply packs (Quartermaster company size); (5) steel blade edge pressed on a rectangular whetstone, silver sparks (Whetstone attack). Exact 5x2 evenly spaced square-cell composition, no captions. Original artwork, same style and color intensity as reference but visually distinct symbols. At icon scale 30 pixels must read.",
+    "original_sha256": "f63c92278611f9a7124f6700669757dd8818278588920b0f6ed796eea4b6c4dc",
+    "webp_sha256": "654c2fcb082c9f5e85feb7bdd7106732f899a598ed58cb5e6925febfe4fa913d",
+    "size": [
+      1983,
+      793
+    ]
+  },
+  {
+    "file": "poison-chaos.webp",
+    "original": "exec-043633cf-96b4-4cf9-82ec-97b59869179b.png",
+    "elements": [
+      "poison",
+      "chaos"
+    ],
+    "steps": [
+      "t1",
+      "t3",
+      "t5",
+      "s1",
+      "s2"
+    ],
+    "prompt": "Create an icon sprite sheet for a dark fantasy manhwa game. Reference image defines established skill-icon art treatment: richly painted dramatic metal and magical effects, black charcoal ground, no UI frames. Output a single WIDE precisely aligned contact sheet with 5 equal square columns \u00d7 2 equal square rows, ten distinct illustrated boon icons. Each cell has the same flat near-black background (#100e13), centered main motif strictly inside central 76% diameter so a circular crop never cuts its silhouette. Large vivid bold silhouettes, strong value contrast, no letters or numerals, no borders, no decorative circles, no labels, no white separators, no margins around sheet. The ten icons have distinct shapes and each cell is centered independently. Top row poison green and vivid chartreuse hues, left to right: (1) emerald four-leaf clover surrounded by toxic droplets (Poison affinity luck); (2) coiled emerald serpent poised to strike (Patient critical); (3) bubbling alchemist potion flask glowing green with vapor (Virulent skill damage); (4) thorned green dagger with droplet (Bitter attack); (5) ornate glass antidote vial with green stopper and herbal leaf (Mithridate damage resistance). Bottom row chaos purple and vivid violet magic highlights, left to right: (1) levitating amethyst arcane gemstone surrounded by violet aura (Chaos affinity magic); (2) two broken chain links surrounded by violet arcane power (Unbound skill damage); (3) cracked stone hammer emitting violet energy (Ruinous attack); (4) claw-like violet lightning with jagged prongs (Wild critical); (5) stylized purple-red drop of thick magical blood held in a bronze claw setting (Thick blood health). Exact 5x2 evenly spaced square-cell composition, no captions. Original artwork, same style and color intensity as reference but visually distinct symbols. At icon scale 30 pixels must read.",
+    "original_sha256": "758321e86b1f7201338a583a87b18c26282c9322c6beb60660f72b4f9c6dfaed",
+    "webp_sha256": "d38dd1a766756a76d3ccd87b2dc50c12eacff0260bb7657d520c7267a68b8eeb",
+    "size": [
+      1983,
+      793
+    ]
+  }
+]

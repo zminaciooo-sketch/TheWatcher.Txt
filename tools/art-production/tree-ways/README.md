@@ -1,0 +1,5 @@
+# Ways of life: 40 new tree icons (D-31 / D-30)
+
+All 40 exact ART.md paths are present, staged for main without editing implementation. Command amber pilot sheet passed visual review; four additional 8-cell sheets show the Trade, Shadow, Crown and Fellowship paths in their specified palettes. Generated with built-in ImageGen, no external purchases. Each sheet was inspected for row-major semantic correspondence and then retained as pixel-identical lossless WebP (original PNG sha256, source dimensions and exact prompt in sources.json).
+
+Run `python tools/art-production/tree-ways/split.py` from the repo (Pillow + NumPy). Each cell is cropped with a 3px source gutter, inset and vignetted to protect the phone's round crop; no text or frames added. QA asserts 256x256, central circular focus, distinct exact SHA-256 values across all 40 icons, minimum 30px thumbnail contrast and dark corners. Review.jpg shows every icon both at 66px and actual 30px circular view. All 40 visually inspected. Actual in-game integration belongs to combined batch test. No gameplay changes.

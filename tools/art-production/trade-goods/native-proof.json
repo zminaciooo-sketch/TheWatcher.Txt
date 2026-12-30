@@ -1,0 +1,90 @@
+{
+  "proof": {
+    "matches": [
+      [
+        "ironware",
+        "url(\"art/item/good-ironware.png\")",
+        true
+      ],
+      [
+        "cloth",
+        "url(\"art/item/good-cloth.png\")",
+        false
+      ],
+      [
+        "charms",
+        "url(\"art/item/good-charms.png\")",
+        false
+      ],
+      [
+        "grain",
+        "url(\"art/item/good-grain.png\")",
+        false
+      ],
+      [
+        "herbs",
+        "url(\"art/item/good-herbs.png\")",
+        false
+      ],
+      [
+        "salt",
+        "url(\"art/item/good-salt.png\")",
+        true
+      ],
+      [
+        "books",
+        "url(\"art/item/good-books.png\")",
+        true
+      ]
+    ],
+    "allAssets": [
+      [
+        "ironware",
+        256
+      ],
+      [
+        "cloth",
+        256
+      ],
+      [
+        "charms",
+        256
+      ],
+      [
+        "grain",
+        256
+      ],
+      [
+        "herbs",
+        256
+      ],
+      [
+        "salt",
+        256
+      ],
+      [
+        "books",
+        256
+      ]
+    ],
+    "fallback": true,
+    "before": {
+      "gold": 10000,
+      "n": 0,
+      "cost": 40,
+      "avail": 6
+    },
+    "bought": {
+      "gold": 9960,
+      "n": 1,
+      "avail": 5,
+      "sellArt": "url(\"art/item/good-ironware.png\")"
+    },
+    "sold": {
+      "gold": 9992,
+      "n": 0,
+      "each": 32
+    }
+  },
+  "errors": []
+}
