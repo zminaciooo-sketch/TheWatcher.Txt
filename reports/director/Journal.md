@@ -36,7 +36,7 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 
 **Not done or not sure.** In the real game a gate's strength may or may not already account for your party; the simulator sets it from you alone. If gates turn out too hard with the cap, raise `SV_PALCAP`.
 
-**Usage.** See the line at the end of the State of the game section.
+**Usage.** Weekly, this model: 9%. Weekly, all models: 17%. Stop line is 75%. (Figure issued 01:09 UTC; none newer.) Android run for these cycles: 52654051803.
 
 **Next.** Nothing scheduled. The third list is done; the next useful input is the owner's play log.
 
