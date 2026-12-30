@@ -32,6 +32,29 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 96, 30 December 2026: the rest of the first gate, seen
+
+Automatic runs for the last version (82befa7) were green. No game file changed this cycle.
+
+**What I did.** Ran a new life's first gate to the end with the practised stand-in, stopping to draw the screen at each act's end, at the lord's arrival and at the result. It cleared in 408 seconds at level 23, health never in danger this time.
+
+**What a player sees.**
+
+| Moment | On screen |
+|---|---|
+| 1:50, act 2 begins | "Act 2 of 3. What you carry is safe now." The top line shows chests 2/2, secrets 1/2 |
+| 3:40, act 3 begins | The same for act 3. The hero's health has grown from 159 to 275 by gifts |
+| 5:30, the clock runs out | "Gate Lord: Carrion Saint has come." The top line changes to "The lord", the second bar turns purple for its health, and it is drawn large and spiked among its shots |
+| During the fight | "Carrion Saint: Benediction of Flies. Do not be standing there when it settles: what it takes from you, it keeps." |
+| 6:48, the lord falls | "The gate is yours. Level 23, 1223 killed. Chests 2/2 · Secrets 2/2. You left nothing unfound: Tempered Gambeson as well." One button: "Walk out, 4 things and 126 gold" |
+| Outside | "Gate cleared… Soyeon does not say thank you, and sets a place for you at the table, which is the same thing. Soyeon +14 · Food +6 · Gold +126 · Magic +4 · Fame +6" and the four things by name |
+
+Every one of these says what happened and what was gained, in numbers. I found nothing to fix.
+
+**Where the gate stands.** Over the last four cycles I have read the gate's page, its first minute, the gift cards, the fall, each act's turn, the lord and the win. The one change was the line saying what the gate wants. As a played thing it is the most finished part of the game; what it lacks is looks, which wait on the art style.
+
+**Doubt.** The stand-in took every gift by a fixed preference and never used "Offer others"; I have not judged whether the gifts make for interesting choices, only that the card is readable.
+
 ## Cycle 95, 30 December 2026: the first gate is about as hard as it should be
 
 All automatic runs for the last version (4e8049b) were green. No game file changed this cycle.
