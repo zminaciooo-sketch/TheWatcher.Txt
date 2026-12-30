@@ -2,34 +2,53 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
-## State of the game, 30 December 2026, after cycle 33 (read this first)
+## State of the game, 30 December 2026, after cycle 40 (read this first)
 
-There is one version of the game and it is on `main`. The art worker pushes there too. Each change has an entry below, newest first; the plan and its reasons are in `Vision.md`; what every file does is in `HANDOFF.md`.
+One version of the game, on `main`; the art worker pushes there too. Entries below are newest first. The plan is in `Vision.md`; what each file does is in `HANDOFF.md`.
 
-**What exists now.**
-- A first five minutes: one tap starts a life, a scene at home, one gentle gate a relative asks you to close, then the rest arrives a piece at a time.
-- Gates asked for by people you know. Inside: a small set of gifts, pairings, companions with a gift of their own, a lord that breaks after seventy seconds and has one skill nobody else has.
-- Single combat in the arena, only for a reason (honour, a hand, hatred), with a place to stand that matters, and now a consequence when it ends.
-- Field battles of up to a hundred a side in squads of ten. You are told what kind of captain you face (bold, careful, slippery) and each has a different best answer. You can hold squads in reserve and send them in; when you do it matters. You can offer single combat instead of the battle. Leaders use their signature skill on the field.
-- Towns that differ: a trade with its own prices and goods, a named tavern with its own custom, one sight, a landlord and a maker by name, and a town that remembers how often you have come.
-- "Word of" your family and friends, a play log in the menu, a second copy of every save.
-- The art worker's illustrated combat, off by default: Menu, Illustrated combat.
+**What a life contains now** (numbers from lives the game played forward by itself, real actions only):
+- *First five minutes:* one tap, a scene at home, one gentle gate a relative asks you to close. It pays about 120 gold.
+- *First month:* 100 gold buys eight peasants; with the gate money the company is at its limit of 24 to 31 by day 30. The first bowmen come from promoting, around day 28 to 58. Battles are against bands of 5 to 10 and are easy.
+- *First two years:* the company grows to 50 to 70, about a third bows and mages, no horse. Gold is never short. Once you lead twelve, a warband of about your own strength gathers somewhere on the island each week there is nothing else to match you; those fights are 35 to 55 a side and can be lost. Tier 2 comes at about a year and a half if you train.
+- *Gates:* gifts and pairings, companions, a lord that keeps its distance, circles, breaks after seventy seconds and has one skill of its own.
+- *Duels:* only for a reason (honour, a hand, hatred), a place to stand that matters, an opponent who is quick, strong or gifted and fights accordingly, and something settled afterwards.
+- *Field battles:* squads (fours for a small company, tens for a large one), a captain opposite whose temper you are told, a reserve that pays from about sixteen soldiers, single combat instead of the battle, leaders' signature skills.
+- *Towns:* a trade, a named tavern, a sight, a landlord and a maker by name, a memory of your visits, and one service worth the ride.
+- *The odds you are told* before a fight now match who wins.
 
-**What to test first, in this order.**
-1. A new life with the one-tap button, ten minutes, reading nothing here. Where did you not know what to do?
-2. One field battle with as many soldiers as you can raise. Read the line about their captain. Hold your best squad back and send it in when the button says "now". Did that feel like your decision?
-3. Two towns. An hour later, can you tell them apart, and would you ride to one for a reason?
-4. One duel with a reason. Does what it settles afterwards feel right?
-5. Two or three gates at "Hard".
+**What to test first.**
+1. One tap, ten minutes, reading nothing here. Where were you lost?
+2. Recruit, promote some to bows, wait for word of a warband, read the odds, and fight it. Hold a squad back and send it in on "now".
+3. One duel with a reason against someone "quick" and one against someone "strong".
+4. Two towns: could you say what each is good for?
 Then Menu, Play log, Copy, and send it.
 
-**Open doubts.**
-- Everything is measured by the game playing itself, on a simulated 800 by 360 screen. Nobody has held this in a hand.
-- Battle numbers are from even armies of the same troops with fixed plans. In a played life (cycle 37) the company reaches 25 to 30 in a month and 56 in two years, all on foot unless you promote, and until cycle 37 met nothing larger than 18.
-- A well-timed reserve is a clear gain in big battles. It may be so clear that it is a routine.
-- Towns differ in words, prices and small favours. The pictures are still shared until the art worker draws the twelve I listed.
-- The people in towns are names, not people.
-- I cannot test saves as files on a phone.
+**The biggest open questions.**
+- **A lord is a one-man army.** The weakest lord on the island, alone, kills a company of forty rank-2 and rank-3 soldiers every time; your own leader at the start is nowhere near that. So for the first years no lord can be fought, whatever you command. If this world is meant to be one where the strong walk through armies, that is right and the game now says so ("they would crush you"). If field battles against lords are meant to be the heart of it, heroes need to count for less on the field. This is the owner's call; I have not changed it.
+- Nothing here has been held in a hand. Every number is the game playing itself on a simulated 800 by 360 screen.
+- A lost battle still costs about half the company even after stragglers return.
+- No horse in two years.
+- Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
+
+## Cycle 40, 30 December 2026: lords, and a rating refitted
+
+**Why.** Last cycle's odds were fitted only against wild bands. I tested them against lords' armies.
+
+**What I found.** Against three lords' armies sized to be rated 0.8, 1.0 and 1.25: 0 wins in 216 battles. Taking it apart:
+- The lord alone, with no soldiers, against my forty: 0 in 10, and he killed all 41.
+- The weakest lord on the island (power 346, mine 82) alone against forty rank-2 and rank-3 soldiers: 0 in 12.
+- Eight rank-4 sergeants against forty mixed recruits: 0 in 10.
+A strong fighter cannot be surrounded by more than a few at a time, so he is worth far more than his numbers suggest, and last cycle's rating (which assumed everyone can reach everyone) undersold rank and undersold leaders badly.
+
+**What changed.** The rating only; combat is untouched. I ran 31 more kinds of fight (372 battles: bands, high-rank troops, lords alone, lords with men) and fitted three numbers to all of them: a soldier counts as health times blow over armour and strike time, to the power 0.85; bows, mages and horse at four fifths; a leader at half the full product. With that, every fight rated 1.15 or more was won except one (forty against sixty looters, rated 1.35, lost), and every fight rated 1.01 or less was lost except one cavalry fight. A lord is now rated at about a tenth of a starting company's chance, and the card says "they would crush you". The words moved to match: even is 0.95 to 1.2.
+
+**In a played life after the change:** warbands still gather and are fought at 45 against 49, 52 against 43, 69 against 53; most won with 8 to 14 lost, two lost.
+
+**Doubts.** Twelve battles a cell, one plan (shield wall), flat ground. The one bad miss (swamped by sixty) says numbers matter a little more than the fit allows. I did not let the self-player attack lords: the answer was already plain.
+
+**The question for the owner** is in the state of the game above: whether a lord should be a one-man army.
+
+**Not done.** The world's own wars still use the old rating.
 
 ## Cycle 39, 30 December 2026: odds you can believe, and a defeat that is not the end
 

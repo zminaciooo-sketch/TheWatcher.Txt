@@ -850,3 +850,10 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - Stragglers: a wrapper round `coLosses` (when `BT.res` is a defeat, not fled, not a siege) moves 40% of the dead into `S.p.strag={d,L:{id:n}}`; a wrapper round `campDaily` returns them on day `d` (3 to 6 days on), half wounded, up to `partyCap()`.
 - Smoke: two checks (odds, stragglers).
 
+### The fight rating refitted; a lord is a one-man army (cycle 40)
+
+- `www/town.js` `fightQ`: now `(health x blow / (interval x (1-armour)))^0.85`, bows, mages and horse x0.8. `heroQ`: half the full product (exponent 1). `oddsText` thresholds 1.6 / 1.2 / .95 / .75. Fitted to 31 kinds of fight (scratch data, not in the repo).
+- Finding, not changed: a lord of power 350 to 600, alone, beats forty rank-2/3 soldiers every time. See the Journal's "State of the game" for the question this puts to the owner.
+- `www/camp.js` `warband`: sized to 60 to 90% of `myFight()`.
+- "State of the game" at the top of `reports/director/Journal.md` is rewritten after cycle 40.
+
