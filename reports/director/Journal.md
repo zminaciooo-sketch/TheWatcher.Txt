@@ -32,6 +32,37 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 127, 30 December 2026: land pays by its importance (D-36)
+
+Owner: "depending on the land it should pay accordingly. By itself: small amount/importance of should be enough to never have to worry about food and start gathering a small amount of low tier troops / companions. Medium amount/importance means you can upkeep a small army. High means you're probably reaching the end game, by high I mean like a whole kingdom. Price and diffulty to obtain land should be balanced."
+
+**Before.** Every land paid the same: 12 gold plus 6 a tier, each season, whatever it was. A market town paid what a ruin paid.
+
+**What a company costs, measured** (a season of wages and food): ten low soldiers 126 gold; forty mixed 711; a hundred 2,281.
+
+**Now, per season, by what the land is and how rich it is.**
+
+| Land | Pays a season | What that keeps | Price |
+|---|---|---|---|
+| Wild land (wood, peak, ruin) | 118 to 165 | the hero's food and about ten low soldiers | 470 to 660 |
+| A keep | 386 to 526 | about twenty | 1,540 to 2,100 |
+| A town or port | 554 to 746 | about forty | 2,200 to 2,980 |
+| A kingdom of eight mixed lands | about 2,900 | a hundred, with some to spare | by war |
+
+- A land costs four seasons of what it pays: one year to earn it back.
+- The first banner goes up over the cheapest free land, and the button says which, the price, the pay and what it keeps: "470 gold for the Bonewood. It pays 118 a season: feeds you and pays about ten spears".
+- The court page lists each land with its pay.
+- The play test checks the three sizes against the measured wages, and the price order.
+
+**Seen.** In a fresh world: banner raised over the Bonewood for 480, next season paid 120. Picture of the court page: reads as intended.
+
+**Found on the way.** Land income was paid in two places each season, the base in one and only the bonuses (markets edict, steward, Crown way) in the other. It is now paid once.
+
+**Assumed, not known.**
+- "Difficulty to obtain" is only price for free land. Towns and keeps are nearly all held, so in practice they come by war or by a lord's grant, which I did not touch or test.
+- I did not replay a life to see what this does to the 211,000 idle gold of cycle 126. A kingdom now pays more, so that pile grows unless soldiers and building soak it up.
+- Rival factions' own treasuries do not use these figures.
+
 ## Cycle 126, 30 December 2026: how long a year and a life take, measured (D-37)
 
 Owner: "Calculate/predict how long an average year takes so far and how long it takes for a character to complete their journey (take into consideration the time spent in battles and dungeons too)".

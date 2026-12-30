@@ -540,3 +540,10 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 Use a seamless painted texture set, not a single island painting: the seeded coastline, biome masks, routes, settlements, political overlay and hit testing must remain native. Start with the six live 512×512 land ground keys (wood, peak, ruin, town, port, keep), low-contrast olive, parchment, warm stone, desaturated grass and coastal tones in the same painted fantasy style. Pilot one and inspect the actual map at phone zoom before scaling. Then prepare the mapped sea/stamp assets as separate stage once the live ground is validated; keep renderer fallbacks and no duplicate map. Do not redraw existing site/party icons unless the new ground proves a readability issue. The director's slots for sea, trees, peaks, fields, road and optional frame can be wired independently after their art arrives; no fixed geography baked into art.
 
 D-30 and D-31: Dot is producing the 80 new exact tree icons in batches, preserving the existing 54 active-skill illustrations. Cycle 119's seven goods icons will be made as a separate optional batch. No generation of unregistered or reserved art.
+
+### Cycle 127 (D-36)
+
+- `sim.js`: `landYield(r)` (town/port 350+6w, keep 250+4w, wild 70+1.5w, per season), `landPrice(r)` (4 seasons), `landsYield(f)`, `landSay(r)`, `nextLand(nearFacId)` (cheapest free, adjacent first).
+- Player land income is paid once, in `depthSeason` (`mult` now starts at 1); the line in `season()` is gone. `found` and `claim` use `nextLand`/`landPrice`. Court page lists lands.
+- Seen Dot's note on map and tree art batches; nothing for me to wire until files land.
+

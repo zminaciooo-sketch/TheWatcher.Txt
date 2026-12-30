@@ -112,7 +112,7 @@ function depthSeason(){const m=me(),p=S.p;if(!m||!p)return;
  const rv=C(p.rival);if(rv?.alive){const rp=power(rv),want=power(m)*.9;if(rp<want){const k=Math.min(1.5,want/rp);for(const s of['str','agi','mag'])rv.stats[s]=Math.round(rv.stats[s]*k)}
   if(S.tick>=(p.rivalT||8)&&!p.queue.some(q=>q.who===rv.id)){p.rivalT=S.tick+ri(10,16);p.queue.push({id:p.tier>=4&&!p.flags.rfinal?'rival_final':p.tier>=2&&!p.flags.rtruce&&rel(m,rv).v>-60?'rival_truce':'rival',at:S.tick+1,who:rv.id})}}
  else if(p.rival&&rnd()<.08){p.rival=null;pickRival()}
- const f=myFac();if(f){f.army|=0;f.edicts=f.edicts||[];const E=k=>f.edicts.includes(k),base=lands(f)*(12+p.tier*6),st=officer(f,'steward');let mult=(E('markets')?.5:0)-(E('mercy')?.2:0)+(hasCls('sovereign')?clsK():0)+(st?clamp(st.stats.wit/400,0,.5):0)+wayK('inc');
+ const f=myFac();if(f){f.army|=0;f.edicts=f.edicts||[];const E=k=>f.edicts.includes(k),base=landsYield(f),st=officer(f,'steward');let mult=1+(E('markets')?.5:0)-(E('mercy')?.2:0)+(hasCls('sovereign')?clsK():0)+(st?clamp(st.stats.wit/400,0,.5):0)+wayK('inc');
   const up=Math.round(f.army*.5);m.gold+=Math.round(base*mult);if(m.gold>=up)m.gold-=up;else{f.army=Math.round(f.army*.8);note('You cannot pay your soldiers. A fifth of them go home.','bad')}
   if(E('conscript')){f.army+=6;m.karma=clamp(m.karma-1,-200,200)}if(E('inquisition')){S.threat=clamp(S.threat-1.2,0,100);m.karma=clamp(m.karma-2,-200,200)}if(E('mercy')){m.karma=clamp(m.karma+1,-200,200);m.fame+=2}
   if(E('academy'))for(const c of adults().filter(c=>c.fac===f.id&&c!==m).slice(0,12))c.stats[pick(['str','agi','mag'])]+=ri(1,3)+p.tier}
