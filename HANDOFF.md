@@ -422,3 +422,9 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `player.js` `addItem(it)`: an `eq` item whose `slot` is empty on the hero (`S.p.eq`) is equipped at once and does not enter `p.inv`. Test with `p.eq[it.slot]===it`. Gate results append " (now worn)"; the shop toast says which happened.
 - `ui.js` `eqDiff(i,E)`: the Bag's Equip button shows "+N power" / "−N power" against the worn piece (plain `pw` items only).
 
+### Cycle 100
+
+- Because `addItem` now wears a piece whose slot is empty (cycle 99), anything that looks for a newly gained item must check `p.eq` as well as `p.inv`. Smoke checks for guild gear, gate finds and the kept-after-a-fall item were changed to do so.
+- `life.js` guild shop and `towns.js` town maker's stall: the buy toast says "You are wearing it" or "It is in your pack/bag".
+- Court (`depthui.js` `SH.court`): income is `lands × (12 + tier×6)` gold a season times edict and steward multipliers; far below a company's wages. Left as is; raised with the owner.
+

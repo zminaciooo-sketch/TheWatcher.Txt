@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 100, 30 December 2026: Hold court, read at last
+
+**Where the game stands, since cycle 83.** Seventeen cycles of reading the game as a new player and fixing what was small and certain. Money: a beginner's purse grows, a company of any size can be paid by fighting, and the wage warning speaks from the sums. A phone held sideways: every page and card measured, and the main thing to tap brought into sight. Buttons that acted without a word now say what changed. The first gate was read from its page to its lord and needed one line. No system was added or rebalanced.
+
+**Last cycle's change broke two of the game's own checks, and one run caught it.** The automatic play test failed on my branch for the last version, on a check that buys guild gear and looks for it in the bag; with an empty hand the piece is now worn. Running the test here then failed a second check the same way (a gate's finds counted in the bag). Both checks now look at what is worn as well. This was not chance: it was my change, and my one local run last cycle happened to pass. The guild shop also said "It is in your pack" when it was not; it and the town smith's stall now say which is true.
+
+**Hold court.** With the hero leading a faction of two lands and nine sworn members:
+- The top line: "2 lands, 9 sworn members. Income about 60 gold a season, less 0 for the army."
+- Army: "0 soldiers. Soldiers fight your wars whether or not you are there. A strong marshal can double their worth." "Recruit ten, 158 gold". "Send the army" is off at peace and says so.
+- Edicts, two of five: each with one line of effect ("Open markets: income +50%", "Mercy laws: fame and karma every season. Income −20%").
+- Offices: marshal, steward, spymaster, each with what it does and every member listed with the figure that matters for it.
+- Then the people, each opening their own page.
+
+Everything on it says what it does and what it costs. Nothing to fix in the words.
+
+**The finding that matters.** Two lands pay about 60 gold a season. Forty pikemen cost 200 gold a week. Land does not keep a company or come near it; a leader still lives by battle and jobs. In cycle 85 I wrote that a large company "lives by fighting or by land". The second half is not true. Whether land should pay enough to matter is a design choice, not a slip, so I have not touched it.
+
+**Also seen.** The Bag with the new comparison: "Equip, +39 power" in green beside a carried bow. It reads well.
+
 ## Cycle 99, 30 December 2026: finds go on
 
 All automatic runs for the last version (5abc064) were green.
