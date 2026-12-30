@@ -505,6 +505,1062 @@
       "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 3/attack2.wav",
       "license": "CC0-1.0",
       "sha256": "d364f6d691b3955f98eff8792092b4a66834b89bbb82aa37e3b082e51c2ce4db"
+    },
+    "k:impact-sounds_impactMetal_medium_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_medium_002.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_medium_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "7e89ce2ca0dbda95ea2b78d4b50791cab35c10d20e9f5ccd45dd0b00e99ff548"
+    },
+    "k:impact-sounds_impactMetal_light_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_light_002.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_light_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "25a96f90a9a1f88a531e824e126f0519504625e5635e65a72e4f31611428db29"
+    },
+    "k:impact-sounds_impactWood_medium_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_medium_002.ogg",
+      "source_file": "audio/impact-sounds/impactWood_medium_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "3f3f1917428b828f733a963167833c707bf88296ff158e1559c57c5cb813d799"
+    },
+    "k:impact-sounds_impactMetal_heavy_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_heavy_000.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_heavy_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831"
+    },
+    "k:impact-sounds_impactWood_heavy_001": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_heavy_001.ogg",
+      "source_file": "audio/impact-sounds/impactWood_heavy_001.ogg",
+      "license": "CC0-1.0",
+      "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015"
+    },
+    "k:impact-sounds_footstep_concrete_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_000.ogg",
+      "source_file": "audio/impact-sounds/footstep_concrete_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe"
+    },
+    "k:impact-sounds_footstep_grass_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_grass_000.ogg",
+      "source_file": "audio/impact-sounds/footstep_grass_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f"
+    },
+    "k:impact-sounds_impactSoft_heavy_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_heavy_002.ogg",
+      "source_file": "audio/impact-sounds/impactSoft_heavy_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563"
+    },
+    "rpg:inventory/chainmail2.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/chainmail2.wav",
+      "license": "CC0-1.0",
+      "sha256": "74b5e34233ea69fd76b6f016bae74f3432d7ca1921fa403c32f6c45cab2fdfa8"
+    },
+    "rpg:NPC/gutteral beast/mnstr9.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr9.wav",
+      "license": "CC0-1.0",
+      "sha256": "a316d05d02e1afff715426280017baeebbe54a0820f276f7e8087bdb6ea4691c"
+    },
+    "k:impact-sounds_impactMetal_medium_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_medium_003.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_medium_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "2a185e2e57211d02c1bdd33b872d6b6a2fe83e6c14f4e56f426a95e717acf08e"
+    },
+    "k:impact-sounds_impactMetal_light_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_light_003.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_light_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1"
+    },
+    "k:impact-sounds_impactWood_medium_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_medium_003.ogg",
+      "source_file": "audio/impact-sounds/impactWood_medium_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "635c37cfcd854b187d643d450ff0397798dcc29ae94da32192b814fae6bd854c"
+    },
+    "k:impact-sounds_impactMetal_heavy_001": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_heavy_001.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_heavy_001.ogg",
+      "license": "CC0-1.0",
+      "sha256": "83554049f81f4db9209379e103c30bfa63f65c42189a03f300b045c2c82e23ae"
+    },
+    "k:impact-sounds_impactWood_heavy_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_heavy_002.ogg",
+      "source_file": "audio/impact-sounds/impactWood_heavy_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4"
+    },
+    "k:impact-sounds_footstep_concrete_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_002.ogg",
+      "source_file": "audio/impact-sounds/footstep_concrete_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "b21fa546d74941196b25da8a20b7010abd8c05c4fcf93545d1f344e66a664e13"
+    },
+    "k:impact-sounds_footstep_grass_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_grass_002.ogg",
+      "source_file": "audio/impact-sounds/footstep_grass_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "73a520139f5be716a403bfe9c80e0e94d1e61d8e9de04a354b336392164b53dc"
+    },
+    "k:impact-sounds_impactSoft_heavy_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_heavy_003.ogg",
+      "source_file": "audio/impact-sounds/impactSoft_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d00286a2dc62ee5cb4d42bf56120e7050a855f69e655fc1294410aadd337eba3"
+    },
+    "k:impact-sounds_impactSoft_medium_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_medium_003.ogg",
+      "source_file": "audio/impact-sounds/impactSoft_medium_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "5c4a1f35fde7e14046931da7bc3d1b23736541b7190ba107e08a379c4ca43cd6"
+    },
+    "rpg:NPC/gutteral beast/mnstr10.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr10.wav",
+      "license": "CC0-1.0",
+      "sha256": "57572215ae5c5fc093e500c2b68a4b5614bb1d314c0c23f2af6f50208a7e1c65"
+    },
+    "k:impact-sounds_impactMetal_medium_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_medium_004.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_medium_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "03e10f800199c7166208e41c11cf4acfac6cc265467f02357da71972bc967295"
+    },
+    "k:impact-sounds_impactMetal_light_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_light_004.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_light_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "9b1c35820fba507081261f19ab5f461f69a5e2627a7d91acdb73ca3cfc997979"
+    },
+    "k:impact-sounds_impactWood_medium_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_medium_004.ogg",
+      "source_file": "audio/impact-sounds/impactWood_medium_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "7ba48f2f99c91c71be420841a91f1e69c0cbc4fe887fcd7213144d67bb87b13a"
+    },
+    "k:impact-sounds_impactWood_heavy_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_heavy_003.ogg",
+      "source_file": "audio/impact-sounds/impactWood_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "af07511902b309b3f6d8f0e1fafbe93869127fb88099ebdc0aa6a00a98dc3cb0"
+    },
+    "k:impact-sounds_footstep_concrete_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_concrete_004.ogg",
+      "source_file": "audio/impact-sounds/footstep_concrete_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "24dd8db2413e5b81ad181e1205c12a1c7801da5f85715d471b92a4b2f632e45e"
+    },
+    "k:impact-sounds_footstep_grass_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/footstep_grass_004.ogg",
+      "source_file": "audio/impact-sounds/footstep_grass_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "086fd4ab3546a507ea5f5c759a9a10e535c95ade13705c238bc0eeffd7d4e8ba"
+    },
+    "k:impact-sounds_impactSoft_heavy_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_heavy_004.ogg",
+      "source_file": "audio/impact-sounds/impactSoft_heavy_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "e008f0b6b14f62339c8fe9f9b45cbd6317ba4f66604c4899053b8017020a36f0"
+    },
+    "k:impact-sounds_impactSoft_medium_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactSoft_medium_004.ogg",
+      "source_file": "audio/impact-sounds/impactSoft_medium_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "b0a4dea90eed47accf50b768beff1166f2f1486fb139e4d025b2427637624bca"
+    },
+    "rpg:NPC/gutteral beast/mnstr11.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr11.wav",
+      "license": "CC0-1.0",
+      "sha256": "d50f050e6de5557064e566b46646f7eeb337f9d7e04e6a538e350f5882c17239"
+    },
+    "rpg:NPC/giant/giant2.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/giant/giant2.wav",
+      "license": "CC0-1.0",
+      "sha256": "3e5b30a8fa8f6eb8f94bb50a43fb410669f78da13f4108f60f8a851ddde2f2a8"
+    },
+    "rpg:NPC/shade/shade7.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade7.wav",
+      "license": "CC0-1.0",
+      "sha256": "225aeab01150fb8231b7a484a4651c3e163013b1c5b2725d017884ed08019ebd"
+    },
+    "k:impact-sounds_impactPunch_heavy_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactPunch_heavy_002.ogg",
+      "source_file": "audio/impact-sounds/impactPunch_heavy_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "7993dd4c156b9979ad69f17be5ebe31850b16039a3857f8477141be54dfee1b3"
+    },
+    "rpg:NPC/beetle/bite-small2.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/beetle/bite-small2.wav",
+      "license": "CC0-1.0",
+      "sha256": "58318528da572fc30eb50487aa733a6dc7f9c06d2ca5141dae8ab57aac022c96"
+    },
+    "rpg:NPC/giant/giant3.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/giant/giant3.wav",
+      "license": "CC0-1.0",
+      "sha256": "90ecb38bb1a454668e95f85453c782a6b779addc2fe35f588c002c589f46b30e"
+    },
+    "rpg:NPC/shade/shade8.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade8.wav",
+      "license": "CC0-1.0",
+      "sha256": "8e55517982029ffd12c4d4c1c4b84809d1c245dd757569754138a8ed6957cc5f"
+    },
+    "k:impact-sounds_impactPunch_heavy_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactPunch_heavy_003.ogg",
+      "source_file": "audio/impact-sounds/impactPunch_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "4ab53b26f4ea575120dcc1348526c9e0db2afc6af7a442aa0489bdead2ca80b6"
+    },
+    "rpg:NPC/beetle/bite-small3.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/beetle/bite-small3.wav",
+      "license": "CC0-1.0",
+      "sha256": "6451f3d697ba8e741e1d4bc032d771a5bd3ee33c3c01e81417c60947d3d1b25d"
+    },
+    "rpg:NPC/giant/giant4.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/giant/giant4.wav",
+      "license": "CC0-1.0",
+      "sha256": "ad27630c04029a3b454f8e99d4b61aa3516666a0437d28e3ba2f67e4f6d46801"
+    },
+    "rpg:NPC/shade/shade9.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade9.wav",
+      "license": "CC0-1.0",
+      "sha256": "43fce90072fd37e3084e2048160a371b2c805a1bc844d61961ad8450a39bd604"
+    },
+    "k:impact-sounds_impactPunch_heavy_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactPunch_heavy_004.ogg",
+      "source_file": "audio/impact-sounds/impactPunch_heavy_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "f4c0c3eb8ab6517583b8218ed03f28923d1b687379aab4c1d5a6d4c10cf8e500"
+    },
+    "male:hurt1.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/hurt1.wav",
+      "license": "CC0-1.0",
+      "sha256": "53b3b3a7be3399f90915c813ef356a624bf3033382aea0a24eaf02c200225e75"
+    },
+    "male:hurt2.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/hurt2.wav",
+      "license": "CC0-1.0",
+      "sha256": "8f65c53268ed217346b0c403b0e4a2b3649af055c645f0f2d747248f58c5a162"
+    },
+    "male:hurt4.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/hurt4.wav",
+      "license": "CC0-1.0",
+      "sha256": "e7c94af220ea927b6da2e9dc024c530b16314252fa8f4361e70a36ae516db30b"
+    },
+    "male:hurt5.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/hurt5.wav",
+      "license": "CC0-1.0",
+      "sha256": "f97f0ec95e675368da8af14029736d343ca25c2589398a37427a63a469d74f36"
+    },
+    "male:hurt6.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/hurt6.wav",
+      "license": "CC0-1.0",
+      "sha256": "78cd72438249a22e5833a67d852e4db3b5579066caa2b4bed1c0dfa887602ff5"
+    },
+    "male:hurt7.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/hurt7.wav",
+      "license": "CC0-1.0",
+      "sha256": "fc40200918d87060a42578c240218dbfab2f4f508e6edd46075c45b9a4564f9f"
+    },
+    "male:attack0.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/attack0.wav",
+      "license": "CC0-1.0",
+      "sha256": "01f4adfff1d7a5f7be27b6d63041708d8fd01d43d6847f8527b991828bf6382b"
+    },
+    "male:attack2.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/attack2.wav",
+      "license": "CC0-1.0",
+      "sha256": "9e64bb6bddee90e393ed73ba5836e34626cc157efd35ed2fc1070135a67dcbea"
+    },
+    "male:attack4.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/attack4.wav",
+      "license": "CC0-1.0",
+      "sha256": "4e67a283aba87cea4ef5a01b8c2baa353b522b0f2de66a3749a1a95123193a6a"
+    },
+    "male:attack5.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/attack5.wav",
+      "license": "CC0-1.0",
+      "sha256": "169f7c56e04aeb3f18e2fb9a2fc44647b09274bb232129ed0642a7165c6c1aa5"
+    },
+    "male:attack6.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/attack6.wav",
+      "license": "CC0-1.0",
+      "sha256": "1bae8f04a042152c656c915e8fb3635860cf1099527ebafc7199eb5c75f3f02a"
+    },
+    "male:attack7.wav": {
+      "author": "wolfwoot",
+      "page": "https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Male%20Adventurer.zip",
+      "source_file": "voice-clip-pack-male-adventurer-rpg/RPG Male Adventurer/attack7.wav",
+      "license": "CC0-1.0",
+      "sha256": "b198d7c1676f773fc7141a15d8c1cf2d9fa8f529874a07291b45e5944d89a8f1"
+    },
+    "female:RPG Voice Starter Pack/Type 1/damaged2.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 1/damaged2.wav",
+      "license": "CC0-1.0",
+      "sha256": "8bea91683584bdf496062be02dc847630b5bf1a77d124c618a442484eb8edbd9"
+    },
+    "female:RPG Voice Starter Pack/Type 1/damaged3.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 1/damaged3.wav",
+      "license": "CC0-1.0",
+      "sha256": "a51edde4798a5e472127a683981277723704db90079d2296f6451c594d2efd3b"
+    },
+    "female:RPG Voice Starter Pack/Type 2/damaged1.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 2/damaged1.wav",
+      "license": "CC0-1.0",
+      "sha256": "c3228b867728aeecc0ef37e0fe0ec7fca660822b8df2e4a2630774fb7336bf7c"
+    },
+    "female:RPG Voice Starter Pack/Type 2/damaged3.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 2/damaged3.wav",
+      "license": "CC0-1.0",
+      "sha256": "b7f92af3fb5234fbeaa862c715af14f39c10012b0f4d29d153aec86505a33168"
+    },
+    "female:RPG Voice Starter Pack/Type 3/damaged1.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 3/damaged1.wav",
+      "license": "CC0-1.0",
+      "sha256": "91833836c0c6e9aba122a4d67a0e964353d9cf0bbfd64e14c7e0cc01c0a6d4f2"
+    },
+    "female:RPG Voice Starter Pack/Type 3/damaged3.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 3/damaged3.wav",
+      "license": "CC0-1.0",
+      "sha256": "e54849b73113ccfe2d6de66225c477d4ad34a7c4ec64e2ed09f73c50dd6724d9"
+    },
+    "female:RPG Voice Starter Pack/Type 1/attack2.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 1/attack2.wav",
+      "license": "CC0-1.0",
+      "sha256": "69a216663bf891596edc19adf7f9c69fe08610c310a5634123beeeac5f9f24fa"
+    },
+    "female:RPG Voice Starter Pack/Type 1/attack3.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 1/attack3.wav",
+      "license": "CC0-1.0",
+      "sha256": "4d1056bcebd93b8d7d2b849e94716d9275d4340d930cf7815339758bcca172c0"
+    },
+    "female:RPG Voice Starter Pack/Type 2/attack1.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 2/attack1.wav",
+      "license": "CC0-1.0",
+      "sha256": "f75bb8866f02b7e9cf48106e1b4a7d7ff77e25cb25ae6056aac893c79f3dd7b5"
+    },
+    "female:RPG Voice Starter Pack/Type 2/attack2.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 2/attack2.wav",
+      "license": "CC0-1.0",
+      "sha256": "a365d740e3cb60af96fead0c7b607663eff066af54032e2c572d39ce8a0d7ac7"
+    },
+    "female:RPG Voice Starter Pack/Type 2/attack3.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 2/attack3.wav",
+      "license": "CC0-1.0",
+      "sha256": "90c9b321f42a6014deadb0a2cecd8f5f0fbfe43ba30854b795e985f9610d2d1e"
+    },
+    "female:RPG Voice Starter Pack/Type 3/attack3.wav": {
+      "author": "cicifyre",
+      "page": "https://opengameart.org/content/female-rpg-voice-starter-pack",
+      "download": "https://opengameart.org/sites/default/files/RPG%20Voice%20Starter%20Pack.zip",
+      "source_file": "female-rpg-voice-starter-pack/RPG Voice Starter Pack/Type 3/attack3.wav",
+      "license": "CC0-1.0",
+      "sha256": "6b2046fdc221880374091f8a097fe23819d8f6b47a8ca8209ff4256c6735bb5a"
+    },
+    "k:rpg-audio_cloth2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/cloth2.ogg",
+      "source_file": "audio/rpg-audio/cloth2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201"
+    },
+    "k:rpg-audio_cloth3": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/cloth3.ogg",
+      "source_file": "audio/rpg-audio/cloth3.ogg",
+      "license": "CC0-1.0",
+      "sha256": "a48632d17a4f1416541d261a32a31612e01267144c407fa3ecab3ff410f0085b"
+    },
+    "k:rpg-audio_clothBelt": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/clothBelt.ogg",
+      "source_file": "audio/rpg-audio/clothBelt.ogg",
+      "license": "CC0-1.0",
+      "sha256": "f29560a2aea95bbfeb643e1e8f56ec2b6f7e32f32ce4e140645a36db81de3253"
+    },
+    "k:rpg-audio_clothBelt2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/clothBelt2.ogg",
+      "source_file": "audio/rpg-audio/clothBelt2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d545b1d9f20e6188140aaf551a96f1e82fe0d15f7ca066fac8b065e1231e0038"
+    },
+    "rpg:inventory/chainmail1.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/chainmail1.wav",
+      "license": "CC0-1.0",
+      "sha256": "44d4d6b0cda8138c9d5545ba4f434f53b7817ba32d98ddfdf5bff6ae7acdefdf"
+    },
+    "k:rpg-audio_metalClick": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/metalClick.ogg",
+      "source_file": "audio/rpg-audio/metalClick.ogg",
+      "license": "CC0-1.0",
+      "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3"
+    },
+    "k:rpg-audio_drawKnife2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/drawKnife2.ogg",
+      "source_file": "audio/rpg-audio/drawKnife2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d5df6a4130cbb016f97b4883769a418917b9629cb4c21717030b186e0c73281a"
+    },
+    "k:rpg-audio_drawKnife3": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/drawKnife3.ogg",
+      "source_file": "audio/rpg-audio/drawKnife3.ogg",
+      "license": "CC0-1.0",
+      "sha256": "a11ae62fb1a628425769d11a9de394980ad8909c31f4c9a4316f226963e21caf"
+    },
+    "k:digital-audio_zap2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/digital-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/digital-audio/zap2.ogg",
+      "source_file": "audio/digital-audio/zap2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "169cf3876647bae0a28a7eb3fc5b5bd573ab9efae7b56b64a8700ff9bafb3494"
+    },
+    "k:impact-sounds_impactMetal_medium_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_medium_000.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_medium_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003"
+    },
+    "k:impact-sounds_impactWood_medium_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_medium_000.ogg",
+      "source_file": "audio/impact-sounds/impactWood_medium_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "1723a9fd25103ed41af06054814e84e65f4a772bac86ab2dc927da93d9592ff5"
+    },
+    "k:impact-sounds_impactWood_light_001": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_light_001.ogg",
+      "source_file": "audio/impact-sounds/impactWood_light_001.ogg",
+      "license": "CC0-1.0",
+      "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f"
+    },
+    "k:impact-sounds_impactWood_light_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_light_004.ogg",
+      "source_file": "audio/impact-sounds/impactWood_light_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "e10009f67ddaeb3a59a3e1129cfc1615d84ba60ab578eae07e7092ac223f099c"
+    },
+    "k:impact-sounds_impactBell_heavy_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactBell_heavy_000.ogg",
+      "source_file": "audio/impact-sounds/impactBell_heavy_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+    },
+    "k:impact-sounds_impactBell_heavy_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactBell_heavy_003.ogg",
+      "source_file": "audio/impact-sounds/impactBell_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "5572ccdeb3b62373b86fa955355b3a222c36e815f0636ba16165189a21cf2514"
+    },
+    "k:impact-sounds_impactGlass_medium_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_medium_002.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_medium_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "48616f22c95589ed9fe55babf0fd012721d7b2ef1b9e85c2ad6408a2cd7c164f"
+    },
+    "k:impact-sounds_impactGlass_light_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_light_003.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_light_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "765290ce32fa108c939a0dbd6fbacbcd05abde622b57b708eb8a64058ef4225a"
+    },
+    "rpg:battle/sword-unsheathe4.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/battle/sword-unsheathe4.wav",
+      "license": "CC0-1.0",
+      "sha256": "89202f82cfac83bdadbf41c88998cd5f60c00609a53c1ae769c00bf1031cd272"
+    },
+    "rpg:inventory/bubble3.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/bubble3.wav",
+      "license": "CC0-1.0",
+      "sha256": "d6a3d8e0119b902f5d01ceeda42bf34f31da6b53e854742db65f06b805a9c302"
+    },
+    "k:impact-sounds_impactBell_heavy_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactBell_heavy_002.ogg",
+      "source_file": "audio/impact-sounds/impactBell_heavy_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "a4171ed1a4a17fb858a38de1c59b5b42e50d8f046c525706c0e3ac8671f189f5"
+    },
+    "k:impact-sounds_impactMetal_heavy_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_heavy_003.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "b0f2ba4dabde9a87eb9c188a19d31e0c2300fd321adeba08d3b9b8aa011d7037"
+    },
+    "k:impact-sounds_impactWood_heavy_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_heavy_004.ogg",
+      "source_file": "audio/impact-sounds/impactWood_heavy_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "2c647ae6bd29c72ae2523f7e16e325d8d331b75cc99ab4f637c48a0e11c34677"
+    },
+    "k:impact-sounds_impactMetal_light_001": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_light_001.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_light_001.ogg",
+      "license": "CC0-1.0",
+      "sha256": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08"
+    },
+    "k:rpg-audio_cloth4": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/cloth4.ogg",
+      "source_file": "audio/rpg-audio/cloth4.ogg",
+      "license": "CC0-1.0",
+      "sha256": "e7ab9a6c4466dea874196c61f59bf1da05cfe58748f42fadd695d441a154a99b"
+    },
+    "k:impact-sounds_impactBell_heavy_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactBell_heavy_004.ogg",
+      "source_file": "audio/impact-sounds/impactBell_heavy_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "49fe4fafa2001bd0d312976796824571ca8429851f285997e1327d17bb34fd00"
+    },
+    "k:impact-sounds_impactGlass_light_001": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_light_001.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_light_001.ogg",
+      "license": "CC0-1.0",
+      "sha256": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2"
+    },
+    "k:impact-sounds_impactGlass_medium_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_medium_000.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_medium_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "9252d50bfb85edb17d6073c4a7806e10cdb9de56d3dbfc93a4b9727146d2df6d"
+    },
+    "k:impact-sounds_impactGlass_medium_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_medium_004.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_medium_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "853fe77ad46bd0cf106e40e741b039e15b90f73edecd92cde524fbad9e3ebe00"
+    },
+    "k:impact-sounds_impactGlass_medium_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_medium_003.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_medium_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "dccea1ecc3d942ee5fd217c684632638f6c039c97cd3ae59c75ab15d0c3f0b59"
+    },
+    "k:impact-sounds_impactGlass_heavy_000": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_heavy_000.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_heavy_000.ogg",
+      "license": "CC0-1.0",
+      "sha256": "b44b39a940e8948e74b9bd3776bff980df43cf220abdaf0d467dc4c43c0244a5"
+    },
+    "k:impact-sounds_impactGlass_heavy_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_heavy_003.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_heavy_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "aed07b154f24410c17e5262bbef832842fb275d41fe297f721af7501d0e9c23a"
+    },
+    "rpg:battle/sword-unsheathe5.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/battle/sword-unsheathe5.wav",
+      "license": "CC0-1.0",
+      "sha256": "7a6a08b555cd0948a7460b26f411448fbd28c03d0ef1baa3443008c0fb52efb7"
+    },
+    "k:impact-sounds_impactMetal_heavy_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactMetal_heavy_004.ogg",
+      "source_file": "audio/impact-sounds/impactMetal_heavy_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "6d65b463c0555dd5be16b8db6d2cbe23a94e07a4637779b8ad17d0db3e500a87"
+    },
+    "rpg:NPC/shade/shade13.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade13.wav",
+      "license": "CC0-1.0",
+      "sha256": "e1706d07ba4e58f4624318c61c2c0e7712e4315040fef287b7c5947ee18e9f6c"
+    },
+    "rpg:inventory/bottle.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/bottle.wav",
+      "license": "CC0-1.0",
+      "sha256": "b80e52ce602f0e8f75b3a80516771a759b815416f749888f72cadcd9448ecea0"
+    },
+    "rpg:NPC/shade/shade11.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade11.wav",
+      "license": "CC0-1.0",
+      "sha256": "159cc829c0c411cb92805f580755fdae224dfeeb4b9cd05e012f2868e883e9b9"
+    },
+    "rpg:NPC/gutteral beast/mnstr8.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr8.wav",
+      "license": "CC0-1.0",
+      "sha256": "d0d2fc0fb04e3f71a15b777671b04086c88f71cefeef6fdf18039a6ec68d0017"
+    },
+    "rpg:NPC/shade/shade12.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade12.wav",
+      "license": "CC0-1.0",
+      "sha256": "1665fbb30a5707ad73b27dd451460a609ff531a29e74ec0b109df0ba97195e93"
+    },
+    "rpg:NPC/shade/shade14.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade14.wav",
+      "license": "CC0-1.0",
+      "sha256": "921ae98ce3775c60922d07caec1107690d9fd4f89ff3f46ec4d18bc83d8fc18f"
+    },
+    "k:impact-sounds_impactGlass_heavy_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_heavy_002.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_heavy_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "4978654ac840ad519692d5d5ba48a8101cabce13b9a577be73ad589185e5e9ed"
+    },
+    "rpg:NPC/shade/shade6.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade6.wav",
+      "license": "CC0-1.0",
+      "sha256": "7df08dffae2ab909de29f9b9349c38138b085f4f15aa6a47fedd6b8a6646936d"
+    },
+    "rpg:NPC/misc/wolfman.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/misc/wolfman.wav",
+      "license": "CC0-1.0",
+      "sha256": "32664036a8102ca6c733287d9e1483682daed3930304390d1d7adcfc2f8c38a6"
+    },
+    "rpg:NPC/shade/shade15.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade15.wav",
+      "license": "CC0-1.0",
+      "sha256": "96558b2db7f912951e25cbe434bcb3801b80718d5c4a22c93fd33512b43e6601"
+    },
+    "k:impact-sounds_impactGlass_heavy_004": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactGlass_heavy_004.ogg",
+      "source_file": "audio/impact-sounds/impactGlass_heavy_004.ogg",
+      "license": "CC0-1.0",
+      "sha256": "c7742b0e33c1733ddaf902aa68464a4f5364e4d4cb6ff11b76a7aa4151a138dd"
+    },
+    "k:impact-sounds_impactWood_light_002": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_light_002.ogg",
+      "source_file": "audio/impact-sounds/impactWood_light_002.ogg",
+      "license": "CC0-1.0",
+      "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc"
+    },
+    "rpg:NPC/giant/giant5.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/giant/giant5.wav",
+      "license": "CC0-1.0",
+      "sha256": "663f4dbafdd680b9103f58066a433cfd4ba7150a759fdbeb510f7f753dab6f25"
+    },
+    "k:rpg-audio_creak3": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/creak3.ogg",
+      "source_file": "audio/rpg-audio/creak3.ogg",
+      "license": "CC0-1.0",
+      "sha256": "f9638787f95004b9d2d06f8eff8e99d4e594c21b51947daf562856fbcec905d1"
+    },
+    "k:rpg-audio_doorClose_3": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/doorClose_3.ogg",
+      "source_file": "audio/rpg-audio/doorClose_3.ogg",
+      "license": "CC0-1.0",
+      "sha256": "d0a2540e5e1639bc2fbeef34e76f28e9f9cb8a151736a0ac4c13859994328d0e"
+    },
+    "rpg:NPC/shade/shade10.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade10.wav",
+      "license": "CC0-1.0",
+      "sha256": "fa24e693ffd4b900ac619b86f17e5bdd6fd9454108f9a89eec0baed99f0d97f5"
+    },
+    "rpg:NPC/shade/shade5.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/shade/shade5.wav",
+      "license": "CC0-1.0",
+      "sha256": "7ab407c705e68e14b3c7c23aa2900b5e169241449b074e613864fdef81e71794"
+    },
+    "k:impact-sounds_impactWood_light_003": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/impact-sounds/impactWood_light_003.ogg",
+      "source_file": "audio/impact-sounds/impactWood_light_003.ogg",
+      "license": "CC0-1.0",
+      "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004"
+    },
+    "rpg:inventory/metal-ringing.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/metal-ringing.wav",
+      "license": "CC0-1.0",
+      "sha256": "55b1ba32e57070ef150c3fe88e1e04f0a4dc382f47e0bfc77249d1ac62dba517"
+    },
+    "k:rpg-audio_bookOpen": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/bookOpen.ogg",
+      "source_file": "audio/rpg-audio/bookOpen.ogg",
+      "license": "CC0-1.0",
+      "sha256": "953390534377222bee89ac8cd9e60a58fdc037c71a4d7c18c43cd647c7f34ba8"
+    },
+    "k:rpg-audio_bookFlip3": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/bookFlip3.ogg",
+      "source_file": "audio/rpg-audio/bookFlip3.ogg",
+      "license": "CC0-1.0",
+      "sha256": "c85db5dceb3f1df073e960630277eaa88a5afda0477c1ddd68dad707621767be"
+    },
+    "k:rpg-audio_bookClose": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/bookClose.ogg",
+      "source_file": "audio/rpg-audio/bookClose.ogg",
+      "license": "CC0-1.0",
+      "sha256": "81e976532565f4372abd14e83d2684195fa548d0a28d345de221e56052454f32"
+    },
+    "rpg:inventory/beads.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/beads.wav",
+      "license": "CC0-1.0",
+      "sha256": "dd8ae313bcb28b50725050780fe0d312d248e3aad15f33d7bea2ba58cbb2093b"
+    },
+    "rpg:inventory/cloth-heavy.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/cloth-heavy.wav",
+      "license": "CC0-1.0",
+      "sha256": "73bbbd383b5bbc8b8313f6fee84040aecc1de09714afbe51ba4e5162cbac3528"
+    },
+    "rpg:inventory/cloth.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/cloth.wav",
+      "license": "CC0-1.0",
+      "sha256": "d829b5ed7a47086771c639495713498e44ce28814f4ea6ddf30cb1f18c085c3f"
+    },
+    "rpg:inventory/wood-small.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/wood-small.wav",
+      "license": "CC0-1.0",
+      "sha256": "679184e2a0c37e68450f8f2b511daca8ce187af306789215197dc73c0193386e"
+    },
+    "rpg:inventory/coin3.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/inventory/coin3.wav",
+      "license": "CC0-1.0",
+      "sha256": "b7ee8ca02c9ba9293e6ea91bc518213b44aea39636c05801af7b7d8c542e738e"
+    },
+    "k:rpg-audio_doorOpen_2": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/doorOpen_2.ogg",
+      "source_file": "audio/rpg-audio/doorOpen_2.ogg",
+      "license": "CC0-1.0",
+      "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9"
+    },
+    "k:rpg-audio_doorClose_4": {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/rpg-audio",
+      "download": "https://raw.githubusercontent.com/Mcamento8/open-game-sfx-index/main/audio/rpg-audio/doorClose_4.ogg",
+      "source_file": "audio/rpg-audio/doorClose_4.ogg",
+      "license": "CC0-1.0",
+      "sha256": "fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b"
+    },
+    "rpg:NPC/gutteral beast/mnstr3.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr3.wav",
+      "license": "CC0-1.0",
+      "sha256": "c0876bdcff8443cd50389ca296cb79dab225091a690b47b8f28ba4c520b196d2"
+    },
+    "rpg:NPC/gutteral beast/mnstr5.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr5.wav",
+      "license": "CC0-1.0",
+      "sha256": "2037e71b73377e367764f9b0d8cae58073f1c0d15e951f69ef2951ffe7e2aebb"
+    },
+    "rpg:NPC/gutteral beast/mnstr7.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/gutteral beast/mnstr7.wav",
+      "license": "CC0-1.0",
+      "sha256": "16a9ed40187c22a16f8dac15eaba4ba0563e793ccbcc040a7d8968c2c4b47eeb"
+    },
+    "rpg:NPC/ogre/ogre3.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/ogre/ogre3.wav",
+      "license": "CC0-1.0",
+      "sha256": "06c563b15bcc99393492c5ac04bb58c57a591a85d158c963abebe1600a505910"
+    },
+    "rpg:NPC/ogre/ogre5.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/ogre/ogre5.wav",
+      "license": "CC0-1.0",
+      "sha256": "893a01f352904ad3aa500d6a43fbed3af5d704565bc52d333c498a06e37cdeac"
+    },
+    "rpg:NPC/giant/giant1.wav": {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/rpg-sound-pack",
+      "download": "https://opengameart.org/sites/default/files/rpg_sound_pack.zip",
+      "source_file": "oga-rpg-pack/RPG Sound Pack/NPC/giant/giant1.wav",
+      "license": "CC0-1.0",
+      "sha256": "e9aeb6012c03fb426019f8d485d0da8a6aaf2e46499acd3636afe05966cd752e"
     }
   },
   "clips": {
@@ -1844,6 +2900,6329 @@
           1,
           0,
           1,
+          false
+        ]
+      ]
+    },
+    "sword-3": {
+      "file": "sword-3.ogg",
+      "duration": 0.161,
+      "bytes": 4936,
+      "sha256": "fa4fddefe51698462102bedcdec984c4a976e0d0c81c003fbef3ddb9d54a5ec8",
+      "layers": [
+        [
+          "rpg:battle/swing.wav",
+          0.65,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_002",
+          0.9,
+          0.05,
+          1,
+          false
+        ]
+      ]
+    },
+    "dagger-3": {
+      "file": "dagger-3.ogg",
+      "duration": 0.178,
+      "bytes": 4890,
+      "sha256": "6d1fb7437b8ff1b94ba39c97be55a3e296a926f0a104d5a6b37a850cab2dbfd4",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.65,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_002",
+          0.7,
+          0.035,
+          1.16,
+          false
+        ]
+      ]
+    },
+    "spear-3": {
+      "file": "spear-3.ogg",
+      "duration": 0.248,
+      "bytes": 4832,
+      "sha256": "45a7bbfd3e502bb9ac8db7e4ed3e2dfc32f94e31e2c60dc2e602767b6b1db0e7",
+      "layers": [
+        [
+          "rpg:battle/swing.wav",
+          1,
+          0,
+          1.17,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_002",
+          0.65,
+          0.07,
+          1.1,
+          false
+        ]
+      ]
+    },
+    "hammer-3": {
+      "file": "hammer-3.ogg",
+      "duration": 0.371,
+      "bytes": 6042,
+      "sha256": "1cc6fbaaeeca4323a71a409afbc88777902badf161c2a22dcfd5850714f2c926",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.55,
+          0,
+          0.7,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_000",
+          0.85,
+          0.12,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_001",
+          0.6,
+          0.12,
+          0.83,
+          false
+        ]
+      ]
+    },
+    "axe-3": {
+      "file": "axe-3.ogg",
+      "duration": 0.333,
+      "bytes": 6088,
+      "sha256": "a267d3ec7f22df468540cb97fc14c6332788a5eb16bc4c5d7ec536fa0b98bdbf",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.8,
+          0,
+          0.86,
+          false
+        ],
+        [
+          "k:rpg-audio_chop",
+          0.8,
+          0.07,
+          0.87,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_001",
+          0.5,
+          0.09,
+          1,
+          false
+        ]
+      ]
+    },
+    "stone-step-3": {
+      "file": "stone-step-3.ogg",
+      "duration": 0.096,
+      "bytes": 4282,
+      "sha256": "5a00fd126781528104fd89529926c11f6f6da5730a3f8d155a579d2492df0372",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_concrete_000",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "step-3": {
+      "file": "step-3.ogg",
+      "duration": 0.098,
+      "bytes": 4464,
+      "sha256": "699cf075140cdf25cb4561d92e920a74ba026a346e898113ad31b7d3579cfc31",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_grass_000",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "thud-3": {
+      "file": "thud-3.ogg",
+      "duration": 0.447,
+      "bytes": 4156,
+      "sha256": "44feb7f904e8fc941a854cb2ca6da81507deb73d0a988fbb0b95997f26001449",
+      "layers": [
+        [
+          "k:impact-sounds_impactSoft_heavy_002",
+          1,
+          0,
+          0.91,
+          false
+        ]
+      ]
+    },
+    "fall-3": {
+      "file": "fall-3.ogg",
+      "duration": 0.585,
+      "bytes": 7941,
+      "sha256": "ad6e8680861a58c88aa16c0d7ed5d783cec7da7acb2d0486048751e19bc243ac",
+      "layers": [
+        [
+          "k:impact-sounds_impactSoft_medium_002",
+          0.85,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.42,
+          0.09,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "monster-3": {
+      "file": "monster-3.ogg",
+      "duration": 0.685,
+      "bytes": 8560,
+      "sha256": "1a4f78f896dc5cf3ac98dc4bbe9516739f569cf8f0570604311d779778792d1c",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr9.wav",
+          1,
+          0,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sword-4": {
+      "file": "sword-4.ogg",
+      "duration": 0.238,
+      "bytes": 4941,
+      "sha256": "6298ad103b25ce2a5eb3cf19f2e1f72d99590d50d9e6ebe9522ed7946f91cde0",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          0.65,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_003",
+          0.9,
+          0.07,
+          1,
+          false
+        ]
+      ]
+    },
+    "dagger-4": {
+      "file": "dagger-4.ogg",
+      "duration": 0.325,
+      "bytes": 6005,
+      "sha256": "8794186c4f409cde07691bb3fd83ee4af7e23330c17e1c0e834556f7b2483e85",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.65,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_003",
+          0.7,
+          0.035,
+          1.16,
+          false
+        ]
+      ]
+    },
+    "spear-4": {
+      "file": "spear-4.ogg",
+      "duration": 0.226,
+      "bytes": 4799,
+      "sha256": "3dba9ed433cd4a8e5aa6ee8200fb48b8b45bd343ae6ddec80ce48f6df651343d",
+      "layers": [
+        [
+          "rpg:battle/swing.wav",
+          1,
+          0,
+          1.17,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_003",
+          0.65,
+          0.07,
+          1.1,
+          false
+        ]
+      ]
+    },
+    "hammer-4": {
+      "file": "hammer-4.ogg",
+      "duration": 0.651,
+      "bytes": 8465,
+      "sha256": "ebb0684457c4c1e4a7a82617aaa87966edfd72fc4c32ab010281a08226fd38e0",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0,
+          0.7,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_001",
+          0.85,
+          0.12,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.6,
+          0.12,
+          0.83,
+          false
+        ]
+      ]
+    },
+    "axe-4": {
+      "file": "axe-4.ogg",
+      "duration": 0.53,
+      "bytes": 7405,
+      "sha256": "b271827640babc68618bf7be11821fd5621faabe27e386583af168a452976c00",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.8,
+          0,
+          0.86,
+          false
+        ],
+        [
+          "k:rpg-audio_chop",
+          0.8,
+          0.07,
+          0.87,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.5,
+          0.09,
+          1,
+          false
+        ]
+      ]
+    },
+    "stone-step-4": {
+      "file": "stone-step-4.ogg",
+      "duration": 0.101,
+      "bytes": 4367,
+      "sha256": "4b6c74026a7eb31e2fef90ba93dc110a506d6d0ac29adcb34c73dc3390d04ebb",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_concrete_002",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "step-4": {
+      "file": "step-4.ogg",
+      "duration": 0.169,
+      "bytes": 4899,
+      "sha256": "db1a10952ddfdbaa676471baff96698009bafb7988a83d9691d02a2bc70a675d",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_grass_002",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "thud-4": {
+      "file": "thud-4.ogg",
+      "duration": 0.437,
+      "bytes": 4139,
+      "sha256": "2dea623d7ac4c734b80d30c689b48e6b7def0e2f934723f150c43414284ab394",
+      "layers": [
+        [
+          "k:impact-sounds_impactSoft_heavy_003",
+          1,
+          0,
+          0.91,
+          false
+        ]
+      ]
+    },
+    "fall-4": {
+      "file": "fall-4.ogg",
+      "duration": 0.585,
+      "bytes": 7898,
+      "sha256": "118483b568ae31ee37f7e725eb61363df8ab3534f2a46698db26b2e3e240c01f",
+      "layers": [
+        [
+          "k:impact-sounds_impactSoft_medium_003",
+          0.85,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.42,
+          0.09,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "monster-4": {
+      "file": "monster-4.ogg",
+      "duration": 0.502,
+      "bytes": 7314,
+      "sha256": "534d9cf972419be41905552811db32957bec0972f2fe5e2e1fdfd68ecc095167",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr10.wav",
+          1,
+          0,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sword-5": {
+      "file": "sword-5.ogg",
+      "duration": 0.197,
+      "bytes": 5102,
+      "sha256": "c75888a10a459d31312b823bb58533809d54badccef3069d5c146483b6890aa4",
+      "layers": [
+        [
+          "rpg:battle/swing.wav",
+          0.65,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_004",
+          0.9,
+          0.09,
+          1,
+          false
+        ]
+      ]
+    },
+    "dagger-5": {
+      "file": "dagger-5.ogg",
+      "duration": 0.196,
+      "bytes": 5210,
+      "sha256": "f1c19b031ed2dbb86bd9073891b0783c04af21475071d83a02588a1d6aa757da",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.65,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_004",
+          0.7,
+          0.035,
+          1.16,
+          false
+        ]
+      ]
+    },
+    "spear-5": {
+      "file": "spear-5.ogg",
+      "duration": 0.247,
+      "bytes": 4560,
+      "sha256": "c49b618f873db79e01a60354435c4530f4b637a4144e670c38a8fdf8202a0e93",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          1,
+          0,
+          1.17,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_004",
+          0.65,
+          0.07,
+          1.1,
+          false
+        ]
+      ]
+    },
+    "hammer-5": {
+      "file": "hammer-5.ogg",
+      "duration": 0.392,
+      "bytes": 6584,
+      "sha256": "2aa203406c70960e5abfbaf1928590410f62da4aa8dd1e3cf88167a1f63c94b6",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0,
+          0.7,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_002",
+          0.85,
+          0.12,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.6,
+          0.12,
+          0.83,
+          false
+        ]
+      ]
+    },
+    "axe-5": {
+      "file": "axe-5.ogg",
+      "duration": 0.333,
+      "bytes": 6131,
+      "sha256": "1126411b11fa8299dfddc4749c1dab90a3e824642855ed7da02afc0a2da21538",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.8,
+          0,
+          0.86,
+          false
+        ],
+        [
+          "k:rpg-audio_chop",
+          0.8,
+          0.07,
+          0.87,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.5,
+          0.09,
+          1,
+          false
+        ]
+      ]
+    },
+    "stone-step-5": {
+      "file": "stone-step-5.ogg",
+      "duration": 0.094,
+      "bytes": 4292,
+      "sha256": "53f642beda4148b50eaca9e84d9616ad318bbe833efefa41a81c6335dbe8d494",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_concrete_004",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "step-5": {
+      "file": "step-5.ogg",
+      "duration": 0.112,
+      "bytes": 4483,
+      "sha256": "0588830acffd304e90a8f2217a2a9ef9ce01f5dd854938f53365414747b7a094",
+      "layers": [
+        [
+          "k:impact-sounds_footstep_grass_004",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "thud-5": {
+      "file": "thud-5.ogg",
+      "duration": 0.393,
+      "bytes": 4108,
+      "sha256": "d1c75cc1481a89d493999fdda99991d7686e1672ff429cbb0cfc96a10237b96b",
+      "layers": [
+        [
+          "k:impact-sounds_impactSoft_heavy_004",
+          1,
+          0,
+          0.91,
+          false
+        ]
+      ]
+    },
+    "fall-5": {
+      "file": "fall-5.ogg",
+      "duration": 0.585,
+      "bytes": 7915,
+      "sha256": "311b2e5806fe537ebd71e7ca1268e3ff1c127d4b08fcc1a25b4cfb5405d20c9f",
+      "layers": [
+        [
+          "k:impact-sounds_impactSoft_medium_004",
+          0.85,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.42,
+          0.09,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "monster-5": {
+      "file": "monster-5.ogg",
+      "duration": 0.71,
+      "bytes": 9045,
+      "sha256": "e79197776b0b3a1003d785b59da09f5faf00c5be4f062d3e5940202e91aa593d",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr11.wav",
+          1,
+          0,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "brute-2": {
+      "file": "brute-2.ogg",
+      "duration": 0.723,
+      "bytes": 8875,
+      "sha256": "c1b240db27bd99be28e3229e49514cfaa22e295602c614729ca9457428bfcbd8",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant2.wav",
+          1,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_000",
+          0.26,
+          0.04,
+          1,
+          false
+        ]
+      ]
+    },
+    "shade-2": {
+      "file": "shade-2.ogg",
+      "duration": 1.018,
+      "bytes": 11157,
+      "sha256": "f726c6320d5231562cbf6f840235bd5771c10391a0975343de7b0080c3f554d3",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade7.wav",
+          0.9,
+          0,
+          0.93,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.32,
+          0.03,
+          0.65,
+          true
+        ]
+      ]
+    },
+    "maul-2": {
+      "file": "maul-2.ogg",
+      "duration": 0.438,
+      "bytes": 7537,
+      "sha256": "e75897bc49ad5249b8eaaac4fabf6050bdf7e3abda96e5046d81b94988a9276d",
+      "layers": [
+        [
+          "k:impact-sounds_impactPunch_heavy_002",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "rpg:NPC/beetle/bite-small2.wav",
+          0.3,
+          0.04,
+          0.86,
+          false
+        ]
+      ]
+    },
+    "brute-3": {
+      "file": "brute-3.ogg",
+      "duration": 0.488,
+      "bytes": 7057,
+      "sha256": "3bf5137a374f7855dd3710dd96047c086f3fa8705c6d8b43fe4ee79ff69f4e28",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant3.wav",
+          1,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_001",
+          0.26,
+          0.04,
+          1,
+          false
+        ]
+      ]
+    },
+    "shade-3": {
+      "file": "shade-3.ogg",
+      "duration": 1.35,
+      "bytes": 13542,
+      "sha256": "c4fbbe8e23a354d2c748d382298e961409ac9af8ef79add19e3535bd3e26dd7a",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.9,
+          0,
+          0.93,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.32,
+          0.03,
+          0.65,
+          true
+        ]
+      ]
+    },
+    "maul-3": {
+      "file": "maul-3.ogg",
+      "duration": 0.547,
+      "bytes": 8453,
+      "sha256": "76e942988aa609aa93859bbb63ec2b103a5722ca1059ba4906f6da514d5939d7",
+      "layers": [
+        [
+          "k:impact-sounds_impactPunch_heavy_003",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "rpg:NPC/beetle/bite-small3.wav",
+          0.3,
+          0.04,
+          0.86,
+          false
+        ]
+      ]
+    },
+    "brute-4": {
+      "file": "brute-4.ogg",
+      "duration": 0.536,
+      "bytes": 7372,
+      "sha256": "3c36f391e852766777a597a315d67aa34315a94557a14ac33458e3ae7f79d8cd",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant4.wav",
+          1,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.26,
+          0.04,
+          1,
+          false
+        ]
+      ]
+    },
+    "shade-4": {
+      "file": "shade-4.ogg",
+      "duration": 1.213,
+      "bytes": 12428,
+      "sha256": "bad2c3e3ef92ab90cc674fbba055ecd737acbe682bfcebe401da8c0fb8cd4f6a",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade9.wav",
+          0.9,
+          0,
+          0.93,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.32,
+          0.03,
+          0.65,
+          true
+        ]
+      ]
+    },
+    "maul-4": {
+      "file": "maul-4.ogg",
+      "duration": 0.547,
+      "bytes": 8401,
+      "sha256": "a283a30c6e4bd251b26ca8e8a3a317f20ae32ba5abed04871dde8488b3ee3055",
+      "layers": [
+        [
+          "k:impact-sounds_impactPunch_heavy_004",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "rpg:NPC/beetle/bite-small3.wav",
+          0.3,
+          0.04,
+          0.86,
+          false
+        ]
+      ]
+    },
+    "male-hurt-3": {
+      "file": "male-hurt-3.ogg",
+      "duration": 0.47,
+      "bytes": 7416,
+      "sha256": "2e9a854ed583cead8c249cbbf33868c0badc4f409b1413f817400a8d29418e6d",
+      "layers": [
+        [
+          "male:hurt1.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-hurt-4": {
+      "file": "male-hurt-4.ogg",
+      "duration": 0.453,
+      "bytes": 7209,
+      "sha256": "cf1bc09723cc378bdc2df9669a9602c1c90af84f5dc6fca1f816aae446a0312a",
+      "layers": [
+        [
+          "male:hurt2.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-hurt-5": {
+      "file": "male-hurt-5.ogg",
+      "duration": 0.436,
+      "bytes": 7135,
+      "sha256": "ece22d3e167cd1cf4c6f69cdd70fcd82b0ea6cdb37c4483e7df5b9504fed132d",
+      "layers": [
+        [
+          "male:hurt4.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-hurt-6": {
+      "file": "male-hurt-6.ogg",
+      "duration": 1.139,
+      "bytes": 12199,
+      "sha256": "c4d0b2f5ea26954bbffc42cda40462d7e394d10f257bd2f6a78cbb7326a99749",
+      "layers": [
+        [
+          "male:hurt5.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-hurt-7": {
+      "file": "male-hurt-7.ogg",
+      "duration": 0.346,
+      "bytes": 6388,
+      "sha256": "b574a2508c5f56abdb80374aa26caa2c185f0a416b5765ddf9f0ef646ea3849b",
+      "layers": [
+        [
+          "male:hurt6.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-hurt-8": {
+      "file": "male-hurt-8.ogg",
+      "duration": 0.299,
+      "bytes": 5938,
+      "sha256": "dc24df2a7c09b2490413d57fc62a5eb54001ade1ab163b365dee73f07f025c65",
+      "layers": [
+        [
+          "male:hurt7.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-effort-3": {
+      "file": "male-effort-3.ogg",
+      "duration": 0.221,
+      "bytes": 5232,
+      "sha256": "795c5cbc7758cae7a055a63659ecd40f5e37636c5dcc3fe5fcaa16806097f271",
+      "layers": [
+        [
+          "male:attack0.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-effort-4": {
+      "file": "male-effort-4.ogg",
+      "duration": 0.257,
+      "bytes": 5510,
+      "sha256": "3f893d650a19671812634f7634f95d7fceea7ba7a5ae53469f5a0e6c8d8a6b70",
+      "layers": [
+        [
+          "male:attack2.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-effort-5": {
+      "file": "male-effort-5.ogg",
+      "duration": 0.213,
+      "bytes": 5250,
+      "sha256": "de39f649e2739cb39c3e5b9208a676e36b4d6f79fd28e36b69d2693c9aa19930",
+      "layers": [
+        [
+          "male:attack4.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-effort-6": {
+      "file": "male-effort-6.ogg",
+      "duration": 0.432,
+      "bytes": 6916,
+      "sha256": "1888354f6c9f0454fe722e78075819007e9205778a5d898eed4145341893eed7",
+      "layers": [
+        [
+          "male:attack5.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-effort-7": {
+      "file": "male-effort-7.ogg",
+      "duration": 0.636,
+      "bytes": 8576,
+      "sha256": "39d8e66feed1850a74810bf3e2e2e7424258bd0ca62bf120f681e731a448c75a",
+      "layers": [
+        [
+          "male:attack6.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "male-effort-8": {
+      "file": "male-effort-8.ogg",
+      "duration": 0.375,
+      "bytes": 6419,
+      "sha256": "b305dcfd882aab9ed79e39a317abfab3ddb38aa1149c7c45b4196386d9db456f",
+      "layers": [
+        [
+          "male:attack7.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-hurt-3": {
+      "file": "female-hurt-3.ogg",
+      "duration": 0.384,
+      "bytes": 6553,
+      "sha256": "4bbfc1df0e8558966549010f4d93c928a8206c2f777c0faf66e8bf016d1fcf8b",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 1/damaged2.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-hurt-4": {
+      "file": "female-hurt-4.ogg",
+      "duration": 0.312,
+      "bytes": 6039,
+      "sha256": "37216e18702f66132b0a7582794aeb5598fae30f872468aeb41f8305accc1fa8",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 1/damaged3.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-hurt-5": {
+      "file": "female-hurt-5.ogg",
+      "duration": 0.499,
+      "bytes": 7478,
+      "sha256": "076bda25c81d62c68d28998629bed36f2d7ab42c146a15e0e74f9c6664bb287e",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 2/damaged1.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-hurt-6": {
+      "file": "female-hurt-6.ogg",
+      "duration": 0.377,
+      "bytes": 6629,
+      "sha256": "c466b63c6898b6e40773817fd2d9d5dbd037c20df948cdc3dca16e815836fa38",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 2/damaged3.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-hurt-7": {
+      "file": "female-hurt-7.ogg",
+      "duration": 0.294,
+      "bytes": 5981,
+      "sha256": "fd2120f87798d178366e8ce050137e2722e6d6f79dd7d710607cc21d717729e7",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 3/damaged1.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-hurt-8": {
+      "file": "female-hurt-8.ogg",
+      "duration": 0.381,
+      "bytes": 6550,
+      "sha256": "1420b35ab6fecb67dd0d5dd2f25f00730c79f1854c8f04c09d052ed63c27c366",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 3/damaged3.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-effort-3": {
+      "file": "female-effort-3.ogg",
+      "duration": 0.343,
+      "bytes": 6303,
+      "sha256": "4cca358fdc12a9f43d0fc0efdcfeb0bd1f759c056078ef669b2ee2cbde5addfe",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 1/attack2.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-effort-4": {
+      "file": "female-effort-4.ogg",
+      "duration": 0.332,
+      "bytes": 6445,
+      "sha256": "ec1505d22f7b38b30f528a52530b36bb9bfedd6678375827b638bbe4f9349c92",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 1/attack3.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-effort-5": {
+      "file": "female-effort-5.ogg",
+      "duration": 0.362,
+      "bytes": 6430,
+      "sha256": "34a0020351584a9da832dce79965fd110f1330821c327abf9a22f821b440c09d",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 2/attack1.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-effort-6": {
+      "file": "female-effort-6.ogg",
+      "duration": 0.383,
+      "bytes": 6613,
+      "sha256": "b1f5dcc7bfd2032a932c0bc95f6f9d75dcd0477bc061fb1220a3b30d5fdcf018",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 2/attack2.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-effort-7": {
+      "file": "female-effort-7.ogg",
+      "duration": 0.327,
+      "bytes": 6139,
+      "sha256": "5b1ed8f5239ba4d465c9a1c25d504e757fc5729cbf4c28fa7fe79638703eaa54",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 2/attack3.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "female-effort-8": {
+      "file": "female-effort-8.ogg",
+      "duration": 0.392,
+      "bytes": 6834,
+      "sha256": "79e2df51ce9b9c266e74c92885a323d3a89b13428bc0976cde00dcb787d49760",
+      "layers": [
+        [
+          "female:RPG Voice Starter Pack/Type 3/attack3.wav",
+          1,
+          0,
+          1,
+          false
+        ]
+      ]
+    },
+    "swing.saber-1": {
+      "file": "swing.saber-1.ogg",
+      "duration": 0.107,
+      "bytes": 4316,
+      "sha256": "1461081f38ad0af1685d456259683caf93db9a89a2e785e0c8a05b983eb5a315",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          1,
+          0,
+          1.2,
+          false
+        ]
+      ]
+    },
+    "swing.saber-2": {
+      "file": "swing.saber-2.ogg",
+      "duration": 0.234,
+      "bytes": 5473,
+      "sha256": "d8f16e30f797d60fbf9d3f9f40d05a84b0a5497de6821bf0c87f4b3720461064",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          1,
+          0,
+          1.17,
+          false
+        ]
+      ]
+    },
+    "swing.longsword-1": {
+      "file": "swing.longsword-1.ogg",
+      "duration": 0.244,
+      "bytes": 5359,
+      "sha256": "2755eb13b6bc729564cc234b11816fb486386fe46e124082bb0b95178692884f",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          1,
+          0,
+          0.89,
+          false
+        ]
+      ]
+    },
+    "swing.longsword-2": {
+      "file": "swing.longsword-2.ogg",
+      "duration": 0.485,
+      "bytes": 7168,
+      "sha256": "f566997370c1a353995278e0894fea4d34a8391f744ce0b12d2f0665c1c2d201",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          1,
+          0,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "swing.twin-daggers-1": {
+      "file": "swing.twin-daggers-1.ogg",
+      "duration": 0.273,
+      "bytes": 5735,
+      "sha256": "6124b1337796ef825498921e9160b81f2671e88cac0acd575d23d48fca58bc4c",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          1,
+          0,
+          1.45,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.65,
+          0.09,
+          1.5,
+          false
+        ]
+      ]
+    },
+    "swing.twin-daggers-2": {
+      "file": "swing.twin-daggers-2.ogg",
+      "duration": 0.153,
+      "bytes": 4807,
+      "sha256": "4af7911c43d22823bfa42ef58cd0e7b2407a0cfadf1228bf4edec13039d44278",
+      "layers": [
+        [
+          "rpg:battle/swing3.wav",
+          1,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "rpg:battle/swing2.wav",
+          0.7,
+          0.07,
+          1.55,
+          false
+        ]
+      ]
+    },
+    "swing.iron-fan-1": {
+      "file": "swing.iron-fan-1.ogg",
+      "duration": 0.296,
+      "bytes": 6009,
+      "sha256": "b87459ca515a29e9ce70fcbbb3a65f77c55ead991657d45cf496d9f32e2dd49f",
+      "layers": [
+        [
+          "k:rpg-audio_cloth2",
+          1,
+          0,
+          1.2,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.75,
+          0.035,
+          1.3,
+          false
+        ]
+      ]
+    },
+    "swing.iron-fan-2": {
+      "file": "swing.iron-fan-2.ogg",
+      "duration": 0.404,
+      "bytes": 6514,
+      "sha256": "5139f6382f26a3e3f722693134c80f2b28881f00fc147d99648f3dc8236d6b8d",
+      "layers": [
+        [
+          "k:rpg-audio_cloth3",
+          1,
+          0,
+          1.17,
+          false
+        ],
+        [
+          "rpg:battle/swing2.wav",
+          0.8,
+          0.04,
+          1.25,
+          false
+        ]
+      ]
+    },
+    "swing.spear-1": {
+      "file": "swing.spear-1.ogg",
+      "duration": 0.093,
+      "bytes": 4370,
+      "sha256": "8fe6baf82f635ee6bf4061a16aa33d3765d8780cea08cea2163718fcc7645ef7",
+      "layers": [
+        [
+          "rpg:battle/swing3.wav",
+          1,
+          0,
+          1.3,
+          false
+        ]
+      ]
+    },
+    "swing.spear-2": {
+      "file": "swing.spear-2.ogg",
+      "duration": 0.221,
+      "bytes": 5411,
+      "sha256": "f3276913dcb0ffd0390ed09b037b61f9849e08f334461f282bafe8c4b396c008",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          1,
+          0,
+          1.24,
+          false
+        ]
+      ]
+    },
+    "swing.glaive-1": {
+      "file": "swing.glaive-1.ogg",
+      "duration": 0.596,
+      "bytes": 8233,
+      "sha256": "3771fe43fe28e76e5044bfe58cc1fd906215c56073dfcc244c054c7da089958d",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          1,
+          0,
+          0.82,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.65,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "swing.glaive-2": {
+      "file": "swing.glaive-2.ogg",
+      "duration": 0.421,
+      "bytes": 6714,
+      "sha256": "442ff30445b4207470d15434350dda5ce8a776fdf2e3f6aeb965cc0b8f6b6e39",
+      "layers": [
+        [
+          "rpg:battle/swing3.wav",
+          1,
+          0,
+          0.89,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0.16,
+          1.05,
+          false
+        ]
+      ]
+    },
+    "swing.war-bow-1": {
+      "file": "swing.war-bow-1.ogg",
+      "duration": 0.552,
+      "bytes": 8015,
+      "sha256": "71fd6cfa9534802a45f976731a7955bf445d8dff967e2e947d45d9d09326e994",
+      "layers": [
+        [
+          "battle:Bow.wav",
+          1,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:rpg-audio_clothBelt",
+          0.16,
+          0.025,
+          1.3,
+          false
+        ]
+      ]
+    },
+    "swing.war-bow-2": {
+      "file": "swing.war-bow-2.ogg",
+      "duration": 0.522,
+      "bytes": 8220,
+      "sha256": "8c775b103b9643b1437bcae3b35777f469d77ea8bd8a0ad150d551126b103ce3",
+      "layers": [
+        [
+          "battle:Bow.wav",
+          1,
+          0,
+          0.92,
+          false
+        ],
+        [
+          "k:rpg-audio_clothBelt2",
+          0.2,
+          0.015,
+          1,
+          false
+        ]
+      ]
+    },
+    "swing.staff-1": {
+      "file": "swing.staff-1.ogg",
+      "duration": 0.773,
+      "bytes": 9075,
+      "sha256": "05eb0206e5060a939003bbe597d5114edf6341d77cfdb838f464e94df8e9a6da",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          1,
+          0,
+          0.83,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.25,
+          0.04,
+          1.2,
+          false
+        ]
+      ]
+    },
+    "swing.staff-2": {
+      "file": "swing.staff-2.ogg",
+      "duration": 1.35,
+      "bytes": 13488,
+      "sha256": "14e6372bf0dee0b5e9fe540ff48693b93e6a9fa6bd4e50692b9841eec9ec457e",
+      "layers": [
+        [
+          "rpg:battle/spell.wav",
+          1,
+          0,
+          0.72,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.45,
+          0.07,
+          1.1,
+          false
+        ]
+      ]
+    },
+    "swing.war-hammer-1": {
+      "file": "swing.war-hammer-1.ogg",
+      "duration": 0.561,
+      "bytes": 7815,
+      "sha256": "844a906a036b6b495cc242a53f63f832e2a4b93199df6178f8bb823b533b66e2",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          1,
+          0,
+          0.62,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.3,
+          0.025,
+          0.75,
+          false
+        ]
+      ]
+    },
+    "swing.war-hammer-2": {
+      "file": "swing.war-hammer-2.ogg",
+      "duration": 0.712,
+      "bytes": 8744,
+      "sha256": "a0dc619a9fe94e886e42b5d8d5f7f4da0d518048355c5c07cf8e6a800891c00a",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          1,
+          0,
+          0.64,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.5,
+          0.06,
+          0.69,
+          false
+        ]
+      ]
+    },
+    "swing.halberd-1": {
+      "file": "swing.halberd-1.ogg",
+      "duration": 0.334,
+      "bytes": 6063,
+      "sha256": "9954a026d2a4be1645f8a3659a94d18e49a105dd6856e6cf4ccc198ae64cbb4b",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          1,
+          0,
+          0.82,
+          false
+        ],
+        [
+          "rpg:battle/swing3.wav",
+          0.5,
+          0.07,
+          0.93,
+          false
+        ]
+      ]
+    },
+    "swing.halberd-2": {
+      "file": "swing.halberd-2.ogg",
+      "duration": 0.249,
+      "bytes": 5382,
+      "sha256": "11718b6eb4699f69d69433dcb8136bf09dc1ae5c88dee801a7f04e5b1a9cc282",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          1,
+          0,
+          0.87,
+          false
+        ],
+        [
+          "rpg:battle/swing.wav",
+          0.55,
+          0.03,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "swing.rapier-1": {
+      "file": "swing.rapier-1.ogg",
+      "duration": 0.355,
+      "bytes": 6344,
+      "sha256": "7f247b4f45275107f49f85ab52ec427eb1d52ce2401eb29f5a5f899ad27cc8a9",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          1,
+          0,
+          1.6,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.25,
+          0.03,
+          1.4,
+          false
+        ]
+      ]
+    },
+    "swing.rapier-2": {
+      "file": "swing.rapier-2.ogg",
+      "duration": 0.243,
+      "bytes": 5478,
+      "sha256": "2ed1af9245ce7a19a95111914be2cb60fe5204c9cfdeee95fb70f81d29d9fba6",
+      "layers": [
+        [
+          "rpg:battle/swing3.wav",
+          1,
+          0,
+          1.5,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.25,
+          0.04,
+          1.35,
+          false
+        ]
+      ]
+    },
+    "swing.crossbow-1": {
+      "file": "swing.crossbow-1.ogg",
+      "duration": 0.277,
+      "bytes": 5859,
+      "sha256": "ca54dc87cf7a13259e3a436ded6a6915a1cf70edb908dbae4b66860eb2cabbf3",
+      "layers": [
+        [
+          "k:rpg-audio_metalLatch",
+          1,
+          0,
+          1.35,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.85,
+          0.055,
+          1.2,
+          false
+        ]
+      ]
+    },
+    "swing.crossbow-2": {
+      "file": "swing.crossbow-2.ogg",
+      "duration": 0.392,
+      "bytes": 7082,
+      "sha256": "7c3e201a36dadcd262edd7ca2bc497659eb0a904cf82e3bd65f201a4bd3c7b45",
+      "layers": [
+        [
+          "k:rpg-audio_metalClick",
+          1,
+          0,
+          1,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.88,
+          0.045,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "swing.throwing-knives-1": {
+      "file": "swing.throwing-knives-1.ogg",
+      "duration": 0.272,
+      "bytes": 5908,
+      "sha256": "2459ea31553bbb5bd6967f78468f15632507fa03018bc23843368fdf70123756",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          1,
+          0,
+          1.55,
+          false
+        ],
+        [
+          "k:rpg-audio_drawKnife2",
+          0.28,
+          0,
+          1.4,
+          false
+        ]
+      ]
+    },
+    "swing.throwing-knives-2": {
+      "file": "swing.throwing-knives-2.ogg",
+      "duration": 0.242,
+      "bytes": 5497,
+      "sha256": "d0921acf8efd1d8935f74c1b00e1b21f0fe5d0e7796237b5f0ba8768f15ae62b",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          1,
+          0,
+          1.55,
+          false
+        ],
+        [
+          "k:rpg-audio_drawKnife3",
+          0.3,
+          0,
+          1.3,
+          false
+        ]
+      ]
+    },
+    "swing.wand-1": {
+      "file": "swing.wand-1.ogg",
+      "duration": 1.35,
+      "bytes": 14074,
+      "sha256": "efcf639e81c44e650173f4118e34ee2c065a6b2cf0958f562d8103a017055af9",
+      "layers": [
+        [
+          "rpg:battle/spell.wav",
+          1,
+          0,
+          1.35,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.25,
+          0.025,
+          1.3,
+          false
+        ]
+      ]
+    },
+    "swing.wand-2": {
+      "file": "swing.wand-2.ogg",
+      "duration": 0.764,
+      "bytes": 8765,
+      "sha256": "91116ea4014149cd28fc88d82417b851090cf94e961829bdc7dc45bb7bf2859d",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          1,
+          0,
+          1.42,
+          false
+        ],
+        [
+          "k:digital-audio_zap1",
+          0.25,
+          0.04,
+          1.27,
+          false
+        ]
+      ]
+    },
+    "swing.greataxe-1": {
+      "file": "swing.greataxe-1.ogg",
+      "duration": 0.67,
+      "bytes": 8479,
+      "sha256": "d3cf75032a35c358cf69b8cf96efe6be176a98da1d091a4c38e3c023921f412e",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          1,
+          0,
+          0.68,
+          false
+        ],
+        [
+          "rpg:battle/swing.wav",
+          0.56,
+          0.04,
+          0.72,
+          false
+        ]
+      ]
+    },
+    "swing.greataxe-2": {
+      "file": "swing.greataxe-2.ogg",
+      "duration": 0.381,
+      "bytes": 6478,
+      "sha256": "b530d1d9acdd94fd9b9431e9dd2dca647aed9ef60d9631346042b3f7e634998f",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          1,
+          0,
+          0.72,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.48,
+          0.06,
+          0.73,
+          false
+        ]
+      ]
+    },
+    "swing.chain-whip-1": {
+      "file": "swing.chain-whip-1.ogg",
+      "duration": 0.318,
+      "bytes": 6082,
+      "sha256": "1e4f74cf40873fdaa1bd9c44ab8552c98b3af804f12c661b6826c91edf74b50b",
+      "layers": [
+        [
+          "rpg:inventory/chainmail2.wav",
+          1,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.85,
+          0.08,
+          1.4,
+          false
+        ]
+      ]
+    },
+    "swing.chain-whip-2": {
+      "file": "swing.chain-whip-2.ogg",
+      "duration": 0.264,
+      "bytes": 5762,
+      "sha256": "1912ad066b3d1105abe5e6bcc5128e44ba8965724698645318d81287b8e5ff8c",
+      "layers": [
+        [
+          "rpg:inventory/chainmail1.wav",
+          1,
+          0,
+          1.52,
+          false
+        ],
+        [
+          "rpg:battle/swing3.wav",
+          0.9,
+          0.09,
+          1.5,
+          false
+        ]
+      ]
+    },
+    "wpn.inf.sword-1": {
+      "file": "wpn.inf.sword-1.ogg",
+      "duration": 0.506,
+      "bytes": 7319,
+      "sha256": "f446d63498c2376cf9053d60a303275c6d243cdf7082e0222c5a35c3334013f7",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_000",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.inf.sword-2": {
+      "file": "wpn.inf.sword-2.ogg",
+      "duration": 0.305,
+      "bytes": 5916,
+      "sha256": "ddee66443b590d7c6d2dc397151e5657695665b4dd98e4770cc5ab957027d4db",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_004",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.spr.spear-1": {
+      "file": "wpn.spr.spear-1.ogg",
+      "duration": 0.506,
+      "bytes": 7261,
+      "sha256": "0e76ebd25ec7072ddbd60ef3305eadbdb82a60094282bf16f027a01941da5e45",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_000",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.spr.spear-2": {
+      "file": "wpn.spr.spear-2.ogg",
+      "duration": 0.364,
+      "bytes": 6171,
+      "sha256": "a8239cfc813dba8892697323127ccd7455c1bd1ce29a61fd5d8b47531074d341",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_003",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.cav.sword-1": {
+      "file": "wpn.cav.sword-1.ogg",
+      "duration": 0.506,
+      "bytes": 7365,
+      "sha256": "8842777f90a94c392947d50a5464e30ad248149a9510f30ea5ed9b0148216707",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_001",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.cav.sword-2": {
+      "file": "wpn.cav.sword-2.ogg",
+      "duration": 0.305,
+      "bytes": 5911,
+      "sha256": "3271e76ec397b29ea670f8f8017f6af67a6061cf68415b79c6a154abb8f46fd8",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.arc.sword-1": {
+      "file": "wpn.arc.sword-1.ogg",
+      "duration": 0.414,
+      "bytes": 6847,
+      "sha256": "99773e85ae4ed7fcd3d35ad1269f79357a266dd10b2fd4a26ac5a3551bd91564",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0,
+          1.1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_004",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.arc.sword-2": {
+      "file": "wpn.arc.sword-2.ogg",
+      "duration": 0.249,
+      "bytes": 5529,
+      "sha256": "cf30cb2b7f08691d6f724a1c67872a0081ef22905084ba7491179188bbc988a1",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0,
+          1.1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_light_001",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.mag.sword-1": {
+      "file": "wpn.mag.sword-1.ogg",
+      "duration": 0.506,
+      "bytes": 7311,
+      "sha256": "3be1fd5df560c73e83093968094717e2a4051bf2664399ac43cafb34c11170d8",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_002",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "wpn.mag.sword-2": {
+      "file": "wpn.mag.sword-2.ogg",
+      "duration": 0.305,
+      "bytes": 5898,
+      "sha256": "76cd36a9041c67215a3c63e9d86695f59c101c99bd02877b085b3285568bda5d",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_light_004",
+          1,
+          0.08,
+          1,
+          false
+        ]
+      ]
+    },
+    "fire-2": {
+      "file": "fire-2.ogg",
+      "duration": 1.45,
+      "bytes": 14205,
+      "sha256": "2ea7aa1fbb07692b7773a8d767c051d0a1da3cadce157855b093dc31812a58f4",
+      "layers": [
+        [
+          "fs:fire",
+          0.92,
+          0,
+          1.13,
+          false
+        ],
+        [
+          "fs:fire",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "fire-3": {
+      "file": "fire-3.ogg",
+      "duration": 1.45,
+      "bytes": 14139,
+      "sha256": "1e637b421527abb19c53feb160a107d60f26bedc57d9ea2c68072fb6d725ede5",
+      "layers": [
+        [
+          "fs:fire",
+          0.92,
+          0,
+          0.91,
+          false
+        ],
+        [
+          "fs:fire",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "light-2": {
+      "file": "light-2.ogg",
+      "duration": 1.2,
+      "bytes": 12103,
+      "sha256": "77a423bb574302aa856ff506b10d4f55a5ca60fb4cdcfec5bd91dadf63c5303d",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.92,
+          0,
+          1.3,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "light-3": {
+      "file": "light-3.ogg",
+      "duration": 1.111,
+      "bytes": 11645,
+      "sha256": "f778f8db210af4010acb6194749c3605f967bb7084b5e47baa4f587b0e0c4e4a",
+      "layers": [
+        [
+          "k:digital-audio_zap2",
+          0.92,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "k:digital-audio_zap1",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "wind-2": {
+      "file": "wind-2.ogg",
+      "duration": 0.359,
+      "bytes": 6380,
+      "sha256": "b9b0a8af1f3a3cbe0207ed58fa9519652a9012a8eb4694fdc4329b164713cdcd",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.92,
+          0,
+          0.82,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "wind-3": {
+      "file": "wind-3.ogg",
+      "duration": 0.343,
+      "bytes": 6271,
+      "sha256": "83a6dddae174beb3023ae84d67c50f4f6a26116ee12e81edae276edda983754a",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.92,
+          0,
+          0.8,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "div-2": {
+      "file": "div-2.ogg",
+      "duration": 0.833,
+      "bytes": 7262,
+      "sha256": "93acbfee63a0fc5bb864ecd4264d09e378643d3eed4d4fc169256543fb5986fd",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.92,
+          0,
+          1.16,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "div-3": {
+      "file": "div-3.ogg",
+      "duration": 1.012,
+      "bytes": 7408,
+      "sha256": "4cb8ad7c98251076faf22bc1f9579ac31e0fca88f64208284d7772d0df7c3388",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.92,
+          0,
+          1.06,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "ice-2": {
+      "file": "ice-2.ogg",
+      "duration": 0.249,
+      "bytes": 5053,
+      "sha256": "da23671a27080c2a684b8bb7c96362bc08bb12481771c072753cdf26bbc1aa32",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.92,
+          0,
+          1.08,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_light_003",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "ice-3": {
+      "file": "ice-3.ogg",
+      "duration": 0.354,
+      "bytes": 5209,
+      "sha256": "d05a5a9cb5f3eb05e5b5b6958b7ca6ed33c5c261b8c218bd233cb2817f33f6d1",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_light_003",
+          0.92,
+          0,
+          0.86,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "steel-2": {
+      "file": "steel-2.ogg",
+      "duration": 0.393,
+      "bytes": 6606,
+      "sha256": "e67374d799c219c3bf7adf8184685908e35ba03a8338b62bad9ff3749ef386a3",
+      "layers": [
+        [
+          "k:impact-sounds_impactMetal_medium_003",
+          0.92,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "steel-3": {
+      "file": "steel-3.ogg",
+      "duration": 0.311,
+      "bytes": 6182,
+      "sha256": "dfe805deee10ab5a71e60d4ee5b5b27bbdba544c9253041f9c44ebc74df68a76",
+      "layers": [
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.92,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_003",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "poison-2": {
+      "file": "poison-2.ogg",
+      "duration": 0.69,
+      "bytes": 10824,
+      "sha256": "687d16ef60359ada60e56841cef20ae26d476517433930466c11223c323526fe",
+      "layers": [
+        [
+          "rpg:inventory/bubble2.wav",
+          0.92,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "poison-3": {
+      "file": "poison-3.ogg",
+      "duration": 0.68,
+      "bytes": 10867,
+      "sha256": "91527067922f6e3b46b6fc29de17dfa29e748d6e684e1b023fc705ca284d04e6",
+      "layers": [
+        [
+          "rpg:inventory/bubble3.wav",
+          0.92,
+          0,
+          0.92,
+          false
+        ],
+        [
+          "rpg:inventory/bubble2.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "chaos-2": {
+      "file": "chaos-2.ogg",
+      "duration": 1.35,
+      "bytes": 13458,
+      "sha256": "d8f6bb4daaa6ed2c24412fdbc0ff1df2d519d7e4548c56fa5f251d4ebc5c8c47",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.92,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "chaos-3": {
+      "file": "chaos-3.ogg",
+      "duration": 1.359,
+      "bytes": 13323,
+      "sha256": "6142b5247505e542a98ebc19c58190307f60083c3f9bbabe0b3081438b3502c2",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          0.92,
+          0,
+          0.71,
+          true
+        ],
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "ward-2": {
+      "file": "ward-2.ogg",
+      "duration": 1.35,
+      "bytes": 13448,
+      "sha256": "497fd9252104eb899a76f7ec762760e842c747b2b112144bcafbec57bee73993",
+      "layers": [
+        [
+          "rpg:battle/spell.wav",
+          0.92,
+          0,
+          0.87,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "ward-3": {
+      "file": "ward-3.ogg",
+      "duration": 1.45,
+      "bytes": 14501,
+      "sha256": "f7c9bfcf189511bc52fbe820260596bee85e43a55f2b8c8389cdb696a11fa352",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.92,
+          0,
+          1.2,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.48,
+          0.1,
+          1.06,
+          false
+        ]
+      ]
+    },
+    "skill.fire.ember": {
+      "file": "skill.fire.ember.ogg",
+      "duration": 1.35,
+      "bytes": 14341,
+      "sha256": "0acdf6e576df88a42d8e38b86d84211f4ebb9cd83d982c26f98c5a444351a30a",
+      "layers": [
+        [
+          "fs:fire",
+          0.86,
+          0,
+          1.55,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.7,
+          0.14,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.fire.burn": {
+      "file": "skill.fire.burn.ogg",
+      "duration": 1.59,
+      "bytes": 15436,
+      "sha256": "00639962882b69e1ff15b0148138876a5e9705c7e8c2fe2f5a615563de3b3e43",
+      "layers": [
+        [
+          "fs:fire",
+          0.86,
+          0,
+          0.77,
+          false
+        ],
+        [
+          "fs:fire",
+          0.7,
+          0.24,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.fire.kindle": {
+      "file": "skill.fire.kindle.ogg",
+      "duration": 1.35,
+      "bytes": 13862,
+      "sha256": "09e8f9c691230616140b96cb49e1b00e33291d2d0f024d9086f810075e9a15f1",
+      "layers": [
+        [
+          "fs:fire",
+          0.86,
+          0,
+          1.13,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.7,
+          0.18,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.fire.cauter": {
+      "file": "skill.fire.cauter.ogg",
+      "duration": 1.47,
+      "bytes": 15069,
+      "sha256": "b315924609f9cebc117ede9bdfff846f1da89cb2b97aeb54fff9774e57fa0527",
+      "layers": [
+        [
+          "fs:fire",
+          0.86,
+          0,
+          1.38,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.12,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.fire.sun": {
+      "file": "skill.fire.sun.ogg",
+      "duration": 1.35,
+      "bytes": 13389,
+      "sha256": "32ea0614b9acaeb9acc775859dcc6695364f966268435aaeaa2c077a95953452",
+      "layers": [
+        [
+          "fs:fire",
+          0.86,
+          0,
+          0.79,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.7,
+          0.23,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.fire.phoenix": {
+      "file": "skill.fire.phoenix.ogg",
+      "duration": 1.6,
+      "bytes": 15039,
+      "sha256": "e5ef79bff9fa12c944d843c78c01d876379a2759f971abae3fb8eb46d39d7256",
+      "layers": [
+        [
+          "fs:fire",
+          0.86,
+          0,
+          0.72,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.32,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.light.storm": {
+      "file": "skill.light.storm.ogg",
+      "duration": 1.069,
+      "bytes": 10123,
+      "sha256": "572b7d38fad92616aef74ad221449243f57bfc1c152bd1acef6e53833df24b0b",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.86,
+          0,
+          0.86,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_003",
+          0.7,
+          0.055,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.light.static": {
+      "file": "skill.light.static.ogg",
+      "duration": 1.02,
+      "bytes": 10962,
+      "sha256": "6a6416cf7dc209a7b69671b1d7608239c34cd59a987ba944388534f95c176867",
+      "layers": [
+        [
+          "k:digital-audio_zap2",
+          0.86,
+          0,
+          1.35,
+          false
+        ],
+        [
+          "k:digital-audio_zap1",
+          0.7,
+          0.11,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.light.chain": {
+      "file": "skill.light.chain.ogg",
+      "duration": 1.275,
+      "bytes": 13137,
+      "sha256": "3777b968fc8eb4daf91c95895e61511dccb1b5345044ea5394bfbe1810f5483e",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.86,
+          0,
+          1.1,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.7,
+          0.12,
+          1.01,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.55,
+          0.258,
+          1.22,
+          false
+        ]
+      ]
+    },
+    "skill.light.spark": {
+      "file": "skill.light.spark.ogg",
+      "duration": 0.778,
+      "bytes": 9030,
+      "sha256": "4062611b542abc35923c3194e0ecdd0bfc517c283dc827186e579c4c1cd3a345",
+      "layers": [
+        [
+          "k:digital-audio_zap2",
+          0.86,
+          0,
+          1.5,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_001",
+          0.7,
+          0.08,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.light.judg": {
+      "file": "skill.light.judg.ogg",
+      "duration": 1.295,
+      "bytes": 11506,
+      "sha256": "665cb06e086513e0e99fbf3eb4e3a4f1536ce0e9f3c5dabbb3221a0723a33591",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.86,
+          0,
+          0.71,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_004",
+          0.7,
+          0.12,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.light.surge": {
+      "file": "skill.light.surge.ogg",
+      "duration": 1.35,
+      "bytes": 13453,
+      "sha256": "b55592770c7e561b9b3cac6582e7a5672d96f947beed8a4fa9139b1603d42d27",
+      "layers": [
+        [
+          "k:digital-audio_zap2",
+          0.86,
+          0,
+          0.8,
+          false
+        ],
+        [
+          "k:digital-audio_zap1",
+          0.7,
+          0.2,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.wind.slash": {
+      "file": "skill.wind.slash.ogg",
+      "duration": 0.234,
+      "bytes": 5422,
+      "sha256": "2bb3b10b87ff2b4aa592c7dbd80f84902c171ee2a6ccb6565421dbd1e632992e",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.86,
+          0,
+          1.3,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_001",
+          0.7,
+          0.06,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.wind.veil": {
+      "file": "skill.wind.veil.ogg",
+      "duration": 0.591,
+      "bytes": 8315,
+      "sha256": "fca2b9aace78d55896c7a85700d9f7287f450dbe1f99efef75c4fac8459876f6",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.86,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.7,
+          0.14,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.wind.step": {
+      "file": "skill.wind.step.ogg",
+      "duration": 0.411,
+      "bytes": 6799,
+      "sha256": "11b65e542748d8d2eb99db441b5a87b6dd7377552363383bc0834faa7a892c10",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.86,
+          0,
+          1.6,
+          false
+        ],
+        [
+          "k:rpg-audio_cloth4",
+          0.7,
+          0.03,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.wind.gale": {
+      "file": "skill.wind.gale.ogg",
+      "duration": 0.549,
+      "bytes": 7665,
+      "sha256": "414c5c1c52b61a939d59cc33611b05823c306065e733e8c0722aacfe7348a185",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.86,
+          0,
+          0.83,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.7,
+          0.16,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.wind.tempest": {
+      "file": "skill.wind.tempest.ogg",
+      "duration": 0.698,
+      "bytes": 9208,
+      "sha256": "3bcc5d007c863bf0296e396110a5de7e1cbbdb51603df17e0381ba138380eab9",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.86,
+          0,
+          0.64,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.7,
+          0.22,
+          1.01,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.55,
+          0.473,
+          1.22,
+          false
+        ]
+      ]
+    },
+    "skill.wind.eye": {
+      "file": "skill.wind.eye.ogg",
+      "duration": 1.59,
+      "bytes": 15948,
+      "sha256": "b828841cb756acd04ed7e34332de4ec9d1f668680f3c25341f07fa372296333b",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.86,
+          0,
+          0.67,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.24,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.div.smite": {
+      "file": "skill.div.smite.ogg",
+      "duration": 0.806,
+      "bytes": 7191,
+      "sha256": "3364b083856ab9cd42e104a6114039ce64702ad491ca9474ef88d4cb52d55d9e",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.86,
+          0,
+          1.2,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_003",
+          0.7,
+          0.07,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.div.mend": {
+      "file": "skill.div.mend.ogg",
+      "duration": 1.35,
+      "bytes": 13633,
+      "sha256": "003813e9b4c58b8e14b4534073b247bc25e4e82047cdb2615cae73a93fb0c705",
+      "layers": [
+        [
+          "rpg:battle/spell.wav",
+          0.86,
+          0,
+          1.13,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.7,
+          0.13,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.div.rlance": {
+      "file": "skill.div.rlance.ogg",
+      "duration": 0.799,
+      "bytes": 8911,
+      "sha256": "20ab3a5a65d40ab01daf8ef264bdd1d979ab5192c4aa989571ab8e137d084c3c",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_001",
+          0.86,
+          0,
+          1.5,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.7,
+          0.08,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.div.ward": {
+      "file": "skill.div.ward.ogg",
+      "duration": 1.49,
+      "bytes": 15075,
+      "sha256": "389233876b97e035fc117ffe43b9cff9be933fe6ca2d58d369e675fac4321b84",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.86,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.14,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.div.wrath": {
+      "file": "skill.div.wrath.ogg",
+      "duration": 1.56,
+      "bytes": 14628,
+      "sha256": "b69d4ce88f0d81a3c48d98dc89752b1092e9fd62d38613b2ea9b0a2775df71e9",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_004",
+          0.86,
+          0,
+          0.73,
+          false
+        ],
+        [
+          "fs:fire",
+          0.7,
+          0.21,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.div.aegis": {
+      "file": "skill.div.aegis.ogg",
+      "duration": 1.35,
+      "bytes": 13687,
+      "sha256": "972899499c2700f061ae22a3544ecf4112fa0c071481f0e0e6d5f7a821fb541a",
+      "layers": [
+        [
+          "rpg:battle/spell.wav",
+          0.86,
+          0,
+          0.76,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_004",
+          0.7,
+          0.3,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ice.frost": {
+      "file": "skill.ice.frost.ogg",
+      "duration": 0.326,
+      "bytes": 4948,
+      "sha256": "f0dad0ef251e370cea8a5b88f81497a206aa70c151bca12390ffd8ee485e214a",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_light_001",
+          0.86,
+          0,
+          1.22,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_000",
+          0.7,
+          0.06,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ice.rime": {
+      "file": "skill.ice.rime.ogg",
+      "duration": 1.43,
+      "bytes": 14702,
+      "sha256": "2dcc3401e446bb15d6b68c20865d0d96ed4a088c6e596d7c878f1e1281e62872",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_004",
+          0.86,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.08,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ice.blizz": {
+      "file": "skill.ice.blizz.ogg",
+      "duration": 0.456,
+      "bytes": 6271,
+      "sha256": "707deba7326b528ba771c37ffcec051c8406494f77e517d8fe241e399cac3f75",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.86,
+          0,
+          0.68,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.7,
+          0.19,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ice.mirror": {
+      "file": "skill.ice.mirror.ogg",
+      "duration": 0.376,
+      "bytes": 5334,
+      "sha256": "ca86227b8c77e8cd18e2666da96126a541846e91bf37d4b2d6649fe2c4258dbe",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_003",
+          0.86,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_004",
+          0.7,
+          0.1,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ice.zero": {
+      "file": "skill.ice.zero.ogg",
+      "duration": 0.526,
+      "bytes": 6390,
+      "sha256": "94e5adbc7942e9d0e12ddf3d6d0186415f150028b6fa245e41938c8da05e9ee8",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_heavy_000",
+          0.86,
+          0,
+          0.73,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.7,
+          0.26,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ice.winter": {
+      "file": "skill.ice.winter.ogg",
+      "duration": 0.67,
+      "bytes": 8463,
+      "sha256": "777751183bcf99387c89242b340deda1cd90b1c6b914cb6230f4521ba072b851",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.86,
+          0,
+          0.68,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_heavy_003",
+          0.7,
+          0.31,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.memory": {
+      "file": "skill.steel.memory.ogg",
+      "duration": 0.385,
+      "bytes": 6513,
+      "sha256": "835ee9140d96c4d826a1150c2c766cc9529d9a40d50ae5efb31b50e52a64f9bb",
+      "layers": [
+        [
+          "rpg:battle/sword-unsheathe5.wav",
+          0.86,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_003",
+          0.7,
+          0.13,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.rally": {
+      "file": "skill.steel.rally.ogg",
+      "duration": 1.45,
+      "bytes": 14551,
+      "sha256": "0116f79860ae5622d9f3bf1e17a1fca12d1731003fb8f05c5b2bcfaf2bfdffce",
+      "layers": [
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.86,
+          0,
+          0.88,
+          false
+        ],
+        [
+          "fs:horn",
+          0.7,
+          0.1,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.whirl": {
+      "file": "skill.steel.whirl.ogg",
+      "duration": 0.412,
+      "bytes": 7036,
+      "sha256": "9aba601eee3efc6485f3743127196116f6d87939879f6eaa9e916949d57586b8",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.86,
+          0,
+          0.95,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.7,
+          0.14,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.drum": {
+      "file": "skill.steel.drum.ogg",
+      "duration": 0.658,
+      "bytes": 5110,
+      "sha256": "ef297399b79d5eccfde3220dece1585eaa114ce620acb39f1a9ae4c27aced999",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.86,
+          0,
+          0.74,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.7,
+          0.2,
+          1.01,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_004",
+          0.76,
+          0.39,
+          0.71,
+          false
+        ]
+      ]
+    },
+    "skill.steel.thousand": {
+      "file": "skill.steel.thousand.ogg",
+      "duration": 0.524,
+      "bytes": 7645,
+      "sha256": "9f67deb9b8ca3475e1963c5668d50711de00842fb186dd4338e18627aa069873",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.86,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.7,
+          0.07,
+          1.01,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.55,
+          0.1505,
+          1.22,
+          false
+        ]
+      ]
+    },
+    "skill.steel.glory": {
+      "file": "skill.steel.glory.ogg",
+      "duration": 1.35,
+      "bytes": 13923,
+      "sha256": "8c1dded6e55c83827f6efee0d5d2c4ff9111cf5bf1127d4b9a7961a1f6566604",
+      "layers": [
+        [
+          "fs:horn",
+          0.86,
+          0,
+          1.08,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.7,
+          0.12,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.mark": {
+      "file": "skill.steel.mark.ogg",
+      "duration": 0.322,
+      "bytes": 6116,
+      "sha256": "43c5ccca3ab33b53ef9998a30d9080cb8041a35378649d0a18b9fdb449c91d7d",
+      "layers": [
+        [
+          "k:rpg-audio_drawKnife3",
+          0.86,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.7,
+          0.05,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.exec": {
+      "file": "skill.steel.exec.ogg",
+      "duration": 0.278,
+      "bytes": 5720,
+      "sha256": "5bbf1371c5369be8acecff01c9e2751510f162ec5b94fec0cfb3bbb233096ab1",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.86,
+          0,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_004",
+          0.7,
+          0.13,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.steel.volley": {
+      "file": "skill.steel.volley.ogg",
+      "duration": 0.358,
+      "bytes": 6718,
+      "sha256": "8db403f97fcbc310dbd64b10272e21db311424c085c4d538c16acb33f4a96b17",
+      "layers": [
+        [
+          "battle:Bow.wav",
+          0.86,
+          0,
+          1.2,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.7,
+          0.065,
+          1.01,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.55,
+          0.13974999999999999,
+          1.22,
+          false
+        ]
+      ]
+    },
+    "skill.steel.grave": {
+      "file": "skill.steel.grave.ogg",
+      "duration": 1.056,
+      "bytes": 11333,
+      "sha256": "c87e518a045e5d791a01a9c8a05fe84e8ae1b1a3e8ffd4341585063839054c0c",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade13.wav",
+          0.86,
+          0,
+          0.79,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_001",
+          0.7,
+          0.13,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.poison.venom": {
+      "file": "skill.poison.venom.ogg",
+      "duration": 0.689,
+      "bytes": 10690,
+      "sha256": "71bcabeafb9ca238932c6755ce86b97cb7a020e0a5b2881ce35e5194337c4da0",
+      "layers": [
+        [
+          "rpg:battle/swing2.wav",
+          0.86,
+          0,
+          1.22,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.7,
+          0.07,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.poison.antid": {
+      "file": "skill.poison.antid.ogg",
+      "duration": 0.423,
+      "bytes": 7376,
+      "sha256": "aa7a5adddf9641dcdbbe092cc2786274670bfab773b074cf392dc369db39b9fd",
+      "layers": [
+        [
+          "rpg:inventory/bottle.wav",
+          0.86,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "rpg:inventory/bubble2.wav",
+          0.7,
+          0.08,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.poison.miasma": {
+      "file": "skill.poison.miasma.ogg",
+      "duration": 0.948,
+      "bytes": 12042,
+      "sha256": "e4cf39905bf78ec73a0a6ca43c0da3ed8bc21df792be6af500b9fd567e53bfa1",
+      "layers": [
+        [
+          "rpg:inventory/bubble3.wav",
+          0.86,
+          0,
+          0.66,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.7,
+          0.16,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.poison.smoke": {
+      "file": "skill.poison.smoke.ogg",
+      "duration": 0.536,
+      "bytes": 7869,
+      "sha256": "9cb1ea501096b2c7ccfc254f3723cdf8a333c69d6a441a420ec38ae10a24bb51",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.86,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "rpg:inventory/bubble2.wav",
+          0.7,
+          0.09,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.poison.tide": {
+      "file": "skill.poison.tide.ogg",
+      "duration": 0.899,
+      "bytes": 12550,
+      "sha256": "f7c86be1ad6725f6d9d7ff67783c70cf90fce87d30123aa5ebdc502750f20b9c",
+      "layers": [
+        [
+          "rpg:inventory/bubble.wav",
+          0.86,
+          0,
+          0.66,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.7,
+          0.28,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.poison.plague": {
+      "file": "skill.poison.plague.ogg",
+      "duration": 1.016,
+      "bytes": 12528,
+      "sha256": "25be9405f9f0362acaa2638ce1eb842e6ee4c775af64ab7a0a4c183a2f31b89f",
+      "layers": [
+        [
+          "rpg:inventory/bubble3.wav",
+          0.86,
+          0,
+          0.73,
+          false
+        ],
+        [
+          "rpg:NPC/shade/shade11.wav",
+          0.7,
+          0.28,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.chaos.drain": {
+      "file": "skill.chaos.drain.ogg",
+      "duration": 1.54,
+      "bytes": 15210,
+      "sha256": "6fd167610fec84c49647bda793ce16eb132fdbc5807ba8f33a847125bd46ed79",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.86,
+          0,
+          1.01,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.19,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.chaos.frenzy": {
+      "file": "skill.chaos.frenzy.ogg",
+      "duration": 0.37,
+      "bytes": 6632,
+      "sha256": "c3181e64b3be628e912c80b8ad7e3b2f323a7ea2b71c0468186b72dcc7fb2b07",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr8.wav",
+          0.86,
+          0,
+          1.27,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_001",
+          0.7,
+          0.12,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.chaos.hex": {
+      "file": "skill.chaos.hex.ogg",
+      "duration": 0.937,
+      "bytes": 10543,
+      "sha256": "81af82ef4627c8a80c10cb9a666f46e4473624bf8208727fe0db870c361fdd43",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade12.wav",
+          0.86,
+          0,
+          1.12,
+          false
+        ],
+        [
+          "rpg:battle/magic1.wav",
+          0.7,
+          0.08,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.chaos.pact": {
+      "file": "skill.chaos.pact.ogg",
+      "duration": 1.213,
+      "bytes": 12614,
+      "sha256": "8440a28b0595e4b1922c07d1a9a703aa98395cbf6c1f119f2d15dfe2df4c3eaa",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade9.wav",
+          0.86,
+          0,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.7,
+          0.2,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.chaos.unmake": {
+      "file": "skill.chaos.unmake.ogg",
+      "duration": 0.663,
+      "bytes": 8131,
+      "sha256": "4d08c9805cdc38f0e54a04c9667771fdb330fcb2b9a980d3046e702dffa15b5d",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade14.wav",
+          0.86,
+          0,
+          0.71,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_heavy_002",
+          0.7,
+          0.23,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.chaos.rebirth": {
+      "file": "skill.chaos.rebirth.ogg",
+      "duration": 1.6,
+      "bytes": 16164,
+      "sha256": "597a2223f74dbea40a95c8e0428f1bb5e18fb3f84943320cf1327807170c5256",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          0.86,
+          0,
+          0.76,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.35,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ward.iron": {
+      "file": "skill.ward.iron.ogg",
+      "duration": 0.49,
+      "bytes": 7304,
+      "sha256": "b85efe59bd02a5db81de5ef20d5b72c56cf8c986144c36f085cb3a530b5cf410",
+      "layers": [
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.86,
+          0,
+          0.91,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_medium_001",
+          0.7,
+          0.075,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "skill.ward.mist": {
+      "file": "skill.ward.mist.ogg",
+      "duration": 1.45,
+      "bytes": 15146,
+      "sha256": "8ecdcd1154174be71e35d20d2ded5508f33e1e1139e59d6f74b9716b6fcb1612",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.86,
+          0,
+          0.84,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.7,
+          0.1,
+          1.01,
+          false
+        ]
+      ]
+    },
+    "syn.fire+light": {
+      "file": "syn.fire+light.ogg",
+      "duration": 1.35,
+      "bytes": 14731,
+      "sha256": "da7dc9d9995322bff5cf9a6b3ea4ce7ce62958b4251b7048cc5096856851b5c0",
+      "layers": [
+        [
+          "fs:fire",
+          0.85,
+          0,
+          1.0283,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.87,
+          0.115,
+          0.9765000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.fire+wind": {
+      "file": "syn.fire+wind.ogg",
+      "duration": 1.35,
+      "bytes": 14520,
+      "sha256": "ccde8725a7a038871bf95a6d05b020aba95f0bb73d43f7f7c5189f6d3959d9cc",
+      "layers": [
+        [
+          "fs:fire",
+          0.85,
+          0,
+          1.0283,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.div+fire": {
+      "file": "syn.div+fire.ogg",
+      "duration": 1.465,
+      "bytes": 13963,
+      "sha256": "c151a85af06eed95d345e1f4c47e202491a5aaa73a5c2201ef7030901585cc3f",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.85,
+          0,
+          1.0555999999999999,
+          false
+        ],
+        [
+          "fs:fire",
+          0.87,
+          0.115,
+          0.8463,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.fire+ice": {
+      "file": "syn.fire+ice.ogg",
+      "duration": 1.35,
+      "bytes": 14498,
+      "sha256": "0c1ce3c2bc4ff823a28123c68b6d9ec925fd0e9dbe4d394fa4a3621f29062d47",
+      "layers": [
+        [
+          "fs:fire",
+          0.85,
+          0,
+          1.0283,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_light_003",
+          0.87,
+          0.115,
+          0.7998000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.fire+steel": {
+      "file": "syn.fire+steel.ogg",
+      "duration": 1.35,
+      "bytes": 14689,
+      "sha256": "cd57e03abcf002b06612efde6b9890d944b285fb14a021ffd42d4acab8ab0e49",
+      "layers": [
+        [
+          "fs:fire",
+          0.85,
+          0,
+          1.0283,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.87,
+          0.115,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.fire+poison": {
+      "file": "syn.fire+poison.ogg",
+      "duration": 1.35,
+      "bytes": 15076,
+      "sha256": "2efe011e1d40d090bf0d1f43199909cee568b2f2d5a522dae919019af6897101",
+      "layers": [
+        [
+          "fs:fire",
+          0.85,
+          0,
+          1.0283,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.87,
+          0.115,
+          0.8556,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+fire": {
+      "file": "syn.chaos+fire.ogg",
+      "duration": 1.465,
+      "bytes": 15164,
+      "sha256": "3081927e4bf3ac85cc9e628c2a71db259c1e02e6c85c23027630f9a4aeff7e11",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "fs:fire",
+          0.87,
+          0.115,
+          0.8463,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.light+wind": {
+      "file": "syn.light+wind.ogg",
+      "duration": 0.777,
+      "bytes": 8926,
+      "sha256": "b2cafb7f1b38e4f334e5d715b51daeb66cd7955fabe9f4a1855ff880694fcce3",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.85,
+          0,
+          1.183,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.div+light": {
+      "file": "syn.div+light.ogg",
+      "duration": 1.309,
+      "bytes": 12811,
+      "sha256": "86cf8f91b593b616b1f8d51a025e5b8bb6741f54c0e6a16df52f9d9e119aa207",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.85,
+          0,
+          1.0555999999999999,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.87,
+          0.115,
+          0.9765000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.ice+light": {
+      "file": "syn.ice+light.ogg",
+      "duration": 1.309,
+      "bytes": 12588,
+      "sha256": "24a8b0b166eea1d8361ed3b07d13e65374a2537187a325093cc3265acca9308d",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.85,
+          0,
+          0.9828000000000001,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.87,
+          0.115,
+          0.9765000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.light+steel": {
+      "file": "syn.light+steel.ogg",
+      "duration": 0.777,
+      "bytes": 9183,
+      "sha256": "23141178d90c093d23997b5a2b07c7b09ee819cefeabde24cb227aaa6f79bcd7",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.85,
+          0,
+          1.183,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.87,
+          0.115,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.light+poison": {
+      "file": "syn.light+poison.ogg",
+      "duration": 0.846,
+      "bytes": 11409,
+      "sha256": "5242aa9996adcb10de33d692e45264cff3d2f318ce93f3f423f6e98db42644a4",
+      "layers": [
+        [
+          "k:digital-audio_zap1",
+          0.85,
+          0,
+          1.183,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.87,
+          0.115,
+          0.8556,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+light": {
+      "file": "syn.chaos+light.ogg",
+      "duration": 1.35,
+      "bytes": 13884,
+      "sha256": "a265e3e9896e010a67a5135cc2c7c87e2be81b840630d92e8d695266162fa1ea",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.87,
+          0.115,
+          0.9765000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.div+wind": {
+      "file": "syn.div+wind.ogg",
+      "duration": 0.916,
+      "bytes": 8242,
+      "sha256": "4b0fd813b49eb2032b5c3f4451e25cb991abc6a07be1ed4164fe39b5ba61d4d2",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.85,
+          0,
+          1.0555999999999999,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.ice+wind": {
+      "file": "syn.ice+wind.ogg",
+      "duration": 0.484,
+      "bytes": 6647,
+      "sha256": "7747a393f555449f950a6c54b4b4a32c677ba0f45ce97f62507d8e9e28f0b616",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.85,
+          0,
+          0.9828000000000001,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.steel+wind": {
+      "file": "syn.steel+wind.ogg",
+      "duration": 0.484,
+      "bytes": 6927,
+      "sha256": "15537dcfe7970687683bb8440528c5c4ada32c0b5b7196b2f05651e603e8c1ad",
+      "layers": [
+        [
+          "k:impact-sounds_impactMetal_medium_003",
+          0.85,
+          0,
+          0.91,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.poison+wind": {
+      "file": "syn.poison+wind.ogg",
+      "duration": 0.484,
+      "bytes": 7824,
+      "sha256": "5c9d226c401d0ebf6a8a422af56c7ab17fa7ba23ed6c92ff4af2d2cb5e8e1ca8",
+      "layers": [
+        [
+          "rpg:inventory/bubble2.wav",
+          0.85,
+          0,
+          0.7735,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+wind": {
+      "file": "syn.chaos+wind.ogg",
+      "duration": 1.35,
+      "bytes": 13455,
+      "sha256": "93de16007148a543c7630f7c7b2e7a99e55342ed5fdd834fd216661c871b6101",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.87,
+          0.115,
+          0.7440000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.div+ice": {
+      "file": "syn.div+ice.ogg",
+      "duration": 0.916,
+      "bytes": 7172,
+      "sha256": "d92c3249839e90f74878219b7fb91ed153c36fadc4c18e4e0e6b95e0e6e33ff3",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.85,
+          0,
+          1.0555999999999999,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_light_003",
+          0.87,
+          0.115,
+          0.7998000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.div+steel": {
+      "file": "syn.div+steel.ogg",
+      "duration": 0.916,
+      "bytes": 8440,
+      "sha256": "9f1f8a6b7a060101eeb4082fa14c0e24a721a2fc1f91d361a115f3f04d4e02f7",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.85,
+          0,
+          1.0555999999999999,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.87,
+          0.115,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.div+poison": {
+      "file": "syn.div+poison.ogg",
+      "duration": 0.916,
+      "bytes": 11504,
+      "sha256": "ea25d58eb3d0d65c94c50ce09890e8e9864442d58511fa02264e41e05bd8fb67",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.85,
+          0,
+          1.0555999999999999,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.87,
+          0.115,
+          0.8556,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+div": {
+      "file": "syn.chaos+div.ogg",
+      "duration": 1.35,
+      "bytes": 13437,
+      "sha256": "1b5d11271cd6d7f6ff762476a0e7ef0a4229cbca1f89668a53e07a3d36905572",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.87,
+          0.115,
+          0.9858000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.ice+steel": {
+      "file": "syn.ice+steel.ogg",
+      "duration": 0.449,
+      "bytes": 6789,
+      "sha256": "a86b586f4b8a17e5c4cbd812ec63c6b06ef4bff2c551798cfdbc680440fe9d11",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.85,
+          0,
+          0.9828000000000001,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.87,
+          0.115,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.ice+poison": {
+      "file": "syn.ice+poison.ogg",
+      "duration": 0.846,
+      "bytes": 11160,
+      "sha256": "25fc0c9ff3e2ce64e13783611e2a39c6b8c41d614866dc15cb8cff3a74b8e2ad",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_002",
+          0.85,
+          0,
+          0.9828000000000001,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.87,
+          0.115,
+          0.8556,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+ice": {
+      "file": "syn.chaos+ice.ogg",
+      "duration": 1.35,
+      "bytes": 13454,
+      "sha256": "06edf7f809471e690da735b0abb7fb542dd14d5ff2ca641c1abfd001cacb9784",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_light_003",
+          0.87,
+          0.115,
+          0.7998000000000001,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.poison+steel": {
+      "file": "syn.poison+steel.ogg",
+      "duration": 0.449,
+      "bytes": 7771,
+      "sha256": "7a125e00ac4698ccf88d67578bcb8e7700c05c3eb76cafb492d8e0dc729a291f",
+      "layers": [
+        [
+          "rpg:inventory/bubble2.wav",
+          0.85,
+          0,
+          0.7735,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.87,
+          0.115,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+steel": {
+      "file": "syn.chaos+steel.ogg",
+      "duration": 1.35,
+      "bytes": 13637,
+      "sha256": "c627bf2ff4011ab84844388a97531ebbfd04e30452161a4fae752b5fff208f9d",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.87,
+          0.115,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "syn.chaos+poison": {
+      "file": "syn.chaos+poison.ogg",
+      "duration": 1.35,
+      "bytes": 13936,
+      "sha256": "7bce11f39aeb47c8807ba3f52e94de41e13b880a7313fb26bd695efb0e610678",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade8.wav",
+          0.85,
+          0,
+          0.8190000000000001,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.87,
+          0.115,
+          0.8556,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.32,
+          0.16,
+          0.78,
+          false
+        ]
+      ]
+    },
+    "sig.area.portcullis": {
+      "file": "sig.area.portcullis.ogg",
+      "duration": 0.637,
+      "bytes": 8701,
+      "sha256": "eb29437a25b990f8fdc86bf4bd42411305c55c8c7fbb74fa9c6161c42d4a961d",
+      "layers": [
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.88,
+          0,
+          0.7,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_004",
+          0.77,
+          0.22,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.antler": {
+      "file": "sig.rush.antler.ogg",
+      "duration": 0.674,
+      "bytes": 7518,
+      "sha256": "e5042448258e67fa2ef550453fe6f9dd6dc765beebbf666215c4f8aa14b6bdc2",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr10.wav",
+          0.88,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.77,
+          0.21,
+          1.04,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.62,
+          0.462,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.area.lastverse": {
+      "file": "sig.area.lastverse.ogg",
+      "duration": 1.13,
+      "bytes": 11772,
+      "sha256": "9fb1e820d1c3b641bfb9fc89b78fb07b5ca3885af10e591f835bd0076144f299",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade6.wav",
+          0.88,
+          0,
+          0.82,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.77,
+          0.21,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.lightsout": {
+      "file": "sig.area.lightsout.ogg",
+      "duration": 0.68,
+      "bytes": 8502,
+      "sha256": "d804d6f4f076449c5d5eb2ecf4816b2487a91e65a060000fab63b45819580d9a",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.88,
+          0,
+          0.67,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_004",
+          0.77,
+          0.15,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.brine": {
+      "file": "sig.area.brine.ogg",
+      "duration": 0.894,
+      "bytes": 12082,
+      "sha256": "62a3fb906d85b489b0bc4cb8236be6a5202f15c0ec4e262f8a40b497c12e734c",
+      "layers": [
+        [
+          "rpg:inventory/bubble3.wav",
+          0.88,
+          0,
+          0.7,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.77,
+          0.19,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.toground": {
+      "file": "sig.rush.toground.ogg",
+      "duration": 0.404,
+      "bytes": 6522,
+      "sha256": "2726b7c075001e5c76d26a835c982b345fc9d572807e91dab4d4a77f4021a69d",
+      "layers": [
+        [
+          "rpg:NPC/misc/wolfman.wav",
+          0.88,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.77,
+          0.14,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.oathiron": {
+      "file": "sig.area.oathiron.ogg",
+      "duration": 0.432,
+      "bytes": 7034,
+      "sha256": "17be933238e37711f6f1aca64d5d477ca461600c9ec763f9f5b7c6adcf49611b",
+      "layers": [
+        [
+          "rpg:battle/sword-unsheathe4.wav",
+          0.88,
+          0,
+          0.72,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_000",
+          0.77,
+          0.24,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.secondself": {
+      "file": "sig.rush.secondself.ogg",
+      "duration": 0.974,
+      "bytes": 10935,
+      "sha256": "beddd2d7719ce4bd2e2280051bff1e8b798c2aea749fadc4d5c3084c47f95e2c",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade13.wav",
+          0.88,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "rpg:NPC/shade/shade11.wav",
+          0.77,
+          0.26,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.mend.flies": {
+      "file": "sig.mend.flies.ogg",
+      "duration": 0.811,
+      "bytes": 10671,
+      "sha256": "c884503334fe05c49f5e55fccd133839f0fc5f9359f1bed19d3e6867bea1ccf9",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade15.wav",
+          0.88,
+          0,
+          0.9,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.77,
+          0.21,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.everyeye": {
+      "file": "sig.area.everyeye.ogg",
+      "duration": 0.548,
+      "bytes": 8365,
+      "sha256": "a3404293c65a881464335729e8e373481b78728fb0a4bd6e7f86bf44a06ef37e",
+      "layers": [
+        [
+          "rpg:NPC/beetle/bite-small2.wav",
+          0.88,
+          0,
+          0.87,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.77,
+          0.12,
+          1.04,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.62,
+          0.264,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.area.shatter": {
+      "file": "sig.area.shatter.ogg",
+      "duration": 0.503,
+      "bytes": 6349,
+      "sha256": "01af60bcc0b74b308a2567ea0bc72d8ceaf4804a32a0a73bd0186993c68eef70",
+      "layers": [
+        [
+          "k:impact-sounds_impactGlass_medium_000",
+          0.88,
+          0,
+          0.8,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_heavy_004",
+          0.77,
+          0.27,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.planting": {
+      "file": "sig.area.planting.ogg",
+      "duration": 0.513,
+      "bytes": 4748,
+      "sha256": "c1a01c9025e69f300740b9536560ec2c1b53e9c1a1c28b43434c601cf1390c15",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_light_002",
+          0.88,
+          0,
+          0.64,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_004",
+          0.77,
+          0.33,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.footfall": {
+      "file": "sig.area.footfall.ogg",
+      "duration": 0.737,
+      "bytes": 9067,
+      "sha256": "9867e389538c14f6c22fed0f97edfd4fb4e2420225e99588499b00b5ec2afa8b",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant5.wav",
+          0.88,
+          0,
+          0.75,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_001",
+          0.77,
+          0.29,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.pull.undertow": {
+      "file": "sig.pull.undertow.ogg",
+      "duration": 0.648,
+      "bytes": 8866,
+      "sha256": "6d6f9f387605b6ec1e604935e25fd5eea2acaccf023adbcfc2f64b44194cfcc1",
+      "layers": [
+        [
+          "rpg:inventory/bubble.wav",
+          0.88,
+          0,
+          0.61,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.77,
+          0.21,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.mend.breathin": {
+      "file": "sig.mend.breathin.ogg",
+      "duration": 0.747,
+      "bytes": 8763,
+      "sha256": "3aec0a269772e82442f24123c67f18b39c6f3e017288449f394cf08c6916e3d7",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade14.wav",
+          0.88,
+          0,
+          0.63,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_000",
+          0.77,
+          0.32,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.oathbound": {
+      "file": "sig.rush.oathbound.ogg",
+      "duration": 0.605,
+      "bytes": 8233,
+      "sha256": "843353cf019f75240349d087147d4f97cc7327137212bfb55d0ecb8a896d0d05",
+      "layers": [
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.88,
+          0,
+          0.72,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.77,
+          0.17,
+          1.04,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.62,
+          0.37400000000000005,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.area.galelost": {
+      "file": "sig.area.galelost.ogg",
+      "duration": 0.424,
+      "bytes": 6921,
+      "sha256": "77a8bb16a3da2e4357ca9084aa60b182702db5ea2fd92ac14087b4aae7f043b1",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.88,
+          0,
+          0.78,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.77,
+          0.16,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.bowshadow": {
+      "file": "sig.area.bowshadow.ogg",
+      "duration": 0.592,
+      "bytes": 8707,
+      "sha256": "cac3e056711b39cfb350bee0891d83ba1a995c8c88e33bebffea71335701cfb8",
+      "layers": [
+        [
+          "battle:Bow.wav",
+          0.88,
+          0,
+          0.79,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.77,
+          0.14,
+          1.04,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.62,
+          0.30800000000000005,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.area.archmage": {
+      "file": "sig.area.archmage.ogg",
+      "duration": 1.302,
+      "bytes": 12619,
+      "sha256": "55d906e77424452c2b6b731b19f36a37a960ce0628660aa638be8ba83f9185ef",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          0.88,
+          0,
+          0.78,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.77,
+          0.18,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.castellan": {
+      "file": "sig.area.castellan.ogg",
+      "duration": 0.572,
+      "bytes": 8138,
+      "sha256": "101f99bcdef52c6f30f94eb4e8c42d2e7661b6f20d9292b1e1d67a469c19507c",
+      "layers": [
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.88,
+          0,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_002",
+          0.77,
+          0.16,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.pull.graveless": {
+      "file": "sig.pull.graveless.ogg",
+      "duration": 1.35,
+      "bytes": 13708,
+      "sha256": "f2350f7b108e502fe670f5173b8ea2c29a24dc6cf0d262dfe026de8287bbe336",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade9.wav",
+          0.88,
+          0,
+          0.7,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_004",
+          0.77,
+          0.21,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.firstsmith": {
+      "file": "sig.area.firstsmith.ogg",
+      "duration": 1.35,
+      "bytes": 12981,
+      "sha256": "269a554a3e641512420b75fee4fc68998d1016aa4adf92ef0487796f2f61103e",
+      "layers": [
+        [
+          "fs:fire",
+          0.88,
+          0,
+          0.67,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_003",
+          0.77,
+          0.31,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.oru": {
+      "file": "sig.area.oru.ogg",
+      "duration": 0.906,
+      "bytes": 11510,
+      "sha256": "505359c089fcd50d56eacba64a8ed1e9a99226bdbb9bbea0bfc5319c7509df7b",
+      "layers": [
+        [
+          "k:rpg-audio_creak3",
+          0.88,
+          0,
+          0.76,
+          false
+        ],
+        [
+          "k:rpg-audio_doorClose_3",
+          0.77,
+          0.23,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.selvane": {
+      "file": "sig.rush.selvane.ogg",
+      "duration": 0.86,
+      "bytes": 9997,
+      "sha256": "b2ab03d9e8fbb05e1ec28209a07de2cb9df5de645977baa551a096bec0759131",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade7.wav",
+          0.88,
+          0,
+          1.1,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.77,
+          0.22,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.mend.watcher": {
+      "file": "sig.mend.watcher.ogg",
+      "duration": 1.07,
+      "bytes": 11442,
+      "sha256": "c1e06dabbf8e9c068fe230692c0d53dd6f421306bb36c3ebb1c95c7939db6555",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade10.wav",
+          0.88,
+          0,
+          0.64,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.77,
+          0.29,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.aldric": {
+      "file": "sig.area.aldric.ogg",
+      "duration": 1.12,
+      "bytes": 8765,
+      "sha256": "e19613facb5a4aa6249b7318e60205f0816c008a5ea9a3bc96351b56d62997c1",
+      "layers": [
+        [
+          "rpg:battle/sword-unsheathe5.wav",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.77,
+          0.19,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.ysolde": {
+      "file": "sig.rush.ysolde.ogg",
+      "duration": 0.771,
+      "bytes": 9332,
+      "sha256": "1dab9e1f215541ee14f3d1943555003ba47bd445f7104a29c9f99824b93a4f5e",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.88,
+          0,
+          1.2,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.77,
+          0.13,
+          1.04,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.62,
+          0.28600000000000003,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.rush.garrick": {
+      "file": "sig.rush.garrick.ogg",
+      "duration": 0.536,
+      "bytes": 7985,
+      "sha256": "61f4f0f1be9108613d8cf4085c68b22d885b9d07b9093d71e8c3bb058b2798c5",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.88,
+          0,
+          1.12,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.77,
+          0.15,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.veyra": {
+      "file": "sig.area.veyra.ogg",
+      "duration": 1.35,
+      "bytes": 13311,
+      "sha256": "975ef2aa95a92721a056e8f82b0dc97a3423024c361ece5bfc5046a804ceb519",
+      "layers": [
+        [
+          "fs:fire",
+          0.88,
+          0,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactGlass_medium_001",
+          0.77,
+          0.23,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.kael": {
+      "file": "sig.area.kael.ogg",
+      "duration": 1.35,
+      "bytes": 14245,
+      "sha256": "b57e9c7ea050a1bbfe6f49e26ba17aa9a8a1ec2f383224b6803b07531acc5498",
+      "layers": [
+        [
+          "fs:fire",
+          0.88,
+          0,
+          1.04,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.77,
+          0.17,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.hyerin": {
+      "file": "sig.area.hyerin.ogg",
+      "duration": 1.55,
+      "bytes": 15297,
+      "sha256": "be0a08e8aa08758ed51aed7cbb432495037ac1e4db91064385d66a8f31336fa5",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.88,
+          0,
+          1.17,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.77,
+          0.2,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.rurik": {
+      "file": "sig.rush.rurik.ogg",
+      "duration": 1.35,
+      "bytes": 14117,
+      "sha256": "c1c44f51f3110838e918b20ae71dd24c3e1352aed51005f6c1e5f26f430b31d5",
+      "layers": [
+        [
+          "fs:horn",
+          0.88,
+          0,
+          1.28,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.77,
+          0.21,
+          1.04,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.62,
+          0.462,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.rush.corvin": {
+      "file": "sig.rush.corvin.ogg",
+      "duration": 0.586,
+      "bytes": 8012,
+      "sha256": "8b09b5d94b3e894900263607fe0d21810a2669c98643bf4a9ad59a74f0d9ae4c",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.88,
+          0,
+          1.4,
+          false
+        ],
+        [
+          "rpg:NPC/shade/shade5.wav",
+          0.77,
+          0.11,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.jaeho": {
+      "file": "sig.area.jaeho.ogg",
+      "duration": 0.443,
+      "bytes": 4526,
+      "sha256": "3f54e5e5a15f5be57cbae094e1318d0a061a4e61200d3d8f8fa4502474fad0eb",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_heavy_001",
+          0.88,
+          0,
+          0.74,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_004",
+          0.77,
+          0.26,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.matthias": {
+      "file": "sig.area.matthias.ogg",
+      "duration": 1.58,
+      "bytes": 14895,
+      "sha256": "629a7ac863992dfee8d570fdde415b8b589ce1133a64f45bf49f03f8f1d30a15",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_004",
+          0.88,
+          0,
+          0.86,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.77,
+          0.23,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.mend.liora": {
+      "file": "sig.mend.liora.ogg",
+      "duration": 1.413,
+      "bytes": 14008,
+      "sha256": "59165e26bc0cfb5f7225f9053eb1863a23b6bfc184e7fdfac6f92478b3ded350",
+      "layers": [
+        [
+          "rpg:battle/spell.wav",
+          0.88,
+          0,
+          0.83,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_001",
+          0.77,
+          0.26,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.dorian": {
+      "file": "sig.area.dorian.ogg",
+      "duration": 1.35,
+      "bytes": 13540,
+      "sha256": "251367246b30d24e8f397c1fea2fa4e43d2ed5aa836517fb04f8cc2b43ba63a9",
+      "layers": [
+        [
+          "rpg:NPC/shade/shade12.wav",
+          0.88,
+          0,
+          0.76,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_002",
+          0.77,
+          0.22,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.pull.vesna": {
+      "file": "sig.pull.vesna.ogg",
+      "duration": 0.831,
+      "bytes": 10916,
+      "sha256": "06fc451e9bd0a92645dcecfeb0e3bad0a6d8ae56c5b9be92bf36cbc9829be0dc",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.88,
+          0,
+          0.69,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.77,
+          0.23,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.ravenna": {
+      "file": "sig.area.ravenna.ogg",
+      "duration": 0.362,
+      "bytes": 6642,
+      "sha256": "4c956b1c05a1b7d67cd7e5bfea426b258b13ee7745c28b5e5424e5588e170243",
+      "layers": [
+        [
+          "k:rpg-audio_drawKnife2",
+          0.88,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_light_004",
+          0.77,
+          0.16,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.cassian": {
+      "file": "sig.area.cassian.ogg",
+      "duration": 0.357,
+      "bytes": 6310,
+      "sha256": "3796e3c77e540be4043d8c513c8c65084f91a1000d085d8188f784cec9127dad",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.88,
+          0,
+          1.35,
+          false
+        ],
+        [
+          "rpg:battle/swing2.wav",
+          0.77,
+          0.1,
+          1.04,
+          false
+        ],
+        [
+          "rpg:battle/swing2.wav",
+          0.62,
+          0.22000000000000003,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.rush.lucan": {
+      "file": "sig.rush.lucan.ogg",
+      "duration": 0.444,
+      "bytes": 7162,
+      "sha256": "40c59cec020fcd8d3e4a16780874e7d68cfa05695a9071639aa912df567f6b2e",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          0.88,
+          0,
+          1.26,
+          false
+        ],
+        [
+          "battle:swish_4.wav",
+          0.77,
+          0.18,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.bastien": {
+      "file": "sig.area.bastien.ogg",
+      "duration": 0.517,
+      "bytes": 5014,
+      "sha256": "ced6e2180afb792d4aa3b837315087b771967f8b79f2ad6c183b7a2f940d5738",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_heavy_003",
+          0.88,
+          0,
+          0.67,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_001",
+          0.77,
+          0.34,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.kestrel": {
+      "file": "sig.area.kestrel.ogg",
+      "duration": 0.248,
+      "bytes": 5441,
+      "sha256": "0da97829678b70c2d279af63e93680fa211fcb915cc161d882ebb1e040ce0cb3",
+      "layers": [
+        [
+          "k:rpg-audio_metalLatch",
+          0.88,
+          0,
+          0.92,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_light_003",
+          0.77,
+          0.14,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_sword": {
+      "file": "sig.area.c_sword.ogg",
+      "duration": 0.558,
+      "bytes": 7710,
+      "sha256": "333f91cc352ee6245d61d4f23b0c2e057c54c42a2c8311dfac9979131b2021b4",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.88,
+          0,
+          1.02,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.77,
+          0.12,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_mage": {
+      "file": "sig.area.c_mage.ogg",
+      "duration": 1.51,
+      "bytes": 16092,
+      "sha256": "6f91ad37b2a0e98b9ee6b1b42a0fd5ca024ed8fdd99a7c388a838b787665ef2e",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "fs:fire",
+          0.77,
+          0.16,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.c_rogue": {
+      "file": "sig.rush.c_rogue.ogg",
+      "duration": 0.528,
+      "bytes": 7522,
+      "sha256": "9264b63ef0084faa2bc97e381b88b88b8cc981e737ef8d951bb95e65453b0a79",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          0.88,
+          0,
+          1.52,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.77,
+          0.09,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_priest": {
+      "file": "sig.area.c_priest.ogg",
+      "duration": 1.53,
+      "bytes": 14929,
+      "sha256": "ba3b8f0afb284c98057e2a9089820a188ee054b727a738be875fe3ee99537040",
+      "layers": [
+        [
+          "k:impact-sounds_impactBell_heavy_001",
+          0.88,
+          0,
+          1.05,
+          false
+        ],
+        [
+          "rpg:battle/spell.wav",
+          0.77,
+          0.18,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_monk": {
+      "file": "sig.area.c_monk.ogg",
+      "duration": 0.494,
+      "bytes": 6306,
+      "sha256": "c4c375910442eabae0753b656c70b1f561d7309df561038280674dbb6ebca3d3",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_heavy_000",
+          0.88,
+          0,
+          0.78,
+          false
+        ],
+        [
+          "k:impact-sounds_impactPunch_heavy_001",
+          0.77,
+          0.17,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_hunter": {
+      "file": "sig.area.c_hunter.ogg",
+      "duration": 0.658,
+      "bytes": 9170,
+      "sha256": "61ab5dee6865c8b87a79c0a8a19c67b66f5ad70caf7905a2a2e13bf869a59604",
+      "layers": [
+        [
+          "battle:Bow.wav",
+          0.88,
+          0,
+          1.12,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.77,
+          0.17,
+          1.04,
+          false
+        ],
+        [
+          "battle:Bow.wav",
+          0.62,
+          0.37400000000000005,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_noble": {
+      "file": "sig.area.c_noble.ogg",
+      "duration": 0.386,
+      "bytes": 6634,
+      "sha256": "70783b7a8fb0df890dc11cb9409d377dde310eb3b47c5aac8ee1d18b230ab22a",
+      "layers": [
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.88,
+          0,
+          1.04,
+          false
+        ],
+        [
+          "battle:swish_2.wav",
+          0.77,
+          0.15,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_scholar": {
+      "file": "sig.area.c_scholar.ogg",
+      "duration": 1.262,
+      "bytes": 12066,
+      "sha256": "6d06e53f7a8041abd9dbd8ce849e02fb10c78a6d4a27a4840ed5f6228b5e8bd3",
+      "layers": [
+        [
+          "rpg:battle/magic1.wav",
+          0.88,
+          0,
+          1.2,
+          false
+        ],
+        [
+          "k:digital-audio_zap2",
+          0.77,
+          0.14,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.area.c_smith": {
+      "file": "sig.area.c_smith.ogg",
+      "duration": 0.404,
+      "bytes": 5022,
+      "sha256": "f4c7d1995d3a89a5b7d8c5a50a5519350b03b35c1476304c08e0318cbcf33aea",
+      "layers": [
+        [
+          "k:impact-sounds_impactMetal_heavy_002",
+          0.88,
+          0,
+          0.92,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_003",
+          0.77,
+          0.25,
+          1.04,
+          false
+        ]
+      ]
+    },
+    "sig.rush.c_farmer": {
+      "file": "sig.rush.c_farmer.ogg",
+      "duration": 0.881,
+      "bytes": 9309,
+      "sha256": "5715195959190a9ecde4457b02e4fc644d5fbc7953f5204b4b9072d54a7d31f2",
+      "layers": [
+        [
+          "k:impact-sounds_impactWood_medium_000",
+          0.88,
+          0,
+          0.75,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.77,
+          0.18,
+          1.04,
+          false
+        ],
+        [
+          "battle:swish_3.wav",
+          0.62,
+          0.396,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "sig.rush.c_any": {
+      "file": "sig.rush.c_any.ogg",
+      "duration": 0.623,
+      "bytes": 6178,
+      "sha256": "4eb5a1f86f2b5ef77f57627ed29375d15d831b85dac2343e12d8d481201d7f8d",
+      "layers": [
+        [
+          "battle:swish_2.wav",
+          0.88,
+          0,
+          0.93,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_003",
+          0.77,
+          0.2,
+          1.04,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_medium_003",
+          0.62,
+          0.44000000000000006,
+          0.94,
+          false
+        ]
+      ]
+    },
+    "town.smith-1": {
+      "file": "town.smith-1.ogg",
+      "duration": 0.648,
+      "bytes": 7477,
+      "sha256": "af19012ca9bd218b65ea728292d39360602702841dc8344c04608ef5639e6c91",
+      "layers": [
+        [
+          "k:impact-sounds_impactMetal_heavy_004",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/metal-ringing.wav",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.smith-2": {
+      "file": "town.smith-2.ogg",
+      "duration": 0.254,
+      "bytes": 4818,
+      "sha256": "ae5b4dff9071e767e4f381a02ea4731ee1e472a961d9da67caf37ffdadf83a67",
+      "layers": [
+        [
+          "k:impact-sounds_impactMetal_medium_003",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactMetal_heavy_002",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.herb-1": {
+      "file": "town.herb-1.ogg",
+      "duration": 0.487,
+      "bytes": 8153,
+      "sha256": "a3548bce6e8884f68fc5ce1ef4456471c5c89151520719bf72d586523252dfac",
+      "layers": [
+        [
+          "rpg:inventory/bottle.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/bubble2.wav",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.herb-2": {
+      "file": "town.herb-2.ogg",
+      "duration": 0.766,
+      "bytes": 11113,
+      "sha256": "46c4a89c0a38cb4d18d7cfeacd5a26ae968729ecec97c6e7e3eb9851ab148f89",
+      "layers": [
+        [
+          "rpg:inventory/bottle.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/bubble3.wav",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.book-1": {
+      "file": "town.book-1.ogg",
+      "duration": 0.352,
+      "bytes": 6748,
+      "sha256": "83bf54ccfe4d55845eb2a39317bb47582ba885355c54002ca07eaf14374d3352",
+      "layers": [
+        [
+          "k:rpg-audio_bookOpen",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:rpg-audio_bookFlip3",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.book-2": {
+      "file": "town.book-2.ogg",
+      "duration": 0.676,
+      "bytes": 9033,
+      "sha256": "ce3d31fd6b0a7d77401b467f2262f5e738feb85040aea87c4d541a217ba25095",
+      "layers": [
+        [
+          "k:rpg-audio_bookFlip1",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:rpg-audio_bookClose",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.charm-1": {
+      "file": "town.charm-1.ogg",
+      "duration": 0.567,
+      "bytes": 7806,
+      "sha256": "52d81024aae6c1ebadb51796c6b9886b515d7bfa9deb0c72ef44f03179e7bfd0",
+      "layers": [
+        [
+          "rpg:inventory/beads.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_002",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.charm-2": {
+      "file": "town.charm-2.ogg",
+      "duration": 0.648,
+      "bytes": 8804,
+      "sha256": "df52fd3b5f62515ab93c76ba798bdb6ca7b04e9608671521f0f7fc695167c5ed",
+      "layers": [
+        [
+          "rpg:inventory/beads.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/metal-ringing.wav",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.grain-1": {
+      "file": "town.grain-1.ogg",
+      "duration": 0.3,
+      "bytes": 5887,
+      "sha256": "4350ff106afbec77260fb789392fa3296af02f7366cf1c7c84e73bdddf8e8df2",
+      "layers": [
+        [
+          "rpg:inventory/cloth-heavy.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactSoft_medium_004",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.grain-2": {
+      "file": "town.grain-2.ogg",
+      "duration": 0.538,
+      "bytes": 7420,
+      "sha256": "bdc310356fbcd8ae7eb3ec31d95d41814f2e08928f7f5ddd14a06555cf3e3ce7",
+      "layers": [
+        [
+          "k:rpg-audio_cloth3",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:impact-sounds_impactSoft_heavy_003",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.salt-1": {
+      "file": "town.salt-1.ogg",
+      "duration": 0.896,
+      "bytes": 12035,
+      "sha256": "b7672061b6126511dad73630b4f489a467b888e2e41ab49b6fc714539f06c289",
+      "layers": [
+        [
+          "rpg:inventory/cloth.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:rpg-audio_handleCoins",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.salt-2": {
+      "file": "town.salt-2.ogg",
+      "duration": 0.444,
+      "bytes": 8645,
+      "sha256": "997bc20cf9ca1a7374324e4a723fc02ba3b2d3d0538d5336e6eeef42fef1b4db",
+      "layers": [
+        [
+          "rpg:inventory/wood-small.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "rpg:inventory/coin3.wav",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.loom-1": {
+      "file": "town.loom-1.ogg",
+      "duration": 0.524,
+      "bytes": 7857,
+      "sha256": "01cc6e94ac1cb300c3fdf4c3059264fd39f677d9f82abe54f95b8b41480f90fe",
+      "layers": [
+        [
+          "k:rpg-audio_cloth2",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:rpg-audio_cloth4",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "town.loom-2": {
+      "file": "town.loom-2.ogg",
+      "duration": 0.612,
+      "bytes": 8337,
+      "sha256": "ddbeecfea113d759f6b4d2a8447161d280893c74bfb68009fdb920f1c2897497",
+      "layers": [
+        [
+          "rpg:inventory/cloth.wav",
+          0.86,
+          0,
+          1,
+          false
+        ],
+        [
+          "k:rpg-audio_cloth3",
+          0.76,
+          0.14,
+          1,
+          false
+        ]
+      ]
+    },
+    "gate.open": {
+      "file": "gate.open.ogg",
+      "duration": 1.35,
+      "bytes": 13990,
+      "sha256": "a40cd68c646c83978e0941e79cb20f7800ef15d3472bef8d92b859c5907e6e79",
+      "layers": [
+        [
+          "k:rpg-audio_doorOpen_2",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "rpg:NPC/shade/shade11.wav",
+          0.67,
+          0.17,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "gate.close": {
+      "file": "gate.close.ogg",
+      "duration": 1.244,
+      "bytes": 11031,
+      "sha256": "ee6ecad32d809cc6b3c48d6c7645370d19ab6bc4679a989d73fbdd66b6574365",
+      "layers": [
+        [
+          "k:rpg-audio_doorClose_4",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_000",
+          0.67,
+          0.17,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "gate.lord": {
+      "file": "gate.lord.ogg",
+      "duration": 0.555,
+      "bytes": 7509,
+      "sha256": "4fb12e9728cafcc8139af6d11c9f311bec75bf0936520c2a1ba3ca0a700b4a46",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant4.wav",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "k:impact-sounds_impactWood_heavy_000",
+          0.67,
+          0.17,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "duel.open": {
+      "file": "duel.open.ogg",
+      "duration": 0.586,
+      "bytes": 7433,
+      "sha256": "31db2f45535ffda8b0cf2c59ab0dafce4a8576fb00cbe3372f51f54abe93c50c",
+      "layers": [
+        [
+          "rpg:battle/sword-unsheathe5.wav",
+          0.88,
+          0,
+          0.85,
+          false
+        ],
+        [
+          "k:impact-sounds_impactBell_heavy_003",
+          0.67,
+          0.17,
+          0.9,
+          false
+        ]
+      ]
+    },
+    "beast.gate.grunt-1": {
+      "file": "beast.gate.grunt-1.ogg",
+      "duration": 0.277,
+      "bytes": 5684,
+      "sha256": "6da573e11d2bd02bcbc030e0cf5af33a6d1de63842ff5e1ce3deb3947fbca0c8",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr3.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.grunt-2": {
+      "file": "beast.gate.grunt-2.ogg",
+      "duration": 0.733,
+      "bytes": 9089,
+      "sha256": "d9f9c94f2cdec81cfff6a65b9e90ffc9dad1d625c31d8f0431d7cecaa17b3bb4",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr5.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.fast-1": {
+      "file": "beast.gate.fast-1.ogg",
+      "duration": 0.467,
+      "bytes": 6993,
+      "sha256": "e0df3c64768a2ccec53a20776c3c987a82399f84106910e74cc2000d570e3917",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr7.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.fast-2": {
+      "file": "beast.gate.fast-2.ogg",
+      "duration": 0.575,
+      "bytes": 7801,
+      "sha256": "747eac2816688880db214451f6c890d47bc336f16d75678954b75d0ac9153c17",
+      "layers": [
+        [
+          "rpg:NPC/gutteral beast/mnstr9.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.brute-1": {
+      "file": "beast.gate.brute-1.ogg",
+      "duration": 0.596,
+      "bytes": 7820,
+      "sha256": "834121ca2602cb8341dc8c65f9c102607fc5842209d17ef203d68374a8d09464",
+      "layers": [
+        [
+          "rpg:NPC/ogre/ogre3.wav",
+          1,
+          0,
+          0.87,
+          false
+        ]
+      ]
+    },
+    "beast.gate.brute-2": {
+      "file": "beast.gate.brute-2.ogg",
+      "duration": 0.354,
+      "bytes": 6067,
+      "sha256": "99c187d370554ecf913dcac87889984a2af6769523a7a1e4d2b6f10a8e614da2",
+      "layers": [
+        [
+          "rpg:NPC/ogre/ogre5.wav",
+          1,
+          0,
+          0.87,
+          false
+        ]
+      ]
+    },
+    "beast.gate.spit-1": {
+      "file": "beast.gate.spit-1.ogg",
+      "duration": 0.558,
+      "bytes": 9469,
+      "sha256": "01f39ef06667971e05b51a9041460889d9ea79e163a5c10058a1e5b1cc353ced",
+      "layers": [
+        [
+          "rpg:inventory/bubble3.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.spit-2": {
+      "file": "beast.gate.spit-2.ogg",
+      "duration": 0.389,
+      "bytes": 7288,
+      "sha256": "2b0908921eac1fe884b6aebda8107b934a54c00721cfc04cc5fc377870622ee5",
+      "layers": [
+        [
+          "rpg:NPC/beetle/bite-small3.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.dash-1": {
+      "file": "beast.gate.dash-1.ogg",
+      "duration": 0.407,
+      "bytes": 6777,
+      "sha256": "d130579c35a6477076790859ef53eda0ae7fa9db38ffcc696a6c112630bb6eb1",
+      "layers": [
+        [
+          "battle:swish_3.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.dash-2": {
+      "file": "beast.gate.dash-2.ogg",
+      "duration": 0.245,
+      "bytes": 5547,
+      "sha256": "d7c1a979b7ef7c939e2226eb9ab9cd7a6ec20f47ee4c0cc20a21ce494b4640a9",
+      "layers": [
+        [
+          "battle:swish_4.wav",
+          1,
+          0,
+          1.12,
+          false
+        ]
+      ]
+    },
+    "beast.gate.elite-1": {
+      "file": "beast.gate.elite-1.ogg",
+      "duration": 0.595,
+      "bytes": 7828,
+      "sha256": "01c42d5dbe19693cc6cecd8024cd05bbdb96545a20586f3b81b911d7506a100e",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant1.wav",
+          1,
+          0,
+          0.87,
+          false
+        ]
+      ]
+    },
+    "beast.gate.elite-2": {
+      "file": "beast.gate.elite-2.ogg",
+      "duration": 0.493,
+      "bytes": 7109,
+      "sha256": "63a362d497867267624f3c66520e81f4cf14a160d1c72e0b605ffdb0bb635667",
+      "layers": [
+        [
+          "rpg:NPC/giant/giant3.wav",
+          1,
+          0,
+          0.87,
           false
         ]
       ]

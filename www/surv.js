@@ -130,11 +130,11 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;if(typeof synGateTick==='
  /* them */
  let near=null,nd=1e9;const cell=40,grid=new Map();
  for(const e of SV.E){const dx=P.x-e.x,dy=P.y-e.y,d=Math.hypot(dx,dy)||1;e.hitT-=dt;e.oT-=dt;e.cd-=dt;if(e.fl>0)e.fl-=dt;if(e.slow>0)e.slow-=dt;const sp=e.sp*(e.slow>0?.5:1);if(d<nd){nd=d;near=e}
-  if(e.k==='spit'){if(d>250)e.x+=dx/d*sp*dt,e.y+=dy/d*sp*dt;else if(d<170)e.x-=dx/d*sp*dt,e.y-=dy/d*sp*dt;if(e.cd<=0&&d<420){e.cd=2.6;SV.B.push({x:e.x,y:e.y,vx:dx/d*165,vy:dy/d*165,r:6,d:P.mhp*.05*SV.q,life:4})}}
-  else if(e.k==='dash'){if(e.st===1){e.x=clamp(e.x+e.vx*dt,10,SV_W-10);e.y=clamp(e.y+e.vy*dt,10,SV_H-10);e.dt-=dt;if(e.dt<=0)e.st=0}else if(e.st===2){e.dt-=dt;if(e.dt<=0){e.st=1;e.dt=.5}}else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt;if(e.cd<=0&&d<280&&d>90){e.cd=4;e.st=2;e.dt=.7;e.vx=dx/d*430;e.vy=dy/d*430;SV.TG.push({k:'line',x:e.x,y:e.y,x2:e.x+dx/d*230,y2:e.y+dy/d*230,w:16,t:.7,T:.7,d:0})}}}
+  if(e.k==='spit'){if(d>250)e.x+=dx/d*sp*dt,e.y+=dy/d*sp*dt;else if(d<170)e.x-=dx/d*sp*dt,e.y-=dy/d*sp*dt;if(e.cd<=0&&d<420){e.cd=2.6;svSnd('beast.gate.spit',null,{gain:.65});SV.B.push({x:e.x,y:e.y,vx:dx/d*165,vy:dy/d*165,r:6,d:P.mhp*.05*SV.q,life:4})}}
+  else if(e.k==='dash'){if(e.st===1){e.x=clamp(e.x+e.vx*dt,10,SV_W-10);e.y=clamp(e.y+e.vy*dt,10,SV_H-10);e.dt-=dt;if(e.dt<=0)e.st=0}else if(e.st===2){e.dt-=dt;if(e.dt<=0){e.st=1;e.dt=.5}}else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt;if(e.cd<=0&&d<280&&d>90){e.cd=4;e.st=2;e.dt=.7;svSnd('beast.gate.dash',null,{gain:.65});e.vx=dx/d*430;e.vy=dy/d*430;SV.TG.push({k:'line',x:e.x,y:e.y,x2:e.x+dx/d*230,y2:e.y+dy/d*230,w:16,t:.7,T:.7,d:0})}}}
   else if(e.k==='boss'){if(e.duel)dlMove(e,dx,dy,d,sp,dt);else if(!e.mv)svLordMove(e,dx,dy,d,sp,dt);if(e.cd<=0){e.cd=(e.hp<e.mhp*.4?2.3:3.1)/(1+svRage()/140);svBossAct(e)}if(!e.rage&&svRage()>0){e.rage=1;svSay('It is breaking, and it knows. It comes at you with everything it has left.');svSnd('horn');svJolt(.4)}}
   else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}
-  if(d<e.r+P.r-3&&e.hitT<=0){e.hitT=.8;svHurt(P.mhp*.03*e.dm*SV.q*(1+svM()*.04))}
+  if(d<e.r+P.r-3&&e.hitT<=0){e.hitT=.8;if(P.inv<=0&&e.k!=='boss'&&e.k!=='spit'&&e.k!=='dash')svSnd('beast.gate.'+e.k,null,{gain:.6});svHurt(P.mhp*.03*e.dm*SV.q*(1+svM()*.04))}
   const key=(e.x/cell|0)*4096+(e.y/cell|0);let L=grid.get(key);if(!L)grid.set(key,L=[]);for(const o of L){const ox=e.x-o.x,oy=e.y-o.y,od=Math.hypot(ox,oy)||.01,want=e.r+o.r;if(od<want){const k=(want-od)/od*.5;e.x+=ox*k;e.y+=oy*k;o.x-=ox*k;o.y-=oy*k}}L.push(e)}
  SV.near=near;if(SV.dead)return;
  /* your weapon, gifts, skills and companions */

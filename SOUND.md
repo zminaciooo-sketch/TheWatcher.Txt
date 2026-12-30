@@ -17,7 +17,7 @@ Sound effects are Dot's (direction D-24). The single loader is `www/sound.js` (D
 
 The game asks for a sound by name, for example `sfx('wpn.bow.shot')`.
 
-1. If `www/snd/wpn.bow.shot.ogg` exists, it plays. Variants cycle deterministically: `wpn.bow.shot-2.ogg`, `wpn.bow.shot-3.ogg`.
+1. If `www/snd/wpn.bow.shot.ogg` exists, it plays. Variants cycle deterministically per resolved slot, on successful playback: `wpn.bow.shot-2.ogg`, `wpn.bow.shot-3.ogg`.
 2. If not, the same question is asked one level up: `wpn.bow`, then `wpn`. Shared cue aliases also route existing files without duplicating them. So one file named `wpn.ogg` covers every weapon until finer ones arrive.
 3. If no file answers, the old synthesized sound plays (the "Today" column). An empty "Today" means silence.
 
@@ -101,6 +101,9 @@ Signature ids are the keys of `SIG` in `www/sigs.js` (for example `corvin`, `c_s
 | `god`, `big`, `death` | great events | god, big, death |
 | `step` | walking | step |
 
+### Synergies (director cycle 60; SFX-2)
+All 28 sorted pairs in `SYN_N` have their own assembled two-element burst clip, e.g. `syn.light+poison.ogg`. Cues play on the existing automatic meter burst in field and gate. The '+' is a literal filename character; the manifest admits it. This is intentionally a burst cue, not another sound on every passive aura hit.
+
 ### Additional / originally reserved slots
 
 Named here so files and code agree when they arrive. Ask the director to add the call, or add it and note it in `HANDOFF.md`.
@@ -111,7 +114,8 @@ Named here so files and code agree when they arrive. Ask the director to add the
 | `gate.open`, `gate.close`, `gate.lord` | now fired by native gate entry, closing and lord arrival |
 | `duel.open` | now fired when a native duel begins |
 | `voice.<m or f>.<hurt or effort>` | now fired for known characters; non-verbal shared takes |
-| `amb.<place>` | ambience loops (needs a loop player; not built) |
+| `beast.gate.<kind>` | grunt/fast/brute/elite contact and spit/dash actual launch/charge; two takes each |
+| `amb.<place>` | ambience loops (needs a loop player; not built; separate from current one-shot pack) |
 | `camp`, `hit.<material>` | camp sounds; blows by armour |
 
 ## Adding a call
@@ -122,7 +126,7 @@ Named here so files and code agree when they arrive. Ask the director to add the
 
 | File | Source | Licence |
 | --- | --- | --- |
-| All 73 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
+| All 362 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
 
 ## Dot production implementation (SFX-1)
 
@@ -133,7 +137,7 @@ The owner assigned Dot sound effects, not background music. Start with public-do
 - `www/sound.js`: sampled cue groups, source-independent variations, native weapon, skill and signature mapping. `WWSound.play` returns true for successfully played or deliberately budget-throttled cues, false for a missing/not-ready cue to enable fallback.
 - `www/snd/provenance.json`: file names, size, duration, SHA-256, exact raw source, author, CC0 licence and transformation layers. There are no external audio requests from the game. Director's `tools/snd-manifest.js` lists the actual audio, and the service worker precaches it separately from artwork.
 - Field actions use `btSnd` to preserve the existing mute and per-cue timing; actual successful gate swings, hits, spells, companions, pickup/footstep, and duel slips use `svSnd` / `svSampleTick` and preserve bot muting. Do not emit from draw methods; the renderer toggle is irrelevant.
-- Initial decode starts on real user interaction or existing call; 4 concurrent loads, bounded decoded memory, maximum 12 simultaneous sample voices, category caps and cooldowns, quiet low-priority troops, priority cues for major player/leader actions. Variation is deterministic and does not draw from simulation RNG. No audio and no voice firing while muted; currently playing sample voices stop immediately when sound is switched off.
+- Initial decode starts on real user interaction or existing call; 4 concurrent loads (including on-demand), 40 MiB decoded-cache cap with least-recently-used eviction, maximum 12 simultaneous sample voices, category caps and cooldowns, quiet low-priority troops, priority cues for major player/leader actions. Variation is deterministic and does not draw from simulation RNG. No audio and no voice firing while muted; currently playing sample voices stop immediately when sound is switched off.
 
 ## Source provenance
 All used inputs were checked on the primary creator/distributor pages on 30 December 2026:
@@ -152,3 +156,12 @@ CC0 1.0 allows redistribution and adaptation; credits retained voluntarily and a
 
 ## Rebuilding and verification
 `tools/sound-production/build.py --source-dir <extracted sources>` derives all compact files; the manifest lists exact archive paths/downloads and hashes. `audit.py` validates encoded levels and formats. `prove.js` plays the actual browser game at landscape phone dimensions, verifies real weapon and signature events, all routes, audio/simulation parity, mute, cap, cache and actual offline decode/playback. See `tools/sound-production/proof.json` and `level-audit.json`. Run the full game smoke suite too.
+
+## SFX-2 expanded palette (owner D-24)
+
+- 362 files total, 289 new recipes; 195 distinct licensed raw inputs, 3,070,821 bytes of encoded audio. All 73 original files remain byte-for-byte unchanged. CC0 sources are the same verified packs as SFX-1, with additional independently hashed archive members and Kenney index entries. No extra credits.
+- Two distinct launch/swing takes for every native gate weapon; five physically different shared sword/dagger/spear/hammer/axe contact takes; ten formation-specific impacts, no extra combat RNG. Materials and weapon weight determine foley. Eight nonverbal recordings per sex/action (32 voices in four categories), additional creature takes and 12 gate-enemy attack cues.
+- Every 54 active skill ID and 54 signature ID now has exact semantic cue audio. Skills share an elemental palette, with individual foley/transient/tempo design; signatures use characteristic textures (Portcullis metal, Ash Hound growl, Glass Serpent shatter, Marrow Colossus heavy steps). Spell/signature clips are designed treatments, not 108 independently recorded performances. All 28 automatic synergy bursts contain their two constituent elements.
+- Two service cues for each of the seven town trades, and separate gate entry, closing, lord arrival and duel opening one-shots. No background loops or music changes.
+- Runtime preserves the shared fallback and existing mute; prioritises semantic slots, rotates by successful playback separately per slot. Four concurrent decodes including demand loads, sample cache stays within 40 MiB, uses original 32 kHz mono via OfflineAudioContext when supported instead of storing samples at device output rate. Hard 12 effect voices, category caps unchanged; synergy and signatures share the signature bus, beasts use the creature bus. Exact-clip cold fallback can use loaded family while loading.
+- See `tools/sound-production/expansion.py` for the event-specific recipes, `www/snd/provenance.json` for every raw source and output hash, and `reports/Sound effect slots.md` for coverage. The archive originals are not shipped.

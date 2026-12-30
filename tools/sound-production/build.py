@@ -4,7 +4,7 @@ Kenney mirror files; no music is used. Requires numpy, ffmpeg and ffprobe."""
 import argparse,hashlib,json,math,subprocess
 from pathlib import Path
 import numpy as np
-P=argparse.ArgumentParser();P.add_argument('--source-dir',type=Path,required=True);a=P.parse_args()
+P=argparse.ArgumentParser();P.add_argument('--source-dir',type=Path,required=True);P.add_argument('--expand-only',action='store_true');a=P.parse_args()
 root=a.source_dir; out=Path(__file__).resolve().parents[2]/'www/snd'
 out.mkdir(parents=True,exist_ok=True)
 sr=32000
@@ -127,8 +127,13 @@ add('female-hurt-1',L(F('RPG Voice Starter Pack/Type 1/damaged1.wav'),1))
 add('female-hurt-2',L(F('RPG Voice Starter Pack/Type 2/damaged2.wav'),1))
 add('female-effort-1',L(F('RPG Voice Starter Pack/Type 1/attack1.wav'),1))
 add('female-effort-2',L(F('RPG Voice Starter Pack/Type 3/attack2.wav'),1))
-manifest={}
+from expansion import expand
+old_names=set(D)
+expand(D,L,R,B,K,M,F)
+previous=json.loads((out/'provenance.json').read_text()) if a.expand_only else {'sources':{},'clips':{}}
+manifest=dict(previous['clips'])
 for name,layers in D.items():
+ if a.expand_only and name in old_names:continue
  samples=[]
  for key,g,t,p,rev in layers:
   x=resample(load(key),p);x=x[::-1].copy() if rev else x
@@ -144,5 +149,8 @@ for name,layers in D.items():
  target=out/(name+'.ogg')
  subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-c:a','libvorbis','-q:a','3',str(target)],input=mix.tobytes(),check=True)
  manifest[name]={'file':target.name,'duration':round(length/sr,3),'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'layers':layers}
+for key,value in sources.items():
+ if key in previous['sources']:assert value['sha256']==previous['sources'][key]['sha256'],key
+sources={**previous['sources'],**sources}
 (out/'provenance.json').write_text(json.dumps({'version':1,'license':'CC0-1.0','sources':sources,'clips':manifest},indent=2)+'\n')
 print(f'{len(manifest)} files, {sum(x["bytes"] for x in manifest.values())} bytes; {len(sources)} licensed inputs')

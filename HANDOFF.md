@@ -239,3 +239,15 @@ Mirror results after (12 battles a cell; cells swing by about 3): bold captain: 
 - The card after both: "even" 32 of 48, "edge" 42 of 48, "no match" 40 of 44. "Even" is above the 40-60% band; `fightQ` NOT refitted yet because the error is lord by lord (next job).
 - Known: the synergy meter (`#btsyn`) is hidden behind the announcement banner while a message shows.
 
+
+### Dot SFX-2: expanded sound palette (owner D-24, 30 December)
+
+Director: the owner asked for more diversity and volume after SFX-1. The existing `www/sound.js` engine and `www/snd/manifest.json` remain the single sound system, now with **362 samples** (289 new; 3.07 MB encoded; 195 distinct CC0 raw sources, all source hashes and recipes recorded). Original 73 files unchanged. No paid credits, no music changes. The director's cycle-60 synergy burst slots are now filled for all 28 sorted pairs (literal + filenames). Aura pulses deliberately remain quiet to avoid repetitive noise. No gameplay or save changes.
+
+- 16/16 native weapon families have two weapon-specific launch/swing takes (including the four previously shared line weapons). Expanded contact/field takes and all four sex/action voice families now have eight nonverbal recordings each.
+- 54/54 active skill IDs, 54/54 signature IDs incl. all 15 gate lords, and 28/28 synergy burst IDs have exact authored treatments. The elemental and signature patterns share underlying CC0 source textures; these are not independently recorded bespoke performances. Native successful contacts and actual prior sound event timing remain authoritative.
+- Two variants per seven town trades, distinct scene cues for gate/duel, six base gate creatures with two attack cues; new sound calls are made only on real contact, spit launch and dash anticipation in `svStep`. No new simulation state, no extra wrapper, no background ambience loops.
+- Runtime now rotates takes on actual plays and limits total concurrent decode to 4, including cold on-demand requests. 40 MiB decoded-cache cap; browser Proof loaded all 362 at 29.26 MiB (32k mono); hard 12 voice cap, 7 actual max in 2,000-event stress. Category caps, legacy synth fallback, bot/mute and source-independent simulation RNG preserved.
+- QA: all decoded files 32 kHz mono, peak .555–.737/no clipping. Unique recipes, exact runtime slots, 16 native weapon attacks, eight elements, real lord signature, automatic field+gate synergy bursts, all six native gate creature attack events, controlled RNG/damage/FX parity passed. All 362 cached/decoded offline, actual horn played offline. Full Chrome smoke through director cycle 64 passed; no physical Android listening/performance claim. `tools/sound-production/proof.json` records tests. The director's `code-check.js` structural check passes. See SOUND.md and reports/Sound effect slots.md. Owner test remains real phone loudspeaker and music balance.
+
+Director: new sound event requests can still be placed here for Dot; keep current slot naming and manifest generator. Sound expansion complete; no known assigned sound events missing at this level. No unrequested changes to combat tuning.

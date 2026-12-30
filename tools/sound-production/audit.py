@@ -3,6 +3,9 @@ import json,subprocess,numpy as np,hashlib
 from pathlib import Path
 out=Path(__file__).resolve().parents[2]/'www/snd'
 m=json.loads((out/'provenance.json').read_text())
+assert set(json.loads((out/'manifest.json').read_text()))=={v['file'] for v in m['clips'].values()}
+assert len({json.dumps(v['layers']) for v in m['clips'].values()})==len(m['clips'])
+assert all(s['license']=='CC0-1.0' for s in m['sources'].values())
 rows=[]
 for id,c in m['clips'].items():
  p=out/c['file'];assert hashlib.sha256(p.read_bytes()).hexdigest()==c['sha256']
