@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 138, 30 December 2026: a sergeant for the company; let into the Court by a person (D-34, D-39)
+
+Owner: "add characters if need be, more story, more background" and "who is he? ... if the characters have their stories, the world is connected, it feels alive."
+
+All automatic runs for the last version were green.
+
+**Command had no person of its own.** The army's troubles reached the player as plain lines ("You cannot make the wages. Men leave").
+
+**One person added to the cast: Orla Kett.** "A grey sergeant who drinks alone at Redwater and stands up, out of habit, whenever an officer comes in." She called the Red Banner's roll at the Ford on each of the eleven mornings; "on the twelfth, four hundred and six names did not answer." She left because she could not read that list again, "and she has been waiting since for one small enough to learn by heart." Tied to the captain Rurik Drake and to Petra Morrow, who pays what the roll owes.
+
+**What she does.**
+- When the company first reaches twenty soldiers she walks into camp: "Twenty is where it stops being a band and starts being something that can go wrong ... You have no sergeant. I can tell, because nobody stopped me walking in." Give her the roll, or not yet (she asks once more).
+- **With her on the roll, half as many slip away** when morale is low. Measured: a hundred soldiers held at very low morale for 28 days lost 83 without her and 57 with her (40 runs each).
+- **When pay will be short** (payday within two days, purse under the wage) she comes first, with the figures: "Payday is in 1 day. The wage is 48. You have 5." Three ways through: borrow the difference against your name (Fame falls, stated); pay the veterans what there is (morale -8 on payday instead of -18, few leave); or stand in front of them and say it (Charisma against the size of the company, stated: 40% for a new hero and 24 soldiers; if it lands, nobody leaves).
+- **When the hero's karma falls below -30** she asks: "I left the last company because of what was done to it. I would leave this one because of what it does. Is this the company I signed for?" Say it will change, or lose her and 12 morale.
+
+**The Court lets you in through a person.** The back room now says who is watching: Ash in Cinder Row, Dahlia Han in the Salt Market, Yerin Cheon come over from the Market elsewhere, each with their own first words. "Show Ash what your hands can do": Agility against theirs, stated; pass and you are in for nothing; fail and "Next season. Or pay, like the merchants do." The 120-gold seat remains as the plain way.
+
+**Seen.** By taps: her pay scene on top with the three choices. First picture had a fault: with one kind of soldier she said "The Halvern Levys will walk first ... the levies will stay"; reworded for a one-kind company (checked by the play test, not pictured again). Chose "pay the veterans": payday took one soldier of 24. The Court test: failed once (button off for the season), then passed; three jobs appeared.
+
+**Doubts.**
+- She speaks at three moments. The roll of the dead after a costly battle, which is the scene her story most calls for, is not built: I did not find a clean place where a battle's losses are kept.
+- She does not march or fight. She is a voice and a number, not a unit on the field.
+- If she is not alive in a world (she can die like anyone), Command falls back to the plain lines, with no other sergeant to take her place.
+- Her first scene and the karma scene were not pictured. The picture of the Court introduction was taken and not looked at.
+
 ## Cycle 137, 30 December 2026: the company talks (D-34, D-39, Fellowship)
 
 Owner: "make sure there's truly enough depth around the game for all five ways ... add characters if need be, more story, more background" and "if the characters have their stories, the world is connected, it feels alive."

@@ -61,8 +61,8 @@ function coDay(){const p=S.p,m=me(),out=[];if(!p)return out;coInit();const n=tro
  p.food=Math.max(0,p.food-foodUse());if(p.food<=0&&n>1&&!p.hungry){p.hungry=1;out.push('The food has run out. The company will not march on promises for long.')}if(p.food>0)p.hungry=0;
  for(const x of p.tr)if(x.w>0)x.w=Math.max(0,x.w-Math.max(1,Math.round(x.w*.18)));
  p.mor+=clamp(moraleAim()-p.mor,-5,3);p.won=Math.max(0,(p.won||0)-.08);
- if(p.mor<22&&p.tr.length&&rnd()<.5){const x=pick(p.tr),k=Math.max(1,Math.round(x.n*.12));stTake(p.tr,x.id,k);out.push(`${k} ${TR[x.id].n}${k>1?'s':''} slip away in the night.`)}
- if(S.camp.d%WEEK===0&&p.tr.length){const w=weekWage();if(m.gold>=w){m.gold-=w;out.push(`You pay the company ${w} gold in wages.`)}else{const short=w-m.gold;m.gold=0;p.mor=Math.max(0,p.mor-18);stLose(p.tr,clamp(short/w*.3,.05,.3));out.push('You cannot make the wages. Men leave, and the rest are counting what they are owed.')}}
+ if(p.mor<22&&p.tr.length&&rnd()<(typeof sergOn==='function'&&sergOn()?.25:.5)){const x=pick(p.tr),k=Math.max(1,Math.round(x.n*.12));stTake(p.tr,x.id,k);out.push(`${k} ${TR[x.id].n}${k>1?'s':''} slip away in the night.`)}
+ if(S.camp.d%WEEK===0&&p.tr.length){const w=weekWage();if(m.gold>=w){p.payGrace=0;m.gold-=w;out.push(`You pay the company ${w} gold in wages.`)}else if(p.payGrace==='truth'){m.gold=0;p.payGrace=0;out.push('The wages are short, as you told them they would be. Nobody leaves. They are counting what they are owed.')}else if(p.payGrace==='vets'){m.gold=0;p.payGrace=0;p.mor=Math.max(0,p.mor-8);stLose(p.tr,.05);out.push('The veterans are paid and the levies are not. A few leave in the night.')}else{const short=w-m.gold;m.gold=0;p.mor=Math.max(0,p.mor-18);stLose(p.tr,clamp(short/w*.3,.05,.3));out.push('You cannot make the wages. Men leave, and the rest are counting what they are owed.')}}
  /* prisoners may slip their ropes */
  for(const x of[...p.pris])if(rnd()<.04)stTake(p.pris,x.id,1);
  return out}

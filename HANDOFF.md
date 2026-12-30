@@ -612,3 +612,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `cast.js` (end): `PAIR_WRITTEN` (key: two cast ids, alphabetical, joined by `+`; add a row to write a pair), `pairDue()`, `GEN.pair` (written scene, else built from the tie: cold / debt / warm), `pairDo`, `GEN.oath`, `oathDue()`, `OATH_SAY`; `nextScene` wrapped. State: `S.p.pairSeen`, `S.p.pairT`, `S.p.n.pairs`, `S.p.oath` ('calamity'|'home'|'each'), `S.p.oathStay`. `guide.js`: ambition `oath`.
 - Smoke: the prisoner check no longer depends on where the hero stands.
 
+### Cycle 138 (D-34/D-39: Command's sergeant; the Court by introduction)
+
+- `cast-minor.js`: `orla` (Orla Kett). `cast.js` (end): `sergOn()`, `sergDue()`, `GEN.serg` (at 20 soldiers), `GEN.sergpay` (payday within 2 days and purse short), `GEN.sergask` (karma under -30); `nextScene` wrapped. State: `S.p.serg`, `sergT`, `sergAsked`, `sergGone`, `sergPayT`, `sergK`, `S.p.payGrace` ('vets'|'truth', read once in `troops.js` `coDay` on payday). `coDay`: desertion chance .25 with her, .5 without.
+- `towns.js`: `thWatcher(site)`, `thIntro(site)`, site action `thtest` (`S.p.thTry` = season of a failed try).
+
