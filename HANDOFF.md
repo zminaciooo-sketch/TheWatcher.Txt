@@ -885,3 +885,10 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 - `www/town.js` `heroQ`: x2 for casters, x1.3 for archers. The rating needs a refit against lords.
 - Gates and duels (`surv.js`, `duel.js`) do not use `heroUnit` for strength and are unchanged. Dot: nothing visual changes except the signature circle being a little smaller (`R:52`).
 
+### A holding line fights as one; the lord finding corrected (cycle 47)
+
+- Correction: the "lord is a one-man army" finding of cycles 40 and 41 came from tests where the player's side held a shield wall and got no further orders. Under active play a lone lord falls to forty soldiers. See the Journal.
+- `www/battle.js` `btMopUp()` (called every half second beside `btApplyAi`, not when the player's side is on auto, not at walls or in duels): `BT.met` (first enemy melee soldier within 40 of a holding foot soldier: all holding, non-reserve foot squads and the hero squad get `charge`, once); `BT.picked` (one warning when soldiers die before contact while foot holds); `BT.mop` (no enemy soldiers left standing, only heroes: holding squads charge). All three reset in `btOpen`.
+- `www/town.js` `heroQ`: `3.6 x (health x blow / (interval x (1-armour)))^0.55`, x1.5 for casters and archers.
+- Testing note for anyone measuring battles headless: click the `auto` preset or give orders; a `wall` preset with no orders measures a passive player.
+

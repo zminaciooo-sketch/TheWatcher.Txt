@@ -21,7 +21,7 @@ const btH=(x,y)=>{const h=BT.terr.hill;if(!h)return 0;const k=1-((x-h.x)/h.rx)**
 /* ---------- opening a battle ---------- */
 function btOpen(spec){if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!el){el=document.createElement('div');el.id='battle';document.body.appendChild(el)}
  const duel=!spec.A.troops?.length&&!spec.B.troops?.length&&spec.A.heroes.length+spec.B.heroes.length<=2;
- Object.assign(BT,{on:true,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],temper:'',offered:0,aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0,stance:1,lastHit:0,nag:0,routed:null,err:0,hudT:0,slowT:0,stop:0,mute:0,sn:{}});
+ Object.assign(BT,{on:true,mop:0,met:0,picked:0,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],temper:'',offered:0,aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0,stance:1,lastHit:0,nag:0,routed:null,err:0,hudT:0,slowT:0,stop:0,mute:0,sn:{}});
  if(spec.siege&&spec.siege.lvl>0){const def=spec.siege.def,y=def?232:FH-232;BT.wall={y,def,lvl:spec.siege.lvl,gate:{x:FW/2,w:46,hp:1,mhp:1,open:false},lad:[{x:FW*.2,w:13,up:false},{x:FW*.8,w:13,up:false}],ladT:spec.siege.ladT??9+spec.siege.lvl*4};BT.terr.trees=[];BT.terr.hill=null}
  for(const team of[0,1]){const sd=team?spec.B:spec.A,mul=sd.mul||1,L=[];for(const[id,n]of sd.troops||[])for(let i=0;i<n;i++)L.push(id);const sh=shuffle(L);
   for(const u of sd.heroes||[]){u.team=team;btAdd(u)}
@@ -245,8 +245,20 @@ function btMorale(){const str=[0,0];for(const u of BT.U)if(u.st===0)str[u.team]+
   if(BT.duel||sd.fearless)continue;for(const u of BT.U){if(u.team!==t||u.hero||!u.fear)continue;if(u.st===0&&m<u.fear&&Math.random()<.45){u.st=1;u.tgt=null;if(!BT.routed?.[t]){(BT.routed=BT.routed||[])[t]=1;btSay(t?'The enemy is breaking!':'Your men are breaking!');sfx(t?'up':'bad');btJolt(.1,.25,30)}}else if(u.st===1&&m>u.fear+14)u.st=0}}
  if(BT.shock)BT.shock=BT.shock.map(v=>Math.max(0,v-2));if(BT.heart)BT.heart=BT.heart.map(v=>Math.abs(v)<.6?0:v-Math.sign(v)*.6)}
 function btReinforce(){for(const t of[0,1]){const R=BT.rsv[t];if(!R.length)continue;const n=BT.U.filter(u=>u.team===t&&!u.hero&&u.st<2).length;if(n>FIELD-10)continue;const k=Math.min(10,R.length);for(let i=0;i<k;i++){const u=R.shift();BT.init[t]-=u.str;btAdd(u);u.x=40+Math.random()*(FW-80);u.y=t?8+Math.random()*10:FH-8-Math.random()*10;{const T=Object.values(BT.G[t]).filter(g=>g.k===u.grp&&!g.res).sort((a,b)=>a.units.filter(x=>x.st===0).length-b.units.filter(x=>x.st===0).length)[0]||BT.G[t][u.grp];u.sq=T.id;T.units.push(u)}if(BT.three)bt3Add(u)}for(const g of Object.values(BT.G[t]))grpSlots(g);btSay(t?'Enemy reinforcements arrive.':'Your reserves join the line.')}}
+/* when the other side has no soldiers left standing, only leaders, your squads that are still holding go for them without being told:
+   a line that stands and is shot by a lone lord is nobody's plan. Held-back reserves and a wall assault are left alone */
+function btMopUp(){if(BT.wall||BT.duel||BT.phase!=='run'||BT.auto)return;
+ /* a holding line fights as one: the first time their soldiers reach any of your holding foot, every holding foot squad and your leader meet them
+    (the enemy's careful captains have always done this). Before, the squad that was struck fought alone while its neighbours stood and watched,
+    and a shield wall lost fights the same company won by simply advancing. Once per battle; after it the orders are yours again. Reserves stay back */
+ if(!BT.met){const H=Object.values(BT.G[0]).filter(g=>!g.res&&g.order==='hold'&&(g.k==='inf'||g.k==='hero')&&g.units.some(u=>u.st===0)),I=H.filter(g=>g.k==='inf');
+  if(I.length&&BT.U.some(e=>e.team===1&&e.st===0&&!(e.range>40)&&I.some(g=>g.units.some(u=>u.st===0&&Math.hypot(e.x-u.x,e.y-u.y)<40)))){BT.met=1;for(const g of H){g.order='charge';g.wp=null}btSay('They are on your line. Your foot meets them.');btCtl()}}
+ /* and a line that holds while their bows pick at it from out of reach is told so, once: the choice stays yours */
+ if(!BT.picked&&!BT.met&&!BT.contact&&BT.t>14&&BT.U.some(u=>u.team===0&&!u.hero&&u.st===2)&&Object.values(BT.G[0]).some(g=>g.k==='inf'&&g.order==='hold'&&!g.res)){BT.picked=1;btSay('They will not come to you, and their bows are picking at your line. Advance, or send horse at their archers.');sfx('bad')}
+ if(BT.mop||BT.t<8||BT.rsv[1].length)return;const E=BT.U.filter(u=>u.team===1&&u.st===0);if(!E.length||E.some(u=>!u.hero))return;
+ BT.mop=1;let n=0;for(const g of Object.values(BT.G[0]))if(!g.res&&(g.order==='hold'||g.order==='fallback')&&g.units.some(u=>u.st===0)){g.order='charge';g.wp=null;n++}if(n){btSay('Their line is gone. Your soldiers go for '+E[0].name+'.');btCtl()}}
 function btStep(dt){if(BT.over)return;BT.t+=dt;const U=BT.U,W=BT.wall;if(W&&!W.lad[0].up&&BT.t>W.ladT){for(const l of W.lad)l.up=true;btSay('Ladders are against the wall!')}
- BT.aiT-=dt;if(BT.aiT<=0){BT.aiT=.5;btApplyAi(1);if(BT.auto)btApplyAi(0);btMorale();btReinforce()}
+ BT.aiT-=dt;if(BT.aiT<=0){BT.aiT=.5;btApplyAi(1);if(BT.auto)btApplyAi(0);btMopUp();btMorale();btReinforce()}
  for(const k in BT.skcd)if(BT.skcd[k]>0)BT.skcd[k]-=dt;btDots(dt);
  for(const T of BT.G)for(const k in T)grpStep(T[k],dt);for(const u of U)if(u.st<2)unitStep(u,dt);
  for(const p of BT.pr){p.t+=dt;if(p.t>=p.T){p.done=1;btLand(p)}}BT.pr=BT.pr.filter(p=>!p.done);

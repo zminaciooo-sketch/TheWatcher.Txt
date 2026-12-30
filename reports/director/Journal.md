@@ -24,11 +24,39 @@ One version of the game, on `main`; the art worker pushes there too. Entries bel
 Then Menu, Play log, Copy, and send it.
 
 **The biggest open questions.**
-- **Lords on the field** were one-man armies; the owner asked for them to be scaled down slightly (cycle 46). Lesser lords can now be beaten with 40 to 60 soldiers, middling ones need about 90, great ones are still out of reach. The odds on the card are rougher against lords than against bands until refitted.
+- **Lords on the field.** Cycles 40 and 41 said a lord was a one-man army; that came from a test that never gave orders (corrected in cycle 47). A lord alone falls to forty soldiers; his host is what must be beaten. Heroes were still scaled down slightly at the owner's word (cycle 46), which the owner may want to revisit knowing this.
 - Nothing here has been held in a hand. Every number is the game playing itself on a simulated 800 by 360 screen.
 - A lost battle still costs about half the company even after stragglers return.
 - No horse in two years.
 - Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
+
+## Cycle 47, 30 December 2026: a correction about lords, and a line that fights as one
+
+**The correction.** In cycles 40 and 41 I reported that a lord alone beats forty soldiers every time, and asked the owner what to do about it. That was mostly wrong, and the mistake was mine. Every one of those test battles gave my side the "shield wall" plan and then nobody gave another order, because the test has no player. The wall stood still. Against bands that charge, that is fine. Against a lord's careful captain it is not: his bows stand out of reach and pick one squad to death for three minutes, then he attacks what is left. I measured a standing target and called it the lord's strength.
+
+With my side fighting actively (the game's own captain giving my orders), even at the old strength a lord of power 1,000 alone fell to forty soldiers in fourteen seconds, killing seven. The lord was never a one-man army. What decides a battle against a lord is his host.
+
+**What that means for last cycle's change.** The owner asked for heroes to be "slightly scaled down, so the battles have weight to them". That is done and I have left it as it is: under active play it makes a small difference (the same lord now kills three before he falls, not seven). But the owner decided on a picture I got wrong, and may want it back. Undoing it is three numbers.
+
+**What was really broken, and is fixed.**
+- *A holding line fought one squad at a time.* A squad told to hold only fought what touched it; its neighbours watched. Now, the first time their soldiers reach your holding foot, every holding foot squad and your leader meet them together, once, with a line of text. Reserves stay back. The enemy's careful captains always did this.
+- *A line being shot from out of reach said nothing.* It now says so once: "They will not come to you, and their bows are picking at your line. Advance, or send horse at their archers."
+- *After their soldiers are gone,* your holding squads go for the lord without being told.
+
+**Measured** (fixed lords built by role and power, hosts of rank 2 to 4, your company rank 2 and 3; four battles a cell, active play; 112 kinds of fight):
+- A lord alone against forty: lost every time, at every power and role.
+- A lord with fifteen men against forty: you win nearly always, except against a caster or striker of 600 or more.
+- A lord with thirty men: forty lose every time; sixty win against a lesser lord and lose to a great one; ninety win nearly always.
+So numbers and the quality of the host decide it, and the lord tips an even fight. I think this is what "weight" means, but heroes may now feel too ordinary; see doubts.
+
+**The odds on the card** are refitted to this: fights rated 1.2 or better were won 74 of 76; fights rated 0.9 or worse were lost 19 of 19. The earlier band battles still fit as well as before.
+
+**Doubts.**
+- The built lords have no signature skill of their own; real ones do, and will be somewhat stronger than this table.
+- With a holding wall and no orders, the test still loses fights that active play wins. A player gives orders; the test does not. The numbers in cycles 39 to 46 that came from shield-wall tests (including the "ladder" table last cycle) describe a passive player and are too gloomy.
+- A great lord who dies in ten seconds to forty militia when caught alone may be too little. In the game he is never alone, so it may not matter.
+
+**Not done.** The played life that goes after a lesser lord (next cycle).
 
 ## Cycle 46, 30 December 2026: heroes scaled down on the field
 
