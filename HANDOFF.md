@@ -198,3 +198,9 @@ Final combined director cycle-54 smoke suite passed, including exact/parent/shar
 - `www/walk.js` is deleted. `siteOpen(id)` (now at the end of `www/town.js`) opens the site's page; `wkHash` lives there too because `cast.js` uses it. The "walk the streets" setting and its smoke checks are gone. `META.set.walk` in old settings is ignored.
 - A player's duel already always opened the arena (`dlIs` in `duel.js`), so nothing was removed there; `BT.duel` stays for watched fights.
 
+### What beats what (cycle 59, on the owner's word)
+
+- `www/battle.js`: `BT_EDGE[attacker type][target type]` and `btEdge(u,t)`, applied to melee blows (`btStrike`), arrows and mage bolts (`btLand`), and to target choice. The three scattered bonuses that were in `btStrike` are replaced by it. Rank: an edge loses two fifths per tier the target is above the attacker (gone at three); a handicap fades the same way when the attacker outranks. Heroes and bosses are outside it. The horse's charge and the spear's brace are unchanged.
+- `BT_BEATS[type]` is the sentence shown when you tap an enemy group; the company page has a short "what beats what".
+- The fight rating (`fightQ`) does not know about kinds. Not changed.
+

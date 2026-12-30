@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 59, 30 December 2026: what beats what
+
+**The owner said:** "we should still add a rock paper scissors dynamic. For example sword beats spear, spear beats horse. But way more in depth, elite spearmen don't lose to low tier swordsmen for example."
+
+**What changed.** One table says how much harder each kind of soldier hits each other kind. Swords beat spears. Spears beat horse and beasts. Horse beats bows, mages and, a little, swords. Bows beat spears. Mages beat swords. Beasts beat bows and mages. Rank outweighs kind: the edge shrinks with every rank the victim stands above the attacker and is gone at three. Leaders and companions are outside it. You are told in two places: tap an enemy group in battle, and the company page.
+
+**Measured.** Twenty against twenty, no leaders, twelve battles a row, sides swapped half the time.
+
+| Pairing | Result |
+|---|---|
+| Swords v spears, same rank | swords 12 of 12 |
+| Swords v spears one rank higher | spears 12 of 12 |
+| Spears v horse, same rank | spears 12 of 12 (before the change: 7 of 12) |
+| Spears v horse one rank higher | horse 12 of 12 |
+| Horse v swords, same rank | horse 12 of 12 |
+| Horse v swords one rank higher | swords 12 of 12 |
+| Horse v bows, same rank | horse 12 of 12 |
+
+So the triangle is clean at equal rank, and one rank up turns each pairing over.
+
+**Doubts.** It is clean to the point of bluntness: at equal rank the right kind wins every time and keeps most of its men. Real battles mix kinds, which softens it, but I have not measured mixed armies kind by kind. Bows and mages alone lose to anything that reaches them, as before; their edge only shows behind a line. The card's odds do not know about kinds: in a short re-check "an even fight" was won 17 of 24 (it was 24 of 48 before), so the test company happens to counter lords' hosts, or the card now reads a little low. Enemy captains do not yet choose their targets by this table beyond the nearest-target weighting.
+
+**Not done.** Synergies as passives with an automatic active effect: next cycle. Teaching the enemy captain and the "auto" plan to send the right kind at the right kind.
+
 ## Cycle 58, 30 December 2026: the handoff trimmed, the walkable streets retired
 
 **The owner said:** "Yes, trim the handoff and retire the old screens."
