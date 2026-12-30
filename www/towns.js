@@ -171,17 +171,20 @@ const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x
  outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10))},
  outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
  outNight=q=>{const m=me(),S6=['str','agi','mag','wit','cha'].reduce((s,k)=>s+outStat(m,k),0)/5;return outPct(42*outStat(m,'agi')/S6-stN(q.tr)*.8+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
+ /* D-29: talking down a band with no lord. Charm against how sure of themselves they are, which grows with their numbers; hard for a new life (about one in four against seven looters at charm 15) */outBand=q=>{const a=outStat(me(),'cha');return outPct(100*a/(a+Math.sqrt(60+stN(q.tr)*15)))},
  outFine=()=>Math.round(me().gold*.25),outCrush=q=>fightRate(q)<=.5;
 {const v0=encV;encV=function(){let h=v0();const cp=S.camp,e=cp.enc,q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!h)return h;const lead=q.k==='lord'&&C(q.lead),ch=(t,s,a,c='')=>b(`${t}<small>${s}</small>`,'enc',a,'choice '+c);let add='';
-  /* cycle 110: bandits and other leaderless hunters can be slipped too; talking needs someone to talk to */if(hostile(q)&&e.caught&&!lead)add+=ch('Slip away in the dark',`Agility: ${outSlip(q)}% ${troopN()?'all of you get':'you get'} clear. If not, they are on you`,'oslip');
+  /* cycle 110: bandits and other leaderless hunters can be slipped too; talking needs someone to talk to */if(hostile(q)&&e.caught&&!lead)add+=ch('Talk your way out',`Charm against ${stN(q.tr)} of them: ${outBand(q)}% they let you walk. If not, it is a fight`,'otalk')+ch('Slip away in the dark',`Agility: ${outSlip(q)}% ${troopN()?'all of you get':'you get'} clear. If not, they are on you`,'oslip');
   if(hostile(q)&&lead&&e.caught){add+=ch('Talk your way out',`Charm against ${esc(lead.name.split(' ')[0])}'s wit: ${outCharm(q)}% they let you ride on. If not, it is a fight`,'ocharm')+ch('Slip away in the dark',`Agility: ${outSlip(q)}% all of you get clear. If not, they are on you`,'oslip');
    if(outCrush(q))add+=ch('Confess and surrender',`Name what you did and lay down your sword. A fine of ${outFine()} gold; your company keeps its arms; the matter is closed`,'oconfess')}
   else if(!hostile(q)&&q.k==='caravan')add+=ch('Rob it by night',`Agility against ${stN(q.tr)} guards: ${outNight(q)}% you take the strongbox and nobody knows who. If not, the guards are on you and the ${esc(F(q.fac)?.name||'owners')} will know`,'onight','bad');
   return add?h.replace(/<\/div>$/,add+'</div>'):h};
- const e0=A.enc;A.enc=function(a){const cp=S.camp,e=cp.enc,p=S.p,m=me(),q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!/^o(charm|slip|confess|night)$/.test(a))return e0.apply(this,arguments);
+ const e0=A.enc;A.enc=function(a){const cp=S.camp,e=cp.enc,p=S.p,m=me(),q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!/^o(charm|slip|confess|night|talk)$/.test(a))return e0.apply(this,arguments);
   const lead=q.k==='lord'&&C(q.lead),name=lead?lead.name:pName(q),out=d=>{cp.enc=null;q.cool=cp.t+d;q.chase=null;q.hunt=0;q.path=null;draw()},roll=pc=>rnd()*100<pc;
   if(a==='ocharm'){const pc=outCharm(q);if(roll(pc)){bond(m,lead,3);note(`${name} hears you out, and somewhere in it stops wanting to hang you. "Ride on. Do not make me regret it." (${pc}% chance)`,'up');return out(8)}
    note(`${name} lets you finish, and smiles, and draws. (${pc}% chance)`,'bad');p.mor=Math.max(0,p.mor-5);return fightParty(q)}
+  if(a==='otalk'){const pc=outBand(q);if(roll(pc)){note(`You talk, and keep talking, and somewhere in it ${name} decide you are more trouble than your purse is worth. (${pc}% chance)`,'up');return out(6)}
+   note(`${name} hear you out. Then one of them laughs, and that is the end of the talking. (${pc}% chance)`,'bad');p.mor=Math.max(0,p.mor-5);return fightParty(q)}
   if(a==='oslip'){const pc=outSlip(q);if(roll(pc)){note(`You go out through their pickets a few at a time. By morning ${name} is searching an empty camp. (${pc}% chance)`,'up');return out(5)}
    note(`A horse screams, a torch comes up, and ${name}'s line is already moving. (${pc}% chance)`,'bad');p.mor=Math.max(0,p.mor-5);return fightParty(q)}
   if(a==='oconfess'){const g=outFine(),f=F(q.fac);m.gold-=g;q.gold=(q.gold||0)+g;if(f){p.fh[f.id]=Math.max(p.fh[f.id]||0,-20);for(const z of parties())if(z.fac===f.id)z.hunt=0}m.fame=Math.max(0,m.fame-2);p.mor=Math.max(0,p.mor-8);

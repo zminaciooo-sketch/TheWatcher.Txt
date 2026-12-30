@@ -32,6 +32,42 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 111, 30 December 2026: the nerf eases with power, talking down bandits, and a first plan for the branches
+
+All automatic runs for the last version (1bd7f2d) were green.
+
+**D-28, the owner: "the hero scale down stays but the nerfs diminish with stats, meaning the more powerful the hero, the less their nerfed (this way late game if the player wants and built their character this way, they can be a 1 man army."**
+- Before: on the field, power above 120 counted for seven tenths, so the cut grew with power and never stopped.
+- Now: the share that counts rises with power from the second rank to the last.
+
+| Power | Share of full strength on the field |
+|---|---|
+| 80 (a new life) | 100% |
+| 250 (second rank) | 84% |
+| 700 | 83% |
+| 2,000 | 91% |
+| 5,500 (last rank) and above | 100% |
+
+It applies to the hero and companions alike, each by their own power. Gates and duels were never cut and still are not. Not tested in a battle: I have not watched a 5,500 hero fight forty alone.
+
+**D-29, the owner: "even in the first year you should have a percentage probably to talk your way out of it, but it's correlated to your stats, so it should be hard to do."**
+- Lords could already be talked to (charm against their wit). Bandits could not: nobody to talk to.
+- Now a band with no lord offers "Talk your way out: Charm against 8 of them: 25% they let you walk. If not, it is a fight". The chance comes from charm and falls as the band grows. A new life sees about one in four; a hero with charm 100 against the same eight would see about 43%.
+
+**D-31, read only, nothing built. The tree today.**
+- Eight elements. Each branch has eight steps costing 1, 1, 2, 2, 3 along the spine, 2 and 2 for the two side steps, and 5 for the ultimate: 18 for a whole branch, 14 for the straight road to its ultimate. The whole tree costs 144.
+- Points by the calamity: 3 to start, 4 a rank, up to 40 from battles won (one per two), 10 from the Tower, 8 from gates, 6 from jobs. At most about 83, all from fighting and jobs.
+
+**A first proposal for the owner to correct.**
+- Five playstyle branches beside the eight elements, same shape, so the page stays one tree: **Command** (company size, soldiers' strength, morale, orders), **Trade** (prices, wages, caravans, income), **Shadow** (the stated chances to slip, rob and talk; blows against leaders), **Crown** (what land pays, edicts, garrisons), **Fellowship** (party size, bonds, companions' strength). Thirteen branches.
+- Costs, to meet the two rules with about 84 points: spine 1, 1, 1, 2, 3, side steps 1 and 1, ultimate 5. Then:
+  - Split evenly: everything up to and including the greater skill and both side steps costs 6 a branch, 78 for thirteen. Six points are left; an ultimate needs 8 more in its branch. So all the mid tier and no ultimate.
+  - Four ultimates: 13 each, 52. Thirty-two are left: the first two steps of the other nine branches cost 18, and 14 remain for some mid tier.
+- Points must also come from the new ways of playing, or a merchant never earns them: one per so much profit, per land held a season, per companion's bond reached. The total by the calamity stays near 84; only where it comes from widens.
+- The four-ultimate limit stays as it is and covers all thirteen branches.
+
+**Not done.** Timing a battle before and after the longer pace (D-26). D-30 and D-32 slot lists for the art worker.
+
 ## Cycle 110, 30 December 2026: the owner answers, and bandits on day three
 
 Both automatic runs for the last version (d93c561) were green.

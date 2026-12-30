@@ -465,3 +465,9 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - Bandits: `towns.js` offers `oslip` to any caught hostile party without a lord; `town.js` hides `rear` when the hero has no troops. Smoke check "Run down by bandits".
 - For Dot: D-30 (a unique icon per skill) and D-32 (the map's look) are coming; the director will list the slots in `ART.md` before any art is needed.
 
+### Cycle 111
+
+- D-28: `battle.js` `heroRate(P)` (.7 at power ≤250 rising in log to 1 at 5500) inside `heroP`. Smoke check updated.
+- D-29: `towns.js` `outBand(q)` and option/handler `otalk` for a caught hostile party without a lord.
+- D-31: plan only, in `reports/director/Journal.md` cycle 111 (five playstyle branches, new costs, wider sources of points). Not built.
+

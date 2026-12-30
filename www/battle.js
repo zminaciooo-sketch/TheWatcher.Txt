@@ -6,7 +6,9 @@ const roleOf=c=>['mage','scholar'].includes(c.cls)?'caster':c.cls==='priest'?'he
 const ORD={hold:'Hold',advance:'Advance',charge:'Charge',flankL:'Flank left',flankR:'Flank right',skirmish:'Skirmish',fallback:'Fall back'},FORM={line:'Line',wall:'Shield wall',loose:'Loose',wedge:'Wedge'};
 /* the owner, 30 Dec 2026: heroes "should be slightly scaled down, so the battles have weight to them". On the field, power above 120 counts for seven tenths;
    a new leader is untouched, a lord of 600 has about three quarters of the health and blow he had. Gates and duels do not use this: it is applied by heroField() below, not in heroUnit */
-const heroP=P=>P>120?120+(P-120)*.7:P;
+/* D-28, the owner, 30 Dec 2026: "the hero scale down stays but the nerfs diminish with stats, meaning the more powerful the hero, the less their nerfed (this way late game if the player wants and built their character this way, they can be a 1 man army."
+   So the share that counts above 120 rises from seven tenths at power 250 (the second rank) to all of it at 5500 (the last): about .84 of full at 250, .83 at 700, .91 at 2000, 1 at 5500 */
+const heroRate=P=>.7+.3*clamp(Math.log(Math.max(1,P)/250)/Math.log(5500/250),0,1),heroP=P=>P>120?120+(P-120)*heroRate(P):P;
 /* heroUnit gives full strength, because gates and duels build on it too; heroField() applies the field scale-down once, when a unit joins a battle or is rated for one */
 function heroField(u){if(u&&u.hero&&!u.boss&&u.pw>0&&!u.fs){const k=heroP(u.pw)/u.pw;u.mhp=Math.max(1,Math.round(u.mhp*k));if(u.hp!=null)u.hp=Math.min(u.mhp,u.hp*k);u.atk*=k;u.str=heroP(u.pw)*1.2;u.fs=1}return u}
 function heroUnit(c,team){const P=power(c),isMe=c.id===S.me,role=isMe?(['arcanist','saint'].includes(S.p.cls)?'caster':S.p.cls==='shadow'?'striker':S.p.cls?'tank':'striker'):roleOf(c),R=ROLE[role];
