@@ -71,14 +71,14 @@ Shown in the pack, the market and the relic list, inside a frame in the colour o
 
 | File | Item | Slot | Draw | Drawn |
 |---|---|---|---|---|
-| `item/saber.png` | Saber | weapon | a curved single-edged sword |  |
-| `item/spear.png` | Spear | weapon | a leaf-bladed spear |  |
-| `item/longsword.png` | Longsword | weapon | a straight two-handed sword |  |
-| `item/daggers.png` | Twin Daggers | weapon | a pair of matched daggers |  |
-| `item/bow.png` | War Bow | weapon | a tall war bow |  |
-| `item/staff.png` | Staff | weapon | a mage's staff with a bound crystal |  |
-| `item/glaive.png` | Glaive | weapon | a long-hafted glaive |  |
-| `item/fan.png` | Iron Fan | weapon | a folding war fan of iron ribs |  |
+| `item/saber.png` | Saber | weapon | a curved single-edged sword | yes |
+| `item/spear.png` | Spear | weapon | a leaf-bladed spear | yes |
+| `item/longsword.png` | Longsword | weapon | a straight two-handed sword | yes |
+| `item/daggers.png` | Twin Daggers | weapon | a pair of matched daggers | yes |
+| `item/bow.png` | War Bow | weapon | a tall war bow | yes |
+| `item/staff.png` | Staff | weapon | a mage's staff with a bound crystal | yes |
+| `item/glaive.png` | Glaive | weapon | a long-hafted glaive | yes |
+| `item/fan.png` | Iron Fan | weapon | a folding war fan of iron ribs | yes |
 | `item/leathers.png` | Leathers | armour | a boiled leather jerkin |  |
 | `item/chainmail.png` | Chainmail | armour | a mail hauberk |  |
 | `item/scale.png` | Scale Coat | armour | a coat of overlapping scales |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**54 of 171 slots drawn.**
+**62 of 171 slots drawn.**

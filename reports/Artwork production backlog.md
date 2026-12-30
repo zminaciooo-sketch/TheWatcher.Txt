@@ -11,7 +11,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
 | 5. Skill icons | 54/54 | 0 |
-| 6. Items and relics | 0/39 | 39 |
+| 6. Items and relics | 8/39 | 31 |
 | 7. Worn gear | 0/78 | 78 |
 
 ## Exact registered filenames
@@ -256,35 +256,35 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `item/amulet.png`
 - [ ] `item/ashenmantle.png`
 - [ ] `item/battlerobe.png`
-- [ ] `item/bow.png`
+- [x] `item/bow.png`
 - [ ] `item/bracer.png`
 - [ ] `item/calamityheart.png`
 - [ ] `item/chainmail.png`
-- [ ] `item/daggers.png`
+- [x] `item/daggers.png`
 - [ ] `item/deeproad.png`
 - [ ] `item/earring.png`
 - [ ] `item/emptythrone.png`
-- [ ] `item/fan.png`
+- [x] `item/fan.png`
 - [ ] `item/firstsilence.png`
 - [ ] `item/gatefang.png`
-- [ ] `item/glaive.png`
+- [x] `item/glaive.png`
 - [ ] `item/heartstring.png`
 - [ ] `item/hollowshroud.png`
 - [ ] `item/kingsseal.png`
 - [ ] `item/lanternheart.png`
 - [ ] `item/laststair.png`
 - [ ] `item/leathers.png`
-- [ ] `item/longsword.png`
+- [x] `item/longsword.png`
 - [ ] `item/oathkeeper.png`
 - [ ] `item/plate.png`
 - [ ] `item/prayerspear.png`
 - [ ] `item/ring.png`
-- [ ] `item/saber.png`
+- [x] `item/saber.png`
 - [ ] `item/scale.png`
 - [ ] `item/seal.png`
 - [ ] `item/skysplitter.png`
-- [ ] `item/spear.png`
-- [ ] `item/staff.png`
+- [x] `item/spear.png`
+- [x] `item/staff.png`
 - [ ] `item/stairbrand.png`
 - [ ] `item/talisman.png`
 - [ ] `item/wardeneye.png`

@@ -88,3 +88,7 @@ Original `batch5-fire-ice-sheet.png` extracted with `extract-skill-icons.py` usi
 ## Skill icon batch 5E and full verification
 
 Final six grey skills in `batch5-grey-sheet.png` use `extract-skill-icons.py --rows 2 --clear-pale-matte` to remove residual bright transparent matte. Reviewed `batch5-grey-rendered.jpg`; `batch5-all-skills-rendered.jpg` is the full real-game 54-icon verification gallery at 40px and 80px. All distinct and no fallbacks.
+
+## Inventory batch 6A
+
+Original complete weapon atlas `batch6-weapons-sheet.png`; `extract-item-icons.py --cols 4 --rows 2` saves transparent 256px illustrations and preserves source for future worn layers. Actual `itemIcon()` load, distinct-image and 40px/80px QA via `verify-item-icons.js` (normal and epic rarity frames). Reviewed `batch6-weapons-rendered.jpg`.
