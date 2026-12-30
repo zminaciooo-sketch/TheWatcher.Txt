@@ -409,3 +409,7 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 `opening.js`: in a new life's first gate, `svStep` is wrapped so that once the first hint has faded (after 9.5 s, flag `SV.aim`) a second line is shown: "Outlast the clock and the lord of this gate comes. Chests are marked at the edge."
 
+### Cycle 97
+
+`town.js` lord's hall, "Your oath": a dim paragraph says how standing is earned (serve +1; take or defend a place +2; a taken place is yours) and that standing 4 allows the challenge for the banner.
+

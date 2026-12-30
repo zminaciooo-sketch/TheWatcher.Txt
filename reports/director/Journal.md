@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 97, 30 December 2026: the middle game, first look
+
+Automatic runs for the last version (8ba9288) were green.
+
+**The ladder, from the code.**
+
+| Rank | To leave it |
+|---|---|
+| 1 Survivor | Power 250 and fame 45 |
+| 2 Rising name | Power 700 and fame 170 |
+| 3 Leader | Power 2,000 and fame 420 while leading a faction |
+| 4 Nation shaper | Power 5,500, and slay a calamity or hold 8 lands |
+| 5 Challenger of heaven | Defeat the three gods |
+
+A new life starts at power about 80 and fame 0, leading up to 24. At the second rank the company cap is 41. The Character page always shows the next step as "Next: Reach power 700 and fame 170."
+
+**Swearing to a lord, walked.** A second-rank captain with 25 pikemen in a town of the Hollow Court:
+- The hall offers "Swear to the Hollow Court: fight their wars, hold land of them, rise in their councils", and beside it "Raise your own banner: 300 gold and a patch of free land".
+- After swearing, the page read "Your oath. Sworn to the Hollow Court. Standing 0." with "Serve the Hollow Court: five days of their errands. Pay and standing". Nothing said what standing is for, or how land is come by.
+- Serving: "You carry out the Hollow Court's business… Gold +75 · Fame +4 · Standing 1". Clear.
+
+**Fixed.** Under the oath the hall now says, from what the code does: "Serving raises your standing by one. Taking a place in their wars, or holding one of theirs against a siege, raises it by two, and a place you take is yours to hold of them. At standing 4 you may challenge Ravenna Rook for the banner."
+
+**Rough, not fixed.**
+1. Rank 2 asks power 250 from a start of 80. I do not know how many hours that is, or whether a player can see their power growing toward it. To measure next.
+2. I could not set up a held town by hand to read "Hold court"; my test set the wrong field. Not looked at.
+3. At peace, a sworn captain's only way to raise standing is five-day errands, four times over. That may be dull; I have not played it.
+
 ## Cycle 96, 30 December 2026: the rest of the first gate, seen
 
 Automatic runs for the last version (82befa7) were green. No game file changed this cycle.
