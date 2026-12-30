@@ -315,6 +315,13 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    SV.E[0].fl=.09;SV.hurtT=.45;svDraw();svHud(true);o.draws=parseFloat(document.querySelector('#svvig').style.opacity)<=.36}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{Object.assign(META.set,st);saveMeta();if(SV.on)svClose();p.run=null;p.result=null;draw()}return o});
  if(!(cf.menu&&cf.cycle&&cf.off&&cf.pace&&cf.draws))console.log(JSON.stringify(cf));check(cf.menu&&cf.cycle&&cf.off,'the menu offers a gentler pace inside gates and a switch for flashes');check(cf.pace&&cf.draws,'the gentle pace slows the gate to seven tenths, and with flashes off the red edge is faint');
 
+ console.log('Save safety');
+ const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;
+   localStorage.setItem(SKEY(i),'{"v":2,"brok');const x=readSlot(i);o.mend=!!x&&x.chars[x.me].name===nm&&localStorage.getItem(SKEY(i)).length>1000;o.slot=i;o.name=nm;S=null;localStorage.clear()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
+ await page.reload();await page.waitForTimeout(1500);
+ const sf2=await page.evaluate(([i,nm])=>({back:!!META.slots[i]&&META.slots[i].name===nm&&!!readSlot(i)&&SAFE.restored>=1,title:document.body.textContent.includes(nm)}),[sf.slot,sf.name]);
+ if(!(sf.copy&&sf.mend&&sf2.back&&sf2.title))console.log(JSON.stringify([sf,sf2]));check(sf.copy&&sf.mend,'every save has a second copy, and a damaged save is mended from it');check(sf2.back&&sf2.title,'if the device clears the game\'s storage, the saves come back from the copy');
+
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
 

@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 14, 30 December 2026: a second copy of every save
+
+**What I did.** A life used to exist as one string in the part of the phone's web storage that is smallest (about 5 MB) and that Android may clear when the device runs short of space. Now every save is also written to a second, much larger store on the same device, with one older state per slot kept as well. If the first copy is missing or damaged when you tap your save, the game uses the second and repairs the first. If the phone has cleared the first store altogether, the title screen puts your saves back by itself and says so. The game also asks the system, once, to treat its storage as not-to-be-cleared.
+
+**Why.** This was the research finding I marked as the largest risk outside play (R15, findings 44 to 48): the framework's own guide says to expect that store to be lost eventually, and the save code already had a fallback for hitting its size limit. A life in this game is the product of many hours and of relationships the player cares about; losing it is the one failure nothing else can make up for.
+
+**Measured.** In the headless browser: wiped the first store, reopened: the save was back on the title and loaded. Damaged the save string: it loaded from the copy and was repaired. Five saves in a row cost 16 ms in all for a 160,000-character world. All automatic checks pass, two new.
+
+**Departed from.** Nothing.
+
+**What to try.** Nothing to do by hand: play as usual. If you ever see "Your saves were put back from the safe copy", tell the session that is working on the game, because it means the phone did clear the first store.
+
+**Not done or not sure.** Both copies are inside the app's own data. "Clear data" in Android's settings, or uninstalling, still removes everything; "Copy save code" in the Menu is still the only way to keep a life outside the app. The stronger fix is to write saves as real files through a native plugin; I have not done it because I cannot test it without a device, and a save system should not be changed blind.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** Item 13, the last on the first list: arena speed (measure frame time with a full crowd, then pool and cull only if the numbers ask for it). After that I will write a second list from what the first thirteen taught.
+
 ## Cycle 13, 30 December 2026: comfort in gates
 
 **What I did.** Two settings in the Menu. "Pace inside gates" runs the gate at full speed, 85% or 70%: everything slows together, so it is the same gate with more time to read and react. "Flashes" turns off the white flash on struck enemies and makes the red edge on a wound faint. Text size, vibration, screen shake and slow-time-when-ordering were already there, and enemies were already told apart by shape and not only colour (cycle 4).

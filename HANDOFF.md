@@ -516,3 +516,15 @@ All in `www/surv.js`.
 - `META.set.pace` (0, 1, 2) slows the gate to 100%, 85% or 70% (`SV_PACE`, applied in `svFrame` only, so the simulators are unaffected). Menu: "Pace inside gates".
 - `META.set.flash` (default 1): when off, enemies do not turn white when struck and the red edge on a wound is faint. Menu: "Flashes".
 - Smoke: the "Comfort" block. Note: the portrait check "off, exact match and everyone modes work" failed once in four smoke runs and passed on the others; it is not touched by this branch.
+
+### Save safety: a second copy (cycle 14)
+
+`www/safe.js` (loaded last). Research: `reports/director/R15 WebView performance.md`, findings 44 to 48.
+
+- `saveGame` still writes `localStorage` first, exactly as before. It then hands the same JSON and `META` to IndexedDB (database `ww-safe`, store `kv`, keys `slot-N`, `meta`) without waiting; if saves come faster than writes finish, only the newest is written.
+- Every ten minutes at most, the copy being replaced is kept as `prev-N`: one older state per slot.
+- `readSlot(i)` falls back to the copy, then to the older copy, when `localStorage` has nothing readable, and mends `localStorage` from it.
+- At start, if `localStorage` has lost `META` altogether (the system cleared it), `META` and all slots are restored from the copy and the title is redrawn with a toast.
+- `navigator.storage.persist()` is asked for once, after the first save. The answer is in `SAFE.persist`; nothing depends on it.
+- Not done: moving saves to a native file (`@capacitor/filesystem`), which is the stronger fix R15 recommends; it needs a real device to verify. IndexedDB lives in the same WebView profile, so "Clear data" in Android settings still removes both copies. The save code in the Menu remains the way to carry a life elsewhere.
+- Smoke: the "Save safety" block at the very end (it reloads the page, so add new blocks before it).
