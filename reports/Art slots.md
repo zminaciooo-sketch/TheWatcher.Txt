@@ -10,18 +10,18 @@ Shown on the skill tree and wherever a skill is listed. Square, one bold shape o
 
 | File | Skill | Element | Kind | What it does | Drawn |
 |---|---|---|---|---|---|
-| `skill/drain.png` | Blood Tithe | Chaos #c08bff | lesser strike | Wound them and heal by half of it. |  |
-| `skill/frenzy.png` | Frenzy | Chaos #c08bff | lesser support | You strike faster and harder for ten seconds, and feel nothing. |  |
-| `skill/hex.png` | Hex | Chaos #c08bff | greater strike | Curse a foe. Everything hits it a third harder for ten seconds. |  |
-| `skill/pact.png` | Blood Pact | Chaos #c08bff | greater support | Pay in your own blood. Everyone near you strikes faster and harder. |  |
-| `skill/unmake.png` | Unmaking | Chaos #c08bff | ultimate strike | Whatever is already breaking, you finish. |  |
-| `skill/rebirth.png` | Turn the Wheel | Chaos #c08bff | ultimate support | Those who fled return, and the wounded stand as if the day had just begun. |  |
-| `skill/mend.png` | Mending Hands | Divinity #fff0b0 | lesser support | Close your wounds mid-fight. |  |
-| `skill/smite.png` | Smite | Divinity #fff0b0 | lesser strike | Light, falling like a hammer. |  |
-| `skill/rlance.png` | Radiant Lance | Divinity #fff0b0 | greater strike | A shaft of light through whatever stands in it. |  |
-| `skill/ward.png` | Sanctuary | Divinity #fff0b0 | greater support | A wide circle where blows land soft for eight seconds. |  |
-| `skill/aegis.png` | Heaven's Aegis | Divinity #fff0b0 | ultimate support | Mend almost anything. |  |
-| `skill/wrath.png` | Wrath of Heaven | Divinity #fff0b0 | ultimate strike | Fire from the sky over a wide circle, and silence after. |  |
+| `skill/drain.png` | Blood Tithe | Chaos #c08bff | lesser strike | Wound them and heal by half of it. | yes |
+| `skill/frenzy.png` | Frenzy | Chaos #c08bff | lesser support | You strike faster and harder for ten seconds, and feel nothing. | yes |
+| `skill/hex.png` | Hex | Chaos #c08bff | greater strike | Curse a foe. Everything hits it a third harder for ten seconds. | yes |
+| `skill/pact.png` | Blood Pact | Chaos #c08bff | greater support | Pay in your own blood. Everyone near you strikes faster and harder. | yes |
+| `skill/unmake.png` | Unmaking | Chaos #c08bff | ultimate strike | Whatever is already breaking, you finish. | yes |
+| `skill/rebirth.png` | Turn the Wheel | Chaos #c08bff | ultimate support | Those who fled return, and the wounded stand as if the day had just begun. | yes |
+| `skill/mend.png` | Mending Hands | Divinity #fff0b0 | lesser support | Close your wounds mid-fight. | yes |
+| `skill/smite.png` | Smite | Divinity #fff0b0 | lesser strike | Light, falling like a hammer. | yes |
+| `skill/rlance.png` | Radiant Lance | Divinity #fff0b0 | greater strike | A shaft of light through whatever stands in it. | yes |
+| `skill/ward.png` | Sanctuary | Divinity #fff0b0 | greater support | A wide circle where blows land soft for eight seconds. | yes |
+| `skill/aegis.png` | Heaven's Aegis | Divinity #fff0b0 | ultimate support | Mend almost anything. | yes |
+| `skill/wrath.png` | Wrath of Heaven | Divinity #fff0b0 | ultimate strike | Fire from the sky over a wide circle, and silence after. | yes |
 | `skill/ember.png` | Ember Bolt | Fire #ff8a3c | lesser strike | A dart of fire. |  |
 | `skill/cauter.png` | Cauterize | Fire #ff8a3c | lesser support | Burn the wounds shut. You and those beside you mend. |  |
 | `skill/burn.png` | Wildfire | Fire #ff8a3c | greater strike | Set the ground alight. They burn for six seconds. |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**0 of 171 slots drawn.**
+**12 of 171 slots drawn.**

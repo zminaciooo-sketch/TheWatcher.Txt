@@ -377,6 +377,12 @@ All ten remaining custom headwear layers installed in `www/art/part/v2/{m,f}/hea
 
 Overall 172/343 registered artwork files present; 171 remain: 54 skill icons, 39 inventory item/relic icons, 78 worn gear layers. Cache ww-28. Start skill icons in thematic element atlases following `reports/Art slots.md`; bold 256×256 square icons on dark backgrounds readable at 40px, element colors and distinct action/support motifs. No gameplay or renderer changes.
 
+## Skill icon batch 5A: Chaos and Divinity (30 December 2026)
+
+Twelve illustrated 256×256 icons installed at `www/art/skill/{drain,frenzy,hex,pact,unmake,rebirth,mend,smite,rlance,ward,aegis,wrath}.png`. Two school palettes use a purple and gold radial dark ground respectively, with different motifs per skill. Original twelve-cell atlas and shared Python extractor are in `tools/art-production/`; extraction smooths crop-edge glows and preserves the main silhouettes. `verify-skill-icons.js` checks the actual `skIcon()` loads, unique images and no fallback, producing reviewed 40px/80px gallery `batch5-chaos-divinity-rendered.jpg`. All 12 slot registrations pass. Cache ww-29.
+
+184/343 registered artwork files present; 159 remain. Skill icons 12/54; next Fire/Ice, Lightning/Poison, Steel/Wind, then the six unaligned grey skills. Keep element colors, readable attack/support shapes and consistent dark backing. No gameplay changes.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
 A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.
