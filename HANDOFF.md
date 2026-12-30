@@ -62,6 +62,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 | `life.js` | Food rules for training and hunger, guilds (`GUILD`, `guildHalls`, `A.guild`), the starting family and age (`START_AGE`, `FAMILY`, `mkFamily`). Wraps `doAct`, `coDay`, `season`, `sell`, `itemFx`, `heroMods`, `prog`, `SH.site`. |
 | `parts.js` | Layered portrait renderer. Wraps `face(c)`; falls back to the drawn face when layers are missing. Setting `META.set.ill`: 0 off, 1 exact matches only, 2 everyone. |
 | `unrest.js` | Late-game strain on large realms: unrest, revolts, coalition war (`strainLim`, `coalLim`, `revolt`). Wraps `campDaily`. |
+| `synergy.js` | What a held synergy does by itself: aura and automatic burst in field battles (`synField`, `synFieldHit`, `synFieldBurst`) and in gates (`synGateTick`, `synGateHit`), the measure on screen, the words for the tree (`synParts`). Numbers in `SYN_K`. Called from `battle.js` (`btStep`), `skills.js` (`btProc`, `synText`) and `surv.js` (`svStep`, `svHit`) behind `typeof` guards; it wraps nothing. |
 | `guide.js` | One-time tips (`TIPS`, `tip`) and ambitions (`AMB`, `SH.amb`). Loaded last. |
 | `town.js` | Main screen layout (`mainV`, top and bottom bars), site menus (`SH.site`, `siteAct`), encounters (`encV`, `A.enc`), field battles (`fieldBattle`, `spoils`, `routed`, `freed`), story fights (`fightOpen`), company and camp sheets, pit and tournament. |
 
@@ -203,4 +204,11 @@ Final combined director cycle-54 smoke suite passed, including exact/parent/shar
 - `www/battle.js`: `BT_EDGE[attacker type][target type]` and `btEdge(u,t)`, applied to melee blows (`btStrike`), arrows and mage bolts (`btLand`), and to target choice. The three scattered bonuses that were in `btStrike` are replaced by it. Rank: an edge loses two fifths per tier the target is above the attacker (gone at three); a handicap fades the same way when the attacker outranks. Heroes and bosses are outside it. The horse's charge and the spear's brace are unchanged.
 - `BT_BEATS[type]` is the sentence shown when you tap an enemy group; the company page has a short "what beats what".
 - The fight rating (`fightQ`) does not know about kinds. Not changed.
+
+### Synergies act by themselves (cycle 60, on the owner's word)
+
+- New file `www/synergy.js` (see the table under "Load order"). A held synergy: imbues blows with both elements (field: the existing `btProc`; gates: a 15% rider, plus slow, leap or mend by element), an aura once a second around the holder, and a measure filled by hits (1) and kills (3 in the field, 2 in gates) that fires the synergy's burst by itself at 8 (field) or 36 (gates). Several synergies share one measure and fire in turn.
+- A burst goes through `btHit` without the `big` flag, so the hero cap applies: it cannot kill a fresh soldier.
+- **Dot, sound:** a burst fires `sfx('syn.<a>+<b>', 'ult')` in the field and `svSnd` with the same slot in gates (for example `syn.light+poison`; the 28 keys are those of `SYN_N` in `skills.js`). It falls back to the synthesized `ult`. One family clip `syn` would cover them all. No slot for the aura pulse; say if you want one.
+- State is not saved: `BT.syn` and `SV.syn` live for one battle or gate. `S.p.tree.syn` is unchanged, so old saves need nothing.
 

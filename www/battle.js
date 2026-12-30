@@ -270,7 +270,7 @@ function btMopUp(){if(BT.wall||BT.duel||BT.phase!=='run'||BT.auto)return;
  BT.mop=1;let n=0;for(const g of Object.values(BT.G[0]))if(!g.res&&(g.order==='hold'||g.order==='fallback')&&g.units.some(u=>u.st===0)){g.order='charge';g.wp=null;n++}if(n){btSay('Their line is gone. Your soldiers go for '+E[0].name+'.');btCtl()}}
 function btStep(dt){if(BT.over)return;BT.t+=dt;const U=BT.U,W=BT.wall;if(W&&!W.lad[0].up&&BT.t>W.ladT){for(const l of W.lad)l.up=true;btSay('Ladders are against the wall!')}
  BT.aiT-=dt;if(BT.aiT<=0){BT.aiT=.5;btApplyAi(1);if(BT.auto)btApplyAi(0);btMopUp();btMorale();btReinforce()}
- for(const k in BT.skcd)if(BT.skcd[k]>0)BT.skcd[k]-=dt;btDots(dt);
+ for(const k in BT.skcd)if(BT.skcd[k]>0)BT.skcd[k]-=dt;btDots(dt);if(typeof synField==='function')synField(dt);
  for(const T of BT.G)for(const k in T)grpStep(T[k],dt);for(const u of U)if(u.st<2)unitStep(u,dt);
  for(const p of BT.pr){p.t+=dt;if(p.t>=p.T){p.done=1;btLand(p)}}BT.pr=BT.pr.filter(p=>!p.done);
  for(let i=0;i<U.length;i++){const p=U[i];if(p.st>=2)continue;for(let j=i+1;j<U.length;j++){const q=U[j];if(q.st>=2)continue;const dx=q.x-p.x;if(dx>26||dx<-26)continue;const dy=q.y-p.y,m=(p.r+q.r)*1.02;if(dy>m||dy<-m)continue;const d=Math.hypot(dx,dy)||.01;if(d<m){const k=(m-d)/d*.5,wp=p.boss?.1:q.boss?.9:.5;p.x-=dx*k*2*wp;p.y-=dy*k*2*wp;q.x+=dx*k*2*(1-wp);q.y+=dy*k*2*(1-wp)}}

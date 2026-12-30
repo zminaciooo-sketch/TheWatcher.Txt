@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 60, 30 December 2026: synergies act by themselves
+
+**The owner said:** synergies "should be passives as I said but with an active effect to them ... their basic attacks have passive lightining imbued and a poison aoe around them and after a certain threshold of attacks or kills, they unleash the skill automatically."
+
+**What changed.** A synergy you hold now does three things, in field battles and in gates.
+1. *Imbue.* Your blows carry both elements. (In field battles they already did; gates did nothing with synergies before.)
+2. *Aura.* Once a second, both elements work on whoever stands near you: fire burns, lightning leaps, wind throws back, divinity mends your side, ice freezes, steel cuts, poison poisons, chaos curses.
+3. *Unleash.* Your blows and kills fill a small measure shown under the synergy's name. When it is full the synergy goes off around you by itself, the name is called out, and the measure starts again. With several synergies they take turns.
+It is built from the two elements, so all 28 pairings work. The tree's description of a synergy states the three parts with their numbers.
+
+**Measured** (a late-game hero, power about 590, with 28 rank-4 soldiers against 24; eight battles each):
+
+| Synergies held | Won | Bursts per battle | Length |
+|---|---|---|---|
+| none | 8 of 8 | 0 | 46 s |
+| one | 8 of 8 | 0.6 at a measure of 12 | 37 s |
+| two | 8 of 8 | 1.0 at a measure of 12 | 40 s |
+
+One burst a battle is too rare to feel, so the field measure is now 8; I have not re-run the table at 8. One burst on twenty fresh rank-4 soldiers standing in reach took 35% of their health and killed none: it softens a line, it does not delete it. In a gate, ninety seconds: 178 kills without a synergy, 216 with one, and a burst every six seconds at a measure of 24; I raised it to 36, about one every ten seconds.
+
+**Looked at.** A burst in a field battle and in a gate at phone size: rings in both elements' colours, the name called out, the measure under the name. The name sat over the message line in the field; moved lower, not re-shot.
+
+**Doubts.** In that test the hero fell in every battle, with or without synergies, though the battle was won. That is the "auto" plan sending the hero in with the line, and it limits how many bursts anyone will see; it wants its own look. The aura is small in the field (6% of a blow a second) and may not be noticed. Companions and enemy lords do not have synergies; only you do. Numbers are a first guess, as the owner's example was.
+
+**Not done.** The table at the new measure; a sound for the burst (the slot exists, the art worker has the name); the enemy captain and the "auto" plan using the what-beats-what table; mixed armies measured by kind.
+
 ## Cycle 59, 30 December 2026: what beats what
 
 **The owner said:** "we should still add a rock paper scissors dynamic. For example sword beats spear, spear beats horse. But way more in depth, elite spearmen don't lose to low tier swordsmen for example."

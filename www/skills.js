@@ -208,7 +208,7 @@ A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=c
 /* ---------- the tree sheet ---------- */
 /* what your blows carry once elements are joined */
 /* the marks a blow carries. Four at full strength; someone carrying more spreads the same strength across them all */
-function btProc(u,t,d){const P=u.proc,ch=Math.min(1,4/new Set(P).size),E=BT.U.filter(e=>e.team!==u.team&&e.st<2&&e!==t),nearE=R=>E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<R),o={proc:1,big:1};
+function btProc(u,t,d){if(typeof synFieldHit==='function')synFieldHit(u,t);const P=u.proc,ch=Math.min(1,4/new Set(P).size),E=BT.U.filter(e=>e.team!==u.team&&e.st<2&&e!==t),nearE=R=>E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<R),o={proc:1,big:1};
  if(P.includes('burn')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.25*ch);t.dotT=4;t.dotC='#ff8a3c'}
  if(P.includes('venom')&&t.st<2){t.dot=Math.max(t.dot||0,u.atk*.18*ch);t.dotT=8;t.dotC='#9be36a'}
  if(P.includes('curse'))t.mark=Math.max(t.mark||0,BT.t+2*ch);
@@ -250,7 +250,7 @@ function treeSvg(sel){const m=me(),C0=TSIZE/2,seal=treeSealed(),t=treeSt(),mast=
  return`<svg style="${TV.zoom?`width:${TSIZE+120}px;height:${TSIZE+120}px;max-width:none`:'width:100%;height:auto'}" viewBox="-60 -60 ${TSIZE+120} ${TSIZE+120}" role="img" aria-label="Skill tree"><defs>${defs}<linearGradient id="mastg" gradientTransform="rotate(45)">${Object.values(ELEM).map((E,i)=>`<stop offset="${(i/7).toFixed(2)}" stop-color="${E[1]}"/>`).join('')}</linearGradient></defs>
   <circle cx="${C0}" cy="${C0}" r="338" fill="none" stroke="#3a2d1c" stroke-width="1"/><circle cx="${C0}" cy="${C0}" r="224" fill="none" stroke="#3a2d1c" stroke-width="1"/><circle cx="${C0}" cy="${C0}" r="124" fill="none" stroke="#3a2d1c" stroke-width="1"/>
   ${s}${syn}${mast?`<circle cx="${C0}" cy="${C0}" r="52" fill="none" stroke="url(#mastg)" stroke-width="7" class="tpulse"/>`:''}<g data-a="tnode" data-x="centre" style="cursor:pointer"><circle cx="${C0}" cy="${C0}" r="40" fill="#3a2d1c" stroke="${mast?'url(#mastg)':'#f2c94c'}" stroke-width="${mast?5:3}"/><text x="${C0}" y="${C0-4}" text-anchor="middle" font-size="22" fill="#f2c94c">✺</text><text x="${C0}" y="${C0+16}" text-anchor="middle" font-size="9.5" fill="#f1e6cc" font-family="Cinzel,serif">${esc((m.sss?.name||'Your gift').slice(0,16))}</text></g>${nodes}${lab}</svg>`}
-const synText=(a,b)=>`${cap(ELEM[a][10])}, and ${ELEM[b][10]}. ${modText(Object.assign({},ELEM[a][8],Object.fromEntries(Object.entries(ELEM[b][8]).map(([k,v])=>[k,v+(ELEM[a][8][k]||0)]))))}.`;
+const synText=(a,b)=>`${typeof synParts==='function'?synParts(a,b)+' ':''}${cap(ELEM[a][10])}, and ${ELEM[b][10]}. ${modText(Object.assign({},ELEM[a][8],Object.fromEntries(Object.entries(ELEM[b][8]).map(([k,v])=>[k,v+(ELEM[a][8][k]||0)]))))}.`;
 SH.tree=function(sh){const p=S.p,pts=treePts(),L=skLoad(),t=treeSt(),n=TNODE[sh.sel],tot=Object.keys(TNODE).length,mast=treeMaster();t.seen=treeEarned();
  let card='<p class="dim">Tap a step on the diagram to read it. Each element has a lesser skill, a greater skill and an ultimate, and each is a choice between a strike and a support. Circles are lasting gifts, and the star at each tip is that element\'s ultimate.</p>';
  const opt=(n,w)=>{const id=n.opts[w],k=SK[id],why=treeWhy(n);return`<div class="topt">${typeof skIcon==='function'?skIcon(id,38):''}<strong>${esc(k.n)}</strong> <small>${w?'support':'strike'}</small><br><small>${esc(k.d)}</small>${treeHas(n.id)?'':b(`Learn · ${n.cost} point${n.cost===1?'':'s'}`,'tree',n.id+'|'+w,'go',why?'disabled':'')}</div>`};
