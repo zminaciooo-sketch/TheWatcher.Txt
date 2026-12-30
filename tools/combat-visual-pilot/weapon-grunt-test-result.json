@@ -1,0 +1,96 @@
+{
+  "result": {
+    "actors": 202,
+    "squads": [
+      10,
+      10
+    ],
+    "kinds": {
+      "inf": 100,
+      "spr": 100
+    },
+    "met": 93,
+    "simulationUnchanged": true,
+    "drawSubmissionMedian": 0.6000000000931323,
+    "drawSubmissionP95": 1.5,
+    "battleTime": 3.6666666666666634,
+    "draws": {
+      "front": 19796,
+      "rear": 19796,
+      "walk": 38499,
+      "idle": 187,
+      "attack": 906,
+      "sword": 19992,
+      "spear": 19600,
+      "swordAttack": 905,
+      "spearAttack": 1
+    }
+  },
+  "gate": {
+    "realRun": true,
+    "simulationUnchanged": true,
+    "enemies": 28,
+    "draws": {
+      "front": 0,
+      "rear": 122,
+      "attack": 0,
+      "walk": 122
+    },
+    "gruntDraws": 3176,
+    "weapon": "Spear",
+    "view": 581.3776741499454,
+    "time": 1.1333333333333335,
+    "submissionMedian": 0.10000000009313226,
+    "submissionP95": 0.39999999990686774
+  },
+  "attackProof": {
+    "realLine": true,
+    "radius": 170,
+    "angle": -0.7853981633974483,
+    "weapon": "Spear",
+    "near": 29
+  },
+  "fullGate": {
+    "actors": 230,
+    "simulationUnchanged": true,
+    "unpacedSubmissionMedian": 0.6000000000931323,
+    "unpacedSubmissionP95": 70.39999999990687,
+    "pacedSubmissionMedian": 0.8999999999068677,
+    "pacedSubmissionP95": 1.400000000372529,
+    "rafIntervalMedian": 16.699999999999818,
+    "rafIntervalP95": 16.800000000000182
+  },
+  "telegraph": {
+    "count": 3,
+    "unchanged": true,
+    "radius": 92,
+    "kind": "circ",
+    "values": [
+      {
+        "x": 1965.5006181815393,
+        "y": 1174.6158255599998,
+        "r": 92,
+        "t": 1.05
+      },
+      {
+        "x": 2059.47823186965,
+        "y": 1223.399959411403,
+        "r": 92,
+        "t": 1.3
+      },
+      {
+        "x": 2008.2989371141,
+        "y": 1101.9882165491806,
+        "r": 92,
+        "t": 1.55
+      }
+    ]
+  },
+  "errors": [],
+  "limitations": [
+    "Canvas submission only; no physical Android test",
+    "Both diagonal view pairs use horizontal mirroring for the opposite side",
+    "Gate hero + grunt art; other monster/gift/telegraph glyphs unchanged",
+    "Fixed practice camera, not shipped renderer"
+  ]
+}

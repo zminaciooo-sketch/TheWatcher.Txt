@@ -1,0 +1,37 @@
+{
+  "result": {
+    "actors": 202,
+    "squads": [
+      10,
+      10
+    ],
+    "kinds": {
+      "levySword": 50,
+      "levySpear": 50,
+      "knightSword": 50,
+      "knightSpear": 50
+    },
+    "met": 93,
+    "simulationUnchanged": true,
+    "drawSubmissionMedian": 0.8999999999068677,
+    "drawSubmissionP95": 3.3999999999068677,
+    "battleTime": 3.133333333333332,
+    "draws": {
+      "front": 18180,
+      "rear": 18180,
+      "walk": 36000,
+      "idle": 0,
+      "attack": 360,
+      "levySword": 9000,
+      "levySpear": 9000,
+      "knightSword": 9360,
+      "knightSpear": 9000
+    }
+  },
+  "errors": [],
+  "limitations": [
+    "Canvas submission only; no physical Android test",
+    "Generic tier mapping test: not a production culture/look mapping",
+    "Mirrored opposite views; fixed practice camera, not shipped renderer"
+  ]
+}

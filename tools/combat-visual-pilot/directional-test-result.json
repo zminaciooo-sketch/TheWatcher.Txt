@@ -1,0 +1,50 @@
+{
+  "result": {
+    "actors": 202,
+    "squads": [
+      10,
+      10
+    ],
+    "met": 94,
+    "simulationUnchanged": true,
+    "drawSubmissionMedian": 1,
+    "drawSubmissionP95": 1.7000000001862645,
+    "battleTime": 3.166666666666665,
+    "draws": {
+      "front": 18180,
+      "rear": 18180,
+      "walk": 35820,
+      "idle": 0,
+      "attack": 540
+    }
+  },
+  "gate": {
+    "realRun": true,
+    "simulationUnchanged": true,
+    "enemies": 7,
+    "draws": {
+      "front": 0,
+      "rear": 122,
+      "attack": 0,
+      "walk": 122
+    },
+    "view": 581.3776741499454,
+    "time": 1.1333333333333335,
+    "submissionMedian": 0,
+    "submissionP95": 0.10000000009313226
+  },
+  "attackProof": {
+    "realArc": true,
+    "radius": 112,
+    "angle": -0.7853981633974483,
+    "weapon": "Longsword",
+    "near": 9
+  },
+  "errors": [],
+  "limitations": [
+    "Canvas submission only; no physical Android test",
+    "Both diagonal view pairs use horizontal mirroring for the opposite side",
+    "Gate hero art only; original monster/gift/telegraph glyphs unchanged",
+    "Fixed practice camera, not shipped renderer"
+  ]
+}

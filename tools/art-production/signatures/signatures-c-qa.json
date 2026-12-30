@@ -1,0 +1,139 @@
+{
+  "count": 12,
+  "dimension_check": true,
+  "all_unique": true,
+  "icons": [
+    {
+      "id": "watcher",
+      "file": "sig-watcher.png",
+      "sha256": "1b4992df70207bec74af081562c32fb407d6811a4b36d51db9d410f1e33fcd89",
+      "bytes": 84546,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.304
+    },
+    {
+      "id": "aldric",
+      "file": "sig-aldric.png",
+      "sha256": "d7a481fa38f0a14b4dbf16a405a6f2b0dd163d050033c22a0e16dca4349a4e68",
+      "bytes": 73037,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.386
+    },
+    {
+      "id": "ysolde",
+      "file": "sig-ysolde.png",
+      "sha256": "9f16de8f2a868d5b1648862530b755e295022b2e19fc0a393f62ee31917b9fcb",
+      "bytes": 54365,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.177
+    },
+    {
+      "id": "garrick",
+      "file": "sig-garrick.png",
+      "sha256": "2157924ae058123f0717cc1c4d74a092274d57eeea4c84954731c098f8252b38",
+      "bytes": 58597,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.235
+    },
+    {
+      "id": "veyra",
+      "file": "sig-veyra.png",
+      "sha256": "23b5bdb3e9a73e6de190754f72aa5c8b855ad1b8cf680cb3975523c0c404bc48",
+      "bytes": 74014,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.278
+    },
+    {
+      "id": "kael",
+      "file": "sig-kael.png",
+      "sha256": "e83124b1cb37602d1b07ab18b4cfc28535442879b2395af0f7118bee38964f59",
+      "bytes": 50972,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.153
+    },
+    {
+      "id": "hyerin",
+      "file": "sig-hyerin.png",
+      "sha256": "e6f468e968e157da742008213f0ac0a42fddb33c18e8aea081271fac4742e180",
+      "bytes": 80893,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.457
+    },
+    {
+      "id": "rurik",
+      "file": "sig-rurik.png",
+      "sha256": "edf8fd1f2caeef828a0e3a3ee1ce1920c989ac2713748086b431cca842767944",
+      "bytes": 67874,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.311
+    },
+    {
+      "id": "corvin",
+      "file": "sig-corvin.png",
+      "sha256": "060247f2d87eeb36635405518b42e82739f858adc25b873577fc6e90cd854946",
+      "bytes": 69701,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.289
+    },
+    {
+      "id": "jaeho",
+      "file": "sig-jaeho.png",
+      "sha256": "f1491e1902467522a1d358e386802d94584845e19c948c181c407771a114103a",
+      "bytes": 74822,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.367
+    },
+    {
+      "id": "matthias",
+      "file": "sig-matthias.png",
+      "sha256": "ded95ec430c7be898bb81866b9a8b3aa6732e5e7ea1648f8f2f6c714f84a8693",
+      "bytes": 72972,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.29
+    },
+    {
+      "id": "liora",
+      "file": "sig-liora.png",
+      "sha256": "c418ad9ead1de0b9ea6a895c7b0d4fc0bf13f680f356e7486912a02c24e31aa7",
+      "bytes": 57441,
+      "size": [
+        256,
+        256
+      ],
+      "bright_fraction_40px": 0.336
+    }
+  ]
+}
