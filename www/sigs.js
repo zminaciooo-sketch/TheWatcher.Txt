@@ -68,5 +68,14 @@ function sigUse(b){const s=SIG[b.sig];if(!s)return false;const dm=SV.P.mhp*(b.du
  const s0=svStep;svStep=function(dt){s0(dt);if(!SV.on||SV.phase!=='run')return;const Q=SV.sq;if(Q&&Q.length){for(const q of Q)if(SV.t>=q.t){q.done=1;try{q.f()}catch(e){console.warn('sig',e)}}SV.sq=Q.filter(q=>!q.done)}
   if(SV.pullT>0){SV.pullT-=dt;const b=SV.pullB,P=SV.P;if(b&&sgLive(b)){const dx=b.x-P.x,dy=b.y-P.y,d=Math.hypot(dx,dy)||1;if(d>30){P.x+=dx/d*P.sp*.72*dt;P.y+=dy/d*P.sp*.72*dt}}}};
  const o0=svOpen;svOpen=function(run,back){SV.sq=[];SV.pullT=0;return o0(run,back)};
+ /* in a field battle: a leader's every third cast is the signature, in a plainer form than the arena's. One effect per family of pattern */
+ if(typeof btCast==='function'){const SIGF={wall:'area',cross:'area',quake:'area',quake2:'area',rain:'area',mines:'area',volley:'area',cage:'area',spiral:'area',charge3:'rush',blink:'rush',blink2:'rush',pull:'pull',drain:'mend',heart:'mend'};
+  const c0=btCast;btCast=function(u,t){if(u.me||BT.duel||!u.hero)return c0(u,t);if(u.sig===undefined)u.sig=(u.id&&C(u.id)?sigOfChar(C(u.id)):sigOfName(u.name))||'c_any';const g=SIG[u.sig];u.casts=(u.casts||0)+1;if(!g||u.casts%3!==2)return c0(u,t);
+   const E=BT.U.filter(e=>e.st<2&&e.team!==u.team),F=BT.U.filter(e=>e.st<2&&e.team===u.team),fam=SIGF[g[2]]||'area',near=(L,x,y,R)=>L.filter(e=>Math.hypot(e.x-x,e.y-y)<R),col=u.team?'#ff8f6d':'#e6c36a';
+   BT.fx.push({k:'t',x:u.x,y:u.y,t:1.8,s:g[0]});btSay(`${u.name}: ${g[0]}.`);u.sigN=(u.sigN||0)+1;
+   if(fam==='area'){for(const e of near(E,t.x,t.y,64)){btHit(u,e,u.atk*2.2,{col,proc:1});if(!e.boss&&(g[2]==='quake'||g[2]==='quake2'||g[2]==='cage'))e.stun=Math.max(e.stun,.6)}BT.fx.push({k:'r',x:t.x,y:t.y,t:.6,c:col,R:64})}
+   else if(fam==='rush'){u.sh=Math.max(u.sh,2);for(const e of E.sort((a,b)=>Math.hypot(a.x-u.x,a.y-u.y)-Math.hypot(b.x-u.x,b.y-u.y)).slice(0,3)){btHit(u,e,u.atk*3,{col,proc:1});BT.fx.push({k:'r',x:e.x,y:e.y,t:.35,c:col,R:14})}}
+   else if(fam==='pull'){for(const e of near(E,u.x,u.y,90)){if(e.boss)continue;const d=Math.hypot(e.x-u.x,e.y-u.y)||1;e.x+=(u.x-e.x)/d*14;e.y+=(u.y-e.y)/d*14;e.stun=Math.max(e.stun,.8);btHit(u,e,u.atk*1.2,{col,proc:1})}BT.fx.push({k:'r',x:u.x,y:u.y,t:.6,c:col,R:90})}
+   else{u.hp=Math.min(u.mhp,u.hp+u.mhp*.25);for(const a of near(F,u.x,u.y,70))if(a!==u)a.hp=Math.min(a.mhp,a.hp+a.mhp*.15);BT.fx.push({k:'r',x:u.x,y:u.y,t:.6,c:'#7fd6a0',R:70})}}}
  /* on a person's page */
  if(typeof SH!=='undefined'&&SH.char){const c0=SH.char;SH.char=function(s){const r=c0(s),c=C(s.id);if(!c||c===me()||c.age<16||!r||typeof r[1]!=='string')return r;const gid=sigOfChar(c),g=SIG[gid];if(g)r[1]+=`<p class="dim sig" style="display:flex;gap:10px;align-items:center">${sigIcon(gid,44)}<span><strong style="color:var(--gold)">${esc(g[0])}</strong>, ${c.cid&&SIG_CAST.includes(c.cid)?'a skill nobody else has':'a skill of that calling'}. ${esc(g[1])}</span></p>`;return r}}}

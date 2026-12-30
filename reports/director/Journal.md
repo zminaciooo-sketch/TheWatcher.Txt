@@ -22,6 +22,25 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 30, 30 December 2026: the reserve elsewhere, leaders' signatures on the field
+
+**The reserve, measured where I had not.**
+- Hundred a side, attacking a bold captain: no reserve 7 of 16; sent in at 3 seconds 12, 12 seconds 13, 20 seconds 11, 28 seconds 0.
+- Skirmishing against a careful captain: 8 of 12 without, 12 of 12 with.
+- Attacking a slippery captain: 11 of 12 either way. Holding against a bold one: 12 of 12 either way.
+- Forty a side: at first the reserve lost every time (0 of 12), because small battles are over before twenty seconds of tiring have passed. I scaled the clock to the size of the battle. Then 5 of 12 without and 4 of 12 with. So in small battles it neither helps nor hurts.
+- I lowered its strength a little, because at full strength a well-timed reserve was close to always right.
+
+**What that means.** In a big battle a reserve sent in during the right ten seconds is a real gain; sent in late it loses the battle. In a small battle it does nothing much. That seems right: the owner asked for it as a tool of big battles.
+
+**Leaders' signatures in field battles.** Every leader except you now uses their signature on the field, on every third cast, in a plain form: a blast, a rush at three enemies, a pull, or a mending. It is named on screen when it happens. No new drawing.
+
+**The illustrated combat.** I played a hundred a side with the art worker's new look switched on: no errors, smooth in the headless browser, squads and reserve work. My squad badges cover a lot of their figures; I have asked them in the handoff what they want.
+
+**Doubts.** The win counts are twelve to sixteen battles each, and between two runs of the same thing I have seen 4 of 12 and 10 of 12. Treat single lines as rough. Signature effects on the field are not balanced against anything; they are sized like the casts leaders already had.
+
+**Not done.** Signature picture in the gate and duel warning. Towns.
+
 ## Cycle 29, 30 December 2026: the reserve becomes a question of when
 
 **Why.** Last cycle ended with the reserve never helping. I had set myself two tries at "room to fight" (only so many can strike one soldier at once) before giving that up.
