@@ -41,6 +41,8 @@ function mkHost(c,n,q){const L=[],base=CULT[c]?CULT[c][1]:c,walk=id=>{let t=TR[i
 function mkBand(kind,n,q){const L=[],P={forest:['b1','b1','b2','b2','b3c'],peak:['b1','b2m','b2m','b3c'],sea:['b1','b3','b3','b2'],looter:['b1'],gate:['m1','m1','m2','m3','m4','m5']}[kind]||['b1'];
  for(let i=0;i<n;i++){const k=kind==='gate'?P[clamp(Math.floor(rnd()*rnd()*6+q*3),0,5)]:rnd()<q*.18?'b4':pick(P.slice(0,2+Math.round(q*(P.length-2))));stAdd(L,k,1)}return L}
 /* ---------- the player's company ---------- */
+/* days until the next payday, and whether the purse covers it (cycle 82: the wage was shown, its day and a warning were not) */
+const payIn=()=>WEEK-(Math.floor(S.camp.d)%WEEK),payShort=()=>!!(S.p&&S.p.tr&&S.p.tr.length&&me()&&me().gold<weekWage());
 function coInit(){const p=S.p;if(!p)return;p.tr=p.tr||[];p.pris=p.pris||[];p.food=p.food??8;p.mor=p.mor??60;p.fh=p.fh||{};p.won=p.won||0}
 const troopN=()=>S.p?stN(S.p.tr)+S.p.party.length:0,
  partyCap=()=>{const p=S.p,m=me();return 12+p.tier*12+rankI(power(m))*3+Math.min(40,Math.floor(m.fame/12))+(hasCls('warlord')?10*clsK():0)+(p.boons.party?10:0)+(isLeader(m)?10:0)+(typeof treeCap==='function'?treeCap():0)},

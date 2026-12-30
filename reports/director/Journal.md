@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 82, 30 December 2026: after the first win, and the wage that bit without warning
+
+The automatic runs for the last version (5486b73) were green. One run for the version before it (7d701b9, on main) still shows as running after twenty minutes; the same code passed on my branch and the later version passed on both, so I take it as stuck, not failed.
+
+**The Company page after a first win** (four militia, two wounded, one ready for promotion, two prisoners, 220 gold). I read the page and looked at it.
+- **Promotion: clear.** "Promote 1 to Pikeman, 45 gold each" and "Promote 1 to Outrider, 45 gold each", as buttons on the soldier's own row.
+- **Prisoners: clear enough.** "2 Looters. A ransom broker in any tavern will buy them." It does not say for how much.
+- **Wages: the sum was shown, the day was not.** "Wages 12/week" and nothing about when. When the week turned and the purse was short, the first the player heard was "You cannot make the wages. Men leave, and the rest are counting what they are owed", with soldiers already gone and morale down 18.
+
+**Fixed.**
+- The Company page now says "Wages 12, due in 2d".
+- When the purse will not cover the next payday the chip turns red and a line says so: "You have 6 gold and 12 is owed in 2 days. Unpaid soldiers leave and the rest lose heart. A job, a ransom or a dismissal would cover it."
+- On the map, in the last three days before a payday you cannot meet, a red "Wages 12 in 2d" chip joins the top bar. I looked at the picture.
+
+**Doubts.**
+- With the red wage chip on the bar, the Morale chip is pushed out of sight at phone width (morale still shows in the left column). It only happens while the warning shows.
+- The ransom value of prisoners is still not shown on the Company page.
+
+**Not done.** The four cards I did not measure sideways last cycle (gate entry, tower, death, a duel's reason).
+
 ## Cycle 81, 30 December 2026: every card held sideways
 
 The automatic runs for the last version (7d701b9) were green on my branch and for Android; the run on main was still going when I looked.

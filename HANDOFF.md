@@ -356,3 +356,9 @@ The scene card (`ui.js`, `p.scene` branch) has class `card scn`. `index.html` en
 
 `index.html`, end of the style block: under `@media(max-height:430px)` every `.modal .card` gets tighter padding, heading and answers, and `.modal .card>.scene` (the banner from `sceneArt`) is 52 px high instead of 118. `.modal .card::after` is a sticky fade at the lower edge. **Dot:** on a landscape phone a meeting's banner now shows as a strip (the middle band of the picture); upright it is unchanged. If a banner's subject sits high or low in the frame it will be cropped out there; `background-position` per key would fix that if needed.
 
+### Wages have a day and a warning (cycle 82)
+
+- `payIn()` and `payShort()` (`troops.js`, above `coInit`): days to the next payday (`WEEK-(floor(day)%WEEK)`) and whether gold is under `weekWage()`.
+- `SH.company` (`town.js`): the Wages chip reads "N, due in Kd" and turns `warn`; a red line above the help text when short.
+- `mapview.js` top bar: a `chip warn` "Wages N in Kd" when short and the payday is within three days. It pushes the Morale chip off at 800 wide.
+
