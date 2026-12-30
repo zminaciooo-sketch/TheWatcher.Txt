@@ -516,3 +516,7 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `town.js`: `sackN()`, `sackTake(share)`; pay-off takes half the sacks, a road defeat all; cards and results say so. `ui.js` pack gear tab lists sacks.
 - `smoke.js` opening check: if `busy()` before `A.first()`, it prints what was on top and clears it (one CI failure on the branch for db7fcb5; main passed).
 
+### Cycle 121
+
+- `town.js` "Left for dead": company lines only when there was a company. Scratch harness `lib.js` now exports `top()` and `pressCard(i)`.
+

@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 121, 30 December 2026: the merchant's road, walked for real
+
+All automatic runs for the last version (673c428) were green, on main and on my branch. Neither log printed the new "something was waiting on top" line, so the cause of the earlier single failure is still unknown.
+
+**What I did.** A lone hero with 100 gold walked between two towns on the real map clock, buying sacks at each end and selling at the other. Every card that came up was read on top and answered as a careful merchant would. Three worlds, fifteen journeys, about 45 days.
+
+**What happened.**
+
+| World | Journeys | Bandit meetings | Outcome |
+|---|---|---|---|
+| 1 | 3 | 0 | 100 gold became 343 |
+| 2 | 6 | 1 (slipped away at 50%) | 100 became 304 |
+| 3 | 6 | 3 (slip at 50%: failed, failed, worked) | lost both sacks on the first failure, health down to 12, ended with 16 gold |
+
+- A journey takes 2 to 4 days. Meetings: 4 in 15 journeys.
+- The card, word for word: "Forest Bandits. They have run you down. 1 Bandit Chief, 2 Forest Bandits, 7 Looters. They would crush you." Options: "Attack", "Pay them off: 19 gold for the road, and they take 2 of your 3 sacks", "Ride away: Your horses are fresher", "Talk your way out: Charm against 10 of them: 22%…", "Slip away in the dark: Agility: 50%…".
+- A failed slip became a battle the lone hero lost: "Left for dead… Gold -7 · 2 sacks of goods taken". The new lines read correctly.
+- With 100 gold the merchant could buy only 2 or 3 sacks at first, not the 4 they can carry.
+
+**So the road is a real but bearable risk**: two worlds made money, one was ruined by a single bad roll and never recovered (too poor to buy, too hurt to fight). That feels right for trade, and the card tells the player what is at stake before they choose.
+
+**A gap in my test.** The card also offered "Ride away: Your horses are fresher" every time. My script did not take it. If that always works when offered, a careful player loses nothing, and the risk above is overstated. Untested.
+
+**Fixed.** A hero with no company was told "Half the company lost" and "Those of the company who could run have run". Those words now appear only when there was a company.
+
+**Still owed.** A gate with six companions. The "Ride away" option: when is it offered and does it ever fail.
+
 ## Cycle 120, 30 December 2026: sacks can be lost on the road; one automatic run failed
 
 **An automatic run failed** for the last version on my branch (the same version passed on main and built for Android). Two checks about the first morning failed together: tapping the "someone asked" line on the map did not open the gate. The log showed why: something else was waiting on top in that world, and the game rightly ignores the map while it is. That is chance in the world the test drew, not a fault in the game. The test now clears whatever is on top before tapping, and prints what it was, so the next time it happens I learn what it is. I have not reproduced it here.
