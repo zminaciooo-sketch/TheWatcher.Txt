@@ -77,7 +77,7 @@ function aiDay(p){const cp=S.camp,pp=cp.pp,M=S.me&&!pp.in&&!cp.enc;
   if(p.in){if(stN(p.tr)<want)for(const x of mkHost(cultOf(f),Math.min(3,want-stN(p.tr)),lordQ(c)))stAdd(p.tr,x.id,x.n);for(const x of p.tr)x.w=0}
   if(p.sg)return;if(p.rest>0){p.rest--;return}
   const foe=p.in?null:nearFoe(p,30),ps=pStr(p);
-  if(M&&hostile(p)&&!p.in&&dist(p,pp)<32&&visibleToFoe(p)){const ms=myStr();if(ps>ms*1.15){p.chase='me';p.goal=null;return}if(ms>ps*1.4&&dist(p,pp)<20){p.chase=null;return flee(p,pp)}}
+  if(M&&hostile(p)&&!p.in&&dist(p,pp)<32&&visibleToFoe(p)){const fr=fightRate(p);if(fr<.87){p.chase='me';p.goal=null;return}if(fr>1.3&&dist(p,pp)<20){p.chase=null;return flee(p,pp)}}
   if(p.chase==='me'&&(!M||dist(p,pp)>44||!hostile(p)))p.chase=null;
   if(foe&&p.chase!=='me'){const fs=pStr(foe);if(ps>fs*1.15){p.chase=foe.id;return}if(fs>ps*1.3){p.chase=null;return flee(p,foe)}}
   if(p.chase)return;const e=F(f.war);
@@ -85,7 +85,7 @@ function aiDay(p){const cp=S.camp,pp=cp.pp,M=S.me&&!pp.in&&!cp.enc;
   if(p.goal?.k==='siege')p.goal=null;
   if(!p.path||!p.path.length){if(stN(p.tr)<want*.55){const s=homeSite(f);if(s&&p.in!==s.id)return pGoSite(p,s,'visit');return}const own=campSites().filter(s=>siteOwner(s)===f.id&&s.kind!=='tower'&&s.id!==p.in);if(own.length)pGoSite(p,pick(own),'visit')}}
  else if(p.k==='bandit'||p.k==='mon'){if(!p.tr.length)return delParty(p);const ps=pStr(p);
-  if(M&&dist(p,pp)<30&&visibleToFoe(p)){const ms=myStr();if(ps>ms*1.05){p.chase='me';return}if(ms>ps*1.5&&dist(p,pp)<18&&p.k==='bandit'){p.chase=null;return flee(p,pp)}}
+  if(M&&dist(p,pp)<30&&visibleToFoe(p)){const fr=fightRate(p);if(fr<.92){p.chase='me';return}if(fr>1.4&&dist(p,pp)<18&&p.k==='bandit'){p.chase=null;return flee(p,pp)}}
   if(p.chase==='me'&&(!M||dist(p,pp)>40))p.chase=null;if(p.chase)return;
   if(!p.path||!p.path.length){const[hx,hy]=p.home||[p.x,p.y],x=hx+ri(-30,30),y=hy+ri(-26,26);if(isLand(x,y))pGo(p,x,y)}}
  else if(p.k==='caravan'){if(p.rest>0){p.rest--;return}if(p.in){const T=campSites().filter(s=>s.kind==='town'&&s.id!==p.in&&!facAt(p.fac,siteOwner(s)));if(!T.length)return;const g=S.regions[site(p.in).reg];g.w=clamp(g.w+1,5,100);pGoSite(p,pick(T),'visit')}}
@@ -116,10 +116,10 @@ function siteDay(s){const cp=S.camp,st=sst(s.id),g=S.regions[s.reg];
  else{say(`The ${F(own).name} holds ${s.n} against the ${fa.name}.`,2,[F(own).leader],'war');st.siege=null;st.gar=Math.max(6,Math.round(st.gar*.7));for(const p of att){stLose(p.tr,.4);p.sg=null;p.goal=null;const h=homeSite(fa);if(h)pGoSite(p,h,'visit');if(cp.wars[fa.id])cp.wars[fa.id].tgt=null}}}
 /* a company with nothing its own size to fight is a parade. Once a week, if you lead twelve or more and no band on the map is at least
    half your size, one of the bands out of your sight gathers others to it and becomes a warband of about your strength */
-function warband(){const cp=S.camp,p=S.p;if(!p||!S.me||cp.d%7!==3)return null;const mine=stN(p.tr);if(mine<12)return null;const B=parties().filter(q=>q.k==='bandit');const ms=myStr();if(B.some(q=>pStr(q)>=ms*.5))return null;
- const q=pick(B.filter(q=>Math.hypot(q.x-cp.pp.x,q.y-cp.pp.y)>45));if(!q)return null;const want=ms*(.6+rnd()*.35),qq=clamp((p.tier-1)*.22+rnd()*.3,0,1);let g=0;
- while(pStr(q)<want&&stN(q.tr)<90&&g++<60)for(const x of mkBand(q.bk||'forest',3,qq))stAdd(q.tr,x.id,x.n);q.war=1;q.name=String(q.name).replace(/ warband$/,'')+' warband';q.gold=Math.round(stN(q.tr)*(10+qq*20));
- if(typeof note==='function')note(`Word on the road: the ${q.name.toLowerCase()} are gathering, ${stN(q.tr)} strong.`,'bad');return q}
+function warband(){const cp=S.camp,p=S.p;if(!p||!S.me||cp.d%7!==3)return null;const mine=stN(p.tr);if(mine<12)return null;const B=parties().filter(q=>q.k==='bandit');const ms=myFight();if(B.some(q=>pFight(q)>=ms*.5))return null;
+ const q=pick(B.filter(q=>Math.hypot(q.x-cp.pp.x,q.y-cp.pp.y)>45));if(!q)return null;const want=ms*(.65+rnd()*.3),qq=clamp((p.tier-1)*.22+rnd()*.3,0,1);let g=0;
+ while(pFight(q)<want&&stN(q.tr)<90&&g++<60)for(const x of mkBand(q.bk||'forest',3,qq))stAdd(q.tr,x.id,x.n);q.war=1;q.name=String(q.name).replace(/ warband$/,'')+' warband';q.gold=Math.round(stN(q.tr)*(10+qq*20));
+ if(typeof UI!=='undefined')UI.toast(`A warband is gathering: ${stN(q.tr)} strong`);if(typeof note==='function')note(`Word on the road: the ${q.name.toLowerCase()} are gathering, ${stN(q.tr)} strong.`,'bad');return q}
 /* ---------- time ---------- */
 function campDaily(){const cp=S.camp;cp.d++;ensureLords();
  const R=parties().filter(p=>p.k==='bandit'||p.k==='mon').length;if(R<8+Math.round(S.threat/20)&&rnd()<.5)spawnRover();if(parties().filter(p=>p.k==='caravan').length<3&&rnd()<.3)spawnCaravan();warband();

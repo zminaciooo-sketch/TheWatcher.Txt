@@ -31,6 +31,36 @@ Then Menu, Play log, Copy, and send it.
 - The people in towns are names, not people.
 - I cannot test saves as files on a phone.
 
+## Cycle 39, 30 December 2026: odds you can believe, and a defeat that is not the end
+
+**Why.** Last cycle showed the game calling a fight even that was lost ten times in ten. The player decides whether to fight on that one sentence.
+
+**What was wrong.** The old rating counted a soldier by rank alone: a rank-4 sergeant as seven and a half recruits, a spearman the same as a swordsman. From what a soldier really has on the field (health, blow, armour, how often he strikes) and the fact that numbers count twice in a melee, a sergeant is worth about three and a half recruits and a spearman three quarters of a swordsman.
+
+**What changed.**
+- A new rating built from those field numbers, with the leader counted as half a soldier of their own strength. It decides the sentence on the encounter card, whether a band chases you or runs, and how big a warband gathers. The world's own wars between lords still use the old one; I did not touch them.
+- The words: above 1.5 "no match for you", above 1.15 "you have the edge", 0.9 to 1.15 "an even fight, and either side could lose most of its people", above 0.7 "they have the edge", below "they would crush you".
+- After a defeat, four in ten of those who would have been dead have only scattered; they come back three to six days later, half of them hurt. Not after a victory, not in a siege.
+- A notice on screen when a warband gathers.
+
+**Measured.** Fourteen kinds of fight, twelve each, shield wall, real field battles.
+
+| what the game said | old rating, share won | new rating, share won |
+|---|---|---|
+| clearly weaker (below 0.9) | 0.85: 1 in 12; 0.89: 0; 0.92: 0 | 0.75, 0.81, 0.88: 0 in 36; 0.91: 4 in 12 |
+| even (0.95 to 1.1) | 1.04: 4 in 12; 1.08: 0 | six fights from 0.95 to 1.07: 37 of 72, about half |
+| has the edge and above | 1.23: 11; 1.29: 6; 1.37: 5; 1.4: 3; 1.77: 10; 1.87: 10 of 12 | 1.19: 9; 1.24: 11; 1.27: 12; 1.39: 9 of 12 |
+
+So "even" now means about a coin flip, and before it meant losing. It is still not exact: one fight rated 1.39 was won 9 times in 12, and the same match-up gave 10 of 12 one run and 3 of 12 the next when bows were involved, which twelve battles cannot settle.
+
+On a clear defeat of forty soldiers, about 29 fell; of those about 9 now come back.
+
+**Doubts.** Fitted with a shield wall against wild bands only; lords' armies, with a real captain and cavalry, are untested against this rating. Bows are a guess (15 percent above their melee worth). Stragglers beyond what your company may hold are lost.
+
+**What to try.** Read the sentence on an encounter, fight it, and say whether it told you the truth.
+
+**Not done.** The same check against lords' armies. Whether the world's own wars should use the new rating.
+
 ## Cycle 38, 30 December 2026: what was the player's fault and what was the game's
 
 I taught the self-player to promote soldiers, to train with spare actions, and to take fights the game rates as about even. Eight more lives of two years each, real actions only.

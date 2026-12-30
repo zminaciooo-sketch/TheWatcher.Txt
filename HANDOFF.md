@@ -844,3 +844,9 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - Known and open: the rating (`myStr()/pStr()`) is still generous to the player; break-even is nearer 1.2 than 1.0.
 - Smoke: one check for the warband.
 
+### The fight rating; stragglers (cycle 39)
+
+- `www/town.js` (end of file): `fightQ(id,team,mul)` (square root of health times blow over strike interval and armour, from `soldier()`; bows and mages x1.15), `heroQ(unit)` (half of the same), `myFight()`, `pFight(party)`, `fightRate(party)` (1.0 is a coin flip; calamities fall back to `myStr/pStr`). Used by the encounter card (`oddsText`, new thresholds 1.5 / 1.15 / .9 / .7), the chase and flee rules against the player in `camp.js`, and `warband()`. `stStr`, `pStr`, `myStr` are unchanged and still drive lords' wars, sieges and skills.
+- Stragglers: a wrapper round `coLosses` (when `BT.res` is a defeat, not fled, not a siege) moves 40% of the dead into `S.p.strag={d,L:{id:n}}`; a wrapper round `campDaily` returns them on day `d` (3 to 6 days on), half wounded, up to `partyCap()`.
+- Smoke: two checks (odds, stragglers).
+
