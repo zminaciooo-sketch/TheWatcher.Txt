@@ -239,3 +239,14 @@ Mirror results after (12 battles a cell; cells swing by about 3): bold captain: 
 - The card after both: "even" 32 of 48, "edge" 42 of 48, "no match" 40 of 44. "Even" is above the 40-60% band; `fightQ` NOT refitted yet because the error is lord by lord (next job).
 - Known: the synergy meter (`#btsyn`) is hidden behind the announcement banner while a message shows.
 
+### The odds card weighs the leader by his role, and mages for more (cycle 65)
+
+`town.js`, rating only; no fight changed.
+- `HERO_W(role)`: caster 3.5, archer 2.3, healer 2.2, striker 1.25, tank .65, used by `heroQ`. Before: caster 3.5, archer 1.5, all others 1. Measured on 28 lords rated even: tank lords were won 4 in 4 nearly always, the others 2 lords in 9.
+- `fightQ`: a mage counts three times its plain sum (splash was not seen). Hosts half mages had beaten companies rated 1.4.
+- `pFight` returns `s*1.06`.
+- Four test runs after the role weights (random worlds, real lords, opening plan): even 148 of 244 (61%), edge 228 of 244 (93%), no match 144 of 144. Run to run "even" swung from 50% to 73%, so do not refit on one run of 60 battles.
+- Test harness: scratch `card65.js '[lord indices]'` prints per lord: rating, wins, name, temper, host by kind, role, power.
+- A lord rated even is usually won 4 of 4 or 0 of 4: battles are steep, and the rating is good to about 15%.
+- Not checked: the synergy meter against the banner (the screenshot I had was from before the meter moved).
+

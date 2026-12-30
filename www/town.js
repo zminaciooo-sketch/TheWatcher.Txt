@@ -259,11 +259,13 @@ for(const k of['act','quest','soc','sss'])if(A[k]){const f0=A[k];A[k]=function(x
    by the rule beside heroQ below.
    About 1.05 is a coin flip, 1.2 a clear win, 0.9 a clear loss. It is what the encounter card says, what makes a band chase you or run,
    and what sizes a warband. The world's own wars still use the old one */
-const FQ={},fightQ=(id,team,mul)=>{const k=id+'|'+team+'|'+mul.toFixed(3);if(FQ[k])return FQ[k];const u=soldier(id,team,mul);/* cycle 49: refitted with your side fighting actively; the .85 came from tests where your line stood still */return FQ[k]=Math.pow(u.mhp*u.atk/(u.iv*(1-u.def)),.65)*(u.type==='cav'?.8:1)},
+const FQ={},fightQ=(id,team,mul)=>{const k=id+'|'+team+'|'+mul.toFixed(3);if(FQ[k])return FQ[k];const u=soldier(id,team,mul);/* cycle 49: refitted with your side fighting actively; the .85 came from tests where your line stood still */return FQ[k]=Math.pow(u.mhp*u.atk/(u.iv*(1-u.def)),.65)*(u.type==='cav'?.8:u.type==='mag'?3:1)},/* cycle 65: mages strike several at once, which the sum above does not see; hosts that were half mages beat companies rated 1.4 against them */
  /* cycle 47: fitted to 176 kinds of fight against a lord with and without a host, your side fighting actively: a leader's worth grows much more slowly than their power */
- heroQ=u=>(heroField(u),Math.pow(u.mhp*u.atk/((u.iv||1.4)*(1-(u.def||0))),.55)*3.6*(u.role==='caster'?3.5:u.role==='archer'?1.5:1));
+ /* cycle 65: by the leader's part in a fight. Measured on 28 lords rated even: tank leaders were won 4 in 4 almost always, the others seldom */
+ HERO_W=r=>({caster:3.5,archer:2.3,healer:2.2,striker:1.25,tank:.65})[r]||1,
+ heroQ=u=>(heroField(u),Math.pow(u.mhp*u.atk/((u.iv||1.4)*(1-(u.def||0))),.55)*3.6*HERO_W(u.role));
 function myFight(){const p=S.p,m=me(),mul=leadMul()*eraMul();let s=0;for(const x of p.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,0,mul);const H=myUnits();H.forEach((u,i)=>s+=heroQ(u)*(i?1:clamp(m.hp/m.mhp,.2,1)));return s+Math.min(p.shades||0,2000)*.4}
-function pFight(q){const mul=foeMul();let s=0;for(const x of q.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,1,mul);const c=q.lead&&C(q.lead);if(c&&c.alive)s+=heroQ(heroUnit(c,1));return s}
+function pFight(q){const mul=foeMul();let s=0;for(const x of q.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,1,mul);const c=q.lead&&C(q.lead);if(c&&c.alive)s+=heroQ(heroUnit(c,1));return s*1.06/* cycle 65: after the opening plan was mended, fights rated even were won two times in three */}
 function fightRate(q){if(!q||q.k==='cal')return myStr()/Math.max(1,pStr(q));return myFight()/Math.max(1,pFight(q))}
 /* a beaten company is not all dead: of those who would have been lost in a defeat, some scatter and find their way back within the week */
 {const c0=coLosses;coLosses=function(lost,share){const p=S.p,beaten=BT.res&&!BT.res.win&&!BT.res.fled&&!BT.wall,before=beaten?p.tr.map(x=>[x.id,x.n]):null,r=c0(lost,share);

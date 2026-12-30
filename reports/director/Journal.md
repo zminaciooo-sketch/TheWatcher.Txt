@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 65, 30 December 2026: the odds card, lord by lord
+
+The automatic runs for the last version (2e90c84) were green, play test and Android. Only the rating changed this cycle; no fight did.
+
+**What I found.** I fought 28 lords at a rating of "even", four to six battles each. Almost every lord was either always beaten or never beaten. What separated them was the leader's own part in a fight:
+- lords who are tanks: nine of them, eight beaten every time;
+- strikers, casters, archers, healers: nine of them, two beaten.
+The card had counted a leader by health and blow alone, which flatters a tank and misses a healer entirely. It also undercounted mages, who hit several soldiers at once: a host that was half mages beat companies the card called "you have the edge", four times in four.
+
+**What changed.** The leader's weight in the rating now depends on his role, mages count three times their plain sum, and enemy hosts count 6% more overall.
+
+**Measured** (four runs after the role weights, each in a fresh random world):
+
+| The card said | Before this cycle | After |
+|---|---|---|
+| "An even fight" | 32 of 48 (67%) | 148 of 244 (61%) |
+| "You have the edge" | 42 of 48 (88%) | 228 of 244 (93%) |
+| "No match for you" | 40 of 44 (91%) | 144 of 144 |
+
+**Doubts.**
+- "Even" is still a little kind at 61%, just outside my own 40 to 60%. Single runs of about sixty battles ranged from 50% to 73% with the same numbers, so I stopped adjusting: I had begun to chase noise (I moved the tank weight three times).
+- A lord rated even is still usually all-or-nothing. Battles are steep: a rating good to about 15% decides them. The card cannot do better without the fights becoming less steep, which is a different question.
+- All of this is on the opening plan. A player who holds a wall against a bold lord does better than the card says.
+- I did not check the synergy meter against the message banner; the screenshot I looked at last cycle was an old one, taken before the meter moved.
+
+**Not done.** The bold-captain balance; the meter.
+
 ## Cycle 64, 30 December 2026: slippery captains, and spears worth their price
 
 The automatic runs for the last version (b59de56) were green, play test and Android.
