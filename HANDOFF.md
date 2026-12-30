@@ -362,3 +362,9 @@ The scene card (`ui.js`, `p.scene` branch) has class `card scn`. `index.html` en
 - `SH.company` (`town.js`): the Wages chip reads "N, due in Kd" and turns `warn`; a red line above the help text when short.
 - `mapview.js` top bar: a `chip warn` "Wages N in Kd" when short and the payday is within three days. It pushes the Morale chip off at 800 wide.
 
+### A pinned action row on short screens (cycle 84)
+
+Wrap a page's main action in `<div class="pin">…</div>` and, under `@media(max-height:430px)`, it sticks to the bottom of the sheet with the page's background (`index.html`). Used by the gate page (`surv.js`, "Step through" / "Not today"). Use it only where a page has one main action.
+
+Smoke: the check "your own squad does not reach the enemy before your foot" now tolerates the hero being nearest for up to 15% of the approach (enemy horse riding at the hero), and prints its figures when it fails.
+

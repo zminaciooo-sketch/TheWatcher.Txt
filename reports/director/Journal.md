@@ -32,6 +32,18 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 84, 30 December 2026: Step through, in sight
+
+**A failed run first.** For the last version the automatic play test passed on main and failed on my branch, same code. The failing check was mine from cycle 61: "your own squad does not reach the enemy before your foot". It failed the whole check if the hero was nearer the enemy than the foot at any single moment, and now and then the enemy's horse rides straight at the hero in the last second, which is their doing. The check now allows that and still fails if the hero leads the advance. This is the third chance-dependent check found by a failed run; three clean runs in a row in cycle 76 did not find it.
+
+**The gate's page.** On a phone held sideways the first gate's page showed its picture, its description and the start of the family's message, and the button that matters, "Step through", was a scroll below. On short screens "Step through" and "Not today" are now pinned side by side at the bottom of the page, with the rest scrolling behind them. I looked at the picture. Upright phones are unchanged.
+
+**Doubts.**
+- Only the gate page has a pinned row. Other full pages with one main action below the fold may exist; I have not swept them.
+- With the buttons pinned, the family's message and the "about 6 minutes, an even fight" line are now what sits half-hidden. A player who does not scroll will step through without reading them.
+
+**Not done.** Money for companies of 20, 40 and 80; the tower card and a duel's reason card held sideways.
+
 ## Cycle 83, 30 December 2026: a careful beginner's purse
 
 All automatic runs for the last version (98e1b5d) were green.
