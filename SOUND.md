@@ -11,14 +11,14 @@ That rewrites `www/snd/manifest.json`, the list the game reads to know which slo
 builds run it automatically, and the offline cache picks the files up from the same list, so pushing the clips is enough.
 
 This file is the map: which slots exist, where each is fired from, and what plays today when the slot is empty.
-Sound effects are Dot's (direction D-24). The loader is `www/sound.js`; nothing in it touches play, saves or music.
+Sound effects are Dot's (direction D-24). The single loader is `www/sound.js` (Dot production mixer merged with the director slot contract); nothing in it touches play, saves or music.
 
 ## How a slot is answered
 
 The game asks for a sound by name, for example `sfx('wpn.bow.shot')`.
 
-1. If `www/snd/wpn.bow.shot.ogg` exists, it plays. Variants are picked at random: `wpn.bow.shot-2.ogg`, `wpn.bow.shot-3.ogg`.
-2. If not, the same question is asked one level up: `wpn.bow`, then `wpn`. So one file named `wpn.ogg` covers every weapon until finer ones arrive.
+1. If `www/snd/wpn.bow.shot.ogg` exists, it plays. Variants cycle deterministically: `wpn.bow.shot-2.ogg`, `wpn.bow.shot-3.ogg`.
+2. If not, the same question is asked one level up: `wpn.bow`, then `wpn`. Shared cue aliases also route existing files without duplicating them. So one file named `wpn.ogg` covers every weapon until finer ones arrive.
 3. If no file answers, the old synthesized sound plays (the "Today" column). An empty "Today" means silence.
 
 So: start broad, refine later, and never touch code to add a clip.
@@ -26,8 +26,8 @@ So: start broad, refine later, and never touch code to add a clip.
 ## Files
 
 - Folder `www/snd/`, flat. Name = slot + optional `-2`, `-3` + extension.
-- `.ogg` (Vorbis) preferred; `.mp3`, `.m4a`, `.wav` also load. Mono, 44.1 kHz, under 2 seconds and under 60 KB for one-shots.
-- Peak about -3 dB. The loader plays at 0.8 gain and never more than six clips at once.
+- `.ogg` (Vorbis) preferred; `.mp3`, `.m4a`, `.wav` also load. Mono, 32 kHz for this pack; normally under 1.6 seconds (horn under 2.5 seconds) and under 60 KB.
+- Peak about -3 dB. The loader has mix gains, category caps and a hard 12-voice cap.
 - Record the source and licence of every clip in the table at the bottom of this file.
 
 ## Slots
@@ -51,7 +51,7 @@ So: start broad, refine later, and never touch code to add a clip.
 
 ### Weapons in gates and duels (`www/surv.js`, `svSwing`; one per attack)
 
-Silent today. The slot is `swing.` + the weapon's name in lower case with dashes.
+Originally silent with no files. The slot is `swing.` + the weapon's name in lower case with dashes.
 
 | Slot | Weapon | Today |
 | --- | --- | --- |
@@ -101,25 +101,54 @@ Signature ids are the keys of `SIG` in `www/sigs.js` (for example `corvin`, `c_s
 | `god`, `big`, `death` | great events | god, big, death |
 | `step` | walking | step |
 
-### Reserved, not fired yet
+### Additional / originally reserved slots
 
 Named here so files and code agree when they arrive. Ask the director to add the call, or add it and note it in `HANDOFF.md`.
 
 | Slot | Meant for |
 | --- | --- |
-| `skill.<element>` (`fire`, `frost`, `storm`, `heal`) | the player's own skills in battle and gates |
-| `gate.open`, `gate.close`, `gate.lord` | entering a gate, closing it, the lord appearing |
-| `duel.open` | a duel begins |
-| `voice.<who>` | short non-verbal character sounds |
+| `skill.<element>.<id>` (e.g. `fire.ember`) | now fired by native field/gate skill events; shared eight element aliases |
+| `gate.open`, `gate.close`, `gate.lord` | now fired by native gate entry, closing and lord arrival |
+| `duel.open` | now fired when a native duel begins |
+| `voice.<m or f>.<hurt or effort>` | now fired for known characters; non-verbal shared takes |
 | `amb.<place>` | ambience loops (needs a loop player; not built) |
 | `camp`, `hit.<material>` | camp sounds; blows by armour |
 
 ## Adding a call
 
-`sfx('slot.name')` anywhere. In battles use `btSnd('slot.name', gapSeconds)` and in gates `svSnd('slot.name')`; they respect the headless test player and limit repeats. If the slot is new, add its family to `SND_FALL` in `www/sound.js` with the synthesized sound that should stand in (or `''` for silence), and add a row above.
+`sfx('slot.name')` anywhere. In battles use `btSnd('slot.name', gapSeconds)` and in gates `svSnd('slot.name')`; they respect the headless test player and limit repeats. If the slot is new, add its family to `fallbackMap` in `www/sound.js` with the synthesized sound that should stand in (or `''` for silence), and add a row above.
 
 ## Sources and licences
 
 | File | Source | Licence |
 | --- | --- | --- |
-| (none yet) | | |
+| All 73 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
+
+## Dot production implementation (SFX-1)
+
+The owner assigned Dot sound effects, not background music. Start with public-domain/CC0 sources. Use the existing audio calls and mobile settings; never introduce a second game version or new gameplay rules. For new sound needs, register the actual event in HANDOFF.md and this report. All files are mono, 32 kHz Ogg Vorbis, short one-shots. Do not copy music, recordings from games/films, or a file without an independently checked reuse licence.
+
+## Runtime contract
+- `www/core.js`: `sfx(name, fallback=name, options)` keeps the legacy synthetic fallback. `META.set.sfx` gates effects; music remains independently controlled.
+- `www/sound.js`: sampled cue groups, source-independent variations, native weapon, skill and signature mapping. `WWSound.play` returns true for successfully played or deliberately budget-throttled cues, false for a missing/not-ready cue to enable fallback.
+- `www/snd/provenance.json`: file names, size, duration, SHA-256, exact raw source, author, CC0 licence and transformation layers. There are no external audio requests from the game. Director's `tools/snd-manifest.js` lists the actual audio, and the service worker precaches it separately from artwork.
+- Field actions use `btSnd` to preserve the existing mute and per-cue timing; actual successful gate swings, hits, spells, companions, pickup/footstep, and duel slips use `svSnd` / `svSampleTick` and preserve bot muting. Do not emit from draw methods; the renderer toggle is irrelevant.
+- Initial decode starts on real user interaction or existing call; 4 concurrent loads, bounded decoded memory, maximum 12 simultaneous sample voices, category caps and cooldowns, quiet low-priority troops, priority cues for major player/leader actions. Variation is deterministic and does not draw from simulation RNG. No audio and no voice firing while muted; currently playing sample voices stop immediately when sound is switched off.
+
+## Source provenance
+All used inputs were checked on the primary creator/distributor pages on 30 December 2026:
+- Kenney [RPG Audio](https://kenney.nl/assets/rpg-audio), [Impact Sounds](https://kenney.nl/assets/impact-sounds), [Interface Sounds](https://kenney.nl/assets/interface-sounds), [Digital Audio](https://kenney.nl/assets/digital-audio): CC0. The official asset pages were reachable but old direct ZIP links redirected to HTML; the open-game-sfx-index mirror provides the original OGG files, all retrieved hashes checked against its index, and each actual source hash recorded in the manifest.
+- artisticdude [RPG Sound Pack](https://opengameart.org/content/rpg-sound-pack) and [Battle Sound Effects](https://opengameart.org/content/battle-sound-effects): direct original ZIPs, CC0 option selected.
+- wolfwoot [Male Adventurer RPG](https://opengameart.org/content/voice-clip-pack-male-adventurer-rpg) and cicifyre [Female RPG Voice Starter Pack](https://opengameart.org/content/female-rpg-voice-starter-pack): direct original ZIPs, CC0. Only non-verbal attack and hurt takes, no spoken spells.
+- adharca [war horn](https://freesound.org/people/adharca/sounds/539956/) and hnhnh [fire whoosh](https://freesound.org/people/hnhnh/sounds/244926/): public HQ previews of explicitly CC0 sound effects, not music.
+
+CC0 1.0 allows redistribution and adaptation; credits retained voluntarily and all inputs auditable. See [CC0 legal text](https://creativecommons.org/publicdomain/zero/1.0/legalcode). No fee or subscription.
+
+## Coverage and limits
+- 16 gate weapon names mapped to 12 distinct family sounds (sword, dagger, fan, spear, bow, staff, hammer, crossbow, thrown blade, wand, axe, whip; sling separately for field). Gate attacks play swing/release, not a fake successful impact. Actual hits add a quieter cue. Generic troops use exact roster role/family; a named hero with known matching weapon uses that weapon.
+- 54 active skill IDs routed; eight elemental families distinguish their timbre, shared by rank with gain differences. 54 signature IDs routed to four actual pattern families (area, rush, pull, mend); not 54 bespoke recordings. Existing gate gifts storm/nova, companion shot/blast/ward and actual duel dodge hooks use the same samples.
+- Character effort and hurt have masculine/feminine non-verbal variations; unknown character sex does not guess. Generic creatures have growls and shade/brute variations. UI tap, page, coin, latch, pickup shards, footstep, damage, death, horn, reward and system cues are sampled.
+- Runtime sound library is a first coherent pass, not recorded dialogue, per-character bespoke voice acting, per-signature unique sound design, a town ambience soundtrack, or music. Physical Android listening, loudspeaker intelligibility and final mix still need owner testing.
+
+## Rebuilding and verification
+`tools/sound-production/build.py --source-dir <extracted sources>` derives all compact files; the manifest lists exact archive paths/downloads and hashes. `audit.py` validates encoded levels and formats. `prove.js` plays the actual browser game at landscape phone dimensions, verifies real weapon and signature events, all routes, audio/simulation parity, mute, cap, cache and actual offline decode/playback. See `tools/sound-production/proof.json` and `level-audit.json`. Run the full game smoke suite too.

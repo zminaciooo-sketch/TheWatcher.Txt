@@ -1,0 +1,562 @@
+{
+  "load": {
+    "files": 73,
+    "ready": 73,
+    "pending": 0,
+    "failed": [],
+    "voices": 0,
+    "played": 0,
+    "dropped": 0,
+    "fallback": 0,
+    "maxVoices": 0,
+    "per": {},
+    "slots": {},
+    "errors": 0,
+    "decodedBytes": 6762736
+  },
+  "initial": {
+    "weaponKeys": [
+      "Saber",
+      "Longsword",
+      "Twin Daggers",
+      "Iron Fan",
+      "Spear",
+      "Glaive",
+      "War Bow",
+      "Staff",
+      "War Hammer",
+      "Halberd",
+      "Rapier",
+      "Crossbow",
+      "Throwing Knives",
+      "Wand",
+      "Greataxe",
+      "Chain Whip"
+    ],
+    "skillMap": {
+      "slash": "wind",
+      "ember": "fire",
+      "mend": "div",
+      "iron": "ward",
+      "step": "wind",
+      "drain": "chaos",
+      "mist": "ward",
+      "storm": "light",
+      "memory": "steel",
+      "grave": "steel",
+      "sun": "fire",
+      "tide": "poison",
+      "aegis": "div",
+      "mark": "steel",
+      "whirl": "steel",
+      "exec": "steel",
+      "burn": "fire",
+      "ward": "div",
+      "rally": "steel",
+      "drum": "steel",
+      "volley": "steel",
+      "glory": "steel",
+      "smoke": "poison",
+      "kindle": "fire",
+      "frost": "ice",
+      "rime": "ice",
+      "blizz": "ice",
+      "zero": "ice",
+      "gale": "wind",
+      "tempest": "wind",
+      "chain": "light",
+      "spark": "light",
+      "judg": "light",
+      "miasma": "poison",
+      "hex": "chaos",
+      "frenzy": "chaos",
+      "unmake": "chaos",
+      "smite": "div",
+      "cauter": "fire",
+      "phoenix": "fire",
+      "static": "light",
+      "surge": "light",
+      "veil": "wind",
+      "eye": "wind",
+      "rlance": "div",
+      "wrath": "div",
+      "mirror": "ice",
+      "winter": "ice",
+      "antid": "poison",
+      "plague": "poison",
+      "pact": "chaos",
+      "rebirth": "chaos",
+      "thousand": "steel",
+      "venom": "poison"
+    },
+    "signatureMap": {
+      "portcullis": "sig-area",
+      "antler": "sig-rush",
+      "lastverse": "sig-area",
+      "lightsout": "sig-area",
+      "brine": "sig-area",
+      "toground": "sig-rush",
+      "oathiron": "sig-area",
+      "secondself": "sig-rush",
+      "flies": "sig-mend",
+      "everyeye": "sig-area",
+      "shatter": "sig-area",
+      "planting": "sig-area",
+      "footfall": "sig-area",
+      "undertow": "sig-pull",
+      "breathin": "sig-mend",
+      "oathbound": "sig-rush",
+      "galelost": "sig-area",
+      "bowshadow": "sig-area",
+      "archmage": "sig-area",
+      "castellan": "sig-area",
+      "graveless": "sig-pull",
+      "firstsmith": "sig-area",
+      "oru": "sig-area",
+      "selvane": "sig-rush",
+      "watcher": "sig-mend",
+      "aldric": "sig-area",
+      "ysolde": "sig-rush",
+      "garrick": "sig-rush",
+      "veyra": "sig-area",
+      "kael": "sig-area",
+      "hyerin": "sig-area",
+      "rurik": "sig-rush",
+      "corvin": "sig-rush",
+      "jaeho": "sig-area",
+      "matthias": "sig-area",
+      "liora": "sig-mend",
+      "dorian": "sig-area",
+      "vesna": "sig-pull",
+      "ravenna": "sig-area",
+      "cassian": "sig-area",
+      "lucan": "sig-rush",
+      "bastien": "sig-area",
+      "kestrel": "sig-area",
+      "c_sword": "sig-area",
+      "c_mage": "sig-area",
+      "c_rogue": "sig-rush",
+      "c_priest": "sig-area",
+      "c_monk": "sig-area",
+      "c_hunter": "sig-area",
+      "c_noble": "sig-area",
+      "c_scholar": "sig-area",
+      "c_smith": "sig-area",
+      "c_farmer": "sig-rush",
+      "c_any": "sig-rush"
+    },
+    "gender": "m"
+  },
+  "direct": {
+    "weapons": [
+      {
+        "name": "Saber",
+        "route": "sword-swing",
+        "expected": "sword-swing"
+      },
+      {
+        "name": "Longsword",
+        "route": "sword-swing",
+        "expected": "sword-swing"
+      },
+      {
+        "name": "Twin Daggers",
+        "route": "dagger-swing",
+        "expected": "dagger-swing"
+      },
+      {
+        "name": "Iron Fan",
+        "route": "fan",
+        "expected": "fan"
+      },
+      {
+        "name": "Spear",
+        "route": "spear-swing",
+        "expected": "spear-swing"
+      },
+      {
+        "name": "Glaive",
+        "route": "spear-swing",
+        "expected": "spear-swing"
+      },
+      {
+        "name": "War Bow",
+        "route": "bow",
+        "expected": "bow"
+      },
+      {
+        "name": "Staff",
+        "route": "staff",
+        "expected": "staff"
+      },
+      {
+        "name": "War Hammer",
+        "route": "heavy-swing",
+        "expected": "heavy-swing"
+      },
+      {
+        "name": "Halberd",
+        "route": "spear-swing",
+        "expected": "spear-swing"
+      },
+      {
+        "name": "Rapier",
+        "route": "spear-swing",
+        "expected": "spear-swing"
+      },
+      {
+        "name": "Crossbow",
+        "route": "crossbow",
+        "expected": "crossbow"
+      },
+      {
+        "name": "Throwing Knives",
+        "route": "thrower",
+        "expected": "thrower"
+      },
+      {
+        "name": "Wand",
+        "route": "wand",
+        "expected": "wand"
+      },
+      {
+        "name": "Greataxe",
+        "route": "axe-swing",
+        "expected": "axe-swing"
+      },
+      {
+        "name": "Chain Whip",
+        "route": "whip",
+        "expected": "whip"
+      }
+    ],
+    "towns": [
+      {
+        "slot": "town.smith",
+        "route": "hammer"
+      },
+      {
+        "slot": "town.herb",
+        "route": "ward"
+      },
+      {
+        "slot": "town.book",
+        "route": "page"
+      },
+      {
+        "slot": "town.charm",
+        "route": "div"
+      },
+      {
+        "slot": "town.grain",
+        "route": "coin"
+      },
+      {
+        "slot": "town.salt",
+        "route": "coin"
+      },
+      {
+        "slot": "town.loom",
+        "route": "fan"
+      }
+    ],
+    "legacy": true,
+    "gate": [
+      "horn",
+      "up",
+      "horn",
+      "horn"
+    ]
+  },
+  "gate": [
+    {
+      "n": "Saber",
+      "cue": "sword-swing",
+      "played": true
+    },
+    {
+      "n": "Longsword",
+      "cue": "sword-swing",
+      "played": true
+    },
+    {
+      "n": "Twin Daggers",
+      "cue": "dagger-swing",
+      "played": true
+    },
+    {
+      "n": "Iron Fan",
+      "cue": "fan",
+      "played": true
+    },
+    {
+      "n": "Spear",
+      "cue": "spear-swing",
+      "played": true
+    },
+    {
+      "n": "Glaive",
+      "cue": "spear-swing",
+      "played": true
+    },
+    {
+      "n": "War Bow",
+      "cue": "bow",
+      "played": true
+    },
+    {
+      "n": "Staff",
+      "cue": "staff",
+      "played": true
+    },
+    {
+      "n": "War Hammer",
+      "cue": "heavy-swing",
+      "played": true
+    },
+    {
+      "n": "Halberd",
+      "cue": "spear-swing",
+      "played": true
+    },
+    {
+      "n": "Rapier",
+      "cue": "spear-swing",
+      "played": true
+    },
+    {
+      "n": "Crossbow",
+      "cue": "crossbow",
+      "played": true
+    },
+    {
+      "n": "Throwing Knives",
+      "cue": "thrower",
+      "played": true
+    },
+    {
+      "n": "Wand",
+      "cue": "wand",
+      "played": true
+    },
+    {
+      "n": "Greataxe",
+      "cue": "axe-swing",
+      "played": true
+    },
+    {
+      "n": "Chain Whip",
+      "cue": "whip",
+      "played": true
+    }
+  ],
+  "spells": [
+    {
+      "id": "ember",
+      "cue": "fire",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "storm",
+      "cue": "light",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "slash",
+      "cue": "wind",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "smite",
+      "cue": "div",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "frost",
+      "cue": "ice",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "memory",
+      "cue": "steel",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "venom",
+      "cue": "poison",
+      "did": true,
+      "played": true
+    },
+    {
+      "id": "drain",
+      "cue": "chaos",
+      "did": true,
+      "played": true
+    }
+  ],
+  "boss": {
+    "sig": "shatter",
+    "cue": "sig-area",
+    "played": true,
+    "warnings": 8
+  },
+  "hurt": {
+    "v": "male-hurt",
+    "played": true
+  },
+  "guards": {
+    "silent": true,
+    "voices": 0
+  },
+  "parity": {
+    "a": {
+      "hp": 9991.49,
+      "calls": 1,
+      "fx": [
+        [
+          "arc",
+          100,
+          0.16
+        ]
+      ]
+    },
+    "b": {
+      "hp": 9991.49,
+      "calls": 1,
+      "fx": [
+        [
+          "arc",
+          100,
+          0.16
+        ]
+      ]
+    },
+    "same": true
+  },
+  "field": {
+    "cue": "sword",
+    "played": true,
+    "ranged": "r2b"
+  },
+  "ranged": {
+    "played": true,
+    "projectile": 1
+  },
+  "fieldSkill": {
+    "played": true
+  },
+  "stress": {
+    "files": 73,
+    "ready": 73,
+    "pending": 0,
+    "failed": [],
+    "voices": 5,
+    "played": 57,
+    "dropped": 2017,
+    "fallback": 0,
+    "maxVoices": 7,
+    "per": {
+      "tap": 3,
+      "sys": 1,
+      "horn": 2,
+      "sword-swing": 3,
+      "male-effort": 2,
+      "hit": 14,
+      "dagger-swing": 1,
+      "fan": 1,
+      "spear-swing": 4,
+      "bow": 1,
+      "staff": 1,
+      "heavy-swing": 1,
+      "crossbow": 2,
+      "thrower": 1,
+      "wand": 1,
+      "axe-swing": 1,
+      "whip": 1,
+      "fire": 1,
+      "light": 1,
+      "wind": 1,
+      "div": 1,
+      "ice": 3,
+      "steel": 1,
+      "poison": 1,
+      "chaos": 1,
+      "sig-area": 1,
+      "hurt": 1,
+      "male-hurt": 1,
+      "sword": 2,
+      "coin": 1,
+      "monster": 1
+    },
+    "slots": {
+      "tap": 3,
+      "sys": 1,
+      "gate.open": 1,
+      "swing.saber": 2,
+      "voice.m.effort": 2,
+      "hit": 14,
+      "swing.longsword": 1,
+      "swing.twin-daggers": 1,
+      "swing.iron-fan": 1,
+      "swing.spear": 1,
+      "swing.glaive": 1,
+      "swing.war-bow": 1,
+      "swing.staff": 1,
+      "swing.war-hammer": 1,
+      "swing.halberd": 1,
+      "swing.rapier": 1,
+      "swing.crossbow": 1,
+      "swing.throwing-knives": 1,
+      "swing.wand": 1,
+      "swing.greataxe": 1,
+      "swing.chain-whip": 1,
+      "skill.fire.ember": 1,
+      "skill.light.storm": 1,
+      "skill.wind.slash": 1,
+      "skill.div.smite": 1,
+      "skill.ice.frost": 2,
+      "skill.steel.memory": 1,
+      "skill.poison.venom": 1,
+      "skill.chaos.drain": 1,
+      "gate.lord": 1,
+      "sig.area.shatter": 1,
+      "hurt": 1,
+      "voice.m.hurt": 1,
+      "wpn.inf.sword": 1,
+      "wpn.bow.shot.crossbow": 1,
+      "sword": 1,
+      "coin": 1,
+      "monster": 1,
+      "ice": 1
+    },
+    "errors": 0,
+    "decodedBytes": 6762736
+  },
+  "cache": {
+    "n": 73,
+    "controlled": true
+  },
+  "offline": {
+    "files": 73,
+    "ready": 73,
+    "pending": 0,
+    "failed": [],
+    "voices": 0,
+    "played": 0,
+    "dropped": 0,
+    "fallback": 0,
+    "maxVoices": 0,
+    "per": {},
+    "slots": {},
+    "errors": 0,
+    "decodedBytes": 6762736
+  },
+  "offlinePlay": true,
+  "errors": []
+}

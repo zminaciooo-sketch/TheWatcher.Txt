@@ -1,0 +1,440 @@
+[
+  {
+    "clip": "sword-1",
+    "peak": 0.679,
+    "rms": 0.073,
+    "decoded_seconds": 0.213
+  },
+  {
+    "clip": "sword-2",
+    "peak": 0.647,
+    "rms": 0.092,
+    "decoded_seconds": 0.452
+  },
+  {
+    "clip": "dagger-1",
+    "peak": 0.689,
+    "rms": 0.103,
+    "decoded_seconds": 0.384
+  },
+  {
+    "clip": "dagger-2",
+    "peak": 0.663,
+    "rms": 0.074,
+    "decoded_seconds": 0.425
+  },
+  {
+    "clip": "spear-1",
+    "peak": 0.634,
+    "rms": 0.083,
+    "decoded_seconds": 0.382
+  },
+  {
+    "clip": "spear-2",
+    "peak": 0.674,
+    "rms": 0.074,
+    "decoded_seconds": 0.322
+  },
+  {
+    "clip": "hammer-1",
+    "peak": 0.661,
+    "rms": 0.106,
+    "decoded_seconds": 0.512
+  },
+  {
+    "clip": "hammer-2",
+    "peak": 0.683,
+    "rms": 0.126,
+    "decoded_seconds": 0.369
+  },
+  {
+    "clip": "axe-1",
+    "peak": 0.664,
+    "rms": 0.091,
+    "decoded_seconds": 0.356
+  },
+  {
+    "clip": "axe-2",
+    "peak": 0.665,
+    "rms": 0.089,
+    "decoded_seconds": 0.42
+  },
+  {
+    "clip": "whip-1",
+    "peak": 0.7,
+    "rms": 0.078,
+    "decoded_seconds": 0.269
+  },
+  {
+    "clip": "fan-1",
+    "peak": 0.692,
+    "rms": 0.053,
+    "decoded_seconds": 0.471
+  },
+  {
+    "clip": "sword-swing-1",
+    "peak": 0.679,
+    "rms": 0.063,
+    "decoded_seconds": 0.213
+  },
+  {
+    "clip": "sword-swing-2",
+    "peak": 0.653,
+    "rms": 0.08,
+    "decoded_seconds": 0.452
+  },
+  {
+    "clip": "dagger-swing-1",
+    "peak": 0.668,
+    "rms": 0.097,
+    "decoded_seconds": 0.095
+  },
+  {
+    "clip": "spear-swing-1",
+    "peak": 0.674,
+    "rms": 0.114,
+    "decoded_seconds": 0.105
+  },
+  {
+    "clip": "heavy-swing-1",
+    "peak": 0.664,
+    "rms": 0.063,
+    "decoded_seconds": 0.315
+  },
+  {
+    "clip": "axe-swing-1",
+    "peak": 0.657,
+    "rms": 0.078,
+    "decoded_seconds": 0.348
+  },
+  {
+    "clip": "bow-1",
+    "peak": 0.667,
+    "rms": 0.059,
+    "decoded_seconds": 0.263
+  },
+  {
+    "clip": "bow-2",
+    "peak": 0.652,
+    "rms": 0.06,
+    "decoded_seconds": 0.292
+  },
+  {
+    "clip": "crossbow-1",
+    "peak": 0.679,
+    "rms": 0.066,
+    "decoded_seconds": 0.261
+  },
+  {
+    "clip": "knife-throw-1",
+    "peak": 0.647,
+    "rms": 0.07,
+    "decoded_seconds": 0.24
+  },
+  {
+    "clip": "sling-1",
+    "peak": 0.668,
+    "rms": 0.08,
+    "decoded_seconds": 0.403
+  },
+  {
+    "clip": "staff-1",
+    "peak": 0.72,
+    "rms": 0.129,
+    "decoded_seconds": 0.769
+  },
+  {
+    "clip": "wand-1",
+    "peak": 0.684,
+    "rms": 0.118,
+    "decoded_seconds": 1.35
+  },
+  {
+    "clip": "thud-1",
+    "peak": 0.684,
+    "rms": 0.133,
+    "decoded_seconds": 0.392
+  },
+  {
+    "clip": "thud-2",
+    "peak": 0.693,
+    "rms": 0.128,
+    "decoded_seconds": 0.506
+  },
+  {
+    "clip": "maul-1",
+    "peak": 0.687,
+    "rms": 0.117,
+    "decoded_seconds": 0.374
+  },
+  {
+    "clip": "fall-1",
+    "peak": 0.694,
+    "rms": 0.176,
+    "decoded_seconds": 0.143
+  },
+  {
+    "clip": "fall-2",
+    "peak": 0.686,
+    "rms": 0.13,
+    "decoded_seconds": 0.4
+  },
+  {
+    "clip": "fire-1",
+    "peak": 0.697,
+    "rms": 0.189,
+    "decoded_seconds": 1.35
+  },
+  {
+    "clip": "light-1",
+    "peak": 0.714,
+    "rms": 0.151,
+    "decoded_seconds": 0.775
+  },
+  {
+    "clip": "wind-1",
+    "peak": 0.689,
+    "rms": 0.081,
+    "decoded_seconds": 0.425
+  },
+  {
+    "clip": "div-1",
+    "peak": 0.693,
+    "rms": 0.145,
+    "decoded_seconds": 1.39
+  },
+  {
+    "clip": "ice-1",
+    "peak": 0.665,
+    "rms": 0.064,
+    "decoded_seconds": 1.39
+  },
+  {
+    "clip": "steel-1",
+    "peak": 0.64,
+    "rms": 0.115,
+    "decoded_seconds": 0.35
+  },
+  {
+    "clip": "poison-1",
+    "peak": 0.67,
+    "rms": 0.074,
+    "decoded_seconds": 0.892
+  },
+  {
+    "clip": "chaos-1",
+    "peak": 0.679,
+    "rms": 0.129,
+    "decoded_seconds": 0.984
+  },
+  {
+    "clip": "ward-1",
+    "peak": 0.68,
+    "rms": 0.132,
+    "decoded_seconds": 1.35
+  },
+  {
+    "clip": "sig-area-1",
+    "peak": 0.71,
+    "rms": 0.137,
+    "decoded_seconds": 0.852
+  },
+  {
+    "clip": "sig-rush-1",
+    "peak": 0.668,
+    "rms": 0.065,
+    "decoded_seconds": 0.358
+  },
+  {
+    "clip": "sig-pull-1",
+    "peak": 0.681,
+    "rms": 0.081,
+    "decoded_seconds": 1.45
+  },
+  {
+    "clip": "sig-mend-1",
+    "peak": 0.664,
+    "rms": 0.124,
+    "decoded_seconds": 1.47
+  },
+  {
+    "clip": "monster-1",
+    "peak": 0.639,
+    "rms": 0.085,
+    "decoded_seconds": 0.327
+  },
+  {
+    "clip": "monster-2",
+    "peak": 0.644,
+    "rms": 0.104,
+    "decoded_seconds": 0.492
+  },
+  {
+    "clip": "brute-1",
+    "peak": 0.697,
+    "rms": 0.099,
+    "decoded_seconds": 0.596
+  },
+  {
+    "clip": "shade-1",
+    "peak": 0.639,
+    "rms": 0.086,
+    "decoded_seconds": 0.666
+  },
+  {
+    "clip": "step-1",
+    "peak": 0.66,
+    "rms": 0.093,
+    "decoded_seconds": 0.178
+  },
+  {
+    "clip": "step-2",
+    "peak": 0.702,
+    "rms": 0.127,
+    "decoded_seconds": 0.13
+  },
+  {
+    "clip": "stone-step-1",
+    "peak": 0.699,
+    "rms": 0.12,
+    "decoded_seconds": 0.13
+  },
+  {
+    "clip": "stone-step-2",
+    "peak": 0.678,
+    "rms": 0.129,
+    "decoded_seconds": 0.094
+  },
+  {
+    "clip": "page-1",
+    "peak": 0.688,
+    "rms": 0.023,
+    "decoded_seconds": 0.672
+  },
+  {
+    "clip": "page-2",
+    "peak": 0.636,
+    "rms": 0.03,
+    "decoded_seconds": 0.393
+  },
+  {
+    "clip": "coin-1",
+    "peak": 0.694,
+    "rms": 0.023,
+    "decoded_seconds": 0.786
+  },
+  {
+    "clip": "coin-2",
+    "peak": 0.636,
+    "rms": 0.049,
+    "decoded_seconds": 0.322
+  },
+  {
+    "clip": "tap-1",
+    "peak": 0.663,
+    "rms": 0.07,
+    "decoded_seconds": 0.064
+  },
+  {
+    "clip": "tap-2",
+    "peak": 0.642,
+    "rms": 0.215,
+    "decoded_seconds": 0.008
+  },
+  {
+    "clip": "latch-1",
+    "peak": 0.735,
+    "rms": 0.044,
+    "decoded_seconds": 0.975
+  },
+  {
+    "clip": "sys-1",
+    "peak": 0.68,
+    "rms": 0.218,
+    "decoded_seconds": 0.286
+  },
+  {
+    "clip": "bad-1",
+    "peak": 0.657,
+    "rms": 0.087,
+    "decoded_seconds": 0.351
+  },
+  {
+    "clip": "death-1",
+    "peak": 0.692,
+    "rms": 0.096,
+    "decoded_seconds": 1.44
+  },
+  {
+    "clip": "horn-1",
+    "peak": 0.684,
+    "rms": 0.178,
+    "decoded_seconds": 2.45
+  },
+  {
+    "clip": "shard-1",
+    "peak": 0.645,
+    "rms": 0.115,
+    "decoded_seconds": 0.076
+  },
+  {
+    "clip": "shard-2",
+    "peak": 0.684,
+    "rms": 0.161,
+    "decoded_seconds": 0.087
+  },
+  {
+    "clip": "reward-1",
+    "peak": 0.681,
+    "rms": 0.118,
+    "decoded_seconds": 0.884
+  },
+  {
+    "clip": "male-hurt-1",
+    "peak": 0.672,
+    "rms": 0.124,
+    "decoded_seconds": 0.382
+  },
+  {
+    "clip": "male-hurt-2",
+    "peak": 0.656,
+    "rms": 0.111,
+    "decoded_seconds": 0.317
+  },
+  {
+    "clip": "male-effort-1",
+    "peak": 0.687,
+    "rms": 0.139,
+    "decoded_seconds": 0.268
+  },
+  {
+    "clip": "male-effort-2",
+    "peak": 0.678,
+    "rms": 0.126,
+    "decoded_seconds": 0.404
+  },
+  {
+    "clip": "female-hurt-1",
+    "peak": 0.702,
+    "rms": 0.16,
+    "decoded_seconds": 0.258
+  },
+  {
+    "clip": "female-hurt-2",
+    "peak": 0.67,
+    "rms": 0.116,
+    "decoded_seconds": 0.35
+  },
+  {
+    "clip": "female-effort-1",
+    "peak": 0.68,
+    "rms": 0.1,
+    "decoded_seconds": 0.354
+  },
+  {
+    "clip": "female-effort-2",
+    "peak": 0.694,
+    "rms": 0.112,
+    "decoded_seconds": 0.329
+  }
+]

@@ -111,14 +111,14 @@ const btIv=u=>u.iv*(u.haste>BT.t?.66:1);
 function btDots(dt){for(const u of BT.U){if(!u.dot||u.st>=2)continue;u.dotT-=dt;if(u.dotT<=0){u.dot=0;continue}u.dotN=(u.dotN||0)+dt;if(u.dotN>=.5){u.dotN=0;btHit(null,u,u.dot*.5,{col:u.dotC,big:1,dot:1})}}}
 btSkill=function(id){const me=BT.U.find(u=>u.me),x=S.p.sk.find(k=>k.id===id),k=x&&SK[id];if(!me||me.st>=2||!k||BT.skcd[id]>0||BT.phase!=='run'||!skLoad().includes(id))return;
  BT.skcd[id]=k.cd*4*(me.cdr||1);x.u++;if(x.lv<5&&x.u>=[4,10,20,35,55][x.lv]){x.lv++;btSay(`${k.n} is now level ${x.lv+1}`)}
- sfx('ult');btJolt(.05,.18,18);skCast(me,id,x.lv,hasCls('arcanist')?1+.3*clsK():1);
+ btJolt(.05,.18,18);skCast(me,id,x.lv,hasCls('arcanist')?1+.3*clsK():1);
  /* ultimates share a breath: after one, the others must wait */
  if(ULTS.includes(id))for(const o of skLoad())if(o!==id&&ULTS.includes(o))BT.skcd[o]=Math.max(BT.skcd[o]||0,ULT_GAP);btCtl()};
 /* one skill, cast by anyone: the player, a companion, or a lord on the other side */
 function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw=k.p*(1+lv*.15)*K,E=BT.U.filter(e=>e.team!==own&&e.st<2),near=(u,R)=>BT.U.filter(a=>a.team===own&&a.st<2&&Math.hypot(a.x-u.x,a.y-u.y)<R),ring=(u,R,c)=>BT.fx.push({k:'r',vfxSkill:id,x:u.x,y:u.y,t:.6,c,R}),
   say=t=>{if(!own)btSay(t)},big=k.r==='S'?2:'AB'.includes(k.r)?1:0;
  let t=me.tgt&&me.tgt.st<2?me.tgt:E.sort((a,z)=>Math.hypot(a.x-me.x,a.y-me.y)-Math.hypot(z.x-me.x,z.y-me.y))[0];
- BT.fx.push({k:'t',vfxSkill:id,x:me.x,y:me.y,t:1.3,s:k.n});
+ BT.fx.push({k:'t',vfxSkill:id,x:me.x,y:me.y,t:1.3,s:k.n});btSnd(window.WWSound?.skillSlot(id)||'ult',.16,me.me?'ult':null,{alias:window.WWSound?.skill(id),priority:me.me?2:0,gain:k.r==='S'?1.25:1});
  const blast=(R,m,col,stun,each)=>{if(!t)return 0;let tot=0;for(const e of E){const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<R){const dm=me.atk*m*(e===t?1:.45);tot+=dm;btHit(me,e,dm,{col,big:1});if(stun)e.stun=Math.max(e.stun||0,stun);if(each)each(e)}}BT.fx.push({k:'r',vfxSkill:id,x:t.x,y:t.y,t:.5,c:col,R});if(Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',vfxSkill:id,x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:col});return tot};
  const T=k.t;
  if(T==='atk')blast(34,pw/7,'#ffd27a');else if(T==='stun')blast(60,pw/12,'#9fd0ff',2.6);else if(T==='drain'){const d=blast(30,pw/8,'#ff5f8a');me.hp=Math.min(me.mhp,me.hp+d*.5)}
