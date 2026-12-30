@@ -583,3 +583,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `battle.js` `heroEase`: team 1 gets the full lift when `u.one`. `ui.js`: person page line "In the field".
 - `smoke.js`: gate-for-someone loop allowed 600 s and prints more on failure.
 
+### Cycle 132 (D-34, first step)
+
+- `guide.js`: nine new `AMB` rows with a sixth field (way: trade, shadow, fellow); `AMB_WAY` tags the old twelve; `ambWay(x)`; `ambOpen()` returns the next undone ambition of each way (up to six). `towns.js`: `S.p.n.night` counts unseen night robberies.
+- Journal cycle 132 holds the audit table of the five ways and one proposal per way.
+

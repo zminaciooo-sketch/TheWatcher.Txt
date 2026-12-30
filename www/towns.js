@@ -203,7 +203,7 @@ const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x
    note(`A horse screams, a torch comes up, and ${name}'s line is already moving. (${pc}% chance)`,'bad');p.mor=Math.max(0,p.mor-5);return fightParty(q)}
   if(a==='oconfess'){const g=outFine(),f=F(q.fac);m.gold-=g;q.gold=(q.gold||0)+g;if(f){p.fh[f.id]=Math.max(p.fh[f.id]||0,-20);for(const z of parties())if(z.fac===f.id)z.hunt=0}m.fame=Math.max(0,m.fame-2);p.mor=Math.max(0,p.mor-8);
    note(`You name what you did and put your sword on the ground. ${name} has the fine counted, ${g} gold, and gives the sword back hilt first.${f?` The ${f.name} will not hunt you, and its gates are open again.`:''}`,'');res('Confessed',`${name} could have had you in irons. "You came to me," ${lead?sub(lead)[0]:'they'} says. "That counts once."`,`Gold -${g} · Renown -2${f?` · The ${f.name} no longer hunts you`:''}`);return out(10)}
-  if(a==='onight'){const pc=outNight(q),f=F(q.fac);if(roll(pc)){const g=Math.max(20,Math.round((q.gold||0)*.6+stN(q.tr)*6));m.gold+=g;q.gold=Math.max(0,(q.gold||0)-g);m.karma-=3;p.robbed=(p.robbed||0)+1;
+  if(a==='onight'){const pc=outNight(q),f=F(q.fac);if(roll(pc)){const g=Math.max(20,Math.round((q.gold||0)*.6+stN(q.tr)*6));m.gold+=g;q.gold=Math.max(0,(q.gold||0)-g);m.karma-=3;p.robbed=(p.robbed||0)+1;p.n.night=(p.n.night||0)+1;
     note(`In the morning the master finds the strongbox open and nobody to blame. (${pc}% chance)`,'up');res('By night',`You were in and out between two turns of the watch.`,`Gold +${g}`);return out(8)}
    note(`A guard's lantern finds you with your hand on the box. (${pc}% chance)`,'bad');p.robbed=(p.robbed||0)+1;return fightParty(q)}}}
 /* the thieves' guild: a back room in any town's tavern, once you have robbed someone */

@@ -32,6 +32,45 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 132, 30 December 2026: an audit of the five ways, and goals for the three that had none (D-34)
+
+Owner: "the five ways are the correct ones (make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background, etc."
+
+All automatic runs for the last version were green.
+
+**The audit.** Read from the code, quickly: counts of scenes and people by keyword, not a full reading of every scene. "Thin" means one or two things; "none" means I found nothing.
+
+| Way | What you do in a year | People met for it | Story | How it is measured | Where it ends |
+|---|---|---|---|---|---|
+| Command | rich: recruit, promote, plan battles, sieges, hired companies | rich: a marshal, a captain, a sergeant, a quartermaster, a lieutenant | thin: war happens, few scenes about leading | rich: battles won, company size, 6 ambitions | thin: the same battles, larger |
+| Crown | rich: court, edicts, offices, building, tax, war, land (cycle 127) | rich: two kings, a queen, princes, a chancellor | rich: succession, the dying king | rich: lands, 3 ambitions, the fourth and fifth tier | rich: a kingdom, the calamity |
+| Fellowship | thin: talk, gifts, asks; three to six march with you | rich: the whole named cast, each with asks and a story | rich: the cast's own scenes | thin: bonds give 3 skill points; no ambition | none |
+| Trade | thin: sacks between towns, town-made goods, selling | thin: a banker, an heiress, a fence, a chancellor in debt | none: one scene mentions a caravan | thin: profit gives 6 skill points; one ambition (1,000 gold) | none |
+| Shadow | thin: rob a caravan by night, pick pockets with a skill, slip away when caught | thin: a thief, a fence, "the quiet hand", "the one at the lock" | none: no scene about stealing or killing quietly | none: nothing counts it | none; the thieves' guild is a one-time fee for +15% |
+
+**Thinnest: Shadow, then Trade.** Both have a loop and nothing around it: no story, no named people who matter to it, no goal.
+
+**Built this cycle: something to aim for on every way.** The game already has an "Ambition" list, the thing a player is told to pick and work toward. All twelve were about fighting, armies and land. Now:
+- Trade: A first cargo (sell goods elsewhere at a profit) → A known trader (2,000 profit) → The one they borrow from (15,000).
+- Shadow: A hand in the dark (one night robbery unseen) → The back room (the thieves' guild) → Nobody saw (five unseen).
+- Fellowship: Someone at your side → Three who would follow (three bonds of 60) → A fellowship (five companions).
+- The list used to offer the next three in one fixed order, so a merchant saw only soldier's goals. It now offers the next goal of each way, six lines, each marked with its way.
+
+**Seen.** The list on a new life: Gather a following (Command), A first cargo (Trade)… one per way. Set the shadow goal, counted one robbery, 60 gold paid, the next shadow step appeared. One picture; I moved the way's name after seeing it sit oddly at the right edge, and did not picture it again.
+
+**Proposals, one per way, not built.**
+- Shadow: guild jobs. The back room gives work: lift a ledger from a named merchant, free a prisoner from a keep, make a rival's caravan vanish. Three kinds, each a stated chance from stats, each making an enemy.
+- Trade: contracts. A town asks for forty sacks of grain by a season's end; a named trader becomes your rival on a route.
+- Fellowship: an end. When five march with you and three are bound at 60, a scene: they ask what all this is for, and the answer sets a shared goal with its own reward.
+- Command: scenes about leading: a mutiny over pay, a sergeant who wants to be captain, a deserter caught.
+- Crown: least needed.
+
+**Not done.** The fair battle per enemy kind owed from cycle 131.
+
+**Doubts.**
+- Ambitions are goals, not depth. The owner asked for "characters, more story, more background"; this cycle adds none of those. It is the scaffold the story will hang on.
+- My audit counted keywords. A scene about smuggling that never uses that word would be missed.
+
 ## Cycle 131, 30 December 2026: leaders who fight in their own way (D-35)
 
 Owner: "last rank enemies should have diversity, some will be really strong commanders, some will be expert as subterfuge and will nerf you or your army, some will be all men armies, some will be balanced (once again add factions, characters and map size if need be)".

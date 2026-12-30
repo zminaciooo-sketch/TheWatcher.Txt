@@ -28,17 +28,29 @@ const AMB=[ // id, name, what it asks, [have, need], reward
  ['thirty','A warband','Lead thirty.',()=>[troopN(),30],{fame:40,gold:150}],
  ['fief','Land of your own','Hold a town, castle or village as its lord.',()=>[ambHeld(),1],{fame:60,gold:300}],
  ['twenty','A name the bards know','Win twenty battles in the field.',a=>[a.won,20],{fame:80,gold:400}],
- ['three','A realm in the making','Hold three places.',()=>[ambHeld(),3],{fame:120,gold:600}]];
+ ['three','A realm in the making','Hold three places.',()=>[ambHeld(),3],{fame:120,gold:600}],
+ /* D-34: something to aim for on the ways that are not war. A sixth entry names the way; the list offers the next one of each way */
+ ['cargo','A first cargo','Carry goods to another town and sell them for more than you paid.',()=>[Math.min(1,(S.p.n.profit||0)>0?1:0),1],{fame:10,mor:4},'trade'],
+ ['trader','A known trader','Make 2,000 gold of profit carrying goods.',()=>[S.p.n.profit||0,2000],{fame:40,gold:200},'trade'],
+ ['magnate','The one they borrow from','Make 15,000 gold of profit carrying goods.',()=>[S.p.n.profit||0,15000],{fame:150},'trade'],
+ ['night','A hand in the dark','Rob a caravan by night and get away unseen.',()=>[S.p.n.night||0,1],{gold:60},'shadow'],
+ ['backroom','The back room','Be let into the thieves\' guild. They find you, once you have robbed someone: ask in a town tavern.',()=>[S.p.thief?1:0,1],{fame:15,gold:100},'shadow'],
+ ['ghost','Nobody saw','Rob five caravans by night without being seen.',()=>[S.p.n.night||0,5],{fame:60,gold:400},'shadow'],
+ ['friend','Someone at your side','Have a companion march with you.',()=>[S.p.party.length,1],{mor:8,fame:5},'fellow'],
+ ['bonds','Three who would follow','Hold three bonds of 60 or more.',()=>[Object.values(me().rel||{}).filter(r=>r.v>=60).length,3],{fame:30,mor:8},'fellow'],
+ ['fellowship','A fellowship','March with five companions. The Fellowship way makes room for them.',()=>[S.p.party.length,5],{fame:120,gold:300},'fellow']];
+const AMB_WAY={five:'command',blood:'command',fifteen:'command','five wins':'command',thirty:'command',twenty:'command',purse:'self',rank:'self',tower:'self',banner:'crown',fief:'crown',three:'crown'},ambWay=x=>x[5]||AMB_WAY[x[0]]||'self',
+ AMB_WAYN={command:'Command',trade:'Trade',shadow:'Shadow',crown:'Crown',fellow:'Fellowship',self:'Your own strength'};
 function ambHeld(){const m=me();if(!m)return 0;return S.regions.filter(g=>g.lord===m.id||(g.o&&F(g.o)&&F(g.o).leader===m.id)).length}
 function ambState(){const p=S.p;if(!p.amb)p.amb={cur:null,done:[],won:0};return p.amb}
-const ambOf=id=>AMB.find(x=>x[0]===id),ambOpen=()=>{const a=ambState();return AMB.filter(x=>!a.done.includes(x[0])).slice(0,3)},
+const ambOf=id=>AMB.find(x=>x[0]===id),ambOpen=()=>{const a=ambState(),seen={};return AMB.filter(x=>!a.done.includes(x[0])&&!seen[ambWay(x)]&&(seen[ambWay(x)]=1))},
  ambPay=r=>[r.gold?r.gold+' gold':'',r.fame?r.fame+' renown':'',r.mor?'morale':''].filter(Boolean).join(', ');
 function ambCheck(){const m=me();if(!m||!S.p||S.over)return;const a=ambState(),x=a.cur&&ambOf(a.cur);if(!x)return;const[h,n]=x[3](a);if(h<n)return;
  const r=x[4];a.done.push(x[0]);a.cur=null;if(r.gold)m.gold+=r.gold;if(r.fame)m.fame=(m.fame||0)+r.fame;if(r.mor)S.p.mor=Math.min(100,S.p.mor+r.mor);
  say(`Ambition fulfilled: ${x[1]}. ${cap(ambPay(r))} gained.`,2,[m.id],'up');sfx('up');buzz(30);UI.toast(`Ambition fulfilled: ${x[1]}`)}
 SH.amb=function(){const a=ambState(),cur=a.cur&&ambOf(a.cur),line=x=>{const[h,n]=x[3](a);return`${esc(x[2])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`};
  return['Ambition',`${cur?`<p class="where here"><strong>${esc(cur[1])}</strong><br>${line(cur)}<br><small>Reward: ${ambPay(cur[4])}</small></p><p class="dim">You may set it aside and choose another. Nothing is lost.</p>`:'<p>What will you set your company to? Choose one. Reaching it pays a reward, and then you choose again.</p>'}
- ${ambOpen().filter(x=>x!==cur).map(x=>`<button class="choice" data-a="amb" data-x="${x[0]}">${esc(x[1])}<small>${line(x)} · ${ambPay(x[4])}</small></button>`).join('')||'<p class="dim">You have done everything this list can ask. The island is yours to shape.</p>'}
+ ${ambOpen().filter(x=>x!==cur).map(x=>`<button class="choice" data-a="amb" data-x="${x[0]}">${esc(x[1])}<small>${AMB_WAYN[ambWay(x)]} · ${line(x)} · ${ambPay(x[4])}</small></button>`).join('')||'<p class="dim">You have done everything this list can ask. The island is yours to shape.</p>'}
  ${a.done.length?`<h3>Fulfilled</h3><p class="dim">${a.done.map(i=>esc(ambOf(i)?.[1]||i)).join(' · ')}</p>`:''}`]};
 A.amb=function(id){const a=ambState();if(!ambOf(id)||a.done.includes(id))return;a.cur=id;a.rk0=S.p.rk;UI.sheets.pop();UI.toast('Ambition set: '+ambOf(id)[1]);ambCheck();draw()};
 /* ---------- hooks ---------- */
