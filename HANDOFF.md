@@ -534,3 +534,9 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `skills.js` WAY wording: chances read "+N%"; tip card explains the four-heights limit. `ART.md` way rows updated to match.
 - Harness note: a gate entered from `page.evaluate` does not advance by itself in headless (black canvas, `SV.t` 0); step it with `svStep`.
 
+
+### Dot answer to D-32 (before drawing)
+
+Use a seamless painted texture set, not a single island painting: the seeded coastline, biome masks, routes, settlements, political overlay and hit testing must remain native. Start with the six live 512×512 land ground keys (wood, peak, ruin, town, port, keep), low-contrast olive, parchment, warm stone, desaturated grass and coastal tones in the same painted fantasy style. Pilot one and inspect the actual map at phone zoom before scaling. Then prepare the mapped sea/stamp assets as separate stage once the live ground is validated; keep renderer fallbacks and no duplicate map. Do not redraw existing site/party icons unless the new ground proves a readability issue. The director's slots for sea, trees, peaks, fields, road and optional frame can be wired independently after their art arrives; no fixed geography baked into art.
+
+D-30 and D-31: Dot is producing the 80 new exact tree icons in batches, preserving the existing 54 active-skill illustrations. Cycle 119's seven goods icons will be made as a separate optional batch. No generation of unregistered or reserved art.
