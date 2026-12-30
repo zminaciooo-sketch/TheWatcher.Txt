@@ -23,7 +23,7 @@ const btH=(x,y)=>{const h=BT.terr.hill;if(!h)return 0;const k=1-((x-h.x)/h.rx)**
 /* ---------- opening a battle ---------- */
 function btOpen(spec){if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!el){el=document.createElement('div');el.id='battle';document.body.appendChild(el)}
  const duel=!spec.A.troops?.length&&!spec.B.troops?.length&&spec.A.heroes.length+spec.B.heroes.length<=2;
- Object.assign(BT,{on:true,mop:0,met:0,picked:0,contact:0,lastHit:0,nag:0,holdT:0,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],temper:'',offered:0,aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0,stance:1,lastHit:0,nag:0,routed:null,err:0,hudT:0,slowT:0,stop:0,mute:0,sn:{}});
+ Object.assign(BT,{on:true,mop:0,met:0,picked:0,rode:0,contact:0,lastHit:0,nag:0,holdT:0,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],temper:'',offered:0,aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0,stance:1,lastHit:0,nag:0,routed:null,err:0,hudT:0,slowT:0,stop:0,mute:0,sn:{}});
  if(spec.siege&&spec.siege.lvl>0){const def=spec.siege.def,y=def?232:FH-232;BT.wall={y,def,lvl:spec.siege.lvl,gate:{x:FW/2,w:46,hp:1,mhp:1,open:false},lad:[{x:FW*.2,w:13,up:false},{x:FW*.8,w:13,up:false}],ladT:spec.siege.ladT??9+spec.siege.lvl*4};BT.terr.trees=[];BT.terr.hill=null}
  for(const team of[0,1]){const sd=team?spec.B:spec.A,mul=sd.mul||1,L=[];for(const[id,n]of sd.troops||[])for(let i=0;i<n;i++)L.push(id);const sh=shuffle(L);
   for(const u of sd.heroes||[]){u.team=team;btAdd(u)}
@@ -65,7 +65,7 @@ function btSnap(u){if(u.sl){u.x=u.sl[0];u.y=u.sl[1]}}
 const btZone=()=>{const W=BT.wall;return W&&W.def===0?[W.y+8,FH-20]:[FH-(W?190:270),FH-20]};
 /* ---------- the two commanders ---------- */
 /* how the other side's captain thinks. Shown to the player before the fight, so the plan is an answer to something */
-const TEMPER={aggressive:['bold','They will come at you early and hard. A line that holds will break them.'],cautious:['careful','They will wait for you, and they keep men back. Going straight at them is what they want. Send your bows forward to skirmish and make them come to you.'],kite:['slippery','Their bows will come into range and shoot while the rest give ground. Standing still feeds them. Go at them fast.'],reckless:['wild','No plan at all. Everything runs at you at once.']};
+const TEMPER={aggressive:['bold','They will come at you early and hard. A line that holds will break them.'],cautious:['careful','They will wait for you, and they keep men back. Waiting with them gains nothing. Go forward in line, and keep your horse for the moment the lines meet.'],kite:['slippery','Their bows will come into range and shoot while the rest give ground. Standing still feeds them. Go at them fast.'],reckless:['wild','No plan at all. Everything runs at you at once.']};
 function btTemper(){const sp=BT.spec,B=sp.B;if(B.temper&&TEMPER[B.temper])return B.temper;if(BT.wall||BT.duel)return'';if(B.wild)return'reckless';const h=(B.heroes||[]).find(u=>u.id&&C(u.id)),c=h&&C(h.id);
  if(c&&typeof tend==='function'&&c.cid){const b=tend(c,'bold');if(b>=7)return'aggressive';if(b<=3)return'cautious'}const L=BT.U.filter(u=>u.team===1&&!u.hero),r=L.filter(u=>u.grp==='rng').length/Math.max(1,L.length);
  if(r>=.4)return'kite';const k=c?(c.id.charCodeAt(c.id.length-1)+c.age)%3:Math.floor(rnd()*3);return['aggressive','cautious','kite'][r<.12&&k===2?0:k]}
@@ -73,7 +73,7 @@ function btPickAi(team){const W=BT.wall,sp=BT.spec,mine=BT.U.filter(u=>u.team===
  if(W)return{mode:W.def===team?'siegeDef':'siegeAtk',side};if(BT.duel)return{mode:'rush',side};const sd=team?sp.B:sp.A;if(sd.wild)return{mode:'rush',side};
  if(team===1){const t=BT.temper;if(t==='aggressive')return{mode:'attack',side,delay:.4+rnd(),press:1};if(t==='cautious')return{mode:'defend',side,patience:42+rnd()*16,keep:1};if(t==='kite')return{mode:'kite',side,patience:40+rnd()*15,keep:1,gave:0}}
  /* your own captains, when you let them lead, answer the kind of captain they face */
- if(team===0){const t=BT.temper;if(t==='aggressive'||t==='reckless')return{mode:'defend',side,patience:60};if(t==='kite')return{mode:'attack',side,delay:.5,press:1};if(t==='cautious')return{mode:'kite',side,gave:0}}
+ if(team===0){const t=BT.temper;if(t==='aggressive'||t==='reckless')return{mode:'defend',side,patience:60};if(t==='kite')return{mode:'attack',side,delay:.5,press:1};if(t==='cautious')return{mode:'attack',side,delay:.5,wait:1}}
  const str=L=>L.reduce((s,u)=>s+u.str,0);if(rs(mine)>rs(foe)*1.3+2||str(mine)<str(foe)*.7)return{mode:'defend',side,patience:26+rnd()*14};return{mode:'attack',side,delay:1+rnd()*2}}
 function btApplyAi(team,first){const G=BT.G[team],A=BT.ai[team],W=BT.wall;if(!A)return;const E=BT.U.filter(u=>u.team!==team&&u.st===0);if(!E.length)return;
  const sq=k=>Object.values(G).filter(g=>g.k===k&&!g.res),N=k=>sq(k).reduce((n,g)=>n+g.n,0),O=k=>{const g=sq(k).find(g=>g.n)||sq(k)[0];return g?g.order:''},DN=k=>sq(k).some(g=>g.done),
@@ -84,7 +84,7 @@ function btApplyAi(team,first){const G=BT.G[team],A=BT.ai[team],W=BT.wall;if(!A)
  if(A.mode==='rush'){for(const k of['inf','rng','cav','hero'])set(k,k==='rng'?'skirmish':'charge')}
  else if(A.mode==='attack'){if(first){set('inf','hold','line');set('rng','hold','loose');set('cav','hold','wedge');set('hero','hold');return}
   if(BT.t>A.delay){if(O('inf')==='hold')set('inf','advance');if(O('rng')==='hold'&&!DN('rng'))set('rng','advance');if(O('hero')==='hold')set('hero',N('inf')?'advance':'charge')}
-  if(BT.t>A.delay+2&&O('cav')==='hold')set('cav',A.press?'charge':A.side);if(A.press&&near('inf')<130){set('inf','charge');set('hero','charge')}if(O('inf')==='charge'&&O('hero')!=='charge')set('hero','charge');if(!N('inf')&&O('rng')!=='skirmish'&&near('rng')<70)set('rng','skirmish')}
+  if(A.wait){if(BT.contact&&BT.t>BT.contact+1.5&&O('cav')==='hold')set('cav','charge')}else if(BT.t>A.delay+2&&O('cav')==='hold')set('cav',A.press?'charge':A.side);if(A.press&&near('inf')<130){set('inf','charge');set('hero','charge')}if(O('inf')==='charge'&&O('hero')!=='charge')set('hero','charge');if(!N('inf')&&O('rng')!=='skirmish'&&near('rng')<70)set('rng','skirmish')}
  else if(A.mode==='defend'){if(first){set('inf','hold','wall');set('rng','hold','loose');set('cav','hold','wedge');set('hero','hold');return}
   const d=N('inf')?near('inf'):near('hero');if(d<46){set('inf','charge');set('hero','charge')}if(d<150&&O('cav')==='hold')set('cav','charge');if(near('rng')<50)set('rng','skirmish');if(BT.t>A.patience&&d>170){A.mode='attack';A.delay=BT.t}}
  else if(A.mode==='kite'){if(first){set('inf','hold','line');set('rng','hold','loose');set('cav','hold','wedge');set('hero','hold');return}
@@ -97,7 +97,7 @@ function btApplyAi(team,first){const G=BT.G[team],A=BT.ai[team],W=BT.wall;if(!A)
  else if(A.mode==='siegeDef'){if(first){set('inf','hold','wall');set('rng','hold','line');set('cav','hold');set('hero','hold');return}const open=W.gate.open||W.lad[0].up;if(open&&near('inf')<50){set('inf','charge');set('hero','charge');set('cav','charge')}}
  else if(A.mode==='siegeAtk'){if(first){set('inf','hold','line');set('rng','hold','loose');set('cav','hold');set('hero','hold');return}if(BT.t>1.5){set('inf','charge');if(!DN('rng'))set('rng','advance')}if(W.gate.open||BT.t>30){set('cav','charge');set('hero','charge')}}}
 const PRESET={wall:['Shield wall','Infantry lock shields and hold. Archers shoot from behind them. Horse waits on the wing.',{inf:['hold','wall'],rng:['hold','loose'],cav:['hold','wedge'],hero:['hold']}],
- line:['Advance in line','The foot goes forward together, archers skirmish ahead, and the horse rides wide around the right.',{inf:['advance','line'],rng:['advance','loose'],cav:['flankR','wedge'],hero:['advance']}],
+ line:['Advance in line','The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.',{inf:['advance','line'],rng:['advance','loose'],cav:['hold','wedge'],hero:['advance']}],
  charge:['All-out charge','Everyone runs at the nearest enemy. Fast, loud and costly.',{inf:['charge','line'],rng:['skirmish','loose'],cav:['charge','wedge'],hero:['charge']}]};
 /* ---------- controls ---------- */
 const sqName=g=>g.k==='hero'?GRPN.hero:({inf:'Foot',rng:'Bows',cav:'Horse'})[g.k]+(g.of>1?' '+(g.i+1):'');
@@ -232,7 +232,7 @@ function btUlt(){const U=BT.U,me=U.find(u=>u.me);if(!me||me.st>=2||!BT.ult||BT.p
  BT.fx.push({k:'r',x:FW/2,y:FH/2,t:.6,c:'#86ece4',R:300},{k:'t',x:me.x,y:me.y,t:1.4,s:me.skill});BT.mor[1]-=12;BT.shock=[0,14];BT.shake=.4;sfx('ult');buzz(80);btCtl()}
 function grpStep(g,dt){if(!g.n)return;const E=BT.U.filter(u=>u.team!==g.team&&u.st===0);if(!E.length)return;let ne=null,nd=1e9;for(const e of E){const d=Math.hypot(e.x-g.ax,e.y-g.ay);if(d<nd){nd=d;ne=e}}
  const go=(x,y,v)=>{const dx=x-g.ax,dy=y-g.ay,d=Math.hypot(dx,dy);if(d<1)return true;const s=Math.min(d,v*dt);g.ax+=dx/d*s;g.ay+=dy/d*s;g.fx=dx/d;g.fy=dy/d;return d<=s+.5},W=BT.wall,o=g.order;
- if(o==='advance'){const stop=g.k==='rng'?Math.max(60,g.rg*.82):30;let tx=ne.x,ty=ne.y;if(W&&(Math.sign(g.ay-W.y)||1)!==(Math.sign(ne.y-W.y)||1)){const open=W.gate.open||W.lad[0].up;if(g.k==='rng'||!open){ty=W.y+(Math.sign(g.ay-W.y)||1)*(g.k==='rng'?70:26);tx=g.k==='rng'?g.ax:W.gate.x}}
+ if(o==='advance'){/* an advancing line breaks into its charge at 110 paces (it was 30, and a line that walked up to a charging enemy lost twelve mirror battles in twelve) */const stop=g.k==='rng'?Math.max(60,g.rg*.82):110;let tx=ne.x,ty=ne.y;if(W&&(Math.sign(g.ay-W.y)||1)!==(Math.sign(ne.y-W.y)||1)){const open=W.gate.open||W.lad[0].up;if(g.k==='rng'||!open){ty=W.y+(Math.sign(g.ay-W.y)||1)*(g.k==='rng'?70:26);tx=g.k==='rng'?g.ax:W.gate.x}}
   /* your own squad does not outrun your foot: until the lines have met it keeps a few paces further from the enemy than your leading foot squad.
      (Measured in cycle 61: on "advance" the leader arrived alone and fell at nine seconds in every battle, at any power.) */
   let wait=false;if(g.k==='hero'&&g.team===0&&!BT.contact&&!W){const F=Object.values(BT.G[0]).filter(x=>x.k==='inf'&&x.n&&!x.res);if(F.length){const lead=F.reduce((m,x)=>Math.min(m,Math.hypot(ne.x-x.ax,ne.y-x.ay)),1e9);wait=nd<lead+18}}
@@ -267,6 +267,9 @@ function btMopUp(){if(BT.wall||BT.duel||BT.phase!=='run'||BT.auto)return;
     and a shield wall lost fights the same company won by simply advancing. Once per battle; after it the orders are yours again. Reserves stay back */
  if(!BT.met){const H=Object.values(BT.G[0]).filter(g=>!g.res&&g.order==='hold'&&(g.k==='inf'||g.k==='hero')&&g.units.some(u=>u.st===0)),I=H.filter(g=>g.k==='inf');
   if(I.length&&BT.U.some(e=>e.team===1&&e.st===0&&!(e.range>40)&&I.some(g=>g.units.some(u=>u.st===0&&Math.hypot(e.x-u.x,e.y-u.y)<40)))){BT.met=1;for(const g of H){g.order='charge';g.wp=null}btSay('They are on your line. Your foot meets them.');btCtl()}}
+ /* horse told to wait does not wait for ever: when the lines have met, horse still holding (not in reserve) goes in, as the enemy's does.
+    Measured in cycle 63: a wall whose horse sat out the battle won 1 mirror match in 12 against a bold captain */
+ if(!BT.rode&&BT.contact&&BT.t>BT.contact+1.5){const Cv=Object.values(BT.G[0]).filter(g=>!g.res&&g.k==='cav'&&g.order==='hold'&&g.units.some(u=>u.st===0));BT.rode=1;if(Cv.length){for(const g of Cv){g.order='charge';g.wp=null}btSay('The lines have met. Your horse goes in.');btCtl()}}
  /* and a line that holds while their bows pick at it from out of reach is told so, once: the choice stays yours */
  if(!BT.picked&&!BT.met&&!BT.contact&&BT.t>14&&BT.U.some(u=>u.team===0&&!u.hero&&u.st===2)&&Object.values(BT.G[0]).some(g=>g.k==='inf'&&g.order==='hold'&&!g.res)){BT.picked=1;btSay('They will not come to you, and their bows are picking at your line. Advance, or send horse at their archers.');sfx('bad')}
  if(BT.mop||BT.t<8||BT.rsv[1].length)return;const E=BT.U.filter(u=>u.team===1&&u.st===0);if(!E.length||E.some(u=>!u.hero))return;

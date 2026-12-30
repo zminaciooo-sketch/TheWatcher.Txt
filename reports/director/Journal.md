@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 63, 30 December 2026: the plan a battle opens with was a losing plan
+
+**Why.** Last cycle a mirror match (the same mixed army on both sides) went 3 of 12 for the player on the plan every battle opens with.
+
+**What I found.** It was worse than that. Against each kind of enemy captain, forced in turn, "advance in line" won 0, 0 and 1 of 12. The two sides are treated alike: given the enemy captain's own plan, the player's side won 5 of 12. The loss was in the plan:
+- the line walked to within 30 paces before charging, while the enemy charged from 130;
+- the horse rode round the right and was killed by spears, every battle, while theirs charged into the foot. Four horse decided a battle of fifty-six.
+The shield wall had a like fault: its horse stood on the wing all battle. One win in twelve against a bold captain.
+
+**What changed.**
+1. An advancing line breaks into its charge at 110 paces. Both sides.
+2. "Advance in line" keeps the horse back. Horse told to wait goes in by itself a moment after the lines meet (said on screen, once). This holds for the wall too.
+3. Your captains, when you let them lead, answer a careful enemy by advancing with the horse kept back. The hint about careful captains now says that.
+
+**Measured** (mirror match, twelve battles a cell, player's wins):
+
+| Enemy captain | Advance in line, before | after | Shield wall, before | after | Captains lead, before | after |
+|---|---|---|---|---|---|---|
+| Bold | 0 | 1 to 3 | 1 | 11 to 12 | 8 | 7 |
+| Careful | 0 | 5 to 7 | 1 | 2 | 2 | 5 |
+| Slippery | 1 | 5 | 9 | 12 | 10 | 10 |
+
+So each captain now has an answer: hold against the bold, go forward against the careful. The card against real lords after the change: "even" 14 of 24, "you have the edge" 18 of 20, "no match" 19 of 20. Left as it is.
+
+**Doubts.**
+- Twelve a cell swings by about three; where I ran a cell twice I give both.
+- Against a bold captain the opening plan still loses most of the time, and the wall wins nearly always. That is the intended answer and the hint says so, but 11 of 12 is lopsided, and a player who never reads the hint will lose to bold lords.
+- A wall also beat the slippery captain 12 of 12, though his hint says standing still feeds him. I forced that temper on an army with few bows; real slippery captains have many. Not measured, and I do not understand it yet.
+- The card is right on average; I have not looked lord by lord since the change.
+- I spent most of the cycle on wrong guesses (spears not watching for horse was one; a change for it did nothing and is out).
+
+**Not done.** Spears as the weakest kind to lean on; the synergy table at a measure of 12 and its screenshot; real slippery captains.
+
 ## Cycle 62, 30 December 2026: three things measured, one change tried and withdrawn
 
 No code changed this cycle. The automatic runs for the last version (eb810b9) were green, play test and Android.

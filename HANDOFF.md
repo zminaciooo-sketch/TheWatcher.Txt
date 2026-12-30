@@ -219,3 +219,16 @@ Final combined director cycle-54 smoke suite passed, including exact/parent/shar
 - `SYN_K.need` is 12 in the field (it was briefly 8), 36 in gates.
 - Test note: a series of battles in one page was not independent before this fix. Numbers from such series taken before 30 Dec that depend on the reserve's tiredness or on warnings are suspect.
 
+### The opening plan can now win; horse that waits goes in (cycle 63)
+
+Measured in a mirror match (10 swords, 8 spears, 6 bows, 4 horse a side, same rank): the plan a battle opens with won about 1 in 36 against the enemy captain. Three changes in `battle.js`:
+
+- `grpStep`, order `advance`: foot, horse and the leader break into their charge at 110 paces from the nearest enemy (it was 30). Both sides.
+- `PRESET.line`: horse opens on `hold` (wedge) instead of riding round the right. `btMopUp`: once per battle (`BT.rode`, reset in `btOpen`), 1.5 s after `BT.contact`, the player's horse still on `hold` and not in reserve is set to `charge`. This also serves the shield wall.
+- The player's captains ("Let the captains lead") answer a careful enemy with `{mode:'attack',delay:.5,wait:1}` (advance, horse waits for contact) instead of kiting. `TEMPER.cautious` text says the same.
+
+Mirror results after (12 battles a cell; cells swing by about 3): bold captain: line 1 to 3, wall 11, captains 7. Careful: line 5 to 7, wall 2, captains 5. Slippery: line 5, wall 12, captains 10. The card against real lords after: even 14/24, edge 18/20, no match 19/20; `fightQ` not refitted.
+
+- Tried and removed: squads steering for the kind they beat (cycle 62), and soldiers who are not charging seeing their prey twice as far. Neither helped.
+- Not understood: a forced "slippery" captain with few bows loses 12 of 12 to a wall, against its own description. Real slippery captains have 40% bows or more; not measured.
+
