@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 88, 30 December 2026: owed pictures, and the first battle read again
+
+All automatic runs for the last two versions (ef0fa70, 18698b8) were green.
+
+**Owed pictures, looked at.**
+- The skill tree zoomed, side by side: steps are large and easy to tap, the card stays beside them. Good.
+- The tower's page held sideways: "Climb" is in sight at 263.
+- The town page after the spaces: first door at 322, as before. I measured it and did not open the picture again.
+
+**The first battle, read again.** Five militia and the hero against eight looters, on a sideways phone: the meeting card, the plan screen, the fight, the end banner. 18 seconds, won, nobody lost. The plan screen reads well: what the plan does in a sentence, the enemy captain's temper in a line, "Begin the battle" pinned.
+
+**One fix.** The end banner said "Yours down: 0 of 5; some may only be wounded." With nobody down it now says "None of your 5 went down."
+
+**Rough, not fixed.**
+- This band was rated 1.50 ("You have the edge") and the fight was over in 18 seconds with no loss. An edge that large is not a battle; the card is honest about it, but a new player's nearest band was this one.
+- I did not look at the result card or the Company page after this fight; both were read in cycles 75 and 82.
+
+**Not done.** A duel's reason card held sideways. I have put it off five cycles running; it needs a rival and a reason set up by hand.
+
 ## Cycle 87, 30 December 2026: three leftovers from the sideways sweep
 
 Automatic runs for the last version (ef0fa70): main and the Android build green; the branch run was still going when I looked.

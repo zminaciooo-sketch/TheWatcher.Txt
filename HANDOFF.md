@@ -384,3 +384,7 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 - `ui.js` / `town.js` top bar: the portrait button gets class `pts` while `treePts()>0` (`#top .av.pts` gold ring in `index.html`).
 - `index.html`, short screens only: the tree's zoom row is ordered above the diagram; `.sheet p.twn` paragraphs are inline so a town's short lines run on.
 
+### Cycle 88
+
+`battle.js` end banner: with none of yours down it reads "None of your N went down." in place of "Yours down: 0 of N; some may only be wounded."
+
