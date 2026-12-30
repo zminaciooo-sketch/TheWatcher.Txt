@@ -129,12 +129,12 @@ The player's gear shows on their portrait. Same canvas, pose and anchors as the 
 | `wpn/staff.png` | Staff | not shown | yes | yes |
 | `wpn/glaive.png` | Glaive | not shown | yes | yes |
 | `wpn/fan.png` | Iron Fan | not shown | yes | yes |
-| `fit/leathers.png` | Leathers | outfit `tunic` |  |  |
-| `fit/chainmail.png` | Chainmail | outfit `armor` |  |  |
-| `fit/scale.png` | Scale Coat | outfit `armor` |  |  |
-| `fit/battlerobe.png` | Battle Robe | outfit `robe` |  |  |
-| `fit/plate.png` | Plate | outfit `armor` |  |  |
-| `fit/wrap.png` | Shadow Wrap | outfit `cloak` |  |  |
+| `fit/leathers.png` | Leathers | outfit `tunic` | yes | yes |
+| `fit/chainmail.png` | Chainmail | outfit `armor` | yes | yes |
+| `fit/scale.png` | Scale Coat | outfit `armor` | yes | yes |
+| `fit/battlerobe.png` | Battle Robe | outfit `robe` | yes | yes |
+| `fit/plate.png` | Plate | outfit `armor` | yes | yes |
+| `fit/wrap.png` | Shadow Wrap | outfit `cloak` | yes | yes |
 | `trk/ring.png` | Ring | not shown | yes | yes |
 | `trk/amulet.png` | Amulet | not shown | yes | yes |
 | `trk/talisman.png` | Talisman | not shown | yes | yes |
@@ -144,20 +144,20 @@ The player's gear shows on their portrait. Same canvas, pose and anchors as the 
 | `wpn/oathkeeper.png` | Oathkeeper (Legendary relic) | `wpn/longsword.png` | yes | yes |
 | `wpn/windreaver.png` | Windreaver (Legendary relic) | `wpn/saber.png` | yes | yes |
 | `wpn/heartstring.png` | Heartstring (Legendary relic) | `wpn/bow.png` | yes | yes |
-| `fit/ashenmantle.png` | The Ashen Mantle (Legendary relic) | `fit/battlerobe.png` |  |  |
-| `fit/wardenplate.png` | Warden's Plate (Legendary relic) | `fit/plate.png` |  |  |
+| `fit/ashenmantle.png` | The Ashen Mantle (Legendary relic) | `fit/battlerobe.png` | yes | yes |
+| `fit/wardenplate.png` | Warden's Plate (Legendary relic) | `fit/plate.png` | yes | yes |
 | `trk/kingsseal.png` | Seal of the Last King (Legendary relic) | `trk/seal.png` | yes | yes |
 | `wpn/stairbrand.png` | Stairbrand (Legendary relic) | `wpn/glaive.png` | yes | yes |
 | `trk/wardeneye.png` | The Warden's Eye (Legendary relic) | `trk/talisman.png` | yes | yes |
 | `wpn/gatefang.png` | Gatefang (Legendary relic) | `wpn/spear.png` | yes | yes |
-| `fit/hollowshroud.png` | The Hollow Shroud (Legendary relic) | `fit/wrap.png` |  |  |
+| `fit/hollowshroud.png` | The Hollow Shroud (Legendary relic) | `fit/wrap.png` | yes | yes |
 | `trk/lanternheart.png` | Lantern Heart (Legendary relic) | `trk/amulet.png` | yes | yes |
 | `wpn/worldsedge.png` | World's Edge (Mythic relic) | `wpn/saber.png` | yes | yes |
 | `wpn/skysplitter.png` | Skysplitter (Mythic relic) | `wpn/longsword.png` | yes | yes |
 | `trk/laststair.png` | Crown of the Last Stair (Mythic relic) | `trk/earring.png` | yes | yes |
-| `fit/deeproad.png` | Plate of the Deep Road (Mythic relic) | `fit/plate.png` |  |  |
+| `fit/deeproad.png` | Plate of the Deep Road (Mythic relic) | `fit/plate.png` | yes | yes |
 | `trk/calamityheart.png` | Heart of the Calamity (Mythic relic) | `trk/amulet.png` | yes | yes |
-| `fit/firstsilence.png` | Shroud of the First Silence (Mythic relic) | `fit/battlerobe.png` |  |  |
+| `fit/firstsilence.png` | Shroud of the First Silence (Mythic relic) | `fit/battlerobe.png` | yes | yes |
 | `wpn/prayerspear.png` | The Spear That Was a Prayer (Mythic relic) | `wpn/spear.png` | yes | yes |
 | `trk/emptythrone.png` | The Empty Throne (Mythic relic) | `trk/seal.png` | yes | yes |
 
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**149 of 171 slots drawn.**
+**171 of 171 slots drawn.**
