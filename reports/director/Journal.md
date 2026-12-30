@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 85, 30 December 2026: money at scale, and pages held sideways
+
+All automatic runs for the last version (a00c5a1) were green.
+
+**Can a large company be paid?** From the game's formulas, not from fights played:
+
+| Company | Wages and food a week | One won even fight nets | Weeks of upkeep |
+|---|---|---|---|
+| 20 militia | 84 | about 217 | 2.6 |
+| 40 militia | 165 | about 434 | 2.6 |
+| 80 militia | 327 | about 869 | 2.7 |
+| 80 pikemen | 487 | about 1,336 | 2.7 |
+| 80 sergeants | 567 | about 1,603 | 2.8 |
+
+- A won fight pays in proportion to what the beaten side was paid, so the answer is the same at every size: one even win keeps the company about two and a half weeks. There is no size at which fighting cannot pay.
+- Jobs do not scale that way. A first-tier job pays 55 to 132; it keeps five soldiers and does not keep forty. A large company lives by fighting or by land, which seems right.
+- I assumed 15% of the company dead per win. At 30% the same fight keeps the company about two weeks.
+- The cap on prisoners (20 at the first tier) trims the ransom for the 80-strong rows; not allowed for above.
+
+Nothing changed.
+
+**Pages held sideways.** I measured where the first thing you can tap sits on each full page, with 360 points of height:
+- Town page: 429. Nothing to tap in sight; the picture and four paragraphs filled the screen.
+- Tavern 363, guild halls 419, lord's hall's "Swear" 452: also below the fold. Market, job board, arena, temple, back alleys: in sight.
+- The Character page's "Skill tree and battle loadout" sits at 738, two screens down.
+
+**Fixed.** On short screens a page's banner picture is 84 points high instead of 118. The tavern's first hire and the market, job board and arena are now comfortably in sight, and the town page shows the top of its first door. The picture still reads as a picture; I looked at a town.
+
+**Doubts and not done.**
+- The town page still shows only the edge of its first door. Its four short paragraphs are the cost; I did not cut them.
+- "Skill tree" two screens down the Character page is a real burial and I did not move it.
+- The art worker's banners are again shown smaller on a sideways phone; upright they are unchanged.
+
 ## Cycle 84, 30 December 2026: Step through, in sight
 
 **A failed run first.** For the last version the automatic play test passed on main and failed on my branch, same code. The failing check was mine from cycle 61: "your own squad does not reach the enemy before your foot". It failed the whole check if the hero was nearer the enemy than the foot at any single moment, and now and then the enemy's horse rides straight at the hero in the last second, which is their doing. The check now allows that and still fails if the hero leads the advance. This is the third chance-dependent check found by a failed run; three clean runs in a row in cycle 76 did not find it.

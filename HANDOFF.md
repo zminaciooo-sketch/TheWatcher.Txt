@@ -368,3 +368,7 @@ Wrap a page's main action in `<div class="pin">…</div>` and, under `@media(max
 
 Smoke: the check "your own squad does not reach the enemy before your foot" now tolerates the hero being nearest for up to 15% of the approach (enemy horse riding at the hero), and prints its figures when it fails.
 
+### Page banners on a short screen (cycle 85)
+
+`index.html`: under `@media(max-height:430px)`, `.sheet>.body>.scene` is 84 px high (118 upright) and the page's top padding is 8 px. **Dot:** page banners show their middle 84 px band on a landscape phone.
+
