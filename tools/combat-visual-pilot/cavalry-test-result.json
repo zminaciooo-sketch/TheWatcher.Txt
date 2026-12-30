@@ -1,0 +1,45 @@
+{
+  "fixture": {
+    "squire": "c3c",
+    "lancer": "r3c",
+    "actors": 201,
+    "squires": 80,
+    "lancers": 80
+  },
+  "initial": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "active": {
+    "squires": 16,
+    "lancers": 9,
+    "maxCharge": 1,
+    "mountedMoves": 160,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    },
+    "mountedAttack": 25
+  },
+  "postload": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "assetRequests": [
+    "mounted-lance-front-blue.png",
+    "mounted-sword-front-blue.png",
+    "mounted-sword-rear-red.png",
+    "mounted-lance-rear-red.png"
+  ],
+  "errors": []
+}

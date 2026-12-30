@@ -1,0 +1,163 @@
+{
+  "types": {
+    "oathiron": {
+      "name": "Rust Paladin",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "toground": {
+      "name": "Ash Hound",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "lastverse": {
+      "name": "Drowned Choir",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "lightsout": {
+      "name": "Lantern Eater",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    }
+  },
+  "anchor": [
+    80,
+    116
+  ],
+  "cell": 160,
+  "cols": 4,
+  "offset": {
+    "idle": 0,
+    "walk": 8,
+    "attack": 20
+  },
+  "limits": "test-only; no actual gate renderer integration; mirrored opposite diagonals",
+  "frames": 256,
+  "globallyDistinct": 196,
+  "borderClear": true,
+  "exactDimensions": [
+    640,
+    1280
+  ],
+  "decodedFrames": 256,
+  "borderMaxAlpha": 0,
+  "visibleAlphaRange": [
+    4102,
+    6383
+  ],
+  "visualReview": "front/rear motion and prior slate floor art contrast checked; pale wraith matte cleaned",
+  "video": {
+    "duration": 4.8,
+    "resolution": [
+      960,
+      560
+    ],
+    "audio": false,
+    "drawOnly": true
+  }
+}

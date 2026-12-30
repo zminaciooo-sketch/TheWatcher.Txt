@@ -1,0 +1,267 @@
+{
+  "results": [
+    {
+      "weapon": "Saber",
+      "kind": "arc",
+      "R": 100,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 100,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Longsword",
+      "kind": "arc",
+      "R": 112,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 112,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Twin Daggers",
+      "kind": "arc",
+      "R": 74,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 74,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Iron Fan",
+      "kind": "arc",
+      "R": 96,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 96,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Spear",
+      "kind": "line",
+      "R": 170,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 170,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Glaive",
+      "kind": "line",
+      "R": 150,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 150,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "arcs": [],
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 560,
+          "pierce": 1,
+          "boom": 0
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Staff",
+      "kind": "bolt",
+      "R": 0,
+      "arcs": [],
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 380,
+          "pierce": 0,
+          "boom": 58
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "War Hammer",
+      "kind": "arc",
+      "R": 96,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 96,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Halberd",
+      "kind": "line",
+      "R": 165,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 165,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Rapier",
+      "kind": "line",
+      "R": 122,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 122,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Crossbow",
+      "kind": "shot",
+      "R": 0,
+      "arcs": [],
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 560,
+          "pierce": 1,
+          "boom": 0
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Throwing Knives",
+      "kind": "shot",
+      "R": 0,
+      "arcs": [],
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 560,
+          "pierce": 1,
+          "boom": 0
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Wand",
+      "kind": "bolt",
+      "R": 0,
+      "arcs": [],
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 380,
+          "pierce": 0,
+          "boom": 58
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Greataxe",
+      "kind": "arc",
+      "R": 118,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 118,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Chain Whip",
+      "kind": "arc",
+      "R": 150,
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 150,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    }
+  ],
+  "assetRequests": [
+    "levy-sword-rear-red.png",
+    "melee-dagger-rear-red.png",
+    "melee-fan-rear-red.png",
+    "levy-spear-rear-red.png",
+    "line-glaive-rear-red.png",
+    "ranged-bow-rear-red.png",
+    "ranged-staff-rear-red.png",
+    "melee-hammer-rear-red.png",
+    "line-halberd-rear-red.png",
+    "line-rapier-rear-red.png",
+    "ranged-crossbow-rear-red.png",
+    "ranged-knives-rear-red.png",
+    "ranged-wand-rear-red.png",
+    "melee-axe-rear-red.png",
+    "melee-whip-rear-red.png"
+  ],
+  "errors": []
+}

@@ -40,7 +40,7 @@ const server=http.createServer((q,r)=>{const p=path.resolve(root,'.'+decodeURICo
     const u=BT.G[0].inf.units[0],[sx,sy]=COMBAT2D.project(u.x,u.y),r=$('btwrap').getBoundingClientRect();
     return{unchanged,error:err,stats:{...COMBAT2D.stats},tap:{x:r.left+sx,y:r.top+sy,squad:u.sq}}
   });
-  assert(battle.unchanged&&battle.error<1e-8&&battle.stats.illustrated>0&&battle.stats.fallback>0);
+  assert(battle.unchanged&&battle.error<1e-8&&battle.stats.illustrated===202&&battle.stats.fallback===0);
   await page.screenshot({path:path.join(__dirname,'runtime-deployment.jpg'),quality:92});
   await page.mouse.click(battle.tap.x,battle.tap.y);assert.equal(await page.evaluate(()=>BT.sel),battle.tap.squad);
   await page.locator('[data-bt="res"]').click();assert(await page.evaluate(()=>BT.G[0][BT.sel].res));
@@ -62,7 +62,7 @@ const server=http.createServer((q,r)=>{const p=path.resolve(root,'.'+decodeURICo
     const before=fieldSnap();const samples=[];for(let i=0;i<60;i++)await new Promise(resolve=>requestAnimationFrame(()=>{const t=performance.now();bt2Draw();samples.push(performance.now()-t);resolve()}));samples.sort((a,b)=>a-b);
     return{unchanged:before===fieldSnap(),stats:{...COMBAT2D.stats},median:samples[30],p95:samples[57]}
   });
-  assert(combat.unchanged&&combat.stats.illustrated>0&&combat.stats.fallback>0);
+  assert(combat.unchanged&&combat.stats.illustrated>0&&combat.stats.fallback===0);
   await page.screenshot({path:path.join(__dirname,'runtime-battle.jpg'),quality:92});
   const siege=await page.evaluate(()=>{
     btClose();const restored=!COMBAT2D.active&&BT.no3d===false;

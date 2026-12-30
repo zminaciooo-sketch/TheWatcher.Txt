@@ -1,0 +1,67 @@
+{
+  "fixture": {
+    "hero": {
+      "id": "c106",
+      "name": "Ruha Moyong",
+      "sex": "f"
+    },
+    "companion": {
+      "id": "c6",
+      "name": "Aldric Vael",
+      "sex": "m"
+    },
+    "native": [
+      {
+        "id": "c6",
+        "kind": "shot"
+      }
+    ]
+  },
+  "styles": 20,
+  "companionStyles": 3,
+  "body": [
+    {
+      "build": "slight",
+      "body": {
+        "x": 0.9,
+        "y": 0.93
+      },
+      "native": {
+        "x": 1300,
+        "y": 1300,
+        "r": 12
+      },
+      "unchanged": true
+    },
+    {
+      "build": "towering",
+      "body": {
+        "x": 1.12,
+        "y": 1.07
+      },
+      "native": {
+        "x": 1300,
+        "y": 1300,
+        "r": 12
+      },
+      "unchanged": true
+    }
+  ],
+  "requests": [
+    "part/v2/f/hb/cascade.png",
+    "part/v2/f/hb/long.png",
+    "part/v2/f/hb/bob.png",
+    "part/hb/long.png",
+    "part/v2/f/hb/wavy.png",
+    "part/hb/ponytail.png",
+    "part/v2/f/hb/ponytail.png",
+    "part/v2/f/hb/twin.png",
+    "part/v2/f/hb/braid.png",
+    "part/v2/f/hb/bun.png",
+    "part/v2/f/hb/mane.png",
+    "part/v2/m/hb/bob.png",
+    "part/v2/m/hb/braid.png",
+    "part/v2/m/hb/bun.png"
+  ],
+  "errors": []
+}

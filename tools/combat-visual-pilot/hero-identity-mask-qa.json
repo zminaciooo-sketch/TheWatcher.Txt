@@ -1,0 +1,245 @@
+{
+  "masks": 34,
+  "frames": 1496,
+  "compressed_bytes": 2735501,
+  "coverage": {
+    "identity-directional-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        126,
+        311
+      ]
+    },
+    "identity-directional-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        408
+      ]
+    },
+    "identity-levy-spear-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        127,
+        422
+      ]
+    },
+    "identity-levy-spear-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        170,
+        855
+      ]
+    },
+    "identity-levy-sword-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        126,
+        373
+      ]
+    },
+    "identity-levy-sword-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        866
+      ]
+    },
+    "identity-line-glaive-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        322
+      ]
+    },
+    "identity-line-glaive-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        374
+      ]
+    },
+    "identity-line-halberd-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        312
+      ]
+    },
+    "identity-line-halberd-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        368
+      ]
+    },
+    "identity-line-rapier-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        419
+      ]
+    },
+    "identity-line-rapier-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        856
+      ]
+    },
+    "identity-melee-axe-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        2,
+        84,
+        279
+      ]
+    },
+    "identity-melee-axe-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        2,
+        103,
+        353
+      ]
+    },
+    "identity-melee-dagger-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        402
+      ]
+    },
+    "identity-melee-dagger-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        866
+      ]
+    },
+    "identity-melee-fan-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        394
+      ]
+    },
+    "identity-melee-fan-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        816
+      ]
+    },
+    "identity-melee-hammer-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        5,
+        103,
+        305
+      ]
+    },
+    "identity-melee-hammer-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        5,
+        127,
+        376
+      ]
+    },
+    "identity-melee-whip-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        385
+      ]
+    },
+    "identity-melee-whip-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        822
+      ]
+    },
+    "identity-ranged-bow-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        398
+      ]
+    },
+    "identity-ranged-bow-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        840
+      ]
+    },
+    "identity-ranged-crossbow-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        421
+      ]
+    },
+    "identity-ranged-crossbow-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        807
+      ]
+    },
+    "identity-ranged-knives-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        401
+      ]
+    },
+    "identity-ranged-knives-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        866
+      ]
+    },
+    "identity-ranged-staff-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        409
+      ]
+    },
+    "identity-ranged-staff-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        817
+      ]
+    },
+    "identity-ranged-wand-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        421
+      ]
+    },
+    "identity-ranged-wand-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        827
+      ]
+    },
+    "identity-spear-front.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        127,
+        322
+      ]
+    },
+    "identity-spear-rear.png": {
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        170,
+        375
+      ]
+    }
+  }
+}

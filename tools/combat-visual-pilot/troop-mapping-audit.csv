@@ -1,0 +1,68 @@
+id,name,native_type,tier,rear_red,front_red,rear_blue,front_blue,visual_scope
+a1,Ashen Novice,spr,1,levy-spear-rear-red,levy-spear-front-red,levy-spear-rear-blue,levy-spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+a2,Spellblade,inf,2,levy-sword-rear-red,levy-sword-front-red,levy-sword-rear-blue,levy-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+a2b,Acolyte,mag,2,ranged-staff-rear-red,ranged-staff-front-red,ranged-staff-rear-blue,ranged-staff-front-blue,generic weapon/tier/team family (not individualized portrait)
+a3,Wardblade,inf,3,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+a3b,Adept,mag,3,ranged-staff-rear-red,ranged-staff-front-red,ranged-staff-rear-blue,ranged-staff-front-blue,generic weapon/tier/team family (not individualized portrait)
+a4,Ashen Warden,inf,4,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+a4b,Magister,mag,4,ranged-staff-rear-red,ranged-staff-front-red,ranged-staff-rear-blue,ranged-staff-front-blue,generic weapon/tier/team family (not individualized portrait)
+a5b,Archmagister,mag,5,ranged-staff-rear-red,ranged-staff-front-red,ranged-staff-rear-blue,ranged-staff-front-blue,generic weapon/tier/team family (not individualized portrait)
+b1,Looter,inf,1,levy-sword-rear-red,levy-sword-front-red,levy-sword-rear-blue,levy-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+b2,Forest Bandit,arc,2,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+b2m,Mountain Reaver,inf,2,levy-sword-rear-red,levy-sword-front-red,levy-sword-rear-blue,levy-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+b3,Sea Raider,inf,3,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+b3c,Brigand Rider,cav,3,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+b4,Bandit Chief,inf,4,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+c1,Halvern Levy,spr,1,levy-spear-rear-red,levy-spear-front-red,levy-spear-rear-blue,levy-spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+c2,Footman,inf,2,levy-sword-rear-red,levy-sword-front-red,levy-sword-rear-blue,levy-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+c2b,Bowman,arc,2,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+c3,Man-at-Arms,inf,3,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+c3b,Longbowman,arc,3,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+c3c,Squire,cav,3,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+c4,Crown Sergeant,inf,4,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+c4b,Royal Marksman,arc,4,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+c4c,Knight,cav,4,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+c5,Crown Guard,inf,5,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+c5c,Knight of the Crown,cav,5,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+d1,Pilgrim,spr,1,levy-spear-rear-red,levy-spear-front-red,levy-spear-rear-blue,levy-spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+d2,Lay Brother,spr,2,levy-spear-rear-red,levy-spear-front-red,levy-spear-rear-blue,levy-spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+d2b,Chorister,mag,2,ranged-staff-rear-red,ranged-staff-front-red,ranged-staff-rear-blue,ranged-staff-front-blue,generic weapon/tier/team family (not individualized portrait)
+d3,Halberdier,spr,3,line-halberd-rear-red,line-halberd-front-red,line-halberd-rear-blue,line-halberd-front-blue,explicit named weapon family
+d3b,Cantor,mag,3,ranged-staff-rear-red,ranged-staff-front-red,ranged-staff-rear-blue,ranged-staff-front-blue,generic weapon/tier/team family (not individualized portrait)
+d3c,Templar,cav,3,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+d4,Dawn Sentinel,spr,4,spear-rear-red,spear-front-red,spear-rear-blue,spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+d4c,Dawn Templar,cav,4,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+d5c,Paladin,cav,5,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+f1,Peasant,spr,1,levy-spear-rear-red,levy-spear-front-red,levy-spear-rear-blue,levy-spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+f2,Militia,spr,2,levy-spear-rear-red,levy-spear-front-red,levy-spear-rear-blue,levy-spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+f2b,Hunter,arc,2,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+f3,Pikeman,spr,3,spear-rear-red,spear-front-red,spear-rear-blue,spear-front-blue,generic weapon/tier/team family (not individualized portrait)
+f3b,Ranger,arc,3,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+f3c,Outrider,cav,3,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+f4,Free Sergeant,inf,4,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+h1,Cutpurse,inf,1,melee-dagger-rear-red,melee-dagger-front-red,melee-dagger-rear-blue,melee-dagger-front-blue,explicit named weapon family
+h2,Knife,inf,2,melee-dagger-rear-red,melee-dagger-front-red,melee-dagger-rear-blue,melee-dagger-front-blue,explicit named weapon family
+h2b,Slinger,arc,2,ranged-sling-rear-red,ranged-sling-front-red,ranged-sling-rear-blue,ranged-sling-front-blue,explicit named weapon family
+h3,Shadowblade,inf,3,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+h3b,Hollow Marksman,arc,3,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+h4,Nightblade,inf,4,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+h4b,Deadeye,arc,4,ranged-bow-rear-red,ranged-bow-front-red,ranged-bow-rear-blue,ranged-bow-front-blue,generic weapon/tier/team family (not individualized portrait)
+m1,Gate-spawn,mon,1,grunt-rear,grunt-front,grunt-rear,grunt-front,named identity / reusable monster art
+m2,Ash Hound,mon,2,field-hound-rear,field-hound-front,field-hound-rear,field-hound-front,named identity / reusable monster art
+m3,Bone Stalker,mon,3,fast-rear,fast-front,fast-rear,fast-front,named identity / reusable monster art
+m4,Lantern Wraith,mag,4,field-wraith-rear,field-wraith-front,field-wraith-rear,field-wraith-front,named identity / reusable monster art
+m5,Marrow Brute,mon,5,brute-rear,brute-front,brute-rear,brute-front,named identity / reusable monster art
+r1,Red Recruit,inf,1,levy-sword-rear-red,levy-sword-front-red,levy-sword-rear-blue,levy-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+r2,Sellsword,inf,2,levy-sword-rear-red,levy-sword-front-red,levy-sword-rear-blue,levy-sword-front-blue,generic weapon/tier/team family (not individualized portrait)
+r2b,Crossbowman,arc,2,ranged-crossbow-rear-red,ranged-crossbow-front-red,ranged-crossbow-rear-blue,ranged-crossbow-front-blue,explicit named weapon family
+r3,Red Veteran,inf,3,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+r3b,Arbalist,arc,3,ranged-crossbow-rear-red,ranged-crossbow-front-red,ranged-crossbow-rear-blue,ranged-crossbow-front-blue,explicit named weapon family
+r3c,Lancer,cav,3,mounted-lance-rear-red,mounted-lance-front-red,mounted-lance-rear-blue,mounted-lance-front-blue,explicit named weapon family
+r4,Red Guard,inf,4,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+r4b,Siege Arbalist,arc,4,ranged-crossbow-rear-red,ranged-crossbow-front-red,ranged-crossbow-rear-blue,ranged-crossbow-front-blue,explicit named weapon family
+r4c,Red Lancer,cav,4,mounted-lance-rear-red,mounted-lance-front-red,mounted-lance-rear-blue,mounted-lance-front-blue,explicit named weapon family
+r5,Banner Champion,inf,5,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+sh,Shade,inf,3,field-shade-rear,field-shade-front,field-shade-rear,field-shade-front,named identity / reusable monster art
+x2,Hired Crossbow,arc,2,ranged-crossbow-rear-red,ranged-crossbow-front-red,ranged-crossbow-rear-blue,ranged-crossbow-front-blue,explicit named weapon family
+x3,Sworn Sword,inf,3,directional-rear-red,directional-front-red,directional-rear-blue,directional-front-blue,generic weapon/tier/team family (not individualized portrait)
+x3c,Hedge Knight,cav,3,mounted-sword-rear-red,mounted-sword-front-red,mounted-sword-rear-blue,mounted-sword-front-blue,generic weapon/tier/team family (not individualized portrait)

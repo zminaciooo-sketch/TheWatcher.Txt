@@ -1,0 +1,80 @@
+{
+  "types": {
+    "breathin": {
+      "name": "The Heart of the Gate",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    }
+  },
+  "anchor": [
+    80,
+    116
+  ],
+  "cell": 160,
+  "cols": 4,
+  "offset": {
+    "idle": 0,
+    "walk": 8,
+    "attack": 20
+  },
+  "limits": "test-only; no actual gate renderer integration; mirrored opposite diagonals",
+  "sourceRowBoundaries": [
+    0,
+    653,
+    1254
+  ],
+  "sourceColumnBoundaries": [
+    0,
+    627,
+    1254
+  ],
+  "frames": 64,
+  "globallyDistinct": 56,
+  "borderClear": true,
+  "exactDimensions": [
+    640,
+    1280
+  ],
+  "decodedFrames": 64,
+  "borderMaxAlpha": 0,
+  "visibleAlphaRange": [
+    4973,
+    5841
+  ],
+  "visualReview": "front/rear motion and prior slate floor art contrast; source top-row alpha haze removed by connected opaque component extraction",
+  "video": {
+    "duration": 4.8,
+    "resolution": [
+      960,
+      560
+    ],
+    "audio": false,
+    "drawOnly": true
+  }
+}

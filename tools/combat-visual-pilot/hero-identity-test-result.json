@@ -1,0 +1,94 @@
+{
+  "fixture": {
+    "player": {
+      "id": "c107",
+      "name": "Anwen Namgung",
+      "skin": "#5a3826",
+      "hair": "#d9dbe6",
+      "cloth": "#3f6fb5"
+    },
+    "companion": {
+      "id": "c6",
+      "name": "Aldric Vael",
+      "skin": "#a8703f",
+      "hair": "#a59f98",
+      "cloth": "#d9a441"
+    },
+    "actors": [
+      {
+        "id": "c107",
+        "name": "Anwen",
+        "type": "inf"
+      },
+      {
+        "id": "c6",
+        "name": "Aldric",
+        "type": "inf"
+      }
+    ],
+    "active": true
+  },
+  "field": {
+    "unchanged": true,
+    "cache": {
+      "size": 2,
+      "hits": 14,
+      "builds": 2,
+      "evictions": 0
+    },
+    "after": {
+      "size": 2,
+      "hits": 38,
+      "builds": 2,
+      "evictions": 0
+    },
+    "stats": {
+      "illustrated": 8,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "motion": {
+    "moves": [
+      149.71868847600643,
+      36.31933527769317
+    ],
+    "t": 3.9999999999999956,
+    "stats": {
+      "illustrated": 7,
+      "fallback": 1,
+      "culled": 0
+    },
+    "settled": {
+      "illustrated": 8,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "gateFixture": {
+    "weapon": "Longsword",
+    "arcs": 1
+  },
+  "gate": {
+    "unchanged": true,
+    "cache": {
+      "size": 3,
+      "hits": 54,
+      "builds": 3,
+      "evictions": 0
+    },
+    "after": {
+      "size": 3,
+      "hits": 66,
+      "builds": 3,
+      "evictions": 0
+    },
+    "heroDraws": 12
+  },
+  "requests": [
+    "identity-directional-front.png",
+    "identity-directional-rear.png",
+    "identity-levy-sword-rear.png"
+  ],
+  "errors": []
+}

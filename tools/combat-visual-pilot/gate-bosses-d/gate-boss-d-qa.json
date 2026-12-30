@@ -1,0 +1,146 @@
+{
+  "types": {
+    "brine": {
+      "name": "Salt Wyrm",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "undertow": {
+      "name": "Laughing Tide",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "everyeye": {
+      "name": "Thousand-Eyed Toad",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    }
+  },
+  "anchor": [
+    80,
+    116
+  ],
+  "cell": 160,
+  "cols": 4,
+  "offset": {
+    "idle": 0,
+    "walk": 8,
+    "attack": 20
+  },
+  "limits": "test-only; no actual gate renderer integration; mirrored opposite diagonals",
+  "sourceRowBoundaries": [
+    0,
+    320,
+    630,
+    923,
+    1247
+  ],
+  "sourceColumnBoundaries": [
+    0,
+    315,
+    641,
+    930,
+    1261
+  ],
+  "frames": 192,
+  "globallyDistinct": 156,
+  "borderClear": true,
+  "exactDimensions": [
+    640,
+    1280
+  ],
+  "decodedFrames": 192,
+  "borderMaxAlpha": 0,
+  "visibleAlphaRange": [
+    3421,
+    5789
+  ],
+  "visualReview": "front/rear motion and prior slate floor art contrast checked; source gutters located and serpent tail socket overlaps refined",
+  "video": {
+    "duration": 4.8,
+    "resolution": [
+      960,
+      560
+    ],
+    "audio": false,
+    "drawOnly": true
+  }
+}
