@@ -175,3 +175,15 @@ leathers `tunic`). In battle the 3D figure already shows the kind of weapon and 
 ## Current artwork pack
 
 The manhwa-inspired campaign pack fills the title, all 14 active scene slots, 11 campaign map icons, all 67 troop IDs (including the shade), and all six battlefield ground textures. The reserved victory, defeat and captive banners retain their fallback until they are used. Map icons use transparent PNG; all troop cards are square PNG. Generated character portraits and body customisation still use the original procedural renderer.
+
+## Experimental illustrated combat: compact runtime art
+
+Enabled by the optional Menu → Illustrated combat (experimental), off by default. It uses transparent 96px animation cells (4 columns) in art/combat/, with a fixed planted-foot anchor. Existing 3D/flat and gate glyphs remain for disabled or unsupported art. Source cutout atlases and packers are under tools/combat-visual-pilot; read reports/2D combat art and animation brief.md before expanding.
+
+- directional, spear, levy-sword, levy-spear: each front/rear and red/blue, 12 idle + 16 walk + 16 attack (44 cells).
+- ranged-bow, ranged-staff, ranged-crossbow, ranged-wand: same directional, palette and frame contract; weapon families use original inventory sprites. Generic troops not exact named-person customization.
+- grunt, fast, brute, spit, dash, elite: front/rear, 8 idle + 12 walk + 12 attack (32 cells), dash adds 8 windup cells (40 total).
+- gate-floor.png: mirrored repeatable 512px ground; vfx.png: 4×3 atlas with 128px cells, cosmetic effects only.
+- 46 compact files in this first opt-in runtime batch. Render sizes remain independent from collision radii, and existing warning geometry is preserved. Named bosses, cavalry, sling/wraith and unsupported weapon families retain fallback until their art is verified. For each new component, update actual manifest and cache only when it is wired into the runtime.
+
+Runtime expansion: melee-dagger, melee-hammer, melee-axe, line-rapier, line-halberd, line-glaive, melee-fan, melee-whip, ranged-knives use the same humanoid frame grid (four 96px columns; idle 12, walk and attack 16 each). All 16 current arena weapon kinds have generic visual motion (Saber and Longsword share sword art). gate-props.png is 4×2 with 128px cells: closed/open chest, rune, altar, cyan/purple XP, heart, coin. boss-portcullis, boss-antler, boss-shatter each front/rear 160px cells, 8/12/12 frames; match exact named gate lord and signature ID only. Current compact runtime: 89 files. Other named lord bodies, mounted units, full equipment/face identity and performance remain under development; leave fallback rather than silently misassigning portraits.

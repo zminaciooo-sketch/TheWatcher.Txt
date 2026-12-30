@@ -1,0 +1,7 @@
+# Rapier / halberd / glaive family expansion (P9)
+
+Actual existing weapon inventory illustrations on shared articulated skeleton: rapier one-hand extension and free arm counterbalance; distinct halberd and glaive weapon silhouettes with two-hand grip, chamber and thrust. Twelve compact sheets (44 × 96px cells each), 528 alpha-border-verified frames. `python tools/combat-visual-pilot/rig-line-families.py` regenerates directly to www/art/combat. No image generation or external source. Static inspection includes front/rear, both kit colors and chamber/extension samples.
+
+Actual gate weapon families Rapier, Halberd, Glaive match native line effects. Native radius, direction and simulated damage unchanged. The field only maps the known named d3 Halberdier to halberd, rather than inventing other unit-specific weapons. Other spear/grunt/hero/fallback remain unchanged. Actual test: 80 d3 halberdiers, 80 c1 spearmen, 40 foot + hero = 201 illustrated, 19 sampled active line-family attacks (7 d3, 12 c1), zero errors and render-only snapshots unchanged. Actual gates observed native line radii 122, 165, 150 and 12 illustrated hero draws each with unchanged simulation. Desktop Chromium proof, physical phone still unverified.
+
+Merge surgical atlasKey and gateHero route edits onto latest combat2d.js; P9 patch based on staged P8, preserving all other simultaneous root changes. Default-off experiment. Regenerate latest manifest/cache. Remaining fan/whip/throwing knives and mounted/monster identities require further work.

@@ -1,0 +1,33 @@
+{
+  "fixture": {
+    "mage": "d3",
+    "bow": "c1",
+    "actors": 201,
+    "arc": 80,
+    "mag": 80
+  },
+  "initial": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "active": {
+    "halberdiers": 7,
+    "spearmen": 16,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    },
+    "lineAttack": 23
+  },
+  "assetRequests": [
+    "line-halberd-front-blue.png",
+    "line-halberd-rear-red.png"
+  ],
+  "errors": []
+}

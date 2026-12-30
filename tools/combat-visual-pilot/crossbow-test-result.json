@@ -1,0 +1,36 @@
+{
+  "fixture": {
+    "mage": "a2b",
+    "bow": "r2b",
+    "actors": 201,
+    "arc": 100,
+    "mag": 80
+  },
+  "initial": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 161,
+      "fallback": 40,
+      "culled": 0
+    }
+  },
+  "active": {
+    "bows": 19,
+    "mages": 6,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 161,
+      "fallback": 40,
+      "culled": 0
+    },
+    "bowAttack": 8,
+    "mageAttack": 6
+  },
+  "assetRequests": [
+    "ranged-staff-front-blue.png",
+    "ranged-crossbow-front-blue.png",
+    "ranged-crossbow-rear-red.png",
+    "ranged-staff-rear-red.png"
+  ],
+  "errors": []
+}

@@ -1,0 +1,109 @@
+{
+  "defaults": {
+    "setting": 0,
+    "active": false,
+    "flat": true
+  },
+  "battleOpen": {
+    "active": true,
+    "three": false,
+    "actors": 202,
+    "squads": [
+      10,
+      10
+    ]
+  },
+  "battle": {
+    "unchanged": true,
+    "error": 1.1368683772161603e-13,
+    "stats": {
+      "illustrated": 182,
+      "fallback": 20,
+      "culled": 0
+    },
+    "tap": {
+      "x": 186.54326171875002,
+      "y": 356.1328125,
+      "squad": "inf"
+    }
+  },
+  "cam0": {
+    "x": 220,
+    "y": 320,
+    "zoom": 1,
+    "free": false
+  },
+  "cam1": {
+    "x": 220,
+    "y": 363.92922780865604,
+    "zoom": 2.090751581287689,
+    "free": true,
+    "error": 0,
+    "recam": true
+  },
+  "resize": {
+    "error": 0,
+    "w": 581,
+    "h": 362
+  },
+  "combat": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 182,
+      "fallback": 20,
+      "culled": 0
+    },
+    "median": 2,
+    "p95": 3.5
+  },
+  "siege": {
+    "active": true,
+    "restored": true,
+    "wall": true,
+    "gateUnchanged": true,
+    "stats": {
+      "illustrated": 24,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "duelTransfer": {
+    "before": true,
+    "transfer": true,
+    "settled": true
+  },
+  "gateOpen": {
+    "realRun": true,
+    "enemies": 28,
+    "weapon": "Spear"
+  },
+  "gate": {
+    "unchanged": true,
+    "stats": {
+      "hero": 22,
+      "grunt": 567,
+      "fast": 0,
+      "brute": 0,
+      "spit": 0,
+      "dash": 0,
+      "elite": 0,
+      "floor": 21,
+      "vfx": 0
+    }
+  },
+  "attack": {
+    "realLine": true,
+    "radius": 170
+  },
+  "warning": {
+    "count": 3,
+    "radius": 92,
+    "unchanged": true
+  },
+  "off": {
+    "unchanged": true,
+    "setting": 0
+  },
+  "combatRequests": 14,
+  "errors": []
+}

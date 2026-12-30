@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "weapon": "Iron Fan",
+      "kind": "arc",
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 96,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Chain Whip",
+      "kind": "arc",
+      "arcs": [
+        {
+          "t": 0.12666666666666668,
+          "R": 150,
+          "a": -0.7853981633974483
+        }
+      ],
+      "shots": [],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Throwing Knives",
+      "kind": "shot",
+      "arcs": [],
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 560,
+          "pierce": 1,
+          "boom": 0
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    }
+  ],
+  "assetRequests": [
+    "melee-fan-rear-red.png",
+    "melee-whip-rear-red.png",
+    "ranged-knives-rear-red.png"
+  ],
+  "errors": []
+}
