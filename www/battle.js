@@ -21,7 +21,10 @@ function btTerrain(kind,rs){const r=mulberry(rs),T={kind,trees:[],hill:null,rock
  return T}
 const btH=(x,y)=>{const h=BT.terr.hill;if(!h)return 0;const k=1-((x-h.x)/h.rx)**2-((y-h.y)/h.ry)**2;return k>0?h.h*k**1.4:0},btWood=(x,y)=>BT.terr.trees.some(t=>(t.x-x)**2+(t.y-y)**2<t.r*t.r);
 /* ---------- opening a battle ---------- */
-function btOpen(spec){if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!el){el=document.createElement('div');el.id='battle';document.body.appendChild(el)}
+const btRgb=c=>/^#[0-9a-f]{6}$/i.test(c||'')?[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)):null;
+/* cycle 79: two sides in near colours (your teal against the Ashen Circle's blue) could not be told apart in the press. For the battle only, the other side is pushed toward red. */
+function btApart(spec){const a=btRgb(spec.A&&spec.A.color||'#3fb8ae'),b=btRgb(spec.B&&spec.B.color);if(!a||!b||Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])>=120)return;const w=[217,80,62];spec.B.color='#'+b.map((v,i)=>Math.round(v*.3+w[i]*.7).toString(16).padStart(2,'0')).join('')}
+function btOpen(spec){btApart(spec);if(UI.auto)stopAuto();MV.run=false;let el=$('battle');if(!el){el=document.createElement('div');el.id='battle';document.body.appendChild(el)}
  const duel=!spec.A.troops?.length&&!spec.B.troops?.length&&spec.A.heroes.length+spec.B.heroes.length<=2;
  Object.assign(BT,{on:true,mop:0,met:0,picked:0,rode:0,contact:0,lastHit:0,nag:0,holdT:0,spec,U:[],G:[{},{}],rsv:[[],[]],fx:[],pr:[],t:0,phase:spec.plan===false||duel||spec.watch?'run':'plan',speed:1,pause:false,sel:'all',over:null,res:null,wall:null,lost:[0,0],init:[0,0],mor:[70,70],temper:'',offered:0,aiT:0,ai:[null,null],auto:!!spec.watch,duel,msg:'',msgT:0,ult:spec.ult||'',skcd:{},terr:btTerrain(spec.terrain||'plain',ri(1,1e9)),tap:null,last:performance.now(),shake:0,stance:1,lastHit:0,nag:0,routed:null,err:0,hudT:0,slowT:0,stop:0,mute:0,sn:{}});
  if(spec.siege&&spec.siege.lvl>0){const def=spec.siege.def,y=def?232:FH-232;BT.wall={y,def,lvl:spec.siege.lvl,gate:{x:FW/2,w:46,hp:1,mhp:1,open:false},lad:[{x:FW*.2,w:13,up:false},{x:FW*.8,w:13,up:false}],ladT:spec.siege.ladT??9+spec.siege.lvl*4};BT.terr.trees=[];BT.terr.hill=null}

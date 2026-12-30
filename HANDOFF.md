@@ -342,3 +342,9 @@ Director QA note: the existing 3D landscape smoke assertion failed on the 1.2-se
 
 `btCtl` plan phase (`battle.js`): Withdraw and "Offer single combat" are in their own `row tight` above the last row; the last row (sticky by `.btctl>.row:last-child`) holds only "Begin the battle". With three buttons in the sticky row they wrapped to three lines and hid the plans at 800x360.
 
+### Near colours pushed apart in battle (cycle 79)
+
+`btApart(spec)` (`battle.js`, called first in `btOpen`): if `spec.A.color` and `spec.B.color` are within 120 (RGB distance), B's colour becomes 30% itself and 70% `#d9503e` for that battle. Dot: if you draw faction-coloured battle art, read `BT.spec.B.color`, not the faction's own colour.
+
+Measured battle length at 100 against 45 to 58: 35 to 66 s. `BT.pace` (`btOpen`, `clamp(110/units,.55,1)`) is the one lever that lengthens every battle without changing who wins.
+

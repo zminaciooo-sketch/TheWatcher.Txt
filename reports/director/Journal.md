@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 79, 30 December 2026: how long a full battle lasts, and near colours
+
+All automatic runs for the last version (ca97bd3) were green.
+
+**The 23-second battle was one case.** I fought the same hundred (40 militia, 20 pikemen, 25 hunters, 15 outriders, the hero) against hosts with no lord leading them, six battles each:
+
+| Host | Rating | Won | Length | Mine down | Theirs down |
+|---|---|---|---|---|---|
+| 58, two fifths mages (last cycle's host) | 0.65 | 0 of 6 | 34 s | 54% | 24% |
+| 58, the same faction with no mages | 0.77 | 0 of 6 | 66 s | 62% | 58% |
+| 45, a quarter mages | 0.83 | 0 of 6 | 53 s | 62% | 44% |
+| Three other hosts of 42 to 51, rated 1.4 to 2.3 | | 8 of 8 each | 35 to 55 s | 9 to 22% | 77 to 87% |
+
+- A full battle runs 35 to 66 seconds whoever wins. The design note in the handoff says 40 to 90. So battles are at the short end of what was meant, not broken.
+- Mages roughly halve a lost battle (34 seconds against 66), and take far fewer losses doing it. Last cycle's 23 seconds had the lord fighting as well.
+- The game already slows all blows as armies grow (to 69% at this size), so the length is not an accident of big numbers.
+- I changed nothing. Thirty-four seconds is short but it is a battle the card told the player not to fight, and every lever I have (mage damage, how many one blast can hit) would also move the odds card, which took several cycles to make truthful.
+
+**A question this raises for the owner:** you asked for battles where the player positions troops and then gives simple orders. At 35 to 66 seconds there is time for one or two orders after the lines meet. If you want more, the lever is one number (how much blows are slowed in large battles) and it lengthens every battle equally without changing who wins.
+
+**Near colours, fixed.** The player's teal is close to the Ashen Circle's blue and fairly close to the Hollow Court's purple. In a battle only, when the two sides' colours are too near, the other side is pushed most of the way to red. Distinct colours (gold, red, cream) are untouched. The play test checks both cases. I did not take a picture of the result.
+
+**Doubts.** One world's three hosts for the won battles. The Ashen Circle now fights in a dull red, which is not its colour on the map; a player may wonder who they are fighting, though the name is at the top of the screen.
+
+**Not done.** The castle page under the art worker's banner, a third time.
+
 ## Cycle 78, 30 December 2026: a full-size battle, looked at
 
 All automatic runs for the merge (8acaa62) were green.
