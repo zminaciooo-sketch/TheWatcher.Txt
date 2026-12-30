@@ -96,3 +96,7 @@ Original complete weapon atlas `batch6-weapons-sheet.png`; `extract-item-icons.p
 ## Inventory batch 6B
 
 `batch6-armour-trinkets-sheet.png`, shared item extractor with `--clear-pale-matte`, and reviewed `batch6-armour-trinkets-rendered.jpg` complete all twelve remaining ordinary item icons. Front-on garment source elements may be adapted to worn templates after visual QA; do not directly overlay opaque neck cavities onto faces.
+
+## Inventory batch 6C
+
+`batch6-relic-weapons-sheet.png` contains the eight unique lore-inspired weapon relics; shared extractor and item QA verified all 8 in their actual Legendary/Mythic frames. Reviewed `batch6-relic-weapons-rendered.jpg`. Source silhouettes may be cropped and registered to worn layers later.

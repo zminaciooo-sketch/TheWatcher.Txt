@@ -91,24 +91,24 @@ Shown in the pack, the market and the relic list, inside a frame in the colour o
 | `item/bracer.png` | Bracer | trinket | an engraved bracer | yes |
 | `item/earring.png` | Earring | trinket | a single long earring | yes |
 | `item/seal.png` | Jade Seal | trinket | a carved jade seal | yes |
-| `item/oathkeeper.png` | Oathkeeper (Legendary relic) | weapon | a straight two-handed sword. A sword that was sworn on so often the oaths wore into the steel. |  |
-| `item/windreaver.png` | Windreaver (Legendary relic) | weapon | a curved single-edged sword. Light as a held breath. It has never been parried twice by the same hand. |  |
-| `item/heartstring.png` | Heartstring (Legendary relic) | weapon | a tall war bow. Strung with something that still remembers being loved. |  |
+| `item/oathkeeper.png` | Oathkeeper (Legendary relic) | weapon | a straight two-handed sword. A sword that was sworn on so often the oaths wore into the steel. | yes |
+| `item/windreaver.png` | Windreaver (Legendary relic) | weapon | a curved single-edged sword. Light as a held breath. It has never been parried twice by the same hand. | yes |
+| `item/heartstring.png` | Heartstring (Legendary relic) | weapon | a tall war bow. Strung with something that still remembers being loved. | yes |
 | `item/ashenmantle.png` | The Ashen Mantle (Legendary relic) | armour | a mage's robe over light mail. Woven from what was left of a circle of mages. It is always faintly warm. |  |
 | `item/wardenplate.png` | Warden's Plate (Legendary relic) | armour | full plate harness. The harness of the first castellan, who never once opened a gate he did not choose to. |  |
 | `item/kingsseal.png` | Seal of the Last King (Legendary relic) | trinket | a carved jade seal. Whoever holds it is obeyed a moment before they speak. |  |
-| `item/stairbrand.png` | Stairbrand (Legendary relic) | weapon | a long-hafted glaive. Left on the thirtieth landing by someone who went on without it. |  |
+| `item/stairbrand.png` | Stairbrand (Legendary relic) | weapon | a long-hafted glaive. Left on the thirtieth landing by someone who went on without it. | yes |
 | `item/wardeneye.png` | The Warden's Eye (Legendary relic) | trinket | a paper and bone talisman. It blinks, slowly, when you are about to make a mistake. |  |
-| `item/gatefang.png` | Gatefang (Legendary relic) | weapon | a leaf-bladed spear. Pulled from the jaw of something under a gate. It has not finished biting. |  |
+| `item/gatefang.png` | Gatefang (Legendary relic) | weapon | a leaf-bladed spear. Pulled from the jaw of something under a gate. It has not finished biting. | yes |
 | `item/hollowshroud.png` | The Hollow Shroud (Legendary relic) | armour | dark layered wrappings with a hood. It casts no shadow, and neither do you while you wear it. |  |
 | `item/lanternheart.png` | Lantern Heart (Legendary relic) | trinket | an amulet on a chain. A small light that drinks from every wound you make. |  |
-| `item/worldsedge.png` | World's Edge (Mythic relic) | weapon | a curved single-edged sword. The last thing made by the first smith. It was meant to cut the island free. |  |
-| `item/skysplitter.png` | Skysplitter (Mythic relic) | weapon | a straight two-handed sword. The Tower gives it only to those who no longer need it. |  |
+| `item/worldsedge.png` | World's Edge (Mythic relic) | weapon | a curved single-edged sword. The last thing made by the first smith. It was meant to cut the island free. | yes |
+| `item/skysplitter.png` | Skysplitter (Mythic relic) | weapon | a straight two-handed sword. The Tower gives it only to those who no longer need it. | yes |
 | `item/laststair.png` | Crown of the Last Stair (Mythic relic) | trinket | a single long earring. There is no floor above the hundredth. This is what is there instead. |  |
 | `item/deeproad.png` | Plate of the Deep Road (Mythic relic) | armour | full plate harness. Forged by the gate itself, for the one who walked all the way down. |  |
 | `item/calamityheart.png` | Heart of the Calamity (Mythic relic) | trinket | an amulet on a chain. It beats once a day. You have learned not to count. |  |
 | `item/firstsilence.png` | Shroud of the First Silence (Mythic relic) | armour | a mage's robe over light mail. A god wore this before there were words to pray with. |  |
-| `item/prayerspear.png` | The Spear That Was a Prayer (Mythic relic) | weapon | a leaf-bladed spear. Every prayer ever aimed at heaven, sharpened. |  |
+| `item/prayerspear.png` | The Spear That Was a Prayer (Mythic relic) | weapon | a leaf-bladed spear. Every prayer ever aimed at heaven, sharpened. | yes |
 | `item/emptythrone.png` | The Empty Throne (Mythic relic) | trinket | a carved jade seal. A seal for a seat nobody is left to fill. |  |
 
 ## Worn on the portrait: `part/v2/<m or f>/<layer>/<key>.png`, 512 × 512, transparent
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**74 of 171 slots drawn.**
+**82 of 171 slots drawn.**

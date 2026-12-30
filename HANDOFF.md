@@ -418,3 +418,9 @@ Eight original 256×256 transparent neutral-material inventory icons installed i
 Twelve illustrated 256×256 transparent items added at `www/art/item/{leathers,chainmail,scale,battlerobe,plate,wrap,ring,amulet,talisman,bracer,earring,seal}.png`. Original `tools/art-production/batch6-armour-trinkets-sheet.png` keeps front-facing torso armour and distinct trinkets for later reuse on portraits. Optional pale-matte removal added to item extractor, preserving opaque material and clean transparency. Actual `itemIcon()` 40px/80px common/epic frames checked with no fallbacks and visually reviewed in `batch6-armour-trinkets-rendered.jpg`; all 12 are differentiated. Cache ww-35. Worn armour will need separate collar/shoulder registration and neck aperture masking; these files are inventory only.
 
 246/343 registered files present, 97 remain. All 20 ordinary inventory types complete (20/39); next 19 unique legendary/mythic relic inventory designs, then 78 worn layers. No gameplay changes.
+
+## Inventory icon batch 6C: legendary and mythic weapons (30 December 2026)
+
+Eight original 256×256 transparent relic icons installed in `www/art/item/{oathkeeper,windreaver,heartstring,stairbrand,gatefang,worldsedge,skysplitter,prayerspear}.png`. Distinct lore-directed designs, including clasped oath-ring crossguard, slimmer wind saber, red-string bow, stepped glaive, organic fang spear, broad World’s Edge, split-guard silver Skysplitter and parchment prayerspear. Neutral paint with no rarity-colored glow; real gold/red game rarity frames verified at 40px/80px. Original full sprites `tools/art-production/batch6-relic-weapons-sheet.png`, actual UI gallery `batch6-relic-weapons-rendered.jpg`; all eight unique loads, no fallback, correct dimensions, gallery visually reviewed. Cache ww-36.
+
+254/343 files present, 89 remain. Inventory 28/39; remaining 11 relic armour/trinkets, then all 78 worn layers. No gameplay changes.
