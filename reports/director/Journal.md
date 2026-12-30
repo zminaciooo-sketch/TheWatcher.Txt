@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 83, 30 December 2026: a careful beginner's purse
+
+All automatic runs for the last version (98e1b5d) were green.
+
+**The first month's money, from the game's own numbers.** Start with 100 gold, take the first job, hire five militia, then one Simple job a week:
+
+| | Per week |
+|---|---|
+| Wages for five militia | 15 gold |
+| Food for six | about 8 gold |
+| One Simple job | +55 gold and ten food |
+| One won even fight (if fought) | about +100, and 29 for two looters' ransom, less a soldier or two to replace |
+
+- Jobs only: the purse reads 115, 155, 195, 235 at the end of weeks one to four.
+- With a fight a week: 220, 365, 510, 655.
+- So a careful beginner is never near an unmet payday, and last cycle's wage warning will be a rare help, not a weekly nag. It will matter later, when a company of forty costs ten times as much.
+- This assumes each job succeeds. The first does nine times in ten; later Simple postings are drawn from the best stat only in the first tier.
+
+Nothing changed in the numbers.
+
+**Small fix.** The Company page now says what the prisoners are worth: "2 Looters. A ransom broker in any tavern will buy them for 29 gold."
+
+**Cards held sideways, the rest.**
+- **Death card:** fits. "Be reborn in this world" is in sight; the two lesser choices are a short scroll below, with the fade.
+- **Gate entry page:** the picture, the description, the family's message and the "about 6 minutes, an even fight" line fill the screen, and "Step through" is a scroll below. It is a full page, not a card, and full pages scroll everywhere in the game, so I left it. But it is the first gate a new player meets, and the one button that matters is out of sight. Not fixed; I am not sure which of the four things above it should give way.
+- **Not measured:** the tower card and a duel's reason card.
+
 ## Cycle 82, 30 December 2026: after the first win, and the wage that bit without warning
 
 The automatic runs for the last version (5486b73) were green. One run for the version before it (7d701b9, on main) still shows as running after twenty minutes; the same code passed on my branch and the later version passed on both, so I take it as stuck, not failed.
