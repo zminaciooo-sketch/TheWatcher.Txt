@@ -114,9 +114,15 @@ function siteDay(s){const cp=S.camp,st=sst(s.id),g=S.regions[s.reg];
  const A=att.reduce((x,p)=>x+pStr(p),0),D=garStr(s)+parties().filter(p=>p.in===s.id&&p.fac===own).reduce((x,p)=>x+pStr(p)*1.2,0);
  if(rnd()<A**1.6/(A**1.6+D**1.6)){for(const p of att)stLose(p.tr,.25);capture(s,fa,att[0].lead)}
  else{say(`The ${F(own).name} holds ${s.n} against the ${fa.name}.`,2,[F(own).leader],'war');st.siege=null;st.gar=Math.max(6,Math.round(st.gar*.7));for(const p of att){stLose(p.tr,.4);p.sg=null;p.goal=null;const h=homeSite(fa);if(h)pGoSite(p,h,'visit');if(cp.wars[fa.id])cp.wars[fa.id].tgt=null}}}
+/* a company with nothing its own size to fight is a parade. Once a week, if you lead twelve or more and no band on the map is at least
+   half your size, one of the bands out of your sight gathers others to it and becomes a warband of about your strength */
+function warband(){const cp=S.camp,p=S.p;if(!p||!S.me||cp.d%7!==3)return null;const mine=stN(p.tr);if(mine<12)return null;const B=parties().filter(q=>q.k==='bandit');const ms=myStr();if(B.some(q=>pStr(q)>=ms*.5))return null;
+ const q=pick(B.filter(q=>Math.hypot(q.x-cp.pp.x,q.y-cp.pp.y)>45));if(!q)return null;const want=ms*(.6+rnd()*.35),qq=clamp((p.tier-1)*.22+rnd()*.3,0,1);let g=0;
+ while(pStr(q)<want&&stN(q.tr)<90&&g++<60)for(const x of mkBand(q.bk||'forest',3,qq))stAdd(q.tr,x.id,x.n);q.war=1;q.name=String(q.name).replace(/ warband$/,'')+' warband';q.gold=Math.round(stN(q.tr)*(10+qq*20));
+ if(typeof note==='function')note(`Word on the road: the ${q.name.toLowerCase()} are gathering, ${stN(q.tr)} strong.`,'bad');return q}
 /* ---------- time ---------- */
 function campDaily(){const cp=S.camp;cp.d++;ensureLords();
- const R=parties().filter(p=>p.k==='bandit'||p.k==='mon').length;if(R<8+Math.round(S.threat/20)&&rnd()<.5)spawnRover();if(parties().filter(p=>p.k==='caravan').length<3&&rnd()<.3)spawnCaravan();
+ const R=parties().filter(p=>p.k==='bandit'||p.k==='mon').length;if(R<8+Math.round(S.threat/20)&&rnd()<.5)spawnRover();if(parties().filter(p=>p.k==='caravan').length<3&&rnd()<.3)spawnCaravan();warband();
  for(const p of parties())if(cp.parties[p.id])aiDay(p);
  const L=parties().filter(p=>!p.in);for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const a=L[i],b=L[j];if(cp.parties[a.id]&&cp.parties[b.id]&&!a.sg&&!b.sg&&dist(a,b)<5&&pvp(a,b)&&a.chase!=='me'&&b.chase!=='me')clash(a,b)}
  for(const s of campSites())siteDay(s);

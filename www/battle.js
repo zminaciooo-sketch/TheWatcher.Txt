@@ -66,7 +66,7 @@ function btPickAi(team){const W=BT.wall,sp=BT.spec,mine=BT.U.filter(u=>u.team===
  if(W)return{mode:W.def===team?'siegeDef':'siegeAtk',side};if(BT.duel)return{mode:'rush',side};const sd=team?sp.B:sp.A;if(sd.wild)return{mode:'rush',side};
  if(team===1){const t=BT.temper;if(t==='aggressive')return{mode:'attack',side,delay:.4+rnd(),press:1};if(t==='cautious')return{mode:'defend',side,patience:42+rnd()*16,keep:1};if(t==='kite')return{mode:'kite',side,patience:40+rnd()*15,keep:1,gave:0}}
  /* your own captains, when you let them lead, answer the kind of captain they face */
- if(team===0){const t=BT.temper;if(t==='aggressive')return{mode:'defend',side,patience:60};if(t==='kite')return{mode:'attack',side,delay:.5,press:1};if(t==='cautious')return{mode:'kite',side,gave:0}}
+ if(team===0){const t=BT.temper;if(t==='aggressive'||t==='reckless')return{mode:'defend',side,patience:60};if(t==='kite')return{mode:'attack',side,delay:.5,press:1};if(t==='cautious')return{mode:'kite',side,gave:0}}
  const str=L=>L.reduce((s,u)=>s+u.str,0);if(rs(mine)>rs(foe)*1.3+2||str(mine)<str(foe)*.7)return{mode:'defend',side,patience:26+rnd()*14};return{mode:'attack',side,delay:1+rnd()*2}}
 function btApplyAi(team,first){const G=BT.G[team],A=BT.ai[team],W=BT.wall;if(!A)return;const E=BT.U.filter(u=>u.team!==team&&u.st===0);if(!E.length)return;
  const sq=k=>Object.values(G).filter(g=>g.k===k&&!g.res),N=k=>sq(k).reduce((n,g)=>n+g.n,0),O=k=>{const g=sq(k).find(g=>g.n)||sq(k)[0];return g?g.order:''},DN=k=>sq(k).some(g=>g.done),

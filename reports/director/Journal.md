@@ -31,6 +31,27 @@ Then Menu, Play log, Copy, and send it.
 - The people in towns are names, not people.
 - I cannot test saves as files on a phone.
 
+## Cycle 38, 30 December 2026: what was the player's fault and what was the game's
+
+I taught the self-player to promote soldiers, to train with spare actions, and to take fights the game rates as about even. Eight more lives of two years each, real actions only.
+
+**The player's fault, not the game's.**
+- *No bows after two years.* With promoting, the first bowmen appear on day 28 to 58 and about a third of the company is bows or mages by the end of the first year. No horse in two years, in any life; the villages near a new life do not lead to cavalry early.
+- *Stuck at tier 1.* Tier 2 needs power 250 and renown 45. Renown passes 45 in the second month; power is the wait. A player who trains with spare actions reaches tier 2 at about a year and a half. Slow, but it moves.
+
+**The game's fault, three things.**
+1. *Nothing to fight.* An island has about nine bands. In one world they sat unchanged for four months; in another the lords killed them down to one. So last cycle's change (new bands sized to you) almost never fired, because new bands were rarely made. One life fought no battle in two years. **Now:** once a week, if you lead twelve or more and nothing on the map is half your strength, one band out of your sight gathers into a warband of 60 to 95 percent of your strength, and you hear of it.
+2. *The strength the game tells you was wrong.* Forty peasants against forty looters was rated dead even and lost ten times out of ten. Peasants are spearmen; on the field a spearman has less health, a weaker blow and half the armour of a swordsman of the same rank, but both were rated the same. **Now** spearmen are rated at three quarters. The rating is still generous: fights rated 1.0 to 1.15 were won about one time in five to one in two, depending on the plan; rated 1.3, ten in ten.
+3. *"Let the captains lead" had no answer to a wild band.* It attacked. A shield wall did best in my trials (5 of 10 against 2 of 10). **Now** your captains hold a line against a wild band, as they do against a bold captain. I could not show this alone changed the result (3 of 20 after), so treat it as unproven.
+
+**After the changes** (three lives, two years, 39 field battles): fights of like size now happen: 34 against 29, 33 against 39, 45 against 41, 55 against 55. Of the 14 fights rated below 1.5, 9 were won and 5 lost, and the losses were real, 24 to 32 soldiers. Every life survived its defeats and rebuilt: one fell to 14 soldiers and was back to 33 two fights later.
+
+**Doubts.** The rating needs fitting properly to who wins; I moved one number. A lost battle costs most of a company, which may be too much for a fight the game called even. The warband's notice is a line in the chronicle, easy to miss.
+
+**What to try.** Lead thirty, wait for word of a warband, and fight it with a shield wall, then with a charge.
+
+**Not done.** Fitting the strength rating to results. Horse in the first two years. Lords' armies in a played life.
+
 ## Cycle 37, 30 December 2026: two years of a life, played forward
 
 **Why.** Last cycle I guessed that money was what kept a company small. This cycle I had the game play five lives forward for one or two years, through the real actions only: close gates of its rank, take postings, recruit in villages when three weeks of wages were covered, buy food, fight bands the game rated weaker, rest when hurt.

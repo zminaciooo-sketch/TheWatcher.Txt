@@ -29,7 +29,8 @@ const TTYPE={inf:'Infantry',spr:'Spearmen',arc:'Archers',cav:'Cavalry',mag:'Batt
 ].forEach(([c,id,n,t,r,up])=>TR[id]={id,c,n,t,r,up:up?up.split(' '):[]});
 const cultOf=f=>{const k=(f&&f.kind||'').toLowerCase();return f&&f.cult||(k.includes('kingdom')?'crown':k.includes('mage')?'ashen':k.includes('mercenary')?'red':/church|faith/.test(k)?'dawn':/thie|cult/.test(k)?'hollow':'free')},
  trWage=id=>{const t=TR[id];return Math.round(t.r*1.6+(t.t==='cav'||t.t==='mag'?2:0))},trCost=id=>TR[id].c==='merc'?TR[id].r*22:8+TR[id].r*4,upCost=id=>[0,0,20,45,90,160][TR[id].r],
- trStr=id=>TP[TR[id].r]*({cav:1.35,mag:1.15,arc:.95}[TR[id].t]||1);
+ /* spearmen are rated below swordsmen of the same rank because on the field they are: less health, a weaker blow, little armour */
+ trStr=id=>TP[TR[id].r]*({cav:1.35,mag:1.15,arc:.95,spr:.75}[TR[id].t]||1);
 /* a stack list is [{id,n,w,up}] : n soldiers of which w are wounded and up are ready for promotion */
 const stN=L=>L.reduce((s,x)=>s+x.n,0),stFit=L=>L.reduce((s,x)=>s+x.n-(x.w||0),0),stStr=L=>L.reduce((s,x)=>s+(x.n-(x.w||0))*trStr(x.id),0);
 function stAdd(L,id,n){if(n<=0||!TR[id])return;const h=L.find(x=>x.id===id);if(h)h.n+=n;else L.push({id,n,w:0,up:0});L.sort((a,b)=>TR[b.id].r-TR[a.id].r||a.id.localeCompare(b.id))}

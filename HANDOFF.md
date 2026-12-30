@@ -836,3 +836,11 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - Measured in played lives (scratch script, not in the repo): company at its cap within a month, 56 after two years, gold never short; see Journal cycle 37.
 - Smoke: one check for band sizes.
 
+### Warbands, a truer strength rating (cycle 38)
+
+- `www/camp.js` `warband()`, called from `campDaily`: on day 3 of each week, if the player leads 12 or more and no bandit band has `pStr >= myStr()*.5`, one band more than 45 away is grown with `mkBand` until `pStr` is 60 to 95% of `myStr()` (at most 90 soldiers), renamed "... warband", flagged `war:1`, and a line is noted in the life.
+- `www/troops.js` `trStr`: spearmen (`t:'spr'`) rated `.75`. This also changes auto-resolved fights between lords, in the direction the field already had.
+- `www/battle.js` `btPickAi`: the player's own captains defend against a `reckless` foe as they do against an `aggressive` one.
+- Known and open: the rating (`myStr()/pStr()`) is still generous to the player; break-even is nearer 1.2 than 1.0.
+- Smoke: one check for the warband.
+
