@@ -10,7 +10,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 12/54 | 42 |
+| 5. Skill icons | 24/54 | 30 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
 
@@ -199,36 +199,36 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 ### 5. Skill icons
 - [x] `skill/aegis.png`
 - [ ] `skill/antid.png`
-- [ ] `skill/blizz.png`
-- [ ] `skill/burn.png`
-- [ ] `skill/cauter.png`
+- [x] `skill/blizz.png`
+- [x] `skill/burn.png`
+- [x] `skill/cauter.png`
 - [ ] `skill/chain.png`
 - [x] `skill/drain.png`
 - [ ] `skill/drum.png`
-- [ ] `skill/ember.png`
+- [x] `skill/ember.png`
 - [ ] `skill/exec.png`
 - [ ] `skill/eye.png`
 - [x] `skill/frenzy.png`
-- [ ] `skill/frost.png`
+- [x] `skill/frost.png`
 - [ ] `skill/gale.png`
 - [ ] `skill/glory.png`
 - [ ] `skill/grave.png`
 - [x] `skill/hex.png`
 - [ ] `skill/iron.png`
 - [ ] `skill/judg.png`
-- [ ] `skill/kindle.png`
+- [x] `skill/kindle.png`
 - [ ] `skill/mark.png`
 - [ ] `skill/memory.png`
 - [x] `skill/mend.png`
 - [ ] `skill/miasma.png`
-- [ ] `skill/mirror.png`
+- [x] `skill/mirror.png`
 - [ ] `skill/mist.png`
 - [x] `skill/pact.png`
-- [ ] `skill/phoenix.png`
+- [x] `skill/phoenix.png`
 - [ ] `skill/plague.png`
 - [ ] `skill/rally.png`
 - [x] `skill/rebirth.png`
-- [ ] `skill/rime.png`
+- [x] `skill/rime.png`
 - [x] `skill/rlance.png`
 - [ ] `skill/slash.png`
 - [x] `skill/smite.png`
@@ -237,7 +237,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `skill/static.png`
 - [ ] `skill/step.png`
 - [ ] `skill/storm.png`
-- [ ] `skill/sun.png`
+- [x] `skill/sun.png`
 - [ ] `skill/surge.png`
 - [ ] `skill/tempest.png`
 - [ ] `skill/thousand.png`
@@ -248,9 +248,9 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `skill/volley.png`
 - [x] `skill/ward.png`
 - [ ] `skill/whirl.png`
-- [ ] `skill/winter.png`
+- [x] `skill/winter.png`
 - [x] `skill/wrath.png`
-- [ ] `skill/zero.png`
+- [x] `skill/zero.png`
 
 ### 6. Items and relics
 - [ ] `item/amulet.png`

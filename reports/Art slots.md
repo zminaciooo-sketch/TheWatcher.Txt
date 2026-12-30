@@ -22,18 +22,18 @@ Shown on the skill tree and wherever a skill is listed. Square, one bold shape o
 | `skill/ward.png` | Sanctuary | Divinity #fff0b0 | greater support | A wide circle where blows land soft for eight seconds. | yes |
 | `skill/aegis.png` | Heaven's Aegis | Divinity #fff0b0 | ultimate support | Mend almost anything. | yes |
 | `skill/wrath.png` | Wrath of Heaven | Divinity #fff0b0 | ultimate strike | Fire from the sky over a wide circle, and silence after. | yes |
-| `skill/ember.png` | Ember Bolt | Fire #ff8a3c | lesser strike | A dart of fire. |  |
-| `skill/cauter.png` | Cauterize | Fire #ff8a3c | lesser support | Burn the wounds shut. You and those beside you mend. |  |
-| `skill/burn.png` | Wildfire | Fire #ff8a3c | greater strike | Set the ground alight. They burn for six seconds. |  |
-| `skill/kindle.png` | Kindled Blood | Fire #ff8a3c | greater support | Your side of the field hits a quarter harder for fourteen seconds. |  |
-| `skill/sun.png` | Sun Lance | Fire #ff8a3c | ultimate strike | A spear of noon. |  |
-| `skill/phoenix.png` | Phoenix Heart | Fire #ff8a3c | ultimate support | Your whole company is healed and hits harder, wherever they stand. |  |
-| `skill/frost.png` | Frost Lance | Ice #9fd0ff | lesser strike | A spear of ice. What it hits is slowed to a stop for a moment. |  |
-| `skill/rime.png` | Rime Armour | Ice #9fd0ff | lesser support | Ice closes over you and those beside you. Blows glance off. |  |
-| `skill/blizz.png` | Whiteout | Ice #9fd0ff | greater strike | A blizzard over your target. Nobody in it can act. |  |
-| `skill/mirror.png` | Ice Mirror | Ice #9fd0ff | greater support | A wide ring of ice that takes the blows meant for your people. |  |
-| `skill/zero.png` | Absolute Zero | Ice #9fd0ff | ultimate strike | Everything around you stops. Then it breaks. |  |
-| `skill/winter.png` | The Long Winter | Ice #9fd0ff | ultimate support | Every enemy on the field stops where they stand, and breaks more easily while they do. |  |
+| `skill/ember.png` | Ember Bolt | Fire #ff8a3c | lesser strike | A dart of fire. | yes |
+| `skill/cauter.png` | Cauterize | Fire #ff8a3c | lesser support | Burn the wounds shut. You and those beside you mend. | yes |
+| `skill/burn.png` | Wildfire | Fire #ff8a3c | greater strike | Set the ground alight. They burn for six seconds. | yes |
+| `skill/kindle.png` | Kindled Blood | Fire #ff8a3c | greater support | Your side of the field hits a quarter harder for fourteen seconds. | yes |
+| `skill/sun.png` | Sun Lance | Fire #ff8a3c | ultimate strike | A spear of noon. | yes |
+| `skill/phoenix.png` | Phoenix Heart | Fire #ff8a3c | ultimate support | Your whole company is healed and hits harder, wherever they stand. | yes |
+| `skill/frost.png` | Frost Lance | Ice #9fd0ff | lesser strike | A spear of ice. What it hits is slowed to a stop for a moment. | yes |
+| `skill/rime.png` | Rime Armour | Ice #9fd0ff | lesser support | Ice closes over you and those beside you. Blows glance off. | yes |
+| `skill/blizz.png` | Whiteout | Ice #9fd0ff | greater strike | A blizzard over your target. Nobody in it can act. | yes |
+| `skill/mirror.png` | Ice Mirror | Ice #9fd0ff | greater support | A wide ring of ice that takes the blows meant for your people. | yes |
+| `skill/zero.png` | Absolute Zero | Ice #9fd0ff | ultimate strike | Everything around you stops. Then it breaks. | yes |
+| `skill/winter.png` | The Long Winter | Ice #9fd0ff | ultimate support | Every enemy on the field stops where they stand, and breaks more easily while they do. | yes |
 | `skill/static.png` | Static Field | Lightning #ffe27a | lesser support | The air bites. Foes around you seize up, and friends slip their blows. |  |
 | `skill/storm.png` | Storm Tongue | Lightning #ffe27a | lesser strike | Speak, and lightning answers. |  |
 | `skill/chain.png` | Chain Lightning | Lightning #ffe27a | greater strike | Leaps from foe to foe, six deep. |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**12 of 171 slots drawn.**
+**24 of 171 slots drawn.**

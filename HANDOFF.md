@@ -382,3 +382,9 @@ Overall 172/343 registered artwork files present; 171 remain: 54 skill icons, 39
 Twelve illustrated 256×256 icons installed at `www/art/skill/{drain,frenzy,hex,pact,unmake,rebirth,mend,smite,rlance,ward,aegis,wrath}.png`. Two school palettes use a purple and gold radial dark ground respectively, with different motifs per skill. Original twelve-cell atlas and shared Python extractor are in `tools/art-production/`; extraction smooths crop-edge glows and preserves the main silhouettes. `verify-skill-icons.js` checks the actual `skIcon()` loads, unique images and no fallback, producing reviewed 40px/80px gallery `batch5-chaos-divinity-rendered.jpg`. All 12 slot registrations pass. Cache ww-29.
 
 184/343 registered artwork files present; 159 remain. Skill icons 12/54; next Fire/Ice, Lightning/Poison, Steel/Wind, then the six unaligned grey skills. Keep element colors, readable attack/support shapes and consistent dark backing. No gameplay changes.
+
+## Skill icon batch 5B: Fire and Ice (30 December 2026)
+
+Twelve illustrated 256×256 icons installed at `www/art/skill/{ember,cauter,burn,kindle,sun,phoenix,frost,rime,blizz,mirror,zero,winter}.png`. Fire uses warm orange/amber and Ice blue-white; distinct flame, hand, heart, phoenix, crystalline armour, mirror, storm and snowflake motifs. Original atlas `tools/art-production/batch5-fire-ice-sheet.png`, shared extractor and actual game gallery `batch5-fire-ice-rendered.jpg`; all 12 exact loads and 40px/80px game icon renders verified and visually reviewed. Some ice motifs are intentionally close in hue but distinct silhouettes. Cache ww-30.
+
+196/343 artwork files present; 147 remain. Skills 24/54. Next Lightning/Poison then Steel/Wind and grey. No gameplay changes.
