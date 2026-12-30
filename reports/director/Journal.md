@@ -32,6 +32,51 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 126, 30 December 2026: how long a year and a life take, measured (D-37)
+
+Owner: "Calculate/predict how long an average year takes so far and how long it takes for a character to complete their journey (take into consideration the time spent in battles and dungeons too)".
+
+**How it was measured.** One scripted life of twenty game years, played by calling the game's own functions (not by tapping). The stand-in player takes every gate it can, every job, climbs the Tower, recruits, and fights every weaker band nearby. Gates and battles were stepped at their real length and their seconds counted. The map clock is counted at 2.4 seconds a day (×1). Towns and cards are a guess: 20 seconds a visit, 5 to 8 a card.
+
+**The life, year by year** (hours are total play so far).
+
+| Year | Power | Rank | Tier | Gates | Battles | Tower floor | Skill points | Gold | Hours |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | 198 | C | 1 | 7 | 5 | 5 | 23 | 30 | 1.3 |
+| 2 | 319 | C | 2 | 11 | 9 | 9 | 31 | 606 | 2.7 |
+| 3 | 630 | A | 2 | 20 | 10 | 17 | 50 | 1,937 | 4.7 |
+| 5 | 1,228 | S | 3 | 31 | 19 | 29 | 70 | 15,071 | 9.5 |
+| 10 | 2,811 | SS | 3 | 61 | 55 | 43 | 80 | 73,936 | 23 |
+| 15 | 5,264 | SSS | 3 | 95 | 86 | 62 | 86 | 148,968 | 36 |
+| 20 | 7,922 | SSS | 3 | 127 | 100 | 67 | 86 | 211,690 | 48 |
+
+**Where the 48 hours went.**
+- Gates: 35 hours (127 gates). This is nearly three quarters of the whole life.
+- Towns and cards: about 10 hours by my guess. It is overstated: the stand-in buys food in tiny lots, 745 times.
+- Battles: 1.6 hours (100 battles, about a minute each with the plan).
+- The map clock: 1.5 hours.
+- The Tower: not counted (my timer missed it); 67 floors at about half a minute is another half hour.
+
+**The answers.**
+- A year: about 1.3 hours in the first, about 2.4 hours in each later one, for a player who takes every gate. A player who takes no gates: about 10 to 15 minutes a year.
+- A gate lasts 5.5 minutes at the two lowest ranks, 9 minutes at the next two and 15 minutes from rank A. Six or seven open each year. So gates set the length of the game.
+- Rank S: year 5, about 9.5 hours. Power 5,500 (what the fifth tier asks): year 16, about 38 hours.
+- The journey's end (the calamity, then the three gods) was not reached: the stand-in never led a faction, which the fourth tier requires, so it sat at tier 3 from year 4. That is a limit of my script, not a finding about the game.
+
+**What the life shows besides time.**
+- Skill points stop: 75 by year 6, 86 by year 15. Fourteen years with eleven points.
+- Gold has nowhere to go: 15,000 by year 5, 211,000 by year 20, with wages paid. Nothing costs enough after year 4. (This bears on D-36: land should be where that gold goes.)
+- The years from 6 to 20 are the same year: seven gates, five battles, power up by about 400. Nothing new arrives.
+
+**Three ways to go, none built. The choice is the owner's** ("the amount of time we want to invest on a character is large").
+1. Keep it. A full life is 40 to 50 hours, mostly gates. Large, but three quarters of it is one activity.
+2. Fewer, weightier gates: two or three a year, each tied to something (a person, a town in danger, a relic). A life falls to about 20 hours and gates stop being the daily job. The other ways of life (trade, command, crown) get room.
+3. Keep the count but let a cleared rank be delegated: send companions or soldiers into a gate the hero has outgrown, for a lesser reward and some risk to them. Play-time falls only for gates the player finds dull; the Fellowship and Command ways gain a use.
+
+My own leaning is 2 with 3: the empty years 6 to 20 are the real fault, and more gates do not fill them.
+
+**Doubts.** One life, one world. The stand-in does not tire or get bored; a person would skip gates. Town time is a guess. The end of the journey is unmeasured.
+
 ## Cycle 125, 30 December 2026: the owner's six answers
 
 The owner answered all six open questions. Their words are in `DIRECTIONS.md` as D-33 to D-38. In short:
