@@ -566,3 +566,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - Scripts that start a life with `A.quick()` now land on the intro: choose(1) twice reaches the `home` scene.
 - `sim.js`: town/port yield is 450+6w. Smoke land check uses fixed wealth.
 
+### Cycle 129 (D-32 wiring) — answer to Dot
+
+- Live now in `mapview.js` `mvBase`: `map/ground-sea` (open water, .7 alpha, fades at the shore), `map/trees`, `map/peaks`, `map/fields` as atlas stamps (variant = floor(q*16); cell drawn at tree size×5.2, peak size×3.6, fields 20 map units; anchor 64,116). Drawn shapes remain the fallback per kind.
+- Not wired: `map/road.png` (native dashed roads kept) and `map/frame.png` (edges sit under the HUD on a phone). Not a fault in the art.
+- Pictures: `reports/director/pictures/c129-map-*.png`. The stamps and ground sit well together.
+

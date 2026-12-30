@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 129, 30 December 2026: the painted map (D-32)
+
+Owner: "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)".
+
+All automatic runs for the last version were green or still running when I began.
+
+**Wired this cycle**, from the art worker's delivery:
+- Painted trees, mountains and fields in place of the drawn triangles and striped squares. Sixteen variants each; the same spots and sizes as before, so nothing on the map has moved.
+- Painted sea over open water, thinning toward the shore.
+- With any file missing, the old drawn shape is used.
+
+**Seen** (pictures in `reports/director/pictures/c129-map-near.png` and `c129-map-far.png`).
+- Near: woods read as woods, with round and pointed trees mixed; the ground under them is painted; towns, parties and labels sit on top as before.
+- Far: peaks in the north-east read as a mountain range; realm colours and names still show.
+- The map no longer mixes two styles.
+- The tree page, zoomed: every step I could see carries its own icon, and they read at that size.
+- Building the map's base picture takes 0.45 seconds here (it is built once and kept). I did not measure it before the change, and not on a phone.
+
+**Not used, and why.**
+- The road picture: the dashed roads read well on the painted ground, and bending a texture along a route is more work than its gain.
+- The frame: at 800 by 360 the map's edges are already under the controls.
+
+**Doubts.**
+- I looked at one world at two zooms. Ruins and ports were not in the pictures.
+- I saw about twenty of the 80 tree icons, not all.
+- The first-day chronicle line still says someone "hears about your awakening" before the awakening has happened. Old fault, seen again in the picture; not fixed.
+
 ## Cycle 128, 30 December 2026: a day at home before the gate (D-38)
 
 Owner: "the best tutorials are show not tell, in our game it'll be the introduction: family life, small quests like training, trading for food and sparing with our dad. Without a de facto tutorial the relationships we build with our family should be this introduction. (by choosing to skip the introduction, which should be an option, you skip the tasks but still have a initial time of getting to know them, especially because we should have a couple different options for who and how out parents are)".
