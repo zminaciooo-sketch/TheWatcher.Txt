@@ -95,7 +95,7 @@ function endB(a){const p=S.p,b=p.battle,m=me(),w=C(b.id),T=p.tier-1;p.battle=nul
  if(b.kind==='god'){p.gods++;const gg=tg()*4;for(const s in STATS)m.stats[s]+=gg;const it=addItem(mkItem(5));n.push('All stats +'+gg,'Gained '+it.n);say(`${m.name} has killed a god: ${b.name}.`,3,[m.id],'god');sfx('god');
   t=`${b.name} comes apart into light and small, astonished sounds.`+(p.gods===3?' The highest seat is empty now. From here you can see every page of the world. Whenever you choose to leave your body, you will be the one who watches.':'')}
  if(b.kind==='beast'){const gd=Math.round((10+rnd()*20)*GM[T]);if(p.run&&p.run.kind==='gate'){p.run.gold+=gd;if(rnd()<.25||b.boss)p.run.loot.push(runLoot())}else{m.gold+=gd;n.push('Gold +'+gd)}}
- if(p.run&&p.run.kind==='tower'){p.tower++;const gd=p.tower*12;m.gold+=gd;n.push(`Floor ${p.tower} cleared`,`Gold +${gd}`);if(p.tower%5===0){const it=addItem(mkItem(clamp(Math.floor(p.tower/12),0,5)));n.push('Gained '+it.n)}if(p.tower%10===0){p.boonq++;n.push('The Tower grants a boon')}}
+ if(p.run&&p.run.kind==='tower'){p.tower++;const gd=p.tower*12;m.gold+=gd;n.push(`Floor ${p.tower} cleared, the Tower pays ${gd} gold`);if(p.tower%5===0){const it=addItem(mkItem(clamp(Math.floor(p.tower/12),0,5)));n.push('Gained '+it.n)}if(p.tower%10===0){p.boonq++;n.push('The Tower grants a boon')}}
  if(b.trib){p.trib=Math.max(0,(p.trib||1)-1);p.boonq++;n.push('Tribulation passed')}
  if(b.boss&&p.run)p.run.done=true;
  res('Victory',t||`${b.name} is finished. You clean your weapon and keep walking.`,n.join(' · '));prog()}

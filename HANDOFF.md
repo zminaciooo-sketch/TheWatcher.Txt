@@ -428,3 +428,7 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - `life.js` guild shop and `towns.js` town maker's stall: the buy toast says "You are wearing it" or "It is in your pack/bag".
 - Court (`depthui.js` `SH.court`): income is `lands × (12 + tier×6)` gold a season times edict and steward multipliers; far below a company's wages. Left as is; raised with the owner.
 
+### Cycle 101
+
+- `player.js` tower result: one line, "Floor N cleared, the Tower pays G gold" (was two entries, the second a bare "Gold +G").
+

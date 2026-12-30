@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 101, 30 December 2026: the Tower's first floor and the arena's pit
+
+All automatic runs for the last version (b2c72be) were green.
+
+**Why.** Two single fights a new player can reach in the first hour, and I had played neither.
+
+**What they are.** Both are the duel ring: one foe, a ring nobody leaves, a bright band of distance where your blows land in full, pips over the foe's head for the blows it can slip.
+
+**The pit** (a new life, power about 77, against "Dorn", health 329 to my 153):
+- Standing still for eight seconds: I lost 35 health and the foe lost 4. Standing far away does not win; the top line says "Too far".
+- The practised stand-in then won. Result: "The pit is yours. Gold +40 · Renown +2 · Agility +1".
+
+**The Tower, floor 1** (three new lives):
+- The card before it is honest: "Its guardian has power 78 against your 77. Every fifth floor holds a treasure, and every tenth a boon."
+- The stand-in won all three in 47 to 48 seconds without losing health. Floor 2's guardian is 97 against about 80.
+- Result: about 25 to 37 gold, fame +3, one point of a stat.
+
+**Fixed.** The Tower's result read "Gold +13 · Floor 1 cleared · Gold +12", two gold lines with no reason for the second. It now reads "Floor 1 cleared, the Tower pays 12 gold".
+
+**Doubts.**
+- The stand-in losing no health in three fights suggests floor 1 is easy for anyone who moves; I did not test a careless player there, because my fourth run failed in the harness, not in the game.
+- I did not see a fall in either place, so I cannot say what one costs.
+- I judged dodging from the pips and the damage figures, not from watching a slip happen.
+
 ## Cycle 100, 30 December 2026: Hold court, read at last
 
 **Where the game stands, since cycle 83.** Seventeen cycles of reading the game as a new player and fixing what was small and certain. Money: a beginner's purse grows, a company of any size can be paid by fighting, and the wage warning speaks from the sums. A phone held sideways: every page and card measured, and the main thing to tap brought into sight. Buttons that acted without a word now say what changed. The first gate was read from its page to its lord and needed one line. No system was added or rebalanced.
