@@ -61,7 +61,7 @@ function twnStock(s){const t=townOf(s),st=sst(s.id),d=TWN_TRADE[t.trade],T=S.p.t
 const twnWeek=(st,k)=>!(st[k]!==undefined&&S.camp.d-st[k]<7);
 A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=townOf(s),m=me(),p=S.p;if(!t||busy())return;const st=sst(s.id),T=p.tier-1,reg=twnRegular(s),G=n=>Math.round(n*GM[T]),say=(tx,k)=>{UI.toast(tx);note(tx,k)};
  if(a==='buy'){const L=twnStock(s),it=L[+v];if(!it)return;if(m.gold<price(it))return UI.toast('Not enough gold');m.gold-=price(it);L.splice(+v,1);delete it.twn;addItem(it);st.twnLast=`bought ${it.n} from ${t.maker}`;sfx('coin');return keepSheet()}
- if(a==='good'){const g=TWN_GOOD[t.trade],why=twnGoodWhy(s),c=twnGoodCost(s);if(why)return UI.toast(why);if(m.gold<c)return UI.toast('Not enough gold');m.gold-=c;st.twnG=S.tick;const k=t.trade,mf=t.maker.split(' ')[0];
+ if(a==='good'){const g=TWN_GOOD[t.trade],why=twnGoodWhy(s),c=twnGoodCost(s);if(why)return UI.toast(why);if(m.gold<c)return UI.toast('Not enough gold');sfx('town.'+t.trade);m.gold-=c;st.twnG=S.tick;const k=t.trade,mf=t.maker.split(' ')[0];
   if(k==='smith'){const w=p.eq.w;w.pw=Math.max(w.pw+1,Math.round(w.pw*1.1));w.tmp=1;say(`${mf} takes your ${w.n} to the back and gives it back with a different voice.`,'up')}
   else if(k==='herb'){const n=twnWounded();for(const h of p.tr||[])h.w=0;m.hp=m.mhp;say(n?`${mf} takes in your ${n} wounded. They walk out.`:`${mf} sees to you.`,'up')}
   else if(k==='grain'){p.food+=20;say(`${mf} fills your wagons at the weigh-house door. Twenty days of food.`,'up')}
@@ -102,3 +102,33 @@ A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=t
  return r}}
 /* the charm from a charm town is spent on the next gate */
 {const o0=svOpen;svOpen=function(run,back){const r=o0(run,back);const p=S.p;if(!back&&p&&p.twnCharm&&run&&run.kind==='gate'&&SV.on){SV.rr=SV_RR+1;p.twnCharm=0}return r}}
+/* ways out that rest on who you are (cycle 54, on the owner's word: "build on the option the player has, like for example charming their way out, or attacking
+   the caravan with high stealth, or being a part of the thieves guild. Options should often be stat and percentage based. Also if a very powerful lord catches
+   you, you should have the option to confess and surrender"). Every one of these shows its chance before you take it.
+   outCharm: your Charm against the lord's Wit. outSlip: your Agility against theirs, harder with a large company. outNight: Agility against the number of guards.
+   The thieves' guild (S.p.thief) adds fifteen to the last two. Confessing is offered when the lord's host would crush you */
+/* square roots, so a beginner facing a great lord has a poor chance and not none */
+const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x=>Math.round(clamp(x,5,90)),
+ outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit')*1.2)+clamp(rel(m,c).v/4,-10,10))},
+ outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a)*1.1)-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
+ outNight=q=>{const m=me(),S6=['str','agi','mag','wit','cha'].reduce((s,k)=>s+outStat(m,k),0)/5;return outPct(42*outStat(m,'agi')/S6-stN(q.tr)*.8+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
+ outFine=()=>Math.round(me().gold*.25),outCrush=q=>fightRate(q)<=.5;
+{const v0=encV;encV=function(){let h=v0();const cp=S.camp,e=cp.enc,q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!h)return h;const lead=q.k==='lord'&&C(q.lead),ch=(t,s,a,c='')=>b(`${t}<small>${s}</small>`,'enc',a,'choice '+c);let add='';
+  if(hostile(q)&&lead&&e.caught){add+=ch('Talk your way out',`Charm against ${esc(lead.name.split(' ')[0])}'s wit: ${outCharm(q)}% they let you ride on. If not, it is a fight`,'ocharm')+ch('Slip away in the dark',`Agility: ${outSlip(q)}% all of you get clear. If not, they are on you`,'oslip');
+   if(outCrush(q))add+=ch('Confess and surrender',`Name what you did and lay down your sword. A fine of ${outFine()} gold; your company keeps its arms; the matter is closed`,'oconfess')}
+  else if(!hostile(q)&&q.k==='caravan')add+=ch('Rob it by night',`Agility against ${stN(q.tr)} guards: ${outNight(q)}% you take the strongbox and nobody knows who. If not, the guards are on you and the ${esc(F(q.fac)?.name||'owners')} will know`,'onight','bad');
+  return add?h.replace(/<\/div>$/,add+'</div>'):h};
+ const e0=A.enc;A.enc=function(a){const cp=S.camp,e=cp.enc,p=S.p,m=me(),q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!/^o(charm|slip|confess|night)$/.test(a))return e0.apply(this,arguments);
+  const lead=q.k==='lord'&&C(q.lead),name=lead?lead.name:pName(q),out=d=>{cp.enc=null;q.cool=cp.t+d;q.chase=null;q.hunt=0;q.path=null;draw()},roll=pc=>rnd()*100<pc;
+  if(a==='ocharm'){const pc=outCharm(q);if(roll(pc)){bond(m,lead,3);note(`${name} hears you out, and somewhere in it stops wanting to hang you. "Ride on. Do not make me regret it." (${pc}% chance)`,'up');return out(8)}
+   note(`${name} lets you finish, and smiles, and draws. (${pc}% chance)`,'bad');p.mor=Math.max(0,p.mor-5);return fightParty(q)}
+  if(a==='oslip'){const pc=outSlip(q);if(roll(pc)){note(`You go out through their pickets a few at a time. By morning ${name} is searching an empty camp. (${pc}% chance)`,'up');return out(5)}
+   note(`A horse screams, a torch comes up, and ${name}'s line is already moving. (${pc}% chance)`,'bad');p.mor=Math.max(0,p.mor-5);return fightParty(q)}
+  if(a==='oconfess'){const g=outFine(),f=F(q.fac);m.gold-=g;q.gold=(q.gold||0)+g;if(f){p.fh[f.id]=Math.max(p.fh[f.id]||0,-20);for(const z of parties())if(z.fac===f.id)z.hunt=0}m.fame=Math.max(0,m.fame-2);p.mor=Math.max(0,p.mor-8);
+   note(`You name what you did and put your sword on the ground. ${name} has the fine counted, ${g} gold, and gives the sword back hilt first.${f?` The ${f.name} will not hunt you, and its gates are open again.`:''}`,'');res('Confessed',`${name} could have had you in irons. "You came to me," ${lead?sub(lead)[0]:'they'} says. "That counts once."`,`Gold -${g} · Renown -2${f?` · The ${f.name} no longer hunts you`:''}`);return out(10)}
+  if(a==='onight'){const pc=outNight(q),f=F(q.fac);if(roll(pc)){const g=Math.max(20,Math.round((q.gold||0)*.6+stN(q.tr)*6));m.gold+=g;q.gold=Math.max(0,(q.gold||0)-g);m.karma-=3;p.robbed=(p.robbed||0)+1;
+    note(`In the morning the master finds the strongbox open and nobody to blame. (${pc}% chance)`,'up');res('By night',`You were in and out between two turns of the watch.`,`Gold +${g}`);return out(8)}
+   note(`A guard's lantern finds you with your hand on the box. (${pc}% chance)`,'bad');p.robbed=(p.robbed||0)+1;return fightParty(q)}}}
+/* the thieves' guild: a back room in any town's tavern, once you have robbed someone */
+{const s0=SH.site;SH.site=function(sh){const r=s0(sh);if(r&&sh.t==='tavern'&&typeof r[1]==='string'){const s=site(sh.id),p=S.p,m=me();if(s&&townOf(s)&&((p.robbed||0)>0||p.thief))r[1]+=p.thief?`<p class="dim">The back room knows you. Guild: fifteen more in a hundred when you slip away or rob by night.</p>`:`<h3>The back room</h3>${b(`Join the thieves' guild<b>120 gold</b><small>Somebody heard about the caravan. Fifteen more in a hundred when you slip away from a pursuer or rob by night</small>`,'site','thief','choice',m.gold<120?'disabled':'')}`}return r};
+ const a0=siteAct;siteAct=function(x){if(x==='thief'){const p=S.p,m=me();if(p.thief||m.gold<120||!((p.robbed||0)>0))return;m.gold-=120;p.thief=1;note(`A door you had taken for a cupboard opens. You are shown a sign, a name not to use, and where the guild drinks in every town.`,'up');return draw()}return a0.apply(this,arguments)}}

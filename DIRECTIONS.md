@@ -75,10 +75,17 @@ Things the owner has said that are not work yet. Move one up into the table when
 
 - 2026-12-30, to the director, answering whether lords and casters should stay one-man armies on the field: "They should be slightly scaled down, so the battles have weight to them"
 
+- 2026-12-30, to the director, on a faction hunting a player who struck it (the director had said it may be harsh in a first month): "No this is fair, just build on the option the player has, like for example charming their way out, or attacking the caravan with high stealth, or being a part of the thieves guild. Options should often be stat and percentage based. Also if a very powerful lord catches you, you should have the option to confess and surrender"
+
+- 2026-12-30, to the director: "Also chat has began work on the sound effects. Make sure there's a mapped place for it to add them. Afterwards it's time for you to make an assessment of the whole code. We have different workers, and I'm vibe coding I didn't plan in depth the game before we started, so we might run into spaghetti code. Make sure all is in order"
+
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
 
+- 2026-12-30: The owner: a mapped place for the art worker's sound effects; then an assessment of the whole code, to put it in order. (Director)
+
+- 2026-12-30: The owner on being hunted: it is fair; build on the player's options (charm, stealth, thieves guild), options often stat and percentage based, confess and surrender to a very powerful lord. (Director)
 - 2026-12-30: D-24 assigns sound effects to Dot; notify director through handoff. (Dot)
 
 - 2026-12-30: The owner's answer on heroes in field battles added (scaled down slightly, so battles have weight). (Director)

@@ -203,8 +203,8 @@ function btStrike(u,t){const rng=u.range>40;let d=u.atk*(.85+Math.random()*.3)*(
  if(u.type==='spr'&&t.type==='cav')d*=1.8;if(u.type==='cav'&&t.grp==='rng'&&!t.hero)d*=1.35;if(u.type==='inf'&&t.type==='spr')d*=1.15;
  if(u.type==='cav'&&u.cg>.5){if(t.type==='spr'&&front>.3&&t.st===0&&!t.stun){btHit(t,u,t.atk*2);d*=.7}else{d*=1+1.7*u.cg;if(!t.boss){t.stun=Math.max(t.stun,.55);t.x-=dx/dd*5;t.y-=dy/dd*5}BT.fx.push({k:'r',x:t.x,y:t.y,t:.3,c:'#fff',R:12});btSnd('thud',.12);btJolt(.045,.16,u.team?0:10)}u.cg=0}
  const tg=BT.G[t.team][t.sq];if(front<-.25&&!t.boss)d*=tg.form==='wall'&&!t.hero?1.9:1.35;if(tg.form==='wall'&&front>.3&&t.st===0&&!t.hero)d*=.78;
- u.cd=btIv(u);u.swing=.28;btHit(u,t,d);btSnd(u.type==='mon'?'maul':'clash',.11);if(u.hero){u.mana+=22;if(u.mana>=100){u.mana=0;btCast(u,t)}}}
-function btShoot(u,t){const d=Math.hypot(t.x-u.x,t.y-u.y),mag=u.type==='mag';u.cd=btIv(u)*(.9+Math.random()*.2);u.swing=.3;btSnd(mag?'zap':'bow',.14);u.a=Math.atan2(t.y-u.y,t.x-u.x);
+ u.cd=btIv(u);u.swing=.28;btHit(u,t,d);btSnd(u.type==='mon'?'beast.hit':u.hero?'wpn.hero':'wpn.'+u.type,.11);if(u.hero){u.mana+=22;if(u.mana>=100){u.mana=0;btCast(u,t)}}}
+function btShoot(u,t){const d=Math.hypot(t.x-u.x,t.y-u.y),mag=u.type==='mag';u.cd=btIv(u)*(.9+Math.random()*.2);u.swing=.3;btSnd(mag?'wpn.staff.shot':'wpn.bow.shot',.14);u.a=Math.atan2(t.y-u.y,t.x-u.x);
  BT.pr.push({x:u.x,y:u.y,tx:t.x,ty:t.y,t:0,T:Math.max(.12,d/(mag?210:290)),d:u.atk*(.85+Math.random()*.3),u,tg:t,mag,rg:btRange(u),d0:d});if(u.hero){u.mana+=22;if(u.mana>=100){u.mana=0;btCast(u,t)}}}
 function btLand(p){const u=p.u,W=BT.wall;if(p.mag){for(const e of BT.U)if(e.team!==u.team&&e.st<2){const d=Math.hypot(e.x-p.tx,e.y-p.ty);if(d<24)btHit(u,e,p.d*(1-.5*d/24))}BT.fx.push({k:'r',x:p.tx,y:p.ty,t:.4,c:u.team?'#ff8a5c':'#c59bff',R:24});return}
  const t=p.tg;if(t.st>=2||Math.hypot(t.x-p.tx,t.y-p.ty)>16)return;const tg=BT.G[t.team][t.sq];let ch=.9-.35*p.d0/p.rg-(btWood(t.x,t.y)?.22:0)-(tg.form==='loose'&&!t.hero?.16:0),d=p.d;

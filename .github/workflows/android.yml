@@ -16,6 +16,7 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: node tools/art-manifest.js
+      - run: node tools/snd-manifest.js
       - run: npm install
       - run: npx cap add android
       - name: Lock the app to landscape

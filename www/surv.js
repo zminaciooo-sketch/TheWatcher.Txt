@@ -84,7 +84,7 @@ function svOffer(again){const full=svHeld().length>=SV_SLOTS,L=Object.keys(SVU).
 function svTake(k){if(SVE[k]){if(svEvo(k))return;(SV.evo||(SV.evo={}))[k]=1;svSay(SVE[k][2]+'. '+SVE[k][3]+'.');svFx({k:'ring',x:SV.P.x,y:SV.P.y,R:120,t:.6,c:'#f2c94c'})}else{if(!SVU[k]||svUp(k)>=SVU[k][2])return;SV.up[k]=svUp(k)+1}const P=SV.P;if(k==='vigor'){const a=P.mhp*.2;P.mhp+=a;P.hp+=a}if(k==='swift')P.sp*=1.1;
  SV.picks=null;svBuzz(10);if(SV.phase==='pick'){SV.phase='run';SV.last=performance.now()}if(SV.queue>0){SV.queue--;svOffer()}svHud(true)}
 /* the weapon in your hand */
-function svSwing(){const P=SV.P,w=SV.w,R=w.R*svReach(),n=1+svUp('multi'),t=SV.near,base=t?Math.atan2(t.y-P.y,t.x-P.x):Math.atan2(P.fy,P.fx),dm=P.atk*w.dm;
+function svSwing(){svSnd('swing.'+String(SV.w.name||'').toLowerCase().replace(/[^a-z]+/g,'-'));const P=SV.P,w=SV.w,R=w.R*svReach(),n=1+svUp('multi'),t=SV.near,base=t?Math.atan2(t.y-P.y,t.x-P.x):Math.atan2(P.fy,P.fx),dm=P.atk*w.dm;
  for(let i=0;i<n;i++){const a=base+(w.kind==='arc'?[0,3.1416,1.57,-1.57][i]:[0,.3,-.3,.6][i]);
   if(w.kind==='arc'){for(const e of SV.E){const dx=e.x-P.x,dy=e.y-P.y,d=Math.hypot(dx,dy);if(d<R+e.r){let da=Math.abs(Math.atan2(dy,dx)-a);if(da>3.1416)da=6.283-da;if(da<1.05||d<e.r+P.r)svHit(e,dm)}}svFx({k:'arc',vfxWeapon:w.name,x:P.x,y:P.y,a,R,t:.16})}
   else if(w.kind==='line'){const cx=Math.cos(a),cy=Math.sin(a);for(const e of SV.E){const dx=e.x-P.x,dy=e.y-P.y,al=dx*cx+dy*cy;if(al>-10&&al<R+e.r&&Math.abs(dx*cy-dy*cx)<20+e.r)svHit(e,dm)}svFx({k:'line',vfxWeapon:w.name,x:P.x,y:P.y,a,R,t:.16})}

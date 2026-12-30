@@ -73,7 +73,7 @@ function sigUse(b){const s=SIG[b.sig];if(!s)return false;const dm=SV.P.mhp*(b.du
 if(typeof btCast==='function'){const SIGF=SIGFAM;
   const c0=btCast;btCast=function(u,t){if(u.me||BT.duel||!u.hero)return c0(u,t);if(u.sig===undefined)u.sig=(u.id&&C(u.id)?sigOfChar(C(u.id)):sigOfName(u.name))||'c_any';const g=SIG[u.sig];u.casts=(u.casts||0)+1;if(!g||u.casts%3!==2)return c0(u,t);
    const E=BT.U.filter(e=>e.st<2&&e.team!==u.team),F=BT.U.filter(e=>e.st<2&&e.team===u.team),fam=SIGF[g[2]]||'area',near=(L,x,y,R)=>L.filter(e=>Math.hypot(e.x-x,e.y-y)<R),col=u.team?'#ff8f6d':'#e6c36a';
-   BT.fx.push({k:'t',vfxSig:u.sig,x:u.x,y:u.y,t:1.8,s:g[0]});btSay(`${u.name}: ${g[0]}.`);u.sigN=(u.sigN||0)+1;
+   BT.fx.push({k:'t',vfxSig:u.sig,x:u.x,y:u.y,t:1.8,s:g[0]});sfx('sig.'+(SIGF[g[2]]||'area')+'.'+u.sig);btSay(`${u.name}: ${g[0]}.`);u.sigN=(u.sigN||0)+1;
    if(fam==='area'){for(const e of near(E,t.x,t.y,52)){btHit(u,e,u.atk*1.4,{col,proc:1});if(!e.boss&&(g[2]==='quake'||g[2]==='quake2'||g[2]==='cage'))e.stun=Math.max(e.stun,.6)}BT.fx.push({k:'r',vfxSig:u.sig,x:t.x,y:t.y,t:.6,c:col,R:52})}
    else if(fam==='rush'){u.sh=Math.max(u.sh,2);for(const e of E.sort((a,b)=>Math.hypot(a.x-u.x,a.y-u.y)-Math.hypot(b.x-u.x,b.y-u.y)).slice(0,3)){btHit(u,e,u.atk*3,{col,proc:1});BT.fx.push({k:'r',vfxSig:u.sig,x:e.x,y:e.y,t:.35,c:col,R:14})}}
    else if(fam==='pull'){for(const e of near(E,u.x,u.y,90)){if(e.boss)continue;const d=Math.hypot(e.x-u.x,e.y-u.y)||1;e.x+=(u.x-e.x)/d*14;e.y+=(u.y-e.y)/d*14;e.stun=Math.max(e.stun,.8);btHit(u,e,u.atk*1.2,{col,proc:1})}BT.fx.push({k:'r',vfxSig:u.sig,x:u.x,y:u.y,t:.6,c:col,R:90})}

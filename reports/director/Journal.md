@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 54, 30 December 2026: ways out that rest on who you are; a place for sounds
+
+**The owner said** (on being hunted): "No this is fair, just build on the option the player has, like for example charming their way out, or attacking the caravan with high stealth, or being a part of the thieves guild. Options should often be stat and percentage based. Also if a very powerful lord catches you, you should have the option to confess and surrender." And then: "chat has began work on the sound effects. Make sure there's a mapped place for it to add them. Afterwards it's time for you to make an assessment of the whole code."
+
+**Ways out.** When a hostile lord runs you down, the card now also offers, each with its chance written on it:
+- *Talk your way out*: your Charm against his Wit. If it fails, it is a fight.
+- *Slip away in the dark*: your Agility against his, harder with a large company. If it fails, they are on you.
+- *Confess and surrender*, when his host would crush you: a quarter of your gold as a fine, your company keeps its arms, his faction stops hunting you and opens its gates.
+A caravan can now be *robbed by night*: Agility against the number of guards. If it works you take most of the strongbox and nobody knows who; if not, the guards fight and the owners know.
+*The thieves' guild*: once you have robbed someone, any town's tavern has a back room. 120 gold to join; fifteen more in a hundred on slipping away and robbing by night.
+
+Measured with a new character (power 80, 25 soldiers) caught by a middling lord: talk 28%, slip 14%; forty tries each gave 8 and 10 successes. Night robbery of a twelve-guard caravan 24%, 39% in the guild; 15 of 40 worked, about 87 gold a time.
+
+**A place for sounds.** `SOUND.md` is the map, built like the artwork guide. A clip saved under `www/snd/` with a slot's name is used; with no file the game plays the sound it always made. A broad file covers a family (`wpn.ogg` for every weapon) until finer ones arrive. Weapons in battles, weapons in gates, signature skills and town services now ask for their own slots. No sound files exist yet; that is the art worker's.
+
+**Doubts.** The chances lean on stats that grow with power, so against a great lord a beginner's chance is small even after I softened the curve. The fine for confessing is a quarter of your gold whatever you did. Gate weapon swings are silent until a file exists, by choice: a synthesized clash every swing would be a nuisance.
+
+**Next.** The assessment of the whole code that the owner asked for.
+
 ## Cycle 52, 30 December 2026: the card holds against real lords; a struck faction sends someone
 
 **The card against real lords.** Twelve real lords across two worlds, each fought at three company sizes chosen so the card read about 1.0, 1.35 and 1.75; four battles each, active play, 144 battles.
