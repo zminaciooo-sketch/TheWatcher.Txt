@@ -76,21 +76,7 @@ function choose(i,sure){const p=S.p,q=p.scene,e=sceneEv(q);if(!e){p.scene=null;r
 function startB(w,o={}){const m=me(),nm=o.name||w.name;S.p.battle={id:w?.id||null,name:nm,pw:Math.max(20,Math.round((o.pw||Math.max(power(w),o.scale?power(m)*.6:0))*[.85,1,1.15][S.diff])),hp:100,ult:true,kind:o.kind||(w?.cal?'calamity':'person'),art:o.art||null,boss:!!o.boss,spar:!!o.spar,usurp:o.usurp||null,
  intent:ri(0,2),cd:{},sec:!!S.p.boons.sec,msg:o.msg||`${nm} takes the measure of you.`,last:null,mom:0,turn:0,dot:0,rage:false,hide:false,trib:!!o.trib}}
 const INT=[['draws back for a crushing blow','heavy'],['raises a careful guard','guard'],['gathers power, briefly open','charge'],['is gathering something terrible','ult']];
-function hit(a){const p=S.p,b=p.battle,m=me(),r=clamp(power(m)/b.pw,.08,3),i=b.intent,t0=[22,6,14][i];let d=0,t=0,s='',heal=0;
- if(a==='strike'){d=[14,7,30][i];t=[24,8,6][i];s=['You trade blows and get the worse of it.','Your strike skids off the guard.','You break the casting with a clean hit.'][i]}
- else if(a==='guard'){d=[20,3,3][i];t=[4,3,22][i];s=['You turn the blow aside and answer it.','You circle each other. Nothing lands.','You wait too long. The spell lands.'][i]}
- else if(a==='feint'){d=[8,28,12][i];t=[18,5,12][i];s=['The feint costs you a step you needed.','They guard the wrong side. You do not hit the wrong side.','A glancing cut each.'][i]}
- else if(a==='ult'){b.ult=false;d=38+m.sss.lv*8;t=5;s=SSS[m.sss.kind].ult;sfx('ult')}
- else if(a==='potion'){if(!takeUse('potion'))return;heal=45;t=t0*.5;s='You drink between blows.'}
- else if(a.startsWith('sk:')){const x=p.sk.find(k=>k.id===a.slice(3)),k=x&&SK[x.id];if(!k||b.cd[x.id]>0)return;const pw=k.p*(1+x.lv*.15);b.cd[x.id]=k.cd+1;x.u++;if(x.lv<5&&x.u>=[4,10,20,35,55][x.lv]){x.lv++;UI.toast(`${k.n} is now level ${x.lv+1}`)}
-  if(k.t==='atk'){d=pw;t=t0*.7}else if(k.t==='heal'){heal=pw;t=t0*.5}else if(k.t==='guard'){d=pw;t=t0*.12}else if(k.t==='stun'){d=pw;t=0}else if(k.t==='drain'){d=pw;heal=pw*.5;t=t0*.6}s=`${k.n}. ${k.d}`}
- else return;
- d=Math.round(d*r*(1+.2*(p.boons.crit||0))*(.85+rnd()*.3));t=Math.round(t/r*(.85+rnd()*.3));
- let pd=0;for(const id of p.party){const c=C(id);if(c?.alive)pd+=clamp(power(c)/b.pw,0,1.5)*5*(p.boons.party?2:1)}if(p.shades)pd+=clamp(p.shades/b.pw,0,1.5)*7;pd=Math.round(pd);
- b.hp=Math.max(0,b.hp-d-pd);m.hp=clamp(m.hp-t+Math.round(heal*m.mhp/100),0,m.mhp);for(const k in b.cd)if(b.cd[k]>0)b.cd[k]--;
- b.intent=ri(0,2);b.last={d:d+pd,t,heal:Math.round(heal)};b.msg=`${s} You deal ${d}${pd?`, your allies ${pd}`:''}${t?` and take ${t}`:''}.`;sfx(t>d?'hurt':'hit');if(t>15)buzz(40);
- if(b.hp<=0){b.won=true;m.hp=Math.max(1,m.hp);sfx('up')}
- else if(m.hp<=0){if(b.sec){b.sec=false;m.hp=1;b.msg+=' Second Wind keeps you standing.'}else if(takeUse('feather')){m.hp=Math.round(m.mhp/2);b.msg+=' The phoenix feather burns to ash in your pocket, and you stand back up.'}else lose()}}
+/* hit(a), the old text fight, lived here; depth.js defines the one in use */
 function lose(){const p=S.p,b=p.battle,m=me(),w=C(b.id);p.battle=null;sfx('bad');if(b.trib){m.hp=Math.max(5,Math.round(m.mhp*.05));p.tribSkip=S.tick+2;return res('The sky relents','You are still alive. The clouds do not leave. They wait for you to try again.','Tribulation remains')}
  const v=pick(p.party.map(C).filter(c=>c?.alive));if(v&&!b.spar&&rnd()<.22){kill(v,`died covering ${m.name}'s retreat from ${b.name}`,null,true);note(`${v.name} dies so that you can get away.`,'bad')}
  if(b.spar){m.hp=Math.round(m.mhp*.2);return res('Beaten',`${w.name} helps you up and tells you, in detail, what you did wrong.`,'Health low')}

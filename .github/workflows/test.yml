@@ -11,6 +11,7 @@ jobs:
         with:
           node-version: 24
       - run: for f in www/*.js; do [ "$f" = www/three.min.js ] || node --check "$f"; done
+      - run: node tools/code-check.js
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: node tools/smoke.js

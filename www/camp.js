@@ -143,7 +143,6 @@ function campStep(dt){const cp=S.camp,pp=cp.pp,M=!!S.me;let stop=false;
  cp.t+=dt;while(cp.t>=cp.d+1&&!cp.enc){campDaily();if(S.p&&(S.p.scene||S.p.result||S.p.boon||S.p.cpick||S.p.evolve)||S.over||S.scene)stop=true}
  if(M&&S.me&&!pp.in&&!cp.enc&&!(S.p.jail>0)){for(const p of parties()){if(p.in)continue;const d=dist(p,pp);if(d<3.2&&!(p.cool>cp.t&&pp.dest?.id!==p.id)&&((hostile(p)&&(p.chase==='me'||pp.dest?.id===p.id))||(pp.dest?.k==='party'&&pp.dest.id===p.id))){cp.enc={k:'party',id:p.id,caught:p.chase==='me'&&pp.dest?.id!==p.id};pp.path=null;pp.dest=null;p.path=null;stop=true;break}}}
  if(cp.enc)stop=true;return stop}
-function passTime(days){if(S.camp)S.camp.owe=(S.camp.owe||0)+days}
 /* where the player can go */
 function goPoint(x,y){const pp=S.camp.pp;if(S.p.jail>0)return;const e=nearLand(x,y);if(!e)return;const from=pp.in?site(pp.in):pp;if(pp.in){pp.x=from.x;pp.y=from.y+2.5;pp.in=null}pp.path=route(pp.x,pp.y,e[0],e[1]);pp.dest={k:'pt'}}
 function goSite(id){const pp=S.camp.pp,s=site(id);if(!s||S.p.jail>0)return;if(pp.in===id){S.camp.arr=1;return}if(pp.in){const h=site(pp.in);pp.x=h.x;pp.y=h.y;pp.in=null}pp.path=route(pp.x,pp.y,s.x,s.y);pp.dest={k:'site',id}}

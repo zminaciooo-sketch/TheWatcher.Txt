@@ -931,3 +931,11 @@ Owner D-24 assigns Dot weapon, skill, character and environmental sound effects,
 - `www/towns.js` (end): `outCharm(q)`, `outSlip(q)`, `outNight(q)` return a chance 5 to 90 from square roots of stats; wrappers round `encV` (adds the choices) and `A.enc` (`ocharm`, `oslip`, `oconfess`, `onight`); `S.p.thief` and `S.p.robbed`; the back room on a town's tavern page, action `site:thief` via a wrapper round `siteAct`.
 - **Dot, sound:** `SOUND.md` is the slot map; drop clips in `www/snd/` named by slot and run `node tools/snd-manifest.js` (both builds run it; the offline cache reads the same list). `www/sound.js` wraps `sfx()`: own file, then a broader slot, then the old synthesized sound. New slot names are already fired from `battle.js` (`wpn.<type>`, `wpn.bow.shot`, `wpn.staff.shot`, `beast.hit`), `surv.js` (`swing.<weapon>`, silent until a file exists), `sigs.js` (`sig.<family>.<id>`), `towns.js` (`town.<trade>`). If you had planned your own loader, use this one or replace it, but keep the slot names; record sources and licences at the bottom of `SOUND.md`.
 
+### Code assessment and structure check (cycle 55)
+
+- Read `reports/director/Code assessment.md`. Short form: no rewrite; watch the wrap chains (`campDaily` 6 layers, `enterGate` 5, `SH.site` 5).
+- **Rule for all workers:** if a function already has four wrappers, do not add a fifth. Write a named function and call it from the top layer (as `sendHunters()` in `www/town.js` is called from the last `campDaily` wrapper).
+- `node tools/code-check.js` (one second, no browser) fails on: a script not in `index.html` or `sw.js`, a top-level name defined in two files, a syntax error, a broken art or sound manifest. CI runs it before the smoke test; `CLAUDE.md` step 4 names it.
+- Removed: the dead `hit(a)` in `www/player.js` (shadowed by `depth.js`) and `passTime` in `www/camp.js` (never called).
+- `www/sound.js` loads last and wraps `sfx`; map in `SOUND.md`.
+

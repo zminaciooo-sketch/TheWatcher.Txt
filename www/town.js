@@ -283,7 +283,8 @@ const peaceCost=f=>Math.max(150,Math.round(-((S.p.fh||{})[f.id]||0)*8*GM[S.p.tie
 /* a faction you struck sends someone (cycle 52). Hostile lords already ran you down if you came within a day's ride; from far off nobody ever came.
    Once a week, for each faction you struck in the last thirty days, its nearest lord afield within 120 who rates you a clear win rides for you for twelve days,
    and you are told. One hunter at a time. Being in a town, buying peace or time passing all end it, through the chase rules that were already there */
-{const d0=campDaily;campDaily=function(){const r=d0.apply(this,arguments),p=S.p,cp=S.camp;if(!p||!p.fh||cp.d%7!==5||p.jail>0)return r;
+function sendHunters(){const p=S.p,cp=S.camp;if(!p||!p.fh||p.jail>0)return;
  for(const fid in p.fh){if(p.fh[fid]>-40||cp.d-((p.fhT||{})[fid]??-99)>30)continue;const L=parties().filter(q=>q.k==='lord'&&q.fac===fid&&C(q.lead)&&C(q.lead).alive);if(L.some(q=>q.hunt>cp.d))continue;
   const q=L.filter(q=>!q.in&&!q.sg&&dist(q,cp.pp)<120&&fightRate(q)<.87).sort((a,b)=>dist(a,cp.pp)-dist(b,cp.pp))[0];if(!q)continue;q.hunt=cp.d+12;q.chase='me';q.goal=null;q.rest=0;
-  note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}return r}}
+  note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}}
+{const d0=campDaily;campDaily=function(){const r=d0.apply(this,arguments);if(S.p&&S.camp.d%7===5)sendHunters();return r}}

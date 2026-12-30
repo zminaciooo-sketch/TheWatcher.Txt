@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 55, 30 December 2026: the code, assessed
+
+**Why.** The owner asked for an assessment of the whole code and to make sure all is in order, and asked whether the failing smoke tests are bad.
+
+**What I found.** The code works and can be built on. Its one risky habit is layering: 139 wraps over 87 functions, six deep on the passing of a day. One function was silently defined twice; one was never called. Full findings and recommendations: `reports/director/Code assessment.md`.
+
+**What I did.** Removed the two dead functions. Added a one-second structure check that runs before the play test on every push. Named the hunting rule so it can be tested on its own. Wrote a rule into the handoff: no fifth layer on any function.
+
+**The failed check.** The version before this failed its automatic check. My check was wrong, not the game: it assumed which lord would ride out, and on the test machine's world a nearer one did. Corrected. 7 of the last 100 runs failed; the Android build stayed green throughout.
+
+**Doubts.** The structure check reads names with a simple rule and could miss an unusual declaration. The handoff file is too long and I have left it, because the art worker writes to it daily.
+
+**Not done.** Flattening the deepest chains; retiring the doubled town and duel systems; trimming the handoff. Each needs the owner's word or a quiet stretch.
+
 ## Cycle 54, 30 December 2026: ways out that rest on who you are; a place for sounds
 
 **The owner said** (on being hunted): "No this is fair, just build on the option the player has, like for example charming their way out, or attacking the caravan with high stealth, or being a part of the thieves guild. Options should often be stat and percentage based. Also if a very powerful lord catches you, you should have the option to confess and surrender." And then: "chat has began work on the sound effects. Make sure there's a mapped place for it to add them. Afterwards it's time for you to make an assessment of the whole code."
