@@ -2,6 +2,28 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 9, 30 December 2026: the battle on a landscape phone
+
+**What I did.** Held sideways, the battle used to show a close slice of your own line; the enemy was off the top of the screen and "Begin the battle" was under the fold. Now the field is seen from the side. Your line is on the left, theirs on the right, and the view pulls back just far enough to keep everyone in sight: the whole field while you deploy, then closer as the lines meet. Drag and pinch still work and take the camera off automatic. "Begin the battle" is pinned at the bottom of the panel. The band you may deploy in is easier to see.
+
+**Why.** The field is taller than it is wide, and a landscape phone is the opposite, so the old view could never show both armies. The study this project already had says a battle should fit one screen, and the readability research (R4, R9) says the player must see the thing they are deciding about. Turning the camera costs nothing in art and changes no rule of the fight.
+
+**Measured.** All automatic checks pass. Two new ones: at 800 by 360 every soldier of both sides is inside the view before the fight; held upright nothing changed. Field battle and siege looked at on screen. No fight numbers changed.
+
+**Departed from.** Nothing.
+
+**What to try.** A build was started: see the run number below.
+1. Get into any field battle with the phone sideways. Can you see both armies before you press Begin?
+2. Place a group by tapping inside the yellow band. Does it go where your finger was?
+3. During the fight, are the soldiers too small to tell apart? (This is my main doubt: the whole field in view makes each figure about a fifth of an inch tall.)
+4. Drag the field. Does it follow your finger the way you expect?
+
+**Not done or not sure.** Once you drag or pinch, the camera stays where you put it for the rest of the battle; there is no button to hand it back. Unit types are told apart by colour and small shapes only, which gets hard at this size. Both belong to a later pass on battle reading.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 15%. Stop line is 75%. (Newest figure issued: 23:39 UTC, 29 December; none newer.)
+
+**Next.** Item 8: tidings and the chronicle. What happened to the people you know while you were away, told where you will see it.
+
 ## Cycle 8, 30 December 2026: the line on the map
 
 **What I did.** A small one. When someone close to you (family, a companion, a person you have a real bond with) is waiting on a gate, the map says so in one chip: "Gate at Kingsgrave · Sera asked". Tap it and you are on that gate's page with her words. The lists of gates in Bonds and in Destinations now say who asked for each. The Morale chip left the top of the map unless morale is low, since the bar beside it already shows it.

@@ -90,7 +90,7 @@ function btInput(){const w=$('btwrap');let P=new Map,moved=0,pinch=0,start=null;
   if(P.size===2){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)btCam(0,0,pinch/d);pinch=d;moved=99}else{moved+=Math.abs(dx)+Math.abs(dy);if(moved>10)btCam(dx,dy,1)}};
  w.onpointerup=w.onpointercancel=e=>{const had=P.has(e.pointerId);P.delete(e.pointerId);if(P.size<2)pinch=0;if(had&&moved<=10&&e.type==='pointerup'&&BT.phase!=='over')btTap(e)};
  w.onwheel=e=>{e.preventDefault();btCam(0,0,e.deltaY>0?1.1:.9)}}
-function btCam(dx,dy,z){const c=BT.cam;if(!c)return;if(dx||dy)c.free=true;c.zoom=clamp(c.zoom*z,.45,1.6);const k=c.zoom*FW/BT.vw*1.1;c.tx=clamp(c.tx-dx*k,0,FW);c.ty=clamp(c.ty-dy*k*1.3,0,FH)}
+function btCam(dx,dy,z){const c=BT.cam;if(!c)return;if(dx||dy||(BT.side&&z!==1))c.free=true;c.zoom=clamp(c.zoom*z,BT.side?.3:.45,1.6);if(BT.side&&BT.three){const k=c.zoom*FH/BT.vw*1.1;c.ty=clamp(c.ty+dx*k,0,FH);c.tx=clamp(c.tx-dy*k*1.3,0,FW);return}const k=c.zoom*FW/BT.vw*1.1;c.tx=clamp(c.tx-dx*k,0,FW);c.ty=clamp(c.ty-dy*k*1.3,0,FH)}
 function btTap(e){const r=$('btwrap').getBoundingClientRect(),[x,y]=btPoint(e.clientX-r.left,e.clientY-r.top);if(x<-20||y<-20||x>FW+20||y>FH+20)return;
  let best=null,bd=22;for(const u of BT.U)if(u.team===0&&u.st===0){const d=Math.hypot(u.x-x,u.y-y);if(d<bd){bd=d;best=u}}
  if(best&&(BT.sel==='all'||BT.sel!==best.grp)&&!BT.duel){BT.sel=best.grp;btSlow(1);sfx('tap');return btCtl()}

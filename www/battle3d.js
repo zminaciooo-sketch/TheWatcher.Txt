@@ -78,7 +78,7 @@ function bt3Init(cv,W,H,dpr){const T=THREE,r=new T.WebGLRenderer({canvas:cv,anti
  const art=artImg('battle/'+kind,paintArt);if(art)paintArt(art);gt.anisotropy=4;const gw=FW/B3K,gh=FH/B3K,geo=new T.PlaneGeometry(gw,gh,44,64);geo.rotateX(-Math.PI/2);const P=geo.attributes.position;for(let i=0;i<P.count;i++)P.setY(i,btH(P.getX(i)*B3K+FW/2,P.getZ(i)*B3K+FH/2));geo.computeVertexNormals();
  sc.add(new T.Mesh(geo,new T.MeshLambertMaterial({map:gt})));
  const apron=new T.Mesh(new T.PlaneGeometry(260,260),new T.MeshLambertMaterial({color:new T.Color(pal[0]).multiplyScalar(.94)}));apron.rotation.x=-Math.PI/2;apron.position.y=-.03;sc.add(apron);
- const zone=new T.Mesh(new T.PlaneGeometry(gw,1),new T.MeshBasicMaterial({color:'#f2c94c',transparent:true,opacity:.13,depthWrite:false}));zone.rotation.x=-Math.PI/2;sc.add(zone);
+ const zone=new T.Mesh(new T.PlaneGeometry(gw,1),new T.MeshBasicMaterial({color:'#f2c94c',transparent:true,opacity:.24,depthWrite:false}));zone.rotation.x=-Math.PI/2;sc.add(zone);
  /* soft blob shadows: one texture, drawn flat under everything that stands */
  const bc=document.createElement('canvas');bc.width=bc.height=64;{const x=bc.getContext('2d'),gr=x.createRadialGradient(32,32,2,32,32,31);gr.addColorStop(0,'rgba(0,0,0,.9)');gr.addColorStop(.55,'rgba(0,0,0,.5)');gr.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=gr;x.fillRect(0,0,64,64)}
  const blobG=new T.PlaneGeometry(1,1).rotateX(-Math.PI/2),blobM=()=>new T.MeshBasicMaterial({map:new T.CanvasTexture(bc),transparent:true,opacity:.42,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-3,fog:true});
@@ -164,9 +164,15 @@ function bt3Draw(dt){const t=BT.three,{cam,M,o,p,m,ma,T}=t,C=BT.cam,W=BT.vw,H=BT
  /* keep the frame rate: if frames run long for a while, lower the resolution a step */
  {const now=performance.now(),ms=now-t.last;t.last=now;if(ms<200){t.ft+=(ms-t.ft)*.05;if(++t.fn>120&&t.ft>25&&B3Q>1){B3Q=Math.max(1,B3Q-.25);t.fn=0;t.ft=16;t.r.setPixelRatio(Math.min(t.dpr,B3Q))}}}
  /* camera */
- if(BT.phase==='run'&&!C.free&&!BT.duel){const L=BT.U.filter(u=>u.st===0);if(L.length){const ys=L.map(u=>u.y),cy=(Math.min(...ys)+Math.max(...ys))/2;C.ty+=(clamp(cy+30,150,FH-120)-C.ty)*Math.min(1,dt*.8);const xs=L.map(u=>u.x);C.tx+=(clamp((Math.min(...xs)+Math.max(...xs))/2,FW*.3,FW*.7)-C.tx)*Math.min(1,dt*.6)}}
- const pitch=BT.phase==='plan'?1.05:.8;C.pitch+=(pitch-C.pitch)*Math.min(1,dt*2);const need=(FW/B3K*1.02)/(2*Math.tan(.349)*cam.aspect),d=Math.min(need,62)*C.zoom,tx=(C.tx-FW/2)/B3K,tz=(C.ty-FH/2)/B3K,sk=BT.shake>0&&META.set.shake?Math.min(.3,BT.shake):0,sh=sk?(Math.random()-.5)*sk*1.2:0,sv=sk?(Math.random()-.5)*sk*.8:0;
- cam.position.set(tx+sh,Math.sin(C.pitch)*d+sv,tz+Math.cos(C.pitch)*d);cam.lookAt(tx+sh,0,tz);
+ if(BT.phase==='run'&&!C.free&&!BT.duel&&!BT.side){const L=BT.U.filter(u=>u.st===0);if(L.length){const ys=L.map(u=>u.y),cy=(Math.min(...ys)+Math.max(...ys))/2;C.ty+=(clamp(cy+30,150,FH-120)-C.ty)*Math.min(1,dt*.8);const xs=L.map(u=>u.x);C.tx+=(clamp((Math.min(...xs)+Math.max(...xs))/2,FW*.3,FW*.7)-C.tx)*Math.min(1,dt*.6)}}
+ /* on a wide screen the field is seen from the side: your line on the left, theirs on the right, and the view
+    pulls back just far enough to keep both in sight (director's branch, Vision item 7) */
+ const side=BT.side=!BT.duel&&W>H*1.25;if(side&&!C.free){const L=BT.U.filter(u=>u.st<2&&!u.gone&&!u.hid);let y0=FH*.5,y1=FH*.5,x0=FW*.5,x1=FW*.5;
+   if(BT.phase==='plan'){y0=40;y1=FH-40;x0=30;x1=FW-30}else if(L.length){y0=1e9;y1=-1e9;x0=1e9;x1=-1e9;for(const u of L){if(u.y<y0)y0=u.y;if(u.y>y1)y1=u.y;if(u.x<x0)x0=u.x;if(u.x>x1)x1=u.x}}
+   const zy=(y1-y0+150)/(FH*1.02),zx=((x1-x0)/B3K+7)*Math.sin(C.pitch)*cam.aspect/(FH/B3K*1.02),z=clamp(Math.max(zy,zx),.4,1.05),k=Math.min(1,dt*(BT.phase==='plan'?3:.9));
+   C.zoom+=(z-C.zoom)*k;C.ty+=((y0+y1)/2-C.ty)*k;C.tx+=(clamp((x0+x1)/2,FW*.35,FW*.65)-C.tx)*k}
+ const pitch=BT.phase==='plan'?1.05:side?.92:.8;C.pitch+=(pitch-C.pitch)*Math.min(1,dt*2);const need=((side?FH:FW)/B3K*1.02)/(2*Math.tan(.349)*cam.aspect),d=Math.min(need,62)*C.zoom,tx=(C.tx-FW/2)/B3K,tz=(C.ty-FH/2)/B3K,sk=BT.shake>0&&META.set.shake?Math.min(.3,BT.shake):0,sh=sk?(Math.random()-.5)*sk*1.2:0,sv=sk?(Math.random()-.5)*sk*.8:0;
+ if(side)cam.position.set(tx+Math.cos(C.pitch)*d,Math.sin(C.pitch)*d+sv,tz+sh);else cam.position.set(tx+sh,Math.sin(C.pitch)*d+sv,tz+Math.cos(C.pitch)*d);cam.lookAt(side?tx:tx+sh,0,side?tz+sh:tz);
  const[z0,z1]=btZone();t.zone.visible=BT.phase==='plan';t.zone.position.set(0,.03,((z0+z1)/2-FH/2)/B3K);t.zone.scale.set(1,(z1-z0+20)/B3K,1);
  if(t.gate){const g=BT.wall.gate;t.gate.visible=!g.open;if(g.flash>0){g.flash-=dt;t.gate.material.emissive.setRGB(.5,.4,.3)}else t.gate.material.emissive.setRGB(0,0,0);t.lad.forEach((l,i)=>l.visible=BT.wall.lad[i].up)}
  /* figures. put() places a part in the figure's frame; kid() places one in the frame of the last arm */

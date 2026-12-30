@@ -437,3 +437,11 @@ All in `www/surv.js`. No art was added; shapes are still drawn in code (D-06).
 - `threadGate()` in `www/opening.js` picks the one gate somebody close to you is waiting on: the first gate of a new life, otherwise the gate whose asker scores highest on bond, family (+60) and party (+40), and only if that score reaches 20. The map HUD shows it as a chip, "Gate at Place · Name asked" (`.thread`, action `A.first(i)`), which opens that gate's sheet.
 - The Morale chip is no longer on the map HUD unless morale is under 30 (the bar in the side panel already shows it); this made room for the line.
 - `askTag(g)` in `www/asks.js` adds "Name asked." to the gate rows in Bonds and in the map's Destinations list.
+
+### The battle on a landscape phone (cycle 9)
+
+- `bt3Draw` in `www/battle3d.js` sets `BT.side` when the 3D view is wider than 1.25 times its height (and it is not a duel). Then the camera sits to the side of the field: your line on the left, theirs on the right. While the player has not moved the view (`BT.cam.free` false) it frames itself: the whole field during deployment, and during the fight the smallest view that keeps every standing unit of both sides in sight. Upright phones and the flat fallback keep the old view from behind your line.
+- `btCam` in `www/battle.js` maps drags to the turned field when `BT.side` is on, and a pinch now counts as taking the camera (so the auto-framing does not fight it).
+- Taps need no change: they are ray casts on the ground.
+- In landscape the last row of the battle panel (Begin the battle; Pause, Speed, Skip) is pinned to the bottom of the panel (`index.html`, landscape block). The deployment band is drawn stronger (opacity .24).
+- Smoke: one battle is run at 800 by 360 and checks that every unit of both sides is inside the view during deployment with your line on the left; another checks the upright view is unchanged.
