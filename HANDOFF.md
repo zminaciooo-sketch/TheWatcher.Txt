@@ -348,3 +348,7 @@ Director QA note: the existing 3D landscape smoke assertion failed on the 1.2-se
 
 Measured battle length at 100 against 45 to 58: 35 to 66 s. `BT.pace` (`btOpen`, `clamp(110/units,.55,1)`) is the one lever that lengthens every battle without changing who wins.
 
+### Scene cards on a short screen (cycle 80)
+
+The scene card (`ui.js`, `p.scene` branch) has class `card scn`. `index.html` ends its style block with a `@media(max-height:430px)` rule that shrinks the portrait to 44 px and tightens padding and answers, and a sticky fade (`.card.scn::after`) at the bottom edge when the card scrolls. At 800x360 the first scene's three answers are all in sight.
+

@@ -77,7 +77,7 @@ function modalV(){const m=me(),p=S.p;let h='';
  else if(p.boon)h=`<div class="card"><h2>[Breakthrough: rank ${RANKS[p.rk][0]}]</h2><p>Something in you has widened. Choose what fills it.</p>${p.boon.map(id=>{const o=BOONS.find(x=>x.id===id);return b(`${o.n}<small>${o.d}</small>`,'boon',id,'choice')}).join('')}</div>`;
  else if(p.run)h=runV();
  else if(p.scene){const q=p.scene,e=sceneEv(q);if(!e){p.scene=null;return''}const w=C(q.who),x={place:'',me:m.name},tr=m.sss.kind==='truth'&&p.charge>0;
-  h=`<div class="card">${w?`<div class="hero"><div class="av" style="width:84px">${face(w)}</div><div><strong>${esc(w.name)}</strong><br><small>${CLS[w.cls]?.n||''}, rank ${rank(power(w))}. Feels ${rel(w,m).v} toward you.</small></div></div>`:''}<h2>${fill(e.title,w,x)}</h2><p>${fill(e.text,w,x)}</p>
+  h=`<div class="card scn">${w?`<div class="hero"><div class="av" style="width:84px">${face(w)}</div><div><strong>${esc(w.name)}</strong><br><small>${CLS[w.cls]?.n||''}, rank ${rank(power(w))}. Feels ${rel(w,m).v} toward you.</small></div></div>`:''}<h2>${fill(e.title,w,x)}</h2><p>${fill(e.text,w,x)}</p>
   ${e.choices.map((c,i)=>b(fill(c.t,w,x)+(c.check?` <b>${STATS[c.check.stat]} ${odds(c.check)}%</b>`:''),'choose',i,'choice')+(c.check&&tr?b(`Speak it true with ${esc(m.sss.name)}`,'truth',i,'choice','style="margin-left:20px;width:calc(100% - 20px)"'):'')).join('')}</div>`}
  return h?`<div class="modal" role="dialog" aria-modal="true">${h}</div>`:''}
 /* ---------- look editor (shared by creation and god editing) ---------- */

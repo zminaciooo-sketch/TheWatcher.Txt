@@ -32,6 +32,19 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 80, 30 December 2026: the looking I owed, and the opening scene
+
+All automatic runs for the last version (710297b) were green.
+
+**Looked at.**
+- **A battle against the Ashen Circle after last cycle's colour change.** My teal against their pushed colour, a dusty rose. The two lines tell apart at once and the rose looks chosen, not muddy. Their squad markers carry it too.
+- **The hero's portrait in a full battle.** Small and above the hero, as before; last cycle's shrink for close cameras did not touch it.
+- **A castle under the art worker's banner.** A yard castle shows a sparring-yard picture, then my sentence ("The yard is never empty…") and the garrison line. The watchtower's answer read: "The watch has seen: Mountain Reavers, about 8, to the west; Mountain Reavers, about 5, to the east." It works and it is useful.
+
+**Fixed: the opening scene.** The very first thing a new life reads is a card with a portrait, a title, four lines and three answers. On a phone held sideways only the first answer was in sight; the other two ("Sit down and eat first", "Not today") were below the fold with nothing to say so. On short screens the card is now tighter (a smaller portrait, less padding, slimmer answers), and all three answers show. When a longer scene still runs past the bottom, the card fades out at its lower edge so it is plain there is more. I looked at the picture after.
+
+**Doubts.** The tighter layout applies to every scene card on a short screen, and I looked at one. A scene with four answers or a long text will still scroll; the fade is the cue. The play test checks only that the layout rule is present, not that the answers fit, because it runs at an upright phone size.
+
 ## Cycle 79, 30 December 2026: how long a full battle lasts, and near colours
 
 All automatic runs for the last version (ca97bd3) were green.

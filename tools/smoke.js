@@ -483,6 +483,8 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   check(plu.one&&plu.two&&!plu.odd.length&&!plu.shown,'a band is counted in plurals, and no tip opens over a meeting on the road: '+JSON.stringify(plu.odd))
   const ap=await page.evaluate(()=>{const x={A:{color:'#3fb8ae'},B:{color:'#6f9fe0'}},y={A:{color:'#3fb8ae'},B:{color:'#d9a441'}};btApart(x);btApart(y);const d=(p,q)=>{const a=btRgb(p),b=btRgb(q);return Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])};return{near:d(x.A.color,x.B.color),far:y.B.color}})
   check(ap.near>=120&&ap.far==='#d9a441','in a battle two sides in near colours are pushed apart, and distinct colours are left alone: '+Math.round(ap.near))
+  const scn=await page.evaluate(()=>[...document.styleSheets].some(ss=>{try{return[...ss.cssRules].some(r=>r.media&&/max-height/.test(r.conditionText||r.media.mediaText)&&[...r.cssRules].some(q=>/\.card\.scn/.test(q.selectorText||'')))}catch(e){return false}}))
+  check(scn,'a scene card has its short-screen layout, so its answers are in sight on a landscape phone')
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})
