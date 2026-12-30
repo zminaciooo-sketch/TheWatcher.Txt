@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 13, 30 December 2026: comfort in gates
+
+**What I did.** Two settings in the Menu. "Pace inside gates" runs the gate at full speed, 85% or 70%: everything slows together, so it is the same gate with more time to read and react. "Flashes" turns off the white flash on struck enemies and makes the red edge on a wound faint. Text size, vibration, screen shake and slow-time-when-ordering were already there, and enemies were already told apart by shape and not only colour (cycle 4).
+
+**Why.** The accessibility research (R11) puts a speed option first among assists for action games: it helps slower hands, small screens, a moving bus and tired evenings, and costs nothing in design. Strong flashes are the one visual effect that guidance says must be switchable.
+
+**Measured.** All automatic checks pass, two new. One existing portrait check (not mine, not touched) failed once in four runs and passed the other three; noted in the handoff for the art worker.
+
+**Departed from.** Nothing.
+
+**What to try.** Menu, set Pace to gentle, play a gate. Does it still feel like the same game? Then full again.
+
+**Not done or not sure.** A slower pace makes a gate take longer in real minutes (a six-minute gate becomes about eight and a half at gentle), and rewards are unchanged. I think that is right; say if you disagree.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%.
+
+**Next.** Item 12: save safety. Research first (how the save is written and what can lose it on Android), then the smallest change that protects a life.
+
 ## Cycle 12, 30 December 2026: a play log that stays on the phone
 
 **What I did.** The game now keeps a small count of how it is actually played: minutes per day and how often it was opened, how each of the last sixty gates ended (closed, fell, left; time, level, which gifts and pairings), and for every gift how often it was offered and how often taken. It is under Menu, "Play log", as plain lines with "Copy as text" and "Clear the log". It lives in the app's own storage on the device. Nothing is sent anywhere, there is no account and no server, and an automatic check now fails if that file ever gains a way to reach the network.

@@ -510,3 +510,9 @@ All in `www/surv.js`.
 - Menu has "Play log", which opens `SH.playlog`: the log as plain lines (`plText()`), "Copy as text" and "Clear the log". Gifts taken 80% or more, or 10% or less, of at least eight offers are flagged.
 - It wraps `svTake`, `svAct`, `svEnd`, `A.begin` and `SH.menu`.
 - The log is separate from saves and from `META`, so it survives deleting a world and is not inside a save code.
+
+### Comfort in gates (cycle 13)
+
+- `META.set.pace` (0, 1, 2) slows the gate to 100%, 85% or 70% (`SV_PACE`, applied in `svFrame` only, so the simulators are unaffected). Menu: "Pace inside gates".
+- `META.set.flash` (default 1): when off, enemies do not turn white when struck and the red edge on a wound is faint. Menu: "Flashes".
+- Smoke: the "Comfort" block. Note: the portrait check "off, exact match and everyone modes work" failed once in four smoke runs and passed on the others; it is not touched by this branch.

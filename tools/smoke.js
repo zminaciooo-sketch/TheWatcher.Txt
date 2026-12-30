@@ -309,6 +309,12 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  if(!(pl.botQuiet&&pl.count&&pl.gate&&pl.stored&&pl.menu&&pl.page&&pl.clear))console.log(JSON.stringify(pl));check(pl.botQuiet&&pl.count&&pl.gate&&pl.stored,'the play log counts gifts offered and taken and how each gate ended, for a person and not the stand-in');check(pl.menu&&pl.page&&pl.clear,'it can be read from the menu, and cleared');
  const net=await page.evaluate(()=>{const src=[...document.scripts].map(s=>s.src).find(s=>s.endsWith('playlog.js'));return fetch(src).then(r=>r.text()).then(t=>!/fetch\(|XMLHttpRequest|sendBeacon|WebSocket|https?:\/\//.test(t))});check(net,'the play log has no way to send anything anywhere');
 
+ console.log('Comfort');
+ const cf=await page.evaluate(()=>{const o={},p=S.p,m=me(),st={...META.set};try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;UI.sheets=[];A.sheet('menu');o.menu=!!document.querySelector('[data-a="pace"]')&&!!document.querySelector('[data-a="toggle"][data-x="flash"]');META.set.pace=0;A.pace();A.pace();o.cycle=META.set.pace===2;A.toggle('flash');o.off=META.set.flash===0;UI.sheets=[];
+   p.run=null;m.hp=m.mhp;p.gates=[{rank:0,reg:m.loc,rooms:3,red:false}];A.gate(0);cancelAnimationFrame(SV.raf);const step=()=>{const t0=SV.t;SV.last=1000;svFrame(1040);cancelAnimationFrame(SV.raf);return SV.t-t0};const slow=step();META.set.pace=0;const full=step();o.pace=Math.abs(slow/full-.7)<.02;
+   SV.E[0].fl=.09;SV.hurtT=.45;svDraw();svHud(true);o.draws=parseFloat(document.querySelector('#svvig').style.opacity)<=.36}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{Object.assign(META.set,st);saveMeta();if(SV.on)svClose();p.run=null;p.result=null;draw()}return o});
+ if(!(cf.menu&&cf.cycle&&cf.off&&cf.pace&&cf.draws))console.log(JSON.stringify(cf));check(cf.menu&&cf.cycle&&cf.off,'the menu offers a gentler pace inside gates and a switch for flashes');check(cf.pace&&cf.draws,'the gentle pace slows the gate to seven tenths, and with flashes off the red edge is faint');
+
  await browser.close();server.close();
  if(errors.length){console.log(`\n${errors.length} problem(s):\n`+errors.join('\n'));process.exit(1)}console.log('\nAll checks passed.')})().catch(e=>{console.error(e);process.exit(1)});
 
