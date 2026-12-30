@@ -1,0 +1,81 @@
+{
+  "fixture": {
+    "active": true,
+    "actors": [
+      {
+        "id": "c105",
+        "name": "Lucan Morrow",
+        "item": "skysplitter",
+        "selected": "skysplitter",
+        "wrongFamily": null
+      },
+      {
+        "id": "c6",
+        "name": "Aldric Vael",
+        "item": "oathkeeper",
+        "selected": "oathkeeper",
+        "wrongFamily": null
+      }
+    ],
+    "native": [
+      {
+        "id": "c105",
+        "r": 8,
+        "type": "inf"
+      },
+      {
+        "id": "c6",
+        "r": 8,
+        "type": "inf"
+      }
+    ]
+  },
+  "drawing": {
+    "unchanged": true,
+    "cache": {
+      "size": 2,
+      "hits": 18,
+      "builds": 2,
+      "evictions": 0,
+      "weaponBuilds": 2,
+      "frontBuilds": 2,
+      "shapeBuilds": 1,
+      "ornamentBuilds": 1
+    },
+    "after": {
+      "size": 2,
+      "hits": 42,
+      "builds": 2,
+      "evictions": 0,
+      "weaponBuilds": 2,
+      "frontBuilds": 2,
+      "shapeBuilds": 1,
+      "ornamentBuilds": 1
+    },
+    "stats": {
+      "illustrated": 8,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "motion": {
+    "moves": [
+      149.73901473098982,
+      148.18364900138053
+    ],
+    "t": 3.9999999999999956
+  },
+  "requests": [
+    "combat/levy-sword-front-blue.png",
+    "combat/levy-spear-rear-red.png",
+    "combat/directional-rear-red.png",
+    "item/skysplitter.png",
+    "combat/no-weapon-directional-rear-red.png",
+    "combat/identity-no-weapon-directional-rear.png",
+    "combat/identity-directional-rear.png",
+    "item/oathkeeper.png",
+    "combat/cloth-levy-sword-front-blue.png",
+    "combat/identity-levy-spear-rear.png"
+  ],
+  "errors": []
+}

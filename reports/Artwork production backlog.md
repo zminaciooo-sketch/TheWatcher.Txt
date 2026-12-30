@@ -13,6 +13,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 5. Skill icons | 108/108 | 0 |
 | 6. Items and relics | 60/60 | 0 |
 | 7. Worn gear | 120/120 | 0 |
+| 8. Town and tavern scene variations | 0/12 | 12 |
 
 ## Exact registered filenames
 
@@ -490,8 +491,22 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/m/wpn/windreaver.png`
 - [x] `part/v2/m/wpn/worldsedge.png`
 
+### 8. Town and tavern scene variations
+- [ ] `scene/tavern-merry.jpg`
+- [ ] `scene/tavern-old.jpg`
+- [ ] `scene/tavern-quiet.jpg`
+- [ ] `scene/tavern-rough.jpg`
+- [ ] `scene/tavern-sharp.jpg`
+- [ ] `scene/town-book.jpg`
+- [ ] `scene/town-charm.jpg`
+- [ ] `scene/town-grain.jpg`
+- [ ] `scene/town-herb.jpg`
+- [ ] `scene/town-loom.jpg`
+- [ ] `scene/town-salt.jpg`
+- [ ] `scene/town-smith.jpg`
+
 ## Deferred or unregistered work
-- Existing title, active scenes, map icons, troop cards and battle ground: already shipped per ART.md.
+- Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8.
 - Victory, defeat and captive banners: reserved; do not generate unless used.
 - Element and synergy icon slots are reserved, not currently shown; see Art slots.md.
 - Gate visual logical slots are tracked separately in reports/Art slots.md, not counted as duplicate portrait/item requirements. Animated combat families and exact named gate bosses use packed sheets, gifts may reuse skill icons. See reports/2D combat art and animation brief.md. Named-cast exact outfit/appearance and other unregistered world features still need concrete specifications.

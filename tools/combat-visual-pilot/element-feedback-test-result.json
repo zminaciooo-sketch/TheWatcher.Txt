@@ -1,0 +1,414 @@
+{
+  "field": {
+    "actors": 202,
+    "other": "Aldric Vael",
+    "cid": "aldric"
+  },
+  "native": {
+    "types": {
+      "ember": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 34,
+          "c": "#ffd27a",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#ffd27a",
+          "t": 0.25
+        }
+      ],
+      "storm": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 34,
+          "c": "#ffd27a",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#ffd27a",
+          "t": 0.25
+        }
+      ],
+      "slash": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 34,
+          "c": "#ffd27a",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#ffd27a",
+          "t": 0.25
+        }
+      ],
+      "smite": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 34,
+          "c": "#ffd27a",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#ffd27a",
+          "t": 0.25
+        }
+      ],
+      "frost": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 30,
+          "c": "#9fd0ff",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#9fd0ff",
+          "t": 0.25
+        }
+      ],
+      "memory": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 34,
+          "c": "#ffd27a",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#ffd27a",
+          "t": 0.25
+        }
+      ],
+      "venom": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 18,
+          "c": "#9be36a",
+          "t": 0.6
+        }
+      ],
+      "drain": [
+        {
+          "k": "t",
+          "t": 1.3
+        },
+        {
+          "k": "r",
+          "R": 30,
+          "c": "#ff5f8a",
+          "t": 0.5
+        },
+        {
+          "k": "b",
+          "c": "#ff5f8a",
+          "t": 0.25
+        }
+      ]
+    },
+    "sig": [
+      {
+        "id": "aldric",
+        "k": "t",
+        "t": 1.8,
+        "s": "The King's Peace"
+      },
+      {
+        "id": "aldric",
+        "k": "r",
+        "R": 64,
+        "t": 0.6
+      }
+    ],
+    "shots": 41
+  },
+  "painted": {
+    "unchanged": true,
+    "stats": {
+      "ring": 360,
+      "beam": 280,
+      "cast": 360,
+      "shot": 1476,
+      "keys": {
+        "fire": 120,
+        "lightning": 120,
+        "wind": 120,
+        "divine": 120,
+        "ice": 120,
+        "slash": 120,
+        "poison": 80,
+        "chaos": 120,
+        "sparks": 80
+      },
+      "skills": {
+        "ember": 120,
+        "storm": 120,
+        "slash": 120,
+        "smite": 120,
+        "frost": 120,
+        "memory": 120,
+        "venom": 80,
+        "drain": 120
+      },
+      "signatures": {
+        "aldric": 80
+      }
+    },
+    "actors": 202
+  },
+  "perf": {
+    "unchanged": true,
+    "median": 2.6000000005587935,
+    "p95": 5.7000000001862645
+  },
+  "fallback": {
+    "unchanged": true,
+    "restored": true
+  },
+  "gate": {
+    "arc": {
+      "weapon": "War Hammer",
+      "R": 96
+    },
+    "native": [
+      {
+        "id": "ember",
+        "k": "ring",
+        "R": 75,
+        "c": "#ff8a3c",
+        "t": 0.35
+      },
+      {
+        "id": "ember",
+        "k": "beam",
+        "c": "#ff8a3c",
+        "t": 0.2
+      },
+      {
+        "id": "storm",
+        "k": "ring",
+        "R": 75,
+        "c": "#ffe27a",
+        "t": 0.35
+      },
+      {
+        "id": "storm",
+        "k": "beam",
+        "c": "#ffe27a",
+        "t": 0.2
+      },
+      {
+        "id": "slash",
+        "k": "ring",
+        "R": 75,
+        "c": "#9fe3d0",
+        "t": 0.35
+      },
+      {
+        "id": "slash",
+        "k": "beam",
+        "c": "#9fe3d0",
+        "t": 0.2
+      },
+      {
+        "id": "smite",
+        "k": "ring",
+        "R": 75,
+        "c": "#fff0b0",
+        "t": 0.35
+      },
+      {
+        "id": "smite",
+        "k": "beam",
+        "c": "#fff0b0",
+        "t": 0.2
+      },
+      {
+        "id": "frost",
+        "k": "ring",
+        "R": 75,
+        "c": "#9fd0ff",
+        "t": 0.35
+      },
+      {
+        "id": "frost",
+        "k": "beam",
+        "c": "#9fd0ff",
+        "t": 0.2
+      },
+      {
+        "id": "memory",
+        "k": "ring",
+        "R": 75,
+        "c": "#c9ced6",
+        "t": 0.35
+      },
+      {
+        "id": "memory",
+        "k": "beam",
+        "c": "#c9ced6",
+        "t": 0.2
+      },
+      {
+        "id": "venom",
+        "k": "ring",
+        "R": 75,
+        "c": "#9be36a",
+        "t": 0.35
+      },
+      {
+        "id": "venom",
+        "k": "beam",
+        "c": "#9be36a",
+        "t": 0.2
+      },
+      {
+        "id": "drain",
+        "k": "ring",
+        "R": 75,
+        "c": "#c08bff",
+        "t": 0.35
+      },
+      {
+        "id": "drain",
+        "k": "beam",
+        "c": "#c08bff",
+        "t": 0.2
+      }
+    ],
+    "signature": "shatter",
+    "warning": [
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      },
+      {
+        "k": "circ",
+        "r": 66,
+        "T": 1
+      }
+    ]
+  },
+  "gatePainted": {
+    "unchanged": true,
+    "stats": {
+      "ring": 104,
+      "beam": 104,
+      "arc": 13,
+      "line": 0,
+      "pop": 0,
+      "bolt": 0,
+      "shot": 0,
+      "notice": 1,
+      "keys": {
+        "dust": 13,
+        "fire": 26,
+        "lightning": 26,
+        "wind": 26,
+        "divine": 26,
+        "ice": 26,
+        "slash": 26,
+        "poison": 26,
+        "chaos": 26
+      },
+      "skills": {
+        "ember": 26,
+        "storm": 26,
+        "slash": 26,
+        "smite": 26,
+        "frost": 26,
+        "memory": 26,
+        "venom": 26,
+        "drain": 26
+      }
+    },
+    "signatureIcon": true,
+    "text": "Glass Serpent: Shatter Coil. A ring closes round you. Stay in the middle, then leave."
+  },
+  "missingSig": {
+    "fallback": true,
+    "restored": true,
+    "unchanged": true
+  },
+  "off": {
+    "unchanged": true,
+    "noNewAccent": true,
+    "nativeMessage": "Glass Serpent: Shatter Coil. A ring closes round you. Stay in the middle, then leave.",
+    "signatureIcon": false
+  },
+  "shot": {
+    "count": 1,
+    "speed": 560,
+    "pierce": 1,
+    "unchanged": true,
+    "trails": 12
+  },
+  "requests": [
+    "combat/vfx.png",
+    "skill/sig-shatter.png"
+  ],
+  "errors": []
+}

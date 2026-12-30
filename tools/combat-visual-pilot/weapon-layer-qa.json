@@ -1,0 +1,298 @@
+{
+  "items": 13,
+  "weapon_relics": 8,
+  "shared_weaponless_atlases": 24,
+  "semantic_masks": 24,
+  "foreground_masks": 18,
+  "poses": 1056,
+  "compressed_bytes": 7544227,
+  "coverage": {
+    "no-weapon-directional-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        126,
+        313
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 149,
+      "foreground_occlusion": false
+    },
+    "no-weapon-directional-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        408
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 157,
+      "foreground_occlusion": false
+    },
+    "no-weapon-levy-sword-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        126,
+        387
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 150,
+      "foreground_occlusion": false
+    },
+    "no-weapon-levy-sword-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        886
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 148,
+      "foreground_occlusion": false
+    },
+    "no-weapon-robe-sword-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        39,
+        124,
+        740
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 143,
+      "foreground_occlusion": false
+    },
+    "no-weapon-robe-sword-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        166,
+        938
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 140,
+      "foreground_occlusion": false
+    },
+    "no-weapon-spear-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        127,
+        333
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 237,
+      "foreground_occlusion": true
+    },
+    "no-weapon-spear-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        170,
+        382
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 233,
+      "foreground_occlusion": true
+    },
+    "no-weapon-levy-spear-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        41,
+        127,
+        431
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 228,
+      "foreground_occlusion": true
+    },
+    "no-weapon-levy-spear-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        170,
+        864
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 229,
+      "foreground_occlusion": true
+    },
+    "no-weapon-robe-spear-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        760
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 208,
+      "foreground_occlusion": true
+    },
+    "no-weapon-robe-spear-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        910
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 213,
+      "foreground_occlusion": true
+    },
+    "no-weapon-line-glaive-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        326
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 191,
+      "foreground_occlusion": true
+    },
+    "no-weapon-line-glaive-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        379
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 166,
+      "foreground_occlusion": true
+    },
+    "no-weapon-light-line-glaive-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        426
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 181,
+      "foreground_occlusion": true
+    },
+    "no-weapon-light-line-glaive-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        869
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 201,
+      "foreground_occlusion": true
+    },
+    "no-weapon-robe-line-glaive-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        761
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 179,
+      "foreground_occlusion": true
+    },
+    "no-weapon-robe-line-glaive-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        921
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 200,
+      "foreground_occlusion": true
+    },
+    "no-weapon-ranged-bow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        410
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 175,
+      "foreground_occlusion": true
+    },
+    "no-weapon-ranged-bow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        853
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 187,
+      "foreground_occlusion": true
+    },
+    "no-weapon-heavy-ranged-bow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        315
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 179,
+      "foreground_occlusion": true
+    },
+    "no-weapon-heavy-ranged-bow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        386
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 182,
+      "foreground_occlusion": true
+    },
+    "no-weapon-robe-ranged-bow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        729
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 173,
+      "foreground_occlusion": true
+    },
+    "no-weapon-robe-ranged-bow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        906
+      ],
+      "minimum_changed_pixels_vs_native_weapon": 187,
+      "foreground_occlusion": true
+    }
+  },
+  "actual_stationary_screenshot_changed_pixels": {
+    "longsword/oathkeeper": 37,
+    "longsword/skysplitter": 33,
+    "oathkeeper/skysplitter": 30,
+    "saber/windreaver": 39,
+    "saber/worldsedge": 49,
+    "windreaver/worldsedge": 59,
+    "spear/gatefang": 101,
+    "spear/prayerspear": 120,
+    "gatefang/prayerspear": 148,
+    "glaive/stairbrand": 76,
+    "bow/heartstring": 2
+  },
+  "native_atlas_pixels_changed_per_pose": {
+    "longsword/oathkeeper": {
+      "minimum": 33,
+      "maximum": 48
+    },
+    "longsword/skysplitter": {
+      "minimum": 29,
+      "maximum": 42
+    },
+    "saber/windreaver": {
+      "minimum": 32,
+      "maximum": 46
+    },
+    "saber/worldsedge": {
+      "minimum": 46,
+      "maximum": 61
+    },
+    "spear/gatefang": {
+      "minimum": 89,
+      "maximum": 117
+    },
+    "spear/prayerspear": {
+      "minimum": 88,
+      "maximum": 109
+    },
+    "glaive/stairbrand": {
+      "minimum": 78,
+      "maximum": 96
+    },
+    "bow/heartstring": {
+      "minimum": 29,
+      "maximum": 42
+    }
+  }
+}

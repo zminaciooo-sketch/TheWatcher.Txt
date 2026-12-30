@@ -1,0 +1,938 @@
+{
+  "fixture": {
+    "hero": {
+      "id": "c106",
+      "name": "Kangmin Han",
+      "sex": "m"
+    },
+    "companion": {
+      "id": "c7",
+      "name": "Ysolde Vael",
+      "sex": "f"
+    },
+    "native": [
+      {
+        "id": "c7",
+        "kind": "shot"
+      }
+    ]
+  },
+  "records": [
+    {
+      "view": "front",
+      "field": "face",
+      "value": "oval",
+      "cache": {
+        "size": 2,
+        "hits": 17,
+        "builds": 2,
+        "evictions": 0,
+        "frontBuilds": 2,
+        "faceBuilds": 1
+      }
+    },
+    {
+      "view": "front",
+      "field": "face",
+      "value": "sharp",
+      "cache": {
+        "size": 4,
+        "hits": 27,
+        "builds": 4,
+        "evictions": 0,
+        "frontBuilds": 4,
+        "faceBuilds": 3
+      }
+    },
+    {
+      "view": "front",
+      "field": "face",
+      "value": "round",
+      "cache": {
+        "size": 5,
+        "hits": 38,
+        "builds": 5,
+        "evictions": 0,
+        "frontBuilds": 5,
+        "faceBuilds": 4
+      }
+    },
+    {
+      "view": "front",
+      "field": "face",
+      "value": "square",
+      "cache": {
+        "size": 6,
+        "hits": 49,
+        "builds": 6,
+        "evictions": 0,
+        "frontBuilds": 6,
+        "faceBuilds": 5
+      }
+    },
+    {
+      "view": "front",
+      "field": "face",
+      "value": "long",
+      "cache": {
+        "size": 7,
+        "hits": 60,
+        "builds": 7,
+        "evictions": 0,
+        "frontBuilds": 7,
+        "faceBuilds": 6
+      }
+    },
+    {
+      "view": "front",
+      "field": "eyes",
+      "value": "sharp",
+      "cache": {
+        "size": 7,
+        "hits": 72,
+        "builds": 7,
+        "evictions": 0,
+        "frontBuilds": 7,
+        "faceBuilds": 6
+      }
+    },
+    {
+      "view": "front",
+      "field": "eyes",
+      "value": "round",
+      "cache": {
+        "size": 9,
+        "hits": 82,
+        "builds": 9,
+        "evictions": 0,
+        "frontBuilds": 9,
+        "faceBuilds": 8
+      }
+    },
+    {
+      "view": "front",
+      "field": "eyes",
+      "value": "droopy",
+      "cache": {
+        "size": 10,
+        "hits": 93,
+        "builds": 10,
+        "evictions": 0,
+        "frontBuilds": 10,
+        "faceBuilds": 9
+      }
+    },
+    {
+      "view": "front",
+      "field": "eyes",
+      "value": "narrow",
+      "cache": {
+        "size": 11,
+        "hits": 104,
+        "builds": 11,
+        "evictions": 0,
+        "frontBuilds": 11,
+        "faceBuilds": 10
+      }
+    },
+    {
+      "view": "front",
+      "field": "eyes",
+      "value": "wide",
+      "cache": {
+        "size": 12,
+        "hits": 115,
+        "builds": 12,
+        "evictions": 0,
+        "frontBuilds": 12,
+        "faceBuilds": 11
+      }
+    },
+    {
+      "view": "front",
+      "field": "brow",
+      "value": "arched",
+      "cache": {
+        "size": 13,
+        "hits": 126,
+        "builds": 13,
+        "evictions": 0,
+        "frontBuilds": 13,
+        "faceBuilds": 12
+      }
+    },
+    {
+      "view": "front",
+      "field": "brow",
+      "value": "straight",
+      "cache": {
+        "size": 13,
+        "hits": 138,
+        "builds": 13,
+        "evictions": 0,
+        "frontBuilds": 13,
+        "faceBuilds": 12
+      }
+    },
+    {
+      "view": "front",
+      "field": "brow",
+      "value": "thick",
+      "cache": {
+        "size": 15,
+        "hits": 148,
+        "builds": 15,
+        "evictions": 0,
+        "frontBuilds": 15,
+        "faceBuilds": 14
+      }
+    },
+    {
+      "view": "front",
+      "field": "brow",
+      "value": "thin",
+      "cache": {
+        "size": 16,
+        "hits": 159,
+        "builds": 16,
+        "evictions": 0,
+        "frontBuilds": 16,
+        "faceBuilds": 15
+      }
+    },
+    {
+      "view": "front",
+      "field": "brow",
+      "value": "slashed",
+      "cache": {
+        "size": 17,
+        "hits": 170,
+        "builds": 17,
+        "evictions": 0,
+        "frontBuilds": 17,
+        "faceBuilds": 16
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "none",
+      "cache": {
+        "size": 17,
+        "hits": 182,
+        "builds": 17,
+        "evictions": 0,
+        "frontBuilds": 17,
+        "faceBuilds": 16
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "scar",
+      "cache": {
+        "size": 18,
+        "hits": 193,
+        "builds": 18,
+        "evictions": 0,
+        "frontBuilds": 18,
+        "faceBuilds": 17
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "cheekscar",
+      "cache": {
+        "size": 19,
+        "hits": 204,
+        "builds": 19,
+        "evictions": 0,
+        "frontBuilds": 19,
+        "faceBuilds": 18
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "freckles",
+      "cache": {
+        "size": 20,
+        "hits": 215,
+        "builds": 20,
+        "evictions": 0,
+        "frontBuilds": 20,
+        "faceBuilds": 19
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "mole",
+      "cache": {
+        "size": 20,
+        "hits": 226,
+        "builds": 21,
+        "evictions": 1,
+        "frontBuilds": 21,
+        "faceBuilds": 20
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "tattoo",
+      "cache": {
+        "size": 20,
+        "hits": 237,
+        "builds": 22,
+        "evictions": 2,
+        "frontBuilds": 22,
+        "faceBuilds": 21
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "warpaint",
+      "cache": {
+        "size": 20,
+        "hits": 248,
+        "builds": 23,
+        "evictions": 3,
+        "frontBuilds": 23,
+        "faceBuilds": 22
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "rune",
+      "cache": {
+        "size": 20,
+        "hits": 259,
+        "builds": 24,
+        "evictions": 4,
+        "frontBuilds": 24,
+        "faceBuilds": 23
+      }
+    },
+    {
+      "view": "front",
+      "field": "mark",
+      "value": "blush",
+      "cache": {
+        "size": 20,
+        "hits": 270,
+        "builds": 25,
+        "evictions": 5,
+        "frontBuilds": 25,
+        "faceBuilds": 24
+      }
+    },
+    {
+      "view": "front",
+      "field": "beard",
+      "value": "none",
+      "cache": {
+        "size": 20,
+        "hits": 282,
+        "builds": 25,
+        "evictions": 5,
+        "frontBuilds": 25,
+        "faceBuilds": 24
+      }
+    },
+    {
+      "view": "front",
+      "field": "beard",
+      "value": "stubble",
+      "cache": {
+        "size": 20,
+        "hits": 293,
+        "builds": 26,
+        "evictions": 6,
+        "frontBuilds": 26,
+        "faceBuilds": 25
+      }
+    },
+    {
+      "view": "front",
+      "field": "beard",
+      "value": "mustache",
+      "cache": {
+        "size": 20,
+        "hits": 304,
+        "builds": 27,
+        "evictions": 7,
+        "frontBuilds": 27,
+        "faceBuilds": 26
+      }
+    },
+    {
+      "view": "front",
+      "field": "beard",
+      "value": "goatee",
+      "cache": {
+        "size": 20,
+        "hits": 315,
+        "builds": 28,
+        "evictions": 8,
+        "frontBuilds": 28,
+        "faceBuilds": 27
+      }
+    },
+    {
+      "view": "front",
+      "field": "beard",
+      "value": "full",
+      "cache": {
+        "size": 20,
+        "hits": 326,
+        "builds": 29,
+        "evictions": 9,
+        "frontBuilds": 29,
+        "faceBuilds": 28
+      }
+    },
+    {
+      "view": "front",
+      "field": "ears",
+      "value": "human",
+      "cache": {
+        "size": 20,
+        "hits": 338,
+        "builds": 29,
+        "evictions": 9,
+        "frontBuilds": 29,
+        "faceBuilds": 28
+      }
+    },
+    {
+      "view": "front",
+      "field": "ears",
+      "value": "elf",
+      "cache": {
+        "size": 20,
+        "hits": 349,
+        "builds": 30,
+        "evictions": 10,
+        "frontBuilds": 30,
+        "faceBuilds": 29
+      }
+    },
+    {
+      "view": "front",
+      "field": "ears",
+      "value": "beast",
+      "cache": {
+        "size": 20,
+        "hits": 360,
+        "builds": 31,
+        "evictions": 11,
+        "frontBuilds": 31,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "face",
+      "value": "oval",
+      "cache": {
+        "size": 20,
+        "hits": 370,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "face",
+      "value": "sharp",
+      "cache": {
+        "size": 20,
+        "hits": 382,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "face",
+      "value": "round",
+      "cache": {
+        "size": 20,
+        "hits": 394,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "face",
+      "value": "square",
+      "cache": {
+        "size": 20,
+        "hits": 406,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "face",
+      "value": "long",
+      "cache": {
+        "size": 20,
+        "hits": 418,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "eyes",
+      "value": "sharp",
+      "cache": {
+        "size": 20,
+        "hits": 430,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "eyes",
+      "value": "round",
+      "cache": {
+        "size": 20,
+        "hits": 442,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "eyes",
+      "value": "droopy",
+      "cache": {
+        "size": 20,
+        "hits": 454,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "eyes",
+      "value": "narrow",
+      "cache": {
+        "size": 20,
+        "hits": 466,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "eyes",
+      "value": "wide",
+      "cache": {
+        "size": 20,
+        "hits": 478,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "brow",
+      "value": "arched",
+      "cache": {
+        "size": 20,
+        "hits": 490,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "brow",
+      "value": "straight",
+      "cache": {
+        "size": 20,
+        "hits": 502,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "brow",
+      "value": "thick",
+      "cache": {
+        "size": 20,
+        "hits": 514,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "brow",
+      "value": "thin",
+      "cache": {
+        "size": 20,
+        "hits": 526,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "brow",
+      "value": "slashed",
+      "cache": {
+        "size": 20,
+        "hits": 538,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "none",
+      "cache": {
+        "size": 20,
+        "hits": 550,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "scar",
+      "cache": {
+        "size": 20,
+        "hits": 562,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "cheekscar",
+      "cache": {
+        "size": 20,
+        "hits": 574,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "freckles",
+      "cache": {
+        "size": 20,
+        "hits": 586,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "mole",
+      "cache": {
+        "size": 20,
+        "hits": 598,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "tattoo",
+      "cache": {
+        "size": 20,
+        "hits": 610,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "warpaint",
+      "cache": {
+        "size": 20,
+        "hits": 622,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "rune",
+      "cache": {
+        "size": 20,
+        "hits": 634,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "mark",
+      "value": "blush",
+      "cache": {
+        "size": 20,
+        "hits": 646,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "beard",
+      "value": "none",
+      "cache": {
+        "size": 20,
+        "hits": 658,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "beard",
+      "value": "stubble",
+      "cache": {
+        "size": 20,
+        "hits": 670,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "beard",
+      "value": "mustache",
+      "cache": {
+        "size": 20,
+        "hits": 682,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "beard",
+      "value": "goatee",
+      "cache": {
+        "size": 20,
+        "hits": 694,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "beard",
+      "value": "full",
+      "cache": {
+        "size": 20,
+        "hits": 706,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "ears",
+      "value": "human",
+      "cache": {
+        "size": 20,
+        "hits": 718,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 32,
+        "faceBuilds": 30
+      }
+    },
+    {
+      "view": "rear",
+      "field": "ears",
+      "value": "elf",
+      "cache": {
+        "size": 20,
+        "hits": 729,
+        "builds": 33,
+        "evictions": 13,
+        "frontBuilds": 33,
+        "faceBuilds": 31
+      }
+    },
+    {
+      "view": "rear",
+      "field": "ears",
+      "value": "beast",
+      "cache": {
+        "size": 20,
+        "hits": 740,
+        "builds": 34,
+        "evictions": 14,
+        "frontBuilds": 34,
+        "faceBuilds": 32
+      }
+    }
+  ],
+  "companion": [
+    {
+      "face": "square",
+      "beard": "full",
+      "ears": "elf",
+      "mark": "warpaint",
+      "cache": {
+        "size": 20,
+        "hits": 751,
+        "builds": 35,
+        "evictions": 15,
+        "frontBuilds": 35,
+        "faceBuilds": 33
+      }
+    },
+    {
+      "face": "long",
+      "beard": "goatee",
+      "ears": "beast",
+      "mark": "tattoo",
+      "cache": {
+        "size": 20,
+        "hits": 762,
+        "builds": 36,
+        "evictions": 16,
+        "frontBuilds": 36,
+        "faceBuilds": 34
+      }
+    }
+  ],
+  "state": {
+    "unchanged": true,
+    "cache": {
+      "size": 20,
+      "hits": 778,
+      "builds": 36,
+      "evictions": 16,
+      "frontBuilds": 36,
+      "faceBuilds": 34
+    }
+  },
+  "requests": [
+    "part/v2/m/face/oval.png",
+    "part/v2/m/eyes/sharp.png",
+    "part/v2/m/eyes/sharp.tint.png",
+    "part/v2/m/brow/arched.png",
+    "part/v2/m/beard/mustache.png",
+    "part/v2/f/face/oval.png",
+    "part/v2/f/eyes/sharp.png",
+    "part/v2/f/eyes/sharp.tint.png",
+    "part/v2/f/brow/straight.png",
+    "part/v2/m/brow/straight.png",
+    "part/v2/m/face/sharp.png",
+    "part/v2/m/face/round.png",
+    "part/v2/m/face/square.png",
+    "part/v2/m/face/long.png",
+    "part/v2/m/eyes/round.png",
+    "part/v2/m/eyes/round.tint.png",
+    "part/v2/m/eyes/droopy.png",
+    "part/v2/m/eyes/droopy.tint.png",
+    "part/v2/m/eyes/narrow.png",
+    "part/v2/m/eyes/narrow.tint.png",
+    "part/v2/m/eyes/wide.png",
+    "part/v2/m/eyes/wide.tint.png",
+    "part/v2/m/brow/thick.png",
+    "part/v2/m/brow/thin.png",
+    "part/v2/m/brow/slashed.png",
+    "part/v2/m/mark/scar.png",
+    "part/v2/m/mark/cheekscar.png",
+    "part/v2/m/mark/freckles.png",
+    "part/v2/m/mark/mole.png",
+    "part/v2/m/mark/tattoo.png",
+    "part/v2/m/mark/warpaint.png",
+    "part/v2/m/mark/rune.png",
+    "part/v2/m/mark/blush.png",
+    "part/v2/m/beard/stubble.png",
+    "part/v2/m/beard/goatee.png",
+    "part/v2/m/beard/full.png",
+    "part/v2/m/ears/elf.png",
+    "part/v2/m/ears/beast.png",
+    "part/v2/f/ears/elf.png",
+    "part/v2/f/ears/beast.png"
+  ],
+  "errors": []
+}

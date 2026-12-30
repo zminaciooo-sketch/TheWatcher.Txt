@@ -1,0 +1,201 @@
+{
+  "results": [
+    {
+      "hero": "c105",
+      "name": "Sunhee Hale",
+      "id": "bow",
+      "relic": false,
+      "base": "War Bow",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "bow",
+      "before": {
+        "size": 0,
+        "hits": 0,
+        "builds": 0,
+        "evictions": 0
+      },
+      "family": "heavy-ranged-bow",
+      "settled": {
+        "size": 1,
+        "hits": 6,
+        "builds": 1,
+        "evictions": 0,
+        "weaponBuilds": 1,
+        "faceBuilds": 1,
+        "frontBuilds": 1
+      },
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 1,
+          "hits": 15,
+          "builds": 1,
+          "evictions": 0,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1
+        },
+        "after": {
+          "size": 1,
+          "hits": 27,
+          "builds": 1,
+          "evictions": 0,
+          "weaponBuilds": 1,
+          "faceBuilds": 1,
+          "frontBuilds": 1
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c105",
+      "name": "Sunhee Hale",
+      "id": "heartstring",
+      "relic": true,
+      "base": "War Bow",
+      "armor": "Plate",
+      "kit": "heavy",
+      "weapon": "War Bow",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "selected": "heartstring",
+      "before": {
+        "size": 1,
+        "hits": 27,
+        "builds": 1,
+        "evictions": 0,
+        "weaponBuilds": 1,
+        "faceBuilds": 1,
+        "frontBuilds": 1
+      },
+      "family": "heavy-ranged-bow",
+      "settled": {
+        "size": 3,
+        "hits": 33,
+        "builds": 3,
+        "evictions": 0,
+        "weaponBuilds": 2,
+        "faceBuilds": 3,
+        "frontBuilds": 3
+      },
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 4,
+          "hits": 50,
+          "builds": 4,
+          "evictions": 0,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 4
+        },
+        "after": {
+          "size": 4,
+          "hits": 62,
+          "builds": 4,
+          "evictions": 0,
+          "weaponBuilds": 3,
+          "faceBuilds": 3,
+          "frontBuilds": 4
+        },
+        "draws": 12
+      }
+    }
+  ],
+  "changed": {
+    "min": 39,
+    "max": 67,
+    "frames": [
+      42,
+      41,
+      43,
+      45,
+      43,
+      41,
+      42,
+      42,
+      42,
+      41,
+      42,
+      42,
+      46,
+      44,
+      42,
+      39,
+      42,
+      39,
+      42,
+      44,
+      46,
+      43,
+      42,
+      40,
+      41,
+      40,
+      42,
+      43,
+      42,
+      45,
+      53,
+      53,
+      55,
+      67,
+      66,
+      66,
+      64,
+      64,
+      62,
+      57,
+      56,
+      53,
+      39,
+      42
+    ]
+  },
+  "requests": [
+    "combat/gate-floor-beast.png",
+    "combat/gate-floor.png",
+    "combat/heavy-ranged-bow-front-red.png",
+    "item/bow.png",
+    "combat/no-weapon-heavy-ranged-bow-front-red.png",
+    "combat/identity-no-weapon-heavy-ranged-bow-front.png",
+    "combat/weapon-foreground-heavy-ranged-bow-front.png",
+    "combat/identity-heavy-ranged-bow-front.png",
+    "combat/grunt-rear.png",
+    "item/heartstring.png",
+    "combat/heavy-ranged-bow-rear-red.png",
+    "combat/no-weapon-heavy-ranged-bow-rear-red.png",
+    "combat/identity-no-weapon-heavy-ranged-bow-rear.png",
+    "combat/weapon-foreground-heavy-ranged-bow-rear.png",
+    "combat/identity-heavy-ranged-bow-rear.png"
+  ],
+  "errors": []
+}

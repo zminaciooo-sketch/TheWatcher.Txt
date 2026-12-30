@@ -115,17 +115,17 @@ btSkill=function(id){const me=BT.U.find(u=>u.me),x=S.p.sk.find(k=>k.id===id),k=x
  /* ultimates share a breath: after one, the others must wait */
  if(ULTS.includes(id))for(const o of skLoad())if(o!==id&&ULTS.includes(o))BT.skcd[o]=Math.max(BT.skcd[o]||0,ULT_GAP);btCtl()};
 /* one skill, cast by anyone: the player, a companion, or a lord on the other side */
-function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw=k.p*(1+lv*.15)*K,E=BT.U.filter(e=>e.team!==own&&e.st<2),near=(u,R)=>BT.U.filter(a=>a.team===own&&a.st<2&&Math.hypot(a.x-u.x,a.y-u.y)<R),ring=(u,R,c)=>BT.fx.push({k:'r',x:u.x,y:u.y,t:.6,c,R}),
+function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw=k.p*(1+lv*.15)*K,E=BT.U.filter(e=>e.team!==own&&e.st<2),near=(u,R)=>BT.U.filter(a=>a.team===own&&a.st<2&&Math.hypot(a.x-u.x,a.y-u.y)<R),ring=(u,R,c)=>BT.fx.push({k:'r',vfxSkill:id,x:u.x,y:u.y,t:.6,c,R}),
   say=t=>{if(!own)btSay(t)},big=k.r==='S'?2:'AB'.includes(k.r)?1:0;
  let t=me.tgt&&me.tgt.st<2?me.tgt:E.sort((a,z)=>Math.hypot(a.x-me.x,a.y-me.y)-Math.hypot(z.x-me.x,z.y-me.y))[0];
- BT.fx.push({k:'t',x:me.x,y:me.y,t:1.3,s:k.n});
- const blast=(R,m,col,stun,each)=>{if(!t)return 0;let tot=0;for(const e of E){const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<R){const dm=me.atk*m*(e===t?1:.45);tot+=dm;btHit(me,e,dm,{col,big:1});if(stun)e.stun=Math.max(e.stun||0,stun);if(each)each(e)}}BT.fx.push({k:'r',x:t.x,y:t.y,t:.5,c:col,R});if(Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:col});return tot};
+ BT.fx.push({k:'t',vfxSkill:id,x:me.x,y:me.y,t:1.3,s:k.n});
+ const blast=(R,m,col,stun,each)=>{if(!t)return 0;let tot=0;for(const e of E){const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<R){const dm=me.atk*m*(e===t?1:.45);tot+=dm;btHit(me,e,dm,{col,big:1});if(stun)e.stun=Math.max(e.stun||0,stun);if(each)each(e)}}BT.fx.push({k:'r',vfxSkill:id,x:t.x,y:t.y,t:.5,c:col,R});if(Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',vfxSkill:id,x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:col});return tot};
  const T=k.t;
  if(T==='atk')blast(34,pw/7,'#ffd27a');else if(T==='stun')blast(60,pw/12,'#9fd0ff',2.6);else if(T==='drain'){const d=blast(30,pw/8,'#ff5f8a');me.hp=Math.min(me.mhp,me.hp+d*.5)}
  else if(T==='sweep')blast(72,pw/9,'#ffd27a');else if(T==='tempest')blast(125,pw/9,'#9fe3d0');else if(T==='frost')blast(30,pw/7,'#9fd0ff',1.4);
  else if(T==='zero'){const s=t;t=me;blast(150,pw/11,'#cfe8ff',4.5);t=s}
  else if(T==='judge'){if(t){btHit(me,t,me.atk*pw/6,{col:'#ffe27a',big:1});t.stun=Math.max(t.stun||0,2);blast(40,pw/22,'#ffe27a');btJolt(.12,.35,35)}}
- else if(T==='chain'){let c=t,d=pw/7;const seen=new Set();for(let i=0;i<(k.hops||6)&&c;i++){seen.add(c);btHit(me,c,me.atk*d,{col:'#ffe27a',big:1});d*=k.hops?.93:.8;const nx=E.filter(e=>!seen.has(e)&&e.st<2).sort((a,z)=>Math.hypot(a.x-c.x,a.y-c.y)-Math.hypot(z.x-c.x,z.y-c.y))[0];if(nx&&Math.hypot(nx.x-c.x,nx.y-c.y)<90){BT.fx.push({k:'b',x:c.x,y:c.y,tx:nx.x,ty:nx.y,t:.2,c:'#ffe27a'});c=nx}else c=null}if(t&&Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:'#ffe27a'})}
+ else if(T==='chain'){let c=t,d=pw/7;const seen=new Set();for(let i=0;i<(k.hops||6)&&c;i++){seen.add(c);btHit(me,c,me.atk*d,{col:'#ffe27a',big:1});d*=k.hops?.93:.8;const nx=E.filter(e=>!seen.has(e)&&e.st<2).sort((a,z)=>Math.hypot(a.x-c.x,a.y-c.y)-Math.hypot(z.x-c.x,z.y-c.y))[0];if(nx&&Math.hypot(nx.x-c.x,nx.y-c.y)<90){BT.fx.push({k:'b',vfxSkill:id,x:c.x,y:c.y,tx:nx.x,ty:nx.y,t:.2,c:'#ffe27a'});c=nx}else c=null}if(t&&Math.hypot(t.x-me.x,t.y-me.y)>30)BT.fx.push({k:'b',vfxSkill:id,x:me.x,y:me.y,tx:t.x,ty:t.y,t:.25,c:'#ffe27a'})}
  else if(T==='miasma')blast(85,pw/22,'#9be36a',0,e=>{e.dot=me.atk*pw/120;e.dotT=9;e.dotC='#9be36a'});
  else if(T==='wrath')blast(115,pw/9,'#fff0b0',2);
  else if(T==='phoenix'){for(const a of BT.U)if(a.team===own&&a.st<2){a.hp=Math.min(a.mhp,a.hp+a.mhp*.45);a.amp=BT.t+10}ring(me,200,'#ff8a3c');say('The company burns brighter')}
@@ -142,7 +142,7 @@ function skCast(me,id,lv,K0){const k=SK[id],own=me.team,K=(K0||1)*(me.skp||1),pw
  else if(T==='exec'){if(t){const low=t.hp<t.mhp*.55;btHit(me,t,me.atk*pw/7*(low?2.6:1),{col:'#ff5f6d',big:1});ring(t,22,'#ff5f6d');if(low)say('A killing stroke!')}}
  else if(T==='burn')blast(58,pw/14,'#ff8a3c',0,e=>{e.dot=me.atk*pw/95;e.dotT=6;e.dotC='#ff8a3c'});
  else if(T==='venom'){if(t){btHit(me,t,me.atk*pw/12,{col:'#9be36a',big:1});t.dot=me.atk*pw/40;t.dotT=8;t.dotC='#9be36a';ring(t,18,'#9be36a')}}
- else if(T==='volley'){const A=BT.U.filter(a=>a.team===own&&a.st===0&&!a.hero&&a.range>40);if(t)for(const a of A){const e=E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<50).sort(()=>Math.random()-.5)[0]||t;btHit(a,e,a.atk*(1.1+pw/40),{col:'#f3e7c4'});a.swing=.3;BT.fx.push({k:'b',x:a.x,y:a.y,tx:e.x,ty:e.y,t:.3,c:'#f3e7c4'})}
+ else if(T==='volley'){const A=BT.U.filter(a=>a.team===own&&a.st===0&&!a.hero&&a.range>40);if(t)for(const a of A){const e=E.filter(e=>Math.hypot(e.x-t.x,e.y-t.y)<50).sort(()=>Math.random()-.5)[0]||t;btHit(a,e,a.atk*(1.1+pw/40),{col:'#f3e7c4'});a.swing=.3;BT.fx.push({k:'b',vfxSkill:id,x:a.x,y:a.y,tx:e.x,ty:e.y,t:.3,c:'#f3e7c4'})}
   if(t)ring(t,50,'#f3e7c4');say(A.length?`${A.length} loose at once`:'You have nobody to loose')}
  else if(T==='heal'){for(const a of near(me,90))a.hp=Math.min(a.mhp,a.hp+a.mhp*(a.hero?pw/100:.6));ring(me,90,'#7fd08a')}
  else if(T==='guard'){for(const a of near(me,70))a.sh=Math.max(a.sh||0,a===me?6:4);if(pw>0)blast(30,pw/14,'#cfe8ff');ring(me,70,'#cfe8ff')}
