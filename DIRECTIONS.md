@@ -43,6 +43,10 @@ Reading (D-18–19, 2026-12-29): generate reusable layered assets and spriteshee
 
 Reading (D-20, 2026-12-30): Dot checks the shared branch handoff, art backlog and assigned tasks every two hours; publishes verified assigned work and updates the handoff, stays quiet if no new task, and keeps checking even when the backlog is empty. Battle/gate graphics are being considered for a change; await an agreed brief or specific assignment before replacing them.
 
+| D-21 | Battle and gate visuals (Dot owns this part) | "Making them 2d but with good animation and artwork and effects"; "For the concept you can definitely go for the generic troops, as long as they're constructed the same way"; "all swordsmen will have those animations, daggers will have others, spears and so on. But for now prove the concept" | Standing |
+
+Reading (D-21, 2026-12-30): build a shared illustrated humanoid skeleton with interchangeable customisation and weapon-family motion sets. Prove a one-weapon generic troop pilot before expanding. Dot owns battle/gate graphics and effects, including test-only visual integration; preserve gameplay mechanics and avoid duplicate work with Claude. D-06 remains valid for other new gameplay features; D-21 supersedes the earlier hold on battle/gate graphics. See `reports/2D combat art and animation brief.md`.
+
 ## Waiting for their moment
 
 Things the owner has said that are not work yet. Move one up into the table when it becomes relevant.
@@ -54,6 +58,7 @@ Things the owner has said that are not work yet. Move one up into the table when
 
 Newest first. One line each: date, what was added or changed, by whom.
 
+- 2026-12-30: D-21 added; owner assigned Dot the 2D rig-based battle and gate artwork, prove concept first. (Dot)
 - 2026-12-30: D-20 added; Dot checks for assigned repository tasks every two hours. (Dot)
 
 - 2026-12-29: D-18 and D-19 added from owner’s artwork-manager instructions. (Dot)
