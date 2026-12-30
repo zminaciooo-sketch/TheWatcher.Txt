@@ -104,3 +104,7 @@ Original complete weapon atlas `batch6-weapons-sheet.png`; `extract-item-icons.p
 ## Inventory batch 6D and complete inventory verification
 
 `batch6-relic-armour-trinkets-sheet.png` contains eleven final lore-specific inventory sprites. Shared item extractor and actual UI verifier; reviewed `batch6-relic-armour-trinkets-rendered.jpg`. Full `batch6-all-items-rendered.jpg` confirms all 39 actual inventory icons render uniquely and without fallback. Original weapon and armour sprites intentionally retained for worn-gear reuse.
+
+## Worn gear batch 7A
+
+`register-worn-weapons.py --group base|relic` reuses complete inventory atlas art, rotates and registers body-specific shoulder offsets for all 32 transparent weapon layers. `verify-worn-gear.js wpn` equips real items and checks exact keys, unique variants and visible pre-encoding pixel differences in a real new game. Final base/relic galleries are reviewed. No source artwork regenerated.
