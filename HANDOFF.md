@@ -275,3 +275,13 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - Seen and not fixed, by harm: the fight card is untested against monsters and bandits (one case rated "they have the edge" was won easily); on the plan screen at 360 px high the third plan and the captains switch are below the fold; what-beats-what is not shown on the plan screen; creation page says "blue hair" beside a white-haired portrait.
 - Scratch play-through scripts: `first67.js` to `first67f.js` (title, creation, first scene, map, town, fight card, plan, battle, result, village, company).
 
+### The card sees kinds and numbers; plans at the top of the plan panel (cycle 68)
+
+- `town.js`: `fightRate(q)` = `myFight()/pFight(q) * kindTilt(q) * fewTilt(q)`.
+  - `kindTilt`: each side's soldiers shared by kind and `fightQ` weight (leaders count as neither); log of `BT_EDGE[i][j]/BT_EDGE[j][i]` averaged over the pairs, times `KIND_TILT` (1.2), clamped .6 to 1.6. Rank is not considered.
+  - `fewTilt`: when the player's heads (soldiers, self, companions) are fewer than theirs, `(a/b)^.2`, floor .75. Never above 1.
+- Measured: bandits rated even 4/20 before, 14/28 after; rated edge 44/44. Lords after, one run: even 34/60, edge 56/56, no match 52/52. Monsters: three packs only.
+- Scratch: `card68.js mon|bandit`.
+- `btCtl` plan phase: the Plans row comes first, the what-beats-what line sits under the orders, the opening hint is one line.
+- Duels: reason (`dlReason`), band (`dlZone`), breath at distance (`DL_FAR`), slips (`dg`, `dgI`), and "Offer single combat" before a battle are all present and each has a smoke check.
+

@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 68, 30 December 2026: the card was blind to a beginner's first fights
+
+The automatic runs for the last version (cdc3984) were green, play test and Android.
+
+**Duels, against the owner's three directions.** All three are in the game and the play test checks each on every run: a duel to the end needs a reason (honour, a hand, or nothing left between you); where you stand decides how hard your blows land, with a band drawn round the foe, and a foe kept at a distance gets his breath back; duellists and gate lords slip blows. Single combat can also be offered before a battle. I read the code and the checks; I did not take new pictures.
+
+**The card against bandits and monsters.** I had only ever tested it against lords. A beginner's recruits from a free village are spearmen. Bandits are swordsmen, and swords beat spears. The card did not know.
+
+| | Rated about even, before | after |
+|---|---|---|
+| Against bandits | 4 of 20 won | 14 of 28 |
+| Rated "you have the edge" against bandits | 3 lost of 32 | 0 lost of 44 |
+
+Two things were added to the rating. It now weighs each side's kinds against the other's by the what-beats-what table. And a handful against many counts for less, because three and their leader were being surrounded by eight looters the card had put them ahead of. The second only ever counts against the player.
+
+Against lords afterwards, one run: "even" 34 of 60, "you have the edge" 56 of 56, "no match" 52 of 52.
+
+**The plan screen.** The three plans and the captains switch are now at the top of the panel, visible without scrolling on a small phone, and the what-beats-what rule is written under the orders. I looked at both pictures.
+
+**Doubts.**
+- Monsters: only three packs tested (all won at "even"); spears beat beasts, so the card should now say so, but three packs is not a measurement.
+- The outnumbered rule is fitted to very small companies against five to nine bandits. I did not test a small elite company against a large weak one.
+- The creation page's "blue hair" beside a white-haired portrait is still not looked into.
+
+**Not done.** The creation page; monsters at more than three packs.
+
 ## Cycle 67, 30 December 2026: the first ten minutes, as a new player
 
 The automatic runs for the last version were green. After nine cycles of battle numbers I stopped and looked at what a new player sees, screen by screen, on a phone-sized landscape window (800 by 360).
@@ -56,7 +82,7 @@ The automatic runs for the last version were green. After nine cycles of battle 
 | Direction | State |
 |---|---|
 | Towns each with their own feel | Partly: pages differ by trade and services (cycles 43 to 45); the pictures are shared |
-| Duels need a reason; a sweet spot for where you stand; duellists and bosses dodge | Built in cycles 34 to 42 (arena duels, styles, slips). Not re-checked since; I could not find the sweet spot by searching today |
+| Duels need a reason; a sweet spot for where you stand; duellists and bosses dodge | Done, and checked by the play test on every run (confirmed in cycle 68) |
 | Unique skills for bosses; more items; art slots mapped | Done (cycles 38 to 41); the art worker has since filled many slots |
 | Bigger battles in squads | Done: squads of ten or fewer, reserves, plans, captains with tempers |
 | Heroes slightly scaled down | Done (cycle 46); the owner has not said whether to keep it |

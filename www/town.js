@@ -266,7 +266,15 @@ const FQ={},fightQ=(id,team,mul)=>{const k=id+'|'+team+'|'+mul.toFixed(3);if(FQ[
  heroQ=u=>(heroField(u),Math.pow(u.mhp*u.atk/((u.iv||1.4)*(1-(u.def||0))),.55)*3.6*HERO_W(u.role));
 function myFight(){const p=S.p,m=me(),mul=leadMul()*eraMul();let s=0;for(const x of p.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,0,mul);const H=myUnits();H.forEach((u,i)=>s+=heroQ(u)*(i?1:clamp(m.hp/m.mhp,.2,1)));return s+Math.min(p.shades||0,2000)*.4}
 function pFight(q){const mul=foeMul();let s=0;for(const x of q.tr)s+=Math.max(0,x.n-(x.w||0))*fightQ(x.id,1,mul);const c=q.lead&&C(q.lead);if(c&&c.alive)s+=heroQ(heroUnit(c,1));return s*1.06/* cycle 65: after the opening plan was mended, fights rated even were won two times in three */}
-function fightRate(q){if(!q||q.k==='cal')return myStr()/Math.max(1,pStr(q));return myFight()/Math.max(1,pFight(q))}
+/* cycle 68: what beats what, seen by the card. Each side's soldiers are shared out by kind and weight; the leaders count as neither.
+   Village spears against bandit swords were rated even and lost four in five; the same spears against gate beasts were rated behind and won */
+function kindTilt(q){if(typeof BT_EDGE==='undefined'||!q||!q.tr)return 1;const mulA=leadMul()*eraMul(),mulB=foeMul(),A={},B={};let sa=0,sb=0;
+ for(const x of S.p.tr){const n=Math.max(0,x.n-(x.w||0)),v=n*fightQ(x.id,0,mulA),t=TR[x.id].t;A[t]=(A[t]||0)+v;sa+=v}for(const x of q.tr){const n=Math.max(0,x.n-(x.w||0)),v=n*fightQ(x.id,1,mulB),t=TR[x.id].t;B[t]=(B[t]||0)+v;sb+=v}
+ if(!sa||!sb)return 1;const ta=myFight(),tb=pFight(q);let l=0;for(const i in A)for(const j in B)l+=A[i]/ta*(B[j]/tb)*Math.log(((BT_EDGE[i]||{})[j]||1)/((BT_EDGE[j]||{})[i]||1));return clamp(Math.exp(l*KIND_TILT),.6,1.6)}
+const KIND_TILT=1.2;
+function fightRate(q){if(!q||q.k==='cal')return myStr()/Math.max(1,pStr(q));return myFight()/Math.max(1,pFight(q))*kindTilt(q)*fewTilt(q)}
+/* a handful against many is surrounded: three with their leader against eight looters were rated ahead and lost every time. Only ever counts against the player */
+function fewTilt(q){const a=stN(S.p.tr)+myUnits().length,b=stN(q.tr)+(q.lead&&C(q.lead)&&C(q.lead).alive?1:0);return a<b?clamp(Math.pow(a/b,.2),.75,1):1}
 /* a beaten company is not all dead: of those who would have been lost in a defeat, some scatter and find their way back within the week */
 {const c0=coLosses;coLosses=function(lost,share){const p=S.p,beaten=BT.res&&!BT.res.win&&!BT.res.fled&&!BT.wall,before=beaten?p.tr.map(x=>[x.id,x.n]):null,r=c0(lost,share);
   if(beaten){const S2=p.strag||(p.strag={d:0,L:{}});let n=0;for(const[id,n0]of before){const h=p.tr.find(x=>x.id===id),gone=n0-(h?h.n:0);for(let i=0;i<gone;i++)if(rnd()<.4){S2.L[id]=(S2.L[id]||0)+1;n++}}if(n){S2.d=S.camp.d+3+ri(0,3);r[0]-=n;p.stragN=n}}return r};
