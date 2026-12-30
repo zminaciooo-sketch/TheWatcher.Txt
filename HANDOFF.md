@@ -397,3 +397,7 @@ Smoke: the check "your own squad does not reach the enemy before your foot" now 
 - `town.js` `A.site`: `food`, `recruit`/`recruit1`, `merc` and `heal` now end with a `UI.toast` naming what changed (gold, count, new weekly wage).
 - `troops.js` `payAdvice()`: the Company page's wage warning sentence, built from the shortfall, the tier's Simple job pay, `prisWorth()` and the fewest dismissals that would cover it.
 
+### Cycle 92
+
+`player.js` `buy` / `sell` and `town.js` `A.dismiss` end with a `UI.toast` naming the item or soldier, the gold, and (dismiss) the new weekly wage. Tavern hire toast reads "N X join for G gold. Wages are now W a week".
+

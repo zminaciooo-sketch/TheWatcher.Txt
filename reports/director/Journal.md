@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 92, 30 December 2026: the rest of the silent buttons
+
+All automatic runs for the last version (e0ff49e) were green.
+
+**Read.** The remaining town buttons (raid, siege, assault, the pit) open a fight or pass time, so the game answers them by what happens next. The shop and the Company page had three more silent ones.
+
+**Now they say what changed.**
+- **Buying gear:** "Healing Draught bought for 40 gold. It is in your bag". Before, the item just vanished from the stall.
+- **Selling:** "Healing Draught sold for 20 gold".
+- **Dismissing a soldier:** "One Militia dismissed. Wages are now 24 a week".
+
+I pressed each and read the line.
+
+**The hire line on an upright phone.** Two lines, over the top of the tavern picture, not over the header. Fine. It read "4 Hired Crossbows hired for 176 gold", so hiring now says "join for".
+
+**Doubts.**
+- Selling has no undo and now at least says the price after the fact; the price is not shown before the press on every page. Not checked.
+- I did not read the temple, gambling, feast and back-alley actions line by line; they go through the game's result card, which I saw in earlier cycles, but I did not press them this time.
+
 ## Cycle 91, 30 December 2026: buttons that said nothing
 
 All automatic runs for the last version (226d8b6) were green.
