@@ -1,0 +1,362 @@
+[
+  {
+    "file": "fire.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2491,
+    "sha256": "e0c640dd383ccb2b52d6a0aa1ba7b59e11daf08bcb97078f442853ba06a98c7d"
+  },
+  {
+    "file": "fire.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1894,
+    "sha256": "92c91c022ddffc1daf01ce8ff1a02e414e964e9012e89286cab28b4825f57cb9"
+  },
+  {
+    "file": "fire.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2365,
+    "sha256": "ca62e0cab490503ebf56070a765f2c0d8ae267bf4f555e9ea9e0527bdf84e69d"
+  },
+  {
+    "file": "fire.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1627,
+    "sha256": "524ddeab36c893236109f4c43afbe916662e06ebe03fc68ff4a6a84b75e1db88"
+  },
+  {
+    "file": "fire.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.137,
+    "sha256": "1a52faf1ffb66351ff5baf6dc3fa30c6be84dc82e119fe633d0a3e08a66b9e38"
+  },
+  {
+    "file": "light.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1439,
+    "sha256": "36597ddf8f26ccd766639116d300228be26cade648252447b10ce59790496507"
+  },
+  {
+    "file": "light.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1723,
+    "sha256": "cccfbb866ace91ea51c3a3214c7b79c5262d5c3cdf035a9db546251baff8fb58"
+  },
+  {
+    "file": "light.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1446,
+    "sha256": "08e074b7c48e2b6a52651a6ff665075229d0d4ff62037794bae83a1c0f99fce3"
+  },
+  {
+    "file": "light.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2141,
+    "sha256": "6cc25c6131005b9b2e0ee81d86963efa54202b4f7def9bab10327f99e95223c8"
+  },
+  {
+    "file": "light.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1199,
+    "sha256": "17cb832e405581f90526815f3c0f82cbf24e4724995821287823dac9fb8551e2"
+  },
+  {
+    "file": "wind.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1805,
+    "sha256": "6d1b35e6835932bbcf777cd60aa07045ed00d1bb6ced0b09243a2f54f3f525db"
+  },
+  {
+    "file": "wind.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1276,
+    "sha256": "8ba31e93836c6ace1c62caeb600b38da5ca60a03c600c30fe438977657ee48a2"
+  },
+  {
+    "file": "wind.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1276,
+    "sha256": "b5d20b62c5c0cc65cb4e204a72b18779a16f29a53106bf08e05f3c83ec90a434"
+  },
+  {
+    "file": "wind.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1104,
+    "sha256": "9c8e6073ee87bc842f3caf4d9a071062ca28bf08d7ed22fb7a75ebace0386b6a"
+  },
+  {
+    "file": "wind.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1383,
+    "sha256": "3ff8e87aad201c7a40b9c73df40cbd4a1c77f5b5dedd4b61c7a0524b24fa4d53"
+  },
+  {
+    "file": "div.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1531,
+    "sha256": "71d2eeed62c8192d0024d9a726969cc1a50549d069dee46e440566f956703595"
+  },
+  {
+    "file": "div.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1805,
+    "sha256": "4800c3c466bcd769666111cc74efe69d680304733dfbd0964775b3eaa59f04ac"
+  },
+  {
+    "file": "div.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1785,
+    "sha256": "b06102aec3c8d275e2e95a7c8e66dd4734e1a885db34eaef766ddbf4152394fa"
+  },
+  {
+    "file": "div.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1296,
+    "sha256": "c9eaeb96d80075d9ce77a460031c56cd69464576b40e21ea50811fe2e5c0a17e"
+  },
+  {
+    "file": "div.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.263,
+    "sha256": "64c9a97cfdf2358bfd18eb74898aed2c55b21e1fae5112c4ca67eee13ec9e33e"
+  },
+  {
+    "file": "ice.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2572,
+    "sha256": "ea7ce5dd5c942f9e82063468ebad2bb98f57c746590caa9115eb6f47df660ebb"
+  },
+  {
+    "file": "ice.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2536,
+    "sha256": "a0b9f6ba788271643b4dba2eeb9cc111ec6e18c3a42261e60ce6da9febef3e4c"
+  },
+  {
+    "file": "ice.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.3168,
+    "sha256": "0048916c8230a4eba921de9f8127760a64742696befa4b8bac8fd734989b3819"
+  },
+  {
+    "file": "ice.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2294,
+    "sha256": "72129a04d7ea304eaee07d049900bde108e4262755f997981761b14914584430"
+  },
+  {
+    "file": "ice.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2464,
+    "sha256": "dfa337bb7c032de616c7dea77ea698b05e66dc926ef09c634a6d0f4791290350"
+  },
+  {
+    "file": "steel.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.0862,
+    "sha256": "b281da25a4238dc8cf704779efff3a180b51212859497d8d5c372a637ed6a04b"
+  },
+  {
+    "file": "steel.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.0708,
+    "sha256": "0177ad67bbc54602e89a12974693fb6472fcfc2260b459e2d19cbb29eaa171d1"
+  },
+  {
+    "file": "steel.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.0871,
+    "sha256": "b944b64de60364eba09e68822a29c348e9b55d163acfae0c22cd68031410ea15"
+  },
+  {
+    "file": "steel.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.114,
+    "sha256": "81674e3418bdf9bdd63ad0fdc01a8df98bfd7c3d85e4009d2799f402ece9f466"
+  },
+  {
+    "file": "steel.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1085,
+    "sha256": "110284a3e05c612efd9ad40b2a7f4fbf7d450de320e7935638f150d11bafddb6"
+  },
+  {
+    "file": "poison.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1212,
+    "sha256": "5a2dddffe89379d74f47487ced8908430ab860e0604732585723b06d1e9a56ff"
+  },
+  {
+    "file": "poison.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.0886,
+    "sha256": "cd15c6a39d7841776e69748d27a23098ee107554fd4c09ac32e3a6a20e26ebcb"
+  },
+  {
+    "file": "poison.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.127,
+    "sha256": "11321f4e53d73bc769c304973ad531d2ef90fea2116005dfddcadae419a9c4fe"
+  },
+  {
+    "file": "poison.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.0557,
+    "sha256": "c6254859d37bdb08ab6d470dcfd35d5f0ea58bab4a00ad1efb163e8cd0abed10"
+  },
+  {
+    "file": "poison.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1171,
+    "sha256": "a5d9f7a1b8f2cd333a42bed165914547ffb291b6a3c84ef9db2adbde79e85963"
+  },
+  {
+    "file": "chaos.t1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.2,
+    "sha256": "99db676524c9cfcb314643547c25be6479d9ecc4c9f351e62e36de82c912d845"
+  },
+  {
+    "file": "chaos.t3.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1218,
+    "sha256": "43132da1cb95fbeca70003e127036d9bae097072bd9c8aba9cb6783e99d93455"
+  },
+  {
+    "file": "chaos.t5.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1301,
+    "sha256": "fbe839296fda8e0771740ac035f3b2a62f5f71f2b0e05ed63aea3219381dcfda"
+  },
+  {
+    "file": "chaos.s1.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.1562,
+    "sha256": "12759f2124a559cb8f59ddc138b5cdbbc668d31fe767b77d04aaf27759e053ae"
+  },
+  {
+    "file": "chaos.s2.png",
+    "dimensions": [
+      256,
+      256
+    ],
+    "brightness_fraction": 0.0732,
+    "sha256": "26e9be100aae08a2dd285e28b1c2fed8e3ae9f04d9107f7bc7940b76cb7039c7"
+  }
+]

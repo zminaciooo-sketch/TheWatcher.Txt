@@ -64,7 +64,7 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-29 | Being caught, hunted or run down, at any stage | "even in the first year you should have a percentage probably to talk your way out of it, but it's correlated to your stats, so it should be hard to do." | Standing |
 
-| D-30 | Skill tree icons (art by ChatGPT/Dot) | "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them." Reading: the director maps one icon slot per skill and lists them for Dot. | Slots mapped and drawn (cycle 112); 80 pictures wanted from Dot |
+| D-30 | Skill tree icons (art by ChatGPT/Dot) | "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them." Reading: the director maps one icon slot per skill and lists them for Dot. | Done: 80/80 new boon icons supplied by Dot; see HANDOFF |
 
 | D-31 | Skill tree branches | "while not increasing massively the amount of skill points a player gets, there's a lot to add: Different playstyles mean that a commander, or a merchant need their own paths. This way the commander branches for example, can rival the power of a player that focuses on becoming a one man army. (no need for synergies). But so: economy, military, assassin... I don't know think of the classes per say that we are creating through the different playstyles and create the branches that reward them. Here are some rules: 4 ultimates are still the limit, but not all skills in these branches are for battle, some are for trading for example. If a player divides all their skill points equally through all the branches, by the time they reach the calamity they have all the mid tier skill options, but no ultimates (this is for you to balance the cost of each new unlock). A player that does the original plan of unlocking 4 ultimates, should still be able to get most minor skills or some mid tier" | Open |
 
@@ -116,6 +116,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-30: D-30 art complete (80 unique icons, plus previews); D-32 all 12 mapped art files prepared, six live land textures; remaining native map wiring is for the director. (Dot)
 
 - 2026-12-30: D-25 to D-32 added from the owner's answers to the director's open questions and three new objectives (skill tree icons, playstyle branches, the map's look). (Director)
 

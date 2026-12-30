@@ -1,0 +1,21 @@
+'use strict';
+// Actual goods buttons and unmodified sack transaction at landscape phone size.
+const fs=require('fs'),path=require('path'),http=require('http'),assert=require('assert'),{chromium}=require('playwright');
+const root=path.join(__dirname,'../../../www'),types={'.js':'text/javascript','.html':'text/html','.json':'application/json','.png':'image/png','.jpg':'image/jpeg','.woff2':'font/woff2'};
+const server=http.createServer((q,r)=>{const f=path.resolve(root,'.'+decodeURIComponent(q.url.split('?')[0]).replace(/\/$/,'/index.html'));if(!f.startsWith(root+path.sep)||!fs.existsSync(f)||!fs.statSync(f).isFile()){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':types[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({executablePath:process.env.CHROMIUM||'/usr/bin/chromium',args:['--no-sandbox','--disable-dev-shm-usage']});const page=await browser.newPage({viewport:{width:800,height:360}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+try{await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.waitForFunction(()=>ART.list&&A.quick);
+await page.evaluate(()=>A.quick());await page.waitForFunction(()=>S&&S.p&&document.querySelector('#mapcv'));
+const ids=await page.evaluate(()=>{MV.run=false;MV.wait=false;META.set.tips=0;if($('tip'))$('tip').hidden=true;UI.sheets=[];for(const k of ['result','scene','boon','cpick','battle'])S.p[k]=null;S.camp.enc=null;const ids=Object.values(GOODS).map(g=>g[0]);for(const id of ids)artImg('item/good-'+id);return ids;});
+await page.waitForFunction(ids=>ids.every(id=>ART.st['item/good-'+id]===2),ids,{timeout:15000});
+await page.waitForTimeout(300);
+const proof=await page.evaluate(()=>{const towns=campSites().filter(s=>s.kind==='town'),m=me(),p=S.p,matches=[];m.gold=10000;
+ for(const [trade,g] of Object.entries(GOODS)){const native=towns.find(s=>townOf(s)?.trade===trade),s=native||towns[0],identity=townOf(s),prior=identity.trade;identity.trade=trade;const faction=siteFac(s);if(faction)p.fh[faction.id]=0;S.camp.pp.in=s.id;UI.sheets=[{k:'site',id:s.id,t:'market'}];draw();const buy=document.querySelector('[data-a="twn"][data-x="sack"]');matches.push([g[0],buy?.querySelector('.tico')?.style.backgroundImage||null,!!native]);identity.trade=prior;}
+ const s=towns.find(s=>townOf(s)?.trade==='smith')||towns[0],g=GOODS[townOf(s).trade],key='item/good-'+g[0];S.camp.pp.in=s.id;UI.sheets=[{k:'site',id:s.id,t:'market'}];draw();const im=ART.img[key];ART.st[key]=3;delete ART.img[key];draw();const fallback=!!document.querySelector('[data-a="twn"][data-x="sack"]')&&!document.querySelector('[data-a="twn"][data-x="sack"] .tico');ART.st[key]=2;ART.img[key]=im;draw();
+ const before={gold:m.gold,n:sacksHeld(),cost:sackBuy(s),avail:sackLeft(s)};A.twn('sack');const sell=document.querySelector('[data-a="twn"][data-x="unsack:0"]');const bought={gold:m.gold,n:sacksHeld(),avail:sackLeft(s),sellArt:sell?.querySelector('.tico')?.style.backgroundImage};const each=sackSell(p.sacks[0],s);A.twn('unsack:0');const sold={gold:m.gold,n:sacksHeld(),each};return{matches,allAssets:Object.values(GOODS).map(g=>[g[0],ART.img['item/good-'+g[0]].naturalWidth]),fallback,before,bought,sold};});
+assert(proof.matches.length===7&&proof.matches.every(([k,u])=>u.includes('good-'+k+'.png')));assert(proof.allAssets.every(([k,n])=>n===256));
+assert(proof.fallback&&proof.bought.n===proof.before.n+1&&proof.bought.gold===proof.before.gold-proof.before.cost&&proof.bought.avail===proof.before.avail-1&&proof.bought.sellArt.includes('good-')&&proof.sold.n===proof.before.n&&proof.sold.gold===proof.bought.gold+proof.sold.each);
+await page.evaluate(()=>{const el=document.querySelector('[data-a="twn"][data-x="sack"]');el?.scrollIntoView({block:'center'})});
+await page.screenshot({path:path.join(__dirname,'native-market.jpg'),type:'jpeg',quality:90});
+assert.deepEqual(errors,[]);fs.writeFileSync(path.join(__dirname,'native-proof.json'),JSON.stringify({proof,errors},null,2)+'\n');console.log(JSON.stringify(proof,null,2));
+}finally{await browser.close();server.close()}})().catch(e=>{console.error(e);process.exit(1)});

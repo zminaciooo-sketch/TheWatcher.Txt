@@ -1,0 +1,24 @@
+[
+  {
+    "key": "road",
+    "file": "road.webp",
+    "png_sha256": "760c6e6f4b5ee453ed23d6e7f1f51464ae4f00471774b381040b4742b13fcb7c",
+    "sha256": "a927d4e29913def8fe37be09276f22b690e379ae4310110bb11ff3b56cf46d9b",
+    "size": [
+      2172,
+      724
+    ],
+    "prompt": "Use case: stylized-concept. A reusable game-map road texture strip, horizontal 4:1 aspect ratio, viewed vertically from above. Single straight muted honey-brown packed-earth track with two faint wheel-worn bands and delicate flecks of warm stone, soft organic irregular grassless edges, hand-painted gouache fantasy atlas style, visually consistent with muted olive map materials. Continuous along the entire horizontal width from left to right with the cross-section centred; no curve or fork; no vanishing point, no roads receding, no perspective; no buildings, characters, signs, labels or borders. Transparent alpha above and below the path (no surrounding ground). The road itself fills the middle 60% of the image height and reaches both side edges, which should tile perfectly left-to-right, same color/shape at the two ends. Tiny map symbol legible at 6-10 pixels wide. Output transparent PNG, path only."
+  },
+  {
+    "key": "frame",
+    "file": "frame.webp",
+    "png_sha256": "8a2a146059869d5dce6bd9ce87dabd3a4dfc618c2d388c83dced60001cba354f",
+    "sha256": "5b0bff89046a02669b2a037a03f5f22741093676932f0e5a090ecac573082378",
+    "size": [
+      1774,
+      887
+    ],
+    "prompt": "Use case: stylized-concept. A very restrained aged parchment map EDGE overlay for a landscape fantasy RPG phone map, wide 20:9 rectangle. The middle must be truly transparent alpha: empty central 92% of width and 88% of height, no parchment behind the map itself. Only a narrow distressed warm umber and pale gold antique paper border along the outside perimeter, extremely fine inked double-rule with subtle paper grain, four tiny corner flourishes, slightly worn parchment edges, painterly illustrated atlas style. All four edges visible, no rounded opaque panel, no map, no compass, no lettering or labels, no icons, no shadows extending into central area. Border never exceeds 4% width or 6% height. Keep it simple and barely noticeable, not ornate. The player has to read gameplay icons and UI over the map, so don't draw anything in the centre. Transparent PNG."
+  }
+]

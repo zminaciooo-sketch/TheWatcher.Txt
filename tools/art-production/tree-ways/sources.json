@@ -1,0 +1,47 @@
+{
+  "command": {
+    "prompt": "Game asset sprite sheet for medieval fantasy RPG Ways of Life perk icons, exactly FOUR columns and TWO rows of eight individual square icons, equal cells edge-to-edge canvas 2:1, no margin/gutter or borders, no text, no labels. Each individually composed painted manhwa-style icon: one bold centrally positioned symbol, highly readable at 30 pixels, warm amber/ocher-gold illuminated object with shadow and black-charcoal background, no bright accents beyond amber. Symbol fully inside central 70% circle of each square, clean dark corners; no connecting shapes, particles or lines across cells. This sheet is COMMAND. Exact row-major layout: row 1 (left to right) 1 Sergeant: three stacked rank chevrons, 2 Drillmaster: training practice dummy beside wooden sword, 3 Paymaster: purse with three coins, 4 Standard-bearer: proud cloth banner on pole; row 2 (left to right) 5 Captain of hundreds: helmet with two tiny ranks of soldiers' helmets beneath it, 6 Field surgeon: bandage roll and cross-marked pouch, 7 Iron discipline: iron shield with thick interlocking chain, 8 Grand Marshal: grand laurel wreath around ceremonial marshal baton. Distinct clear silhouettes, antique painterly illustrated cel shading matching a dark grounded fantasy RPG skill icon set, not line art or photographic. Render all eight separate symbols at same large scale with dark breathing space, no decorative ornate frame.",
+    "source": "command.webp",
+    "original_sha256": "cb3315d3bfe26617596d2aef19e6a377198ca8cd3ec4496bca8efb4c59bcf1c2",
+    "size": [
+      1774,
+      887
+    ]
+  },
+  "trade": {
+    "prompt": "Game asset sprite sheet for medieval fantasy RPG Ways of Life perk icons, exactly FOUR columns and TWO rows of eight individual square icons, equal cells edge-to-edge canvas 2:1, no margin/gutter or borders, no text, no labels. Each individually composed painted manhwa-style icon: one bold centrally positioned symbol, highly readable at 30 pixels, illuminated object with shadow and black-charcoal background. Symbol fully inside central 70% circle of each square, clean dark corners; do not extend toward the cell boundaries. No connecting shapes, particles or lines across cells. Distinct clear silhouettes, antique painterly illustrated cel shading matching a dark grounded fantasy RPG skill icon set, not line art or photographic. All eight separate symbols at same large scale with dark breathing space, no decorative ornate frame. TRADE way, pale champagne gold and ivory highlights (not orange). Exact row-major layout: row 1 left to right 1 Sharp eye: spyglass inspecting a single coin; 2 Haggler: two hands exchanging coins; 3 Ledger: open bookkeeping ledger and quill; 4 Caravan friend: merchant's loaded wagon. Row 2 left to right: 5 Factor: balance scales weighing a stack of coins; 6 Trusted customer: merchant seal on small parchment; 7 Silver tongue: two opposing speech profiles with small silver coin between; 8 Merchant Prince: ornate gilded chest overflowing with gold.",
+    "source": "trade.webp",
+    "original_sha256": "9f01421f5cb6109872d36b3c6526635123b2ffc86efd1473bff8fc892736188a",
+    "size": [
+      1774,
+      887
+    ]
+  },
+  "shadow": {
+    "prompt": "Game asset sprite sheet for medieval fantasy RPG Ways of Life perk icons, exactly FOUR columns and TWO rows of eight individual square icons, equal cells edge-to-edge canvas 2:1, no margin/gutter or borders, no text, no labels. Each individually composed painted manhwa-style icon: one bold centrally positioned symbol, highly readable at 30 pixels, illuminated object with shadow and black-charcoal background. Symbol fully inside central 70% circle of each square, clean dark corners; do not extend toward the cell boundaries. No connecting shapes, particles or lines across cells. Distinct clear silhouettes, antique painterly illustrated cel shading matching a dark grounded fantasy RPG skill icon set, not line art or photographic. All eight separate symbols at same large scale with dark breathing space, no decorative ornate frame. SHADOW way, dusk violet with lavender highlights, muted nocturnal purple, no red. Exact row-major layout: row 1 left to right 1 Soft step: single soft leather boot with tread; 2 Knife work: sheathed curved dagger; 3 Liar: theatrical half mask and crossed finger gesture; 4 Night eyes: a pair of shining violet eyes in a dark hood. Row 2 left to right: 5 Throat-cutter: assassin's closed curved blade next to black scarf (no gore or action); 6 Quick hands: agile gloved hand and coin between fingers; 7 Light feet: winged slipper; 8 Unseen: shadowed hooded cloak completely empty, no shining eyes. All objects symbolic and still, no attacks or blood.",
+    "source": "shadow.webp",
+    "original_sha256": "9f44e6384caa7e11a2dc9f46a7b8d6c523d48bb7d5707384044ee5dcc2e7821f",
+    "size": [
+      1774,
+      887
+    ]
+  },
+  "crown": {
+    "prompt": "Game asset sprite sheet for medieval fantasy RPG Ways of Life perk icons, exactly FOUR columns and TWO rows of eight individual square icons, equal cells edge-to-edge canvas 2:1, no margin/gutter or borders, no text, no labels. Each individually composed painted manhwa-style icon: one bold centrally positioned symbol, highly readable at 30 pixels, illuminated object with shadow and black-charcoal background. Symbol fully inside central 70% circle of each square, clean dark corners; do not extend toward the cell boundaries. No connecting shapes, particles or lines across cells. Distinct clear silhouettes, antique painterly illustrated cel shading matching a dark grounded fantasy RPG skill icon set, not line art or photographic. All eight separate symbols at same large scale with dark breathing space, no decorative ornate frame. CROWN way, muted regal crimson-red fabric and burnished rose-gold highlights, not orange. Exact row-major layout: row 1 left to right 1 Steward's ear: whispering courtier's hand beside an ear; 2 Banner: red royal pennant with lion heraldry; 3 Tax rolls: rolled parchment with wax seal and coins; 4 Levy: three spears upright behind shields, symbolic levy muster. Row 2 left to right: 5 Granaries: overflowing grain basket and sheaf of wheat; 6 Presence: royal scepter held upright by one gloved hand; 7 Household guard: ornate crimson guard's helmet with shield; 8 Sovereign: royal crown on velvet cushion.",
+    "source": "crown.webp",
+    "original_sha256": "cdcbb866edfe33933e5435a0b1618245d3c39300f2297be431a26d0b378e5749",
+    "size": [
+      1774,
+      887
+    ]
+  },
+  "fellow": {
+    "prompt": "Game asset sprite sheet for medieval fantasy RPG Ways of Life perk icons, exactly FOUR columns and TWO rows of eight individual square icons, equal cells edge-to-edge canvas 2:1, no margin/gutter or borders, no text, no labels. Each individually composed painted manhwa-style icon: one bold centrally positioned symbol, highly readable at 30 pixels, illuminated object with shadow and black-charcoal background. Symbol fully inside central 70% circle of each square, clean dark corners; do not extend toward the cell boundaries. No connecting shapes, particles or lines across cells. Distinct clear silhouettes, antique painterly illustrated cel shading matching a dark grounded fantasy RPG skill icon set, not line art or photographic. All eight separate symbols at same large scale with dark breathing space, no decorative ornate frame. FELLOWSHIP way, sea-green and teal with jade highlights. Exact row-major layout: row 1 left to right 1 Open hand: open inviting palm; 2 Shared fire: compact campfire with kettle above; 3 Shield-mate: two interlocking wooden shields; 4 Second wind: small canteen with fresh breath swirl. Row 2 left to right: 5 Band of five: five simple companions' hood silhouettes gathered in semicircle; 6 Good word: two hands joined over folded letter; 7 Watchful friends: pair of lanterns side by side; 8 Sworn Company: five hands clasped in a circle, solemn oath gesture. All objects symbolic and still, no attacks.",
+    "source": "fellow.webp",
+    "original_sha256": "047b14214e02a38e1dc6afe4092d3f5d25c199da9c156efa8168d22e52b0da2a",
+    "size": [
+      1774,
+      887
+    ]
+  }
+}

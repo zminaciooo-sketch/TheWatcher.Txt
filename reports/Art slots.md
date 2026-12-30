@@ -350,6 +350,141 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 
 **26/26 location scene variations drawn.**
 
+## Elemental boon icons (D-30)
+
+256 × 256 PNG, central circle-safe subject. Drawn is manifest presence, not a physical phone test.
+
+| File | Branch | Boon | Effect | Drawn |
+|---|---|---|---|---|
+| `tree/fire.t1.png` | Fire | Fire affinity | Strength +6 | yes |
+| `tree/fire.t3.png` | Fire | Hot blood | Attack +6% | yes |
+| `tree/fire.t5.png` | Fire | Forge heart | Attack +10% | yes |
+| `tree/fire.s1.png` | Fire | Searing | Critical hits +6% | yes |
+| `tree/fire.s2.png` | Fire | Embers | Skills hit 6% harder | yes |
+| `tree/light.t1.png` | Lightning | Lightning affinity | Magic +6 | yes |
+| `tree/light.t3.png` | Lightning | Charged | Skills hit 10% harder | yes |
+| `tree/light.t5.png` | Lightning | Live wire | Skills are ready 10% sooner | yes |
+| `tree/light.s1.png` | Lightning | Overload | Skills hit 8% harder | yes |
+| `tree/light.s2.png` | Lightning | Crackle | Critical hits +6% | yes |
+| `tree/wind.t1.png` | Wind | Wind affinity | Agility +6 | yes |
+| `tree/wind.t3.png` | Wind | Fleet | You move 8% faster in battle | yes |
+| `tree/wind.t5.png` | Wind | Gale hands | You attack 8% faster | yes |
+| `tree/wind.s1.png` | Wind | Sharp air | Critical hits +6% | yes |
+| `tree/wind.s2.png` | Wind | Featherstep | You move 6% faster in battle | yes |
+| `tree/div.t1.png` | Divinity | Divinity affinity | Charm +6 | yes |
+| `tree/div.t3.png` | Divinity | Blessed | Health +10% | yes |
+| `tree/div.t5.png` | Divinity | Anointed | Blows hurt 5% less | yes |
+| `tree/div.s1.png` | Divinity | Shepherd | Your side starts every battle with better morale | yes |
+| `tree/div.s2.png` | Divinity | Vigil | Your soldiers have 8% more health | yes |
+| `tree/ice.t1.png` | Ice | Ice affinity | Wit +6 | yes |
+| `tree/ice.t3.png` | Ice | Cold skin | Blows hurt 5% less | yes |
+| `tree/ice.t5.png` | Ice | Glacier | Blows hurt 8% less | yes |
+| `tree/ice.s1.png` | Ice | Winter heart | Health +8% | yes |
+| `tree/ice.s2.png` | Ice | Clear head | Skills are ready 8% sooner | yes |
+| `tree/steel.t1.png` | Steel | Steel affinity | Strength +6 | yes |
+| `tree/steel.t3.png` | Steel | Drilled | Your soldiers hit 6% harder | yes |
+| `tree/steel.t5.png` | Steel | Veterans | Your soldiers have 10% more health | yes |
+| `tree/steel.s1.png` | Steel | Quartermaster | Room for 6 more in the company | yes |
+| `tree/steel.s2.png` | Steel | Whetstone | Attack +6% | yes |
+| `tree/poison.t1.png` | Poison | Poison affinity | Luck +6 | yes |
+| `tree/poison.t3.png` | Poison | Patient | Critical hits +6% | yes |
+| `tree/poison.t5.png` | Poison | Virulent | Skills hit 8% harder | yes |
+| `tree/poison.s1.png` | Poison | Bitter | Attack +5% | yes |
+| `tree/poison.s2.png` | Poison | Mithridate | Blows hurt 4% less | yes |
+| `tree/chaos.t1.png` | Chaos | Chaos affinity | Magic +6 | yes |
+| `tree/chaos.t3.png` | Chaos | Unbound | Skills hit 8% harder | yes |
+| `tree/chaos.t5.png` | Chaos | Ruinous | Attack +8% | yes |
+| `tree/chaos.s1.png` | Chaos | Wild | Critical hits +8% | yes |
+| `tree/chaos.s2.png` | Chaos | Thick blood | Health +8% | yes |
+
+**40/40 boon icons drawn.**
+
+## Ways of life boon icons (D-31)
+
+256 × 256 PNG, central circle-safe subject. Drawn is manifest presence, not a physical phone test.
+
+| File | Branch | Boon | Effect | Drawn |
+|---|---|---|---|---|
+| `tree/command.t1.png` | Command | Sergeant | Room for 4 more in the company | yes |
+| `tree/command.t2.png` | Command | Drillmaster | Your soldiers hit 6% harder | yes |
+| `tree/command.t3.png` | Command | Paymaster | Wages cost 10% less | yes |
+| `tree/command.t4.png` | Command | Standard-bearer | Your side starts every battle with better morale | yes |
+| `tree/command.t5.png` | Command | Captain of hundreds | Room for 10 more in the company | yes |
+| `tree/command.s1.png` | Command | Field surgeon | Your soldiers have 8% more health | yes |
+| `tree/command.s2.png` | Command | Iron discipline | Your soldiers hit 6% harder and have 6% more health | yes |
+| `tree/command.u.png` | Command | Grand Marshal | Room for 20 more in the company. Your soldiers hit 15% harder and have 15% more health | yes |
+| `tree/trade.t1.png` | Trade | Sharp eye | Everything you buy costs 6% less | yes |
+| `tree/trade.t2.png` | Trade | Haggler | Everything you sell fetches 15% more | yes |
+| `tree/trade.t3.png` | Trade | Ledger | Wages cost 8% less | yes |
+| `tree/trade.t4.png` | Trade | Caravan friend | Everything you buy costs 10% less | yes |
+| `tree/trade.t5.png` | Trade | Factor | Everything you sell fetches 25% more | yes |
+| `tree/trade.s1.png` | Trade | Trusted customer | Everything you buy costs 5% less | yes |
+| `tree/trade.s2.png` | Trade | Silver tongue | Chance to talk your way out +8% | yes |
+| `tree/trade.u.png` | Trade | Merchant Prince | You buy 15% cheaper, sell 40% dearer, and wages cost 15% less | yes |
+| `tree/shadow.t1.png` | Shadow | Soft step | Chance to slip away +8% | yes |
+| `tree/shadow.t2.png` | Shadow | Knife work | Critical hits +6% | yes |
+| `tree/shadow.t3.png` | Shadow | Liar | Chance to talk your way out +8% | yes |
+| `tree/shadow.t4.png` | Shadow | Night eyes | Chance to slip away or rob by night +12% | yes |
+| `tree/shadow.t5.png` | Shadow | Throat-cutter | Critical hits +10% | yes |
+| `tree/shadow.s1.png` | Shadow | Quick hands | Attack speed +5% | yes |
+| `tree/shadow.s2.png` | Shadow | Light feet | Speed +6% | yes |
+| `tree/shadow.u.png` | Shadow | Unseen | Chance to slip away +25%, to talk your way out +10%, and critical hits +12% | yes |
+| `tree/crown.t1.png` | Crown | Steward's ear | Your land pays 10% more | yes |
+| `tree/crown.t2.png` | Crown | Banner | Your side starts every battle with better morale | yes |
+| `tree/crown.t3.png` | Crown | Tax rolls | Your land pays 15% more | yes |
+| `tree/crown.t4.png` | Crown | Levy | Room for 8 more in the company | yes |
+| `tree/crown.t5.png` | Crown | Granaries | Your land pays 25% more | yes |
+| `tree/crown.s1.png` | Crown | Presence | Chance to talk your way out +6% | yes |
+| `tree/crown.s2.png` | Crown | Household guard | Your soldiers have 8% more health | yes |
+| `tree/crown.u.png` | Crown | Sovereign | Your land pays 60% more. Room for 12 more in the company, and better morale | yes |
+| `tree/fellow.t1.png` | Fellowship | Open hand | A fourth companion can travel with you | yes |
+| `tree/fellow.t2.png` | Fellowship | Shared fire | Your side starts every battle with better morale | yes |
+| `tree/fellow.t3.png` | Fellowship | Shield-mate | Blows hurt you 5% less | yes |
+| `tree/fellow.t4.png` | Fellowship | Second wind | Health +8% | yes |
+| `tree/fellow.t5.png` | Fellowship | Band of five | A fifth companion can travel with you | yes |
+| `tree/fellow.s1.png` | Fellowship | Good word | Chance to talk your way out +6% | yes |
+| `tree/fellow.s2.png` | Fellowship | Watchful friends | Chance to slip away +8% | yes |
+| `tree/fellow.u.png` | Fellowship | Sworn Company | A sixth companion can travel with you. Health +10% and attack +10% | yes |
+
+**40/40 boon icons drawn.**
+
+## Trade goods (cycle 119)
+
+256 × 256 PNG. Each is a native sack/crate of goods.
+
+| File | Good | Drawn |
+|---|---|---|
+| `item/good-ironware.png` | Ironware | yes |
+| `item/good-cloth.png` | Cloth | yes |
+| `item/good-charms.png` | Charms | yes |
+| `item/good-grain.png` | Grain | yes |
+| `item/good-herbs.png` | Herbs | yes |
+| `item/good-salt.png` | Salt | yes |
+| `item/good-books.png` | Books | yes |
+
+**7/7 goods icons drawn.**
+
+## World map artwork (D-32)
+
+Seeded geography stays in code. Prepared assets are separate from the renderer, do not claim a slot is shown until wired.
+
+| File | Spec | Runtime status | Drawn |
+|---|---|---|---|
+| `map/ground-wood.jpg` | 512 × 512 seamless land texture | live | yes |
+| `map/ground-peak.jpg` | 512 × 512 seamless land texture | live | yes |
+| `map/ground-ruin.jpg` | 512 × 512 seamless land texture | live | yes |
+| `map/ground-town.jpg` | 512 × 512 seamless land texture | live | yes |
+| `map/ground-port.jpg` | 512 × 512 seamless land texture | live | yes |
+| `map/ground-keep.jpg` | 512 × 512 seamless land texture | live | yes |
+| `map/ground-sea.jpg` | 512 × 512 seamless sea texture | ready for wiring | yes |
+| `map/trees.png` | 512 × 512 atlas, 16 transparent stamps | ready for wiring | yes |
+| `map/peaks.png` | 512 × 512 atlas, 16 transparent stamps | ready for wiring | yes |
+| `map/fields.png` | 512 × 512 atlas, 16 transparent stamps | ready for wiring | yes |
+| `map/road.png` | 256 × 64 horizontal repeat | ready for wiring | yes |
+| `map/frame.png` | 1600 × 720 optional transparent edge | optional, not wired | yes |
+
+**12/12 map art files drawn.**
+
 ## In battle
 
 Existing 3D fallback remains optional. Illustrated combat (experimental) maps real troop IDs to reuseable animated weapon families and creature atlases in art/combat; see ART.md and the 2D brief. Exact character shape/gear mapping remains work in progress.

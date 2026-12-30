@@ -13,6 +13,8 @@ srv.listen(0,'127.0.0.1',async()=>{const b=await chromium.launch();try{const p=a
  const d=await p.evaluate(()=>({list:ART.list,
   townScenes:typeof TWN_TRADE==='undefined'?[]:Object.entries(TWN_TRADE).map(([id,t])=>['town-'+id,t[0]+'. '+t[1]]),tavernScenes:typeof TWN_MOOD==='undefined'?[]:Object.entries(TWN_MOOD).map(([id,t])=>['tavern-'+id,t[0]]),
   villageScenes:typeof VIL_KIND==='undefined'?[]:Object.entries(VIL_KIND).map(([id,t])=>['village-'+id,t[1]]),castleScenes:typeof CAS_KIND==='undefined'?[]:Object.entries(CAS_KIND).map(([id,t])=>['castle-'+id,t[0]]),
+  boons:Object.values(TNODE).filter(n=>n.kind!=='sk').map(n=>({id:n.id,way:!!n.way,branch:TEL(n.el)[0],name:n.name,desc:n.desc})),
+  goods:Object.values(GOODS).map(g=>[g[0],g[1]]),biomes:Object.keys(BIOME),
   skills:Object.keys(SK).filter(id=>skCat(id)).map(id=>({id,n:SK[id].n,d:SK[id].d,el:skElem(id),cat:skCat(id),r:SK[id].r})),elems:Object.fromEntries(Object.entries(ELEM).map(([k,E])=>[k,[E[0],E[1]]])),syn:SYN_N,
   kinds:Object.entries(ITEMK).map(([n,k])=>({n,k,slot:Object.keys(IBASE).find(s=>IBASE[s].includes(n)),fit:ARMFIT[n]||''})),
   sigs:Object.entries(SIG).map(([id,g])=>({id,n:g[0],d:g[1],p:g[2],who:Object.keys(SIG_MON).find(k=>SIG_MON[k]===id)||Object.keys(SIG_NAME).find(k=>SIG_NAME[k]===id)||(SIG_CAST.includes(id)?(CAST_MAJOR.find(c=>c.id===id)||{}).n:'')||(id==='breathin'?'the Heart of the Gate':'anyone who is a '+(Object.keys(SIG_CLS).filter(k=>SIG_CLS[k]===id).join(', ')||'person without a calling'))})),
@@ -41,5 +43,19 @@ srv.listen(0,'127.0.0.1',async()=>{const b=await chromium.launch();try{const p=a
  for(const g of d.gate.pairs)md+=prow('gate/pair-'+g[0]+'.png','Pairing: '+g[1]+'. '+g[2],g[3]?[g[3]+'.png']:[]);
  const scenes=[...d.townScenes,...d.tavernScenes,...d.villageScenes,...d.castleScenes],sceneCount=scenes.filter(([id])=>has('scene/'+id+'.jpg')).length;
  if(scenes.length){md+=`\n## Location scenes (towns, taverns, villages, castles)\n\n1200 × 450 JPG, consistent with the existing scene/town and scene/tavern illustrations. Cycles 69–70 exposed eight village livelihoods and six castle identities. Each route uses its native stable key, with generic fallback if missing or the location is raided/hostile. These newly assigned slots are counted separately from 288 skill/item/worn slots.\n\n| File | Scene brief | Drawn |\n|---|---|---|\n`;for(const[id,desc]of scenes){const f='scene/'+id+'.jpg';md+='| `'+f+'` | '+desc+' | '+has(f)+' |\n'}md+=`\n**${sceneCount}/${scenes.length} location scene variations drawn.**\n`;}
+ const newRow=(f,...v)=>'| `'+f+'` | '+v.join(' | ')+' | '+has(f)+' |\n';
+ for(const [way,title] of [[false,'Elemental boon icons (D-30)'],[true,'Ways of life boon icons (D-31)']]){
+  const L=d.boons.filter(n=>n.way===way);
+  md+='\n## '+title+'\n\n256 × 256 PNG, central circle-safe subject. Drawn is manifest presence, not a physical phone test.\n\n| File | Branch | Boon | Effect | Drawn |\n|---|---|---|---|---|\n';
+  for(const a of L)md+=newRow('tree/'+a.id+'.png',a.branch,a.name,a.desc);
+  md+='\n**'+L.filter(a=>has('tree/'+a.id+'.png')).length+'/'+L.length+' boon icons drawn.**\n';
+ }
+ md+='\n## Trade goods (cycle 119)\n\n256 × 256 PNG. Each is a native sack/crate of goods.\n\n| File | Good | Drawn |\n|---|---|---|\n';
+ for(const [id,name] of d.goods)md+=newRow('item/good-'+id+'.png',name);
+ md+='\n**'+d.goods.filter(a=>has('item/good-'+a[0]+'.png')).length+'/'+d.goods.length+' goods icons drawn.**\n';
+ const mapCode=fs.readFileSync(path.join(W,'mapview.js'),'utf8'),mapSlots=[...d.biomes.map(k=>['map/ground-'+k+'.jpg','512 × 512 seamless land texture','live']),['map/ground-sea.jpg','512 × 512 seamless sea texture',mapCode.includes('map/ground-sea')?'live':'ready for wiring'],...['trees','peaks','fields'].map(k=>['map/'+k+'.png','512 × 512 atlas, 16 transparent stamps',mapCode.includes('map/'+k)?'live':'ready for wiring']),['map/road.png','256 × 64 horizontal repeat',mapCode.includes('map/road')?'live':'ready for wiring'],['map/frame.png','1600 × 720 optional transparent edge',mapCode.includes('map/frame')?'live':'optional, not wired']];
+ md+='\n## World map artwork (D-32)\n\nSeeded geography stays in code. Prepared assets are separate from the renderer, do not claim a slot is shown until wired.\n\n| File | Spec | Runtime status | Drawn |\n|---|---|---|---|\n';
+ for(const [f,s,st] of mapSlots)md+=newRow(f,s,st);
+ md+='\n**'+mapSlots.filter(a=>has(a[0])).length+'/'+mapSlots.length+' map art files drawn.**\n';
  md+=`\n## In battle\n\nExisting 3D fallback remains optional. Illustrated combat (experimental) maps real troop IDs to reuseable animated weapon families and creature atlases in art/combat; see ART.md and the 2D brief. Exact character shape/gear mapping remains work in progress.\n\n## Reserved, not shown yet\n\nThese names are set aside so pictures can be made ahead of the code: element emblems \`skill/el-<element>.png\` (${Object.keys(d.elems).join(', ')}) and synergy emblems \`skill/syn-<a>+<b>.png\` (${Object.keys(d.syn).length} pairs, such as \`skill/syn-fire+ice.png\` for ${d.syn['fire+ice']}).\n\n**${done} of ${n} slots drawn.** ${arenaDone} logical arena slots mapped to real art, ${pend} still pending (separate from above).\n`;
  fs.writeFileSync(path.join(__dirname,'../reports/Art slots.md'),md);console.log(`${n} slots, ${done} drawn; ${arenaDone} arena logical slots mapped, ${pend} pending. Written to reports/Art slots.md`)}finally{await b.close();srv.close()}});

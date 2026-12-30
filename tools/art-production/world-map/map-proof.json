@@ -1,0 +1,91 @@
+{
+  "missing": {
+    "seed": 1355953696,
+    "canvas": [
+      1080,
+      810
+    ]
+  },
+  "result": {
+    "stats": {
+      "sea": {
+        "n": 292860,
+        "changed": 479,
+        "mae": 0
+      },
+      "peak": {
+        "n": 86400,
+        "changed": 45427,
+        "mae": 8.07
+      },
+      "port": {
+        "n": 37926,
+        "changed": 35415,
+        "mae": 14.46
+      },
+      "ruin": {
+        "n": 89145,
+        "changed": 78037,
+        "mae": 14.24
+      },
+      "keep": {
+        "n": 102600,
+        "changed": 96929,
+        "mae": 14.86
+      },
+      "wood": {
+        "n": 103599,
+        "changed": 61012,
+        "mae": 6.89
+      },
+      "town": {
+        "n": 82863,
+        "changed": 77537,
+        "mae": 15.25
+      }
+    },
+    "keys": [
+      "wood",
+      "peak",
+      "ruin",
+      "town",
+      "port",
+      "keep"
+    ],
+    "seed": 1355953696,
+    "sameState": true,
+    "dimensions": [
+      [
+        "wood",
+        512,
+        512
+      ],
+      [
+        "peak",
+        512,
+        512
+      ],
+      [
+        "ruin",
+        512,
+        512
+      ],
+      [
+        "town",
+        512,
+        512
+      ],
+      [
+        "port",
+        512,
+        512
+      ],
+      [
+        "keep",
+        512,
+        512
+      ]
+    ]
+  },
+  "errors": []
+}

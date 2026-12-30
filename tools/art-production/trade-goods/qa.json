@@ -1,0 +1,205 @@
+[
+  {
+    "id": "ironware",
+    "source": "sheet-1.webp",
+    "source_crop": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "content_bbox": [
+      60,
+      65,
+      578,
+      596
+    ],
+    "output": "good-ironware.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      17,
+      14,
+      239,
+      242
+    ],
+    "opaque_fraction": 0.5548,
+    "sha256": "e212cc68d7d4416cc90e09e29343f4204e1ae1411a00cdf00f8687bb90ae7ca3"
+  },
+  {
+    "id": "cloth",
+    "source": "sheet-1.webp",
+    "source_crop": [
+      627,
+      0,
+      1254,
+      627
+    ],
+    "content_bbox": [
+      49,
+      94,
+      580,
+      574
+    ],
+    "output": "good-cloth.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      14,
+      25,
+      242,
+      231
+    ],
+    "opaque_fraction": 0.5229,
+    "sha256": "37b36b488398349a8be4a6ff152b2c7afcb241164da63cfc7dcdf6304a3e551c"
+  },
+  {
+    "id": "charms",
+    "source": "sheet-1.webp",
+    "source_crop": [
+      0,
+      627,
+      627,
+      1254
+    ],
+    "content_bbox": [
+      57,
+      70,
+      591,
+      579
+    ],
+    "output": "good-charms.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      14,
+      19,
+      242,
+      236
+    ],
+    "opaque_fraction": 0.5109,
+    "sha256": "23eb7c962adb8f4c85a40bb0383217f4f4540dba141b3153b9e66833614c4c42"
+  },
+  {
+    "id": "grain",
+    "source": "sheet-1.webp",
+    "source_crop": [
+      627,
+      627,
+      1254,
+      1254
+    ],
+    "content_bbox": [
+      41,
+      55,
+      579,
+      567
+    ],
+    "output": "good-grain.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      14,
+      19,
+      242,
+      236
+    ],
+    "opaque_fraction": 0.5416,
+    "sha256": "d456c5e497855597f849d62942bb406fc432aed6dd6accda5c60b2e6ad91c99d"
+  },
+  {
+    "id": "herbs",
+    "source": "sheet-2.webp",
+    "source_crop": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "content_bbox": [
+      22,
+      50,
+      606,
+      579
+    ],
+    "output": "good-herbs.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      14,
+      24,
+      242,
+      231
+    ],
+    "opaque_fraction": 0.4599,
+    "sha256": "22aafad36cf28733bf0d3d8b01109a321797478329f6482ae2fcc9c39821a8f1"
+  },
+  {
+    "id": "salt",
+    "source": "sheet-2.webp",
+    "source_crop": [
+      627,
+      0,
+      1254,
+      627
+    ],
+    "content_bbox": [
+      36,
+      19,
+      577,
+      559
+    ],
+    "output": "good-salt.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      14,
+      14,
+      242,
+      242
+    ],
+    "opaque_fraction": 0.552,
+    "sha256": "983b66d0f51193bd0fae86562d4abebdbeb44a39097d96291d8f92735e342d8f"
+  },
+  {
+    "id": "books",
+    "source": "sheet-2.webp",
+    "source_crop": [
+      0,
+      627,
+      627,
+      1254
+    ],
+    "content_bbox": [
+      50,
+      9,
+      597,
+      596
+    ],
+    "output": "good-books.png",
+    "size": [
+      256,
+      256
+    ],
+    "alpha_bbox": [
+      22,
+      14,
+      234,
+      242
+    ],
+    "opaque_fraction": 0.5403,
+    "sha256": "55a3724fa66db65d0808f1bd217a52ac8a13483df16975630aba36a11a89b70e"
+  }
+]
