@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 125, 30 December 2026: the owner's six answers
+
+The owner answered all six open questions. Their words are in `DIRECTIONS.md` as D-33 to D-38. In short:
+- D-33: trade goods by the sack stay.
+- D-34: the five ways are right; each needs real depth behind it (characters, story, background).
+- D-35: last-rank enemies should differ: great commanders, masters of subterfuge who weaken the hero or the army, one-man armies, balanced ones.
+- D-36: land pays by its importance: a small holding ends food worries and starts a few low troops or companions; a medium one keeps a small army; a high one is a kingdom and the end game. Price and difficulty balanced to match.
+- D-37: calculate how long a year takes now and how long a whole journey takes, counting battles and dungeons.
+- D-38: the introduction is the tutorial: family life, small tasks (training, trading for food, sparring with the father). Skippable, but even then some first time with the family; a few options for who the parents are and how they are.
+
+**D-37, a first estimate from figures already measured. Not yet a measurement of a whole life.**
+- The map clock: a day is about 2.4 seconds at ×1, a year of 120 days about 4.8 minutes, about 1.2 minutes at ×4. The clock stops in towns, cards, battles and gates.
+- A first-rank gate: about 6.3 minutes (cycle 124).
+- A field battle of twenty a side: about half a minute of fighting (cycle 115), perhaps a minute and a half with the plan and the result.
+- A duel or Tower floor: 15 to 40 seconds (cycles 102 to 106).
+- The game's own skill-point caps say what a full fighting journey holds: 56 battles won, 24 gates, 50 Tower floors, 24 jobs.
+- Adding those: gates about 2.5 hours, battles about 1.4 hours, the Tower about 40 minutes, the map clock for ten to fifteen years about 50 to 70 minutes at ×1, and reading towns, people and cards on top.
+- **So a whole journey is somewhere around 6 to 8 hours of play, and gates are the largest part of it.** A year, counted with what a player does inside it, is nearer 30 to 40 minutes than 5.
+- What is assumed and not known: how many years it takes to reach the last rank, and whether a player really does 24 gates. Next cycle measures this with a scripted life.
+
 ## Cycle 124, 30 December 2026: a gate with six companions; plainer words on the ways page
 
 All automatic runs for the last version (b914ded) were green on both branches.

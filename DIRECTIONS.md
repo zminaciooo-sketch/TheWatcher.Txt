@@ -64,11 +64,23 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-29 | Being caught, hunted or run down, at any stage | "even in the first year you should have a percentage probably to talk your way out of it, but it's correlated to your stats, so it should be hard to do." | Standing |
 
-| D-30 | Skill tree icons (art by ChatGPT/Dot) | "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them." Reading: the director maps one icon slot per skill and lists them for Dot. | Open |
+| D-30 | Skill tree icons (art by ChatGPT/Dot) | "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them." Reading: the director maps one icon slot per skill and lists them for Dot. | Slots mapped and drawn (cycle 112); 80 pictures wanted from Dot |
 
 | D-31 | Skill tree branches | "while not increasing massively the amount of skill points a player gets, there's a lot to add: Different playstyles mean that a commander, or a merchant need their own paths. This way the commander branches for example, can rival the power of a player that focuses on becoming a one man army. (no need for synergies). But so: economy, military, assassin... I don't know think of the classes per say that we are creating through the different playstyles and create the branches that reward them. Here are some rules: 4 ultimates are still the limit, but not all skills in these branches are for battle, some are for trading for example. If a player divides all their skill points equally through all the branches, by the time they reach the calamity they have all the mid tier skill options, but no ultimates (this is for you to balance the cost of each new unlock). A player that does the original plan of unlocking 4 ultimates, should still be able to get most minor skills or some mid tier" | Open |
 
 | D-32 | The world map's look (art by ChatGPT/Dot) | "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)". Reading: the director maps the slots and what the map needs; Dot makes the art. | Open |
+
+| D-33 | Trade goods | Asked whether to keep trade goods by the sack: "by the sack is fine". | Standing |
+
+| D-34 | The five ways of life, and depth behind each | "the five ways are the correct ones (make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background, etc." | Open |
+
+| D-35 | Last-rank enemies | "last rank enemies should have diversity, some will be really strong commanders, some will be expert as subterfuge and will nerf you or your army, some will be all men armies, some will be balanced (once again add factions, characters and map size if need be)" | Open |
+
+| D-36 | What land pays | "depending on the land it should pay accordingly. By itself: small amount/importance of should be enough to never have to worry about food and start gathering a small amount of low tier troops / companions. Medium amount/importance means you can upkeep a small army. High means you're probably reaching the end game, by high I mean like a whole kingdom. Price and diffulty to obtain land should be balanced." | Open |
+
+| D-37 | How long a year and a life should take | "How long should a year last, this is a great question but it's not so simple, the amount of time we want to invest on a character is large. Calculate/predict how long an average year takes so far and how long it takes for a character to complete their journey (take into consideration the time spent in battles and dungeons too)" | Open: the director owes the calculation |
+
+| D-38 | The introduction is the tutorial | "about the life's first duel, the best tutorials are show not tell, in our game it'll be the introduction: family life, small quests like training, trading for food and sparing with our dad. Without a de facto tutorial the relationships we build with our family should be this introduction. (by choosing to skip the introduction, which should be an option, you skip the tasks but still have a initial time of getting to know them, especially because we should have a couple different options for who and how out parents are)" | Open |
 
 Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
 
@@ -131,3 +143,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 2026-12-29: File created from what the owner has said so far in the project. (Claude)
 - 30 Dec 2026 (director, cycle 114): D-28 was half done in cycle 111; two crowd rules in `btHit` still made a one-man army impossible. Both now fade with power (`heroEase`). D-31 built in cycle 113 pending the owner's word on the five ways.
 - 30 Dec 2026 (director, cycle 119): trade goods by the sack built without the owner's word, as the footing for D-31's Trade way; asked the owner in cycles 117 and 118. Remove or change if they say so.
+- 30 Dec 2026: D-33 to D-38 added from the owner's answers to the director's six open questions (trade goods kept; five ways confirmed, with depth wanted; varied last-rank enemies; land pays by its importance; year and journey length to be calculated; the introduction with family is the tutorial).
