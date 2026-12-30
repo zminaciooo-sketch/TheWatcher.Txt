@@ -388,3 +388,9 @@ Twelve illustrated 256×256 icons installed at `www/art/skill/{drain,frenzy,hex,
 Twelve illustrated 256×256 icons installed at `www/art/skill/{ember,cauter,burn,kindle,sun,phoenix,frost,rime,blizz,mirror,zero,winter}.png`. Fire uses warm orange/amber and Ice blue-white; distinct flame, hand, heart, phoenix, crystalline armour, mirror, storm and snowflake motifs. Original atlas `tools/art-production/batch5-fire-ice-sheet.png`, shared extractor and actual game gallery `batch5-fire-ice-rendered.jpg`; all 12 exact loads and 40px/80px game icon renders verified and visually reviewed. Some ice motifs are intentionally close in hue but distinct silhouettes. Cache ww-30.
 
 196/343 artwork files present; 147 remain. Skills 24/54. Next Lightning/Poison then Steel/Wind and grey. No gameplay changes.
+
+## Skill icon batch 5C: Lightning and Poison (30 December 2026)
+
+Twelve illustrated 256×256 icons installed at `www/art/skill/{static,storm,chain,spark,judg,surge,antid,venom,smoke,miasma,tide,plague}.png`. Lightning uses yellow-gold electricity; Poison uses lime/olive vapors and venom. Original atlas `tools/art-production/batch5-lightning-poison-sheet.png`, shared extractor and actual UI gallery `batch5-lightning-poison-rendered.jpg`; all 12 exact loads, no fallback, distinct images and 40px/80px renders passed and were visually reviewed. Some diffuse magical haze remains but motifs are legible at the actual size. Cache ww-31.
+
+208/343 artwork files present; 135 remain. Skill icon progress 36/54. Next Steel/Wind, then the six grey skills. No gameplay changes.

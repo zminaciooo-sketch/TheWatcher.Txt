@@ -34,18 +34,18 @@ Shown on the skill tree and wherever a skill is listed. Square, one bold shape o
 | `skill/mirror.png` | Ice Mirror | Ice #9fd0ff | greater support | A wide ring of ice that takes the blows meant for your people. | yes |
 | `skill/zero.png` | Absolute Zero | Ice #9fd0ff | ultimate strike | Everything around you stops. Then it breaks. | yes |
 | `skill/winter.png` | The Long Winter | Ice #9fd0ff | ultimate support | Every enemy on the field stops where they stand, and breaks more easily while they do. | yes |
-| `skill/static.png` | Static Field | Lightning #ffe27a | lesser support | The air bites. Foes around you seize up, and friends slip their blows. |  |
-| `skill/storm.png` | Storm Tongue | Lightning #ffe27a | lesser strike | Speak, and lightning answers. |  |
-| `skill/chain.png` | Chain Lightning | Lightning #ffe27a | greater strike | Leaps from foe to foe, six deep. |  |
-| `skill/spark.png` | Quickening | Lightning #ffe27a | greater support | Your other skills are ready again almost at once, and your hands move faster. |  |
-| `skill/judg.png` | Heaven's Judgment | Lightning #ffe27a | ultimate strike | One bolt, for one enemy, from a clear sky. |  |
-| `skill/surge.png` | Stormcaller's Surge | Lightning #ffe27a | ultimate support | Every skill you carry is ready at once, and the whole company strikes faster. |  |
-| `skill/antid.png` | Leechcraft | Poison #9be36a | lesser support | Bitter medicine. You and those beside you mend. |  |
-| `skill/venom.png` | Venom Edge | Poison #9be36a | lesser strike | One cut that keeps killing for eight seconds. |  |
-| `skill/smoke.png` | Smoke Bomb | Poison #9be36a | greater support | Foes around you lose their footing. Friends slip their blows. |  |
-| `skill/miasma.png` | Miasma | Poison #9be36a | greater strike | A wide cloud that eats at everything in it for nine seconds. |  |
-| `skill/tide.png` | Black Tide | Poison #9be36a | ultimate strike | Drown them. Drink the tide. |  |
-| `skill/plague.png` | The Pale Court | Poison #9be36a | ultimate support | Every enemy on the field sickens. Everything hits them a third harder. |  |
+| `skill/static.png` | Static Field | Lightning #ffe27a | lesser support | The air bites. Foes around you seize up, and friends slip their blows. | yes |
+| `skill/storm.png` | Storm Tongue | Lightning #ffe27a | lesser strike | Speak, and lightning answers. | yes |
+| `skill/chain.png` | Chain Lightning | Lightning #ffe27a | greater strike | Leaps from foe to foe, six deep. | yes |
+| `skill/spark.png` | Quickening | Lightning #ffe27a | greater support | Your other skills are ready again almost at once, and your hands move faster. | yes |
+| `skill/judg.png` | Heaven's Judgment | Lightning #ffe27a | ultimate strike | One bolt, for one enemy, from a clear sky. | yes |
+| `skill/surge.png` | Stormcaller's Surge | Lightning #ffe27a | ultimate support | Every skill you carry is ready at once, and the whole company strikes faster. | yes |
+| `skill/antid.png` | Leechcraft | Poison #9be36a | lesser support | Bitter medicine. You and those beside you mend. | yes |
+| `skill/venom.png` | Venom Edge | Poison #9be36a | lesser strike | One cut that keeps killing for eight seconds. | yes |
+| `skill/smoke.png` | Smoke Bomb | Poison #9be36a | greater support | Foes around you lose their footing. Friends slip their blows. | yes |
+| `skill/miasma.png` | Miasma | Poison #9be36a | greater strike | A wide cloud that eats at everything in it for nine seconds. | yes |
+| `skill/tide.png` | Black Tide | Poison #9be36a | ultimate strike | Drown them. Drink the tide. | yes |
+| `skill/plague.png` | The Pale Court | Poison #9be36a | ultimate support | Every enemy on the field sickens. Everything hits them a third harder. | yes |
 | `skill/memory.png` | Blade Memory | Steel #c9ced6 | lesser strike | Every duel you have seen, at once. |  |
 | `skill/rally.png` | Rallying Cry | Steel #c9ced6 | lesser support | Those who fled turn back, the wounded take heart, and for a moment everyone hits harder. |  |
 | `skill/whirl.png` | Whirlwind | Steel #c9ced6 | greater strike | Cut down everything around your target. |  |
@@ -169,4 +169,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**24 of 171 slots drawn.**
+**36 of 171 slots drawn.**

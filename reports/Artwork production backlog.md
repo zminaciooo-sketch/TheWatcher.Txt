@@ -10,7 +10,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 2. Everyday outfits | 20/20 | 0 |
 | 3. Distinct hair | 17/17 | 0 |
 | 4. Remaining listed portrait layers | 111/111 | 0 |
-| 5. Skill icons | 24/54 | 30 |
+| 5. Skill icons | 36/54 | 18 |
 | 6. Items and relics | 0/39 | 39 |
 | 7. Worn gear | 0/78 | 78 |
 
@@ -198,11 +198,11 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 
 ### 5. Skill icons
 - [x] `skill/aegis.png`
-- [ ] `skill/antid.png`
+- [x] `skill/antid.png`
 - [x] `skill/blizz.png`
 - [x] `skill/burn.png`
 - [x] `skill/cauter.png`
-- [ ] `skill/chain.png`
+- [x] `skill/chain.png`
 - [x] `skill/drain.png`
 - [ ] `skill/drum.png`
 - [x] `skill/ember.png`
@@ -215,36 +215,36 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `skill/grave.png`
 - [x] `skill/hex.png`
 - [ ] `skill/iron.png`
-- [ ] `skill/judg.png`
+- [x] `skill/judg.png`
 - [x] `skill/kindle.png`
 - [ ] `skill/mark.png`
 - [ ] `skill/memory.png`
 - [x] `skill/mend.png`
-- [ ] `skill/miasma.png`
+- [x] `skill/miasma.png`
 - [x] `skill/mirror.png`
 - [ ] `skill/mist.png`
 - [x] `skill/pact.png`
 - [x] `skill/phoenix.png`
-- [ ] `skill/plague.png`
+- [x] `skill/plague.png`
 - [ ] `skill/rally.png`
 - [x] `skill/rebirth.png`
 - [x] `skill/rime.png`
 - [x] `skill/rlance.png`
 - [ ] `skill/slash.png`
 - [x] `skill/smite.png`
-- [ ] `skill/smoke.png`
-- [ ] `skill/spark.png`
-- [ ] `skill/static.png`
+- [x] `skill/smoke.png`
+- [x] `skill/spark.png`
+- [x] `skill/static.png`
 - [ ] `skill/step.png`
-- [ ] `skill/storm.png`
+- [x] `skill/storm.png`
 - [x] `skill/sun.png`
-- [ ] `skill/surge.png`
+- [x] `skill/surge.png`
 - [ ] `skill/tempest.png`
 - [ ] `skill/thousand.png`
-- [ ] `skill/tide.png`
+- [x] `skill/tide.png`
 - [x] `skill/unmake.png`
 - [ ] `skill/veil.png`
-- [ ] `skill/venom.png`
+- [x] `skill/venom.png`
 - [ ] `skill/volley.png`
 - [x] `skill/ward.png`
 - [ ] `skill/whirl.png`
