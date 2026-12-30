@@ -591,3 +591,13 @@ In `www/surv.js`.
 - `svRage()` is the number of seconds a lord has lived past `SV_RAGE` (70). From then on every blow against it is multiplied by `1 + svRage()/30` and its attacks come `1 + svRage()/140` times as often; its damage does not rise. One line is shown when it starts. Measured with the stand-in at 1.6 times your power, rank E: the lord lasted 192 s on average before, 119 to 162 s after, with win rates inside the noise (7 of 8 before; 4 of 8 and 7 of 10 in two runs after).
 - Second breath mends 0.35% of health a second per rank (was 0.5%). Keen eye gives +10% critical chance per rank and makes critical hits 0.1 stronger per rank (was +8%, nothing else).
 - `tools/gift-table.js` takes an optional fourth argument, a list of gifts to measure.
+
+### A companion's gift (cycle 18)
+
+In `www/surv.js`. Each companion beside you in a gate (`SV.pals`) has a `kind` from their class: `blast` (mage, scholar, arcanist), `ward` (priest, monk, saint), otherwise `shot`. `svPalGifts()` (called at the end of `svOpen`, after a resume too) adds one gift per companion to `SVU` under the keys `pal0`, `pal1`, `pal2`, named after them ("Mara's fire"), three ranks each. They do not count toward the seven kinds and are still offered when the slots are full.
+
+- `shot`: looses a third more often per rank, and the arrow passes through one more enemy per rank.
+- `blast`: bolts burst (radius 34 + 14 per rank) and come a third more often per rank.
+- `ward`: every 7 minus rank seconds mends 2% of health per rank and gives a short ward.
+- Not measured with companions in the simulator: `tools/gate-sim.js` starts a new life with nobody in the party.
+- Smoke: the companion checks in "Gifts in a gate". The "Comfort" check now sets flashes on before toggling, because the random-play step can press that switch.

@@ -2,6 +2,24 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## Cycle 18, 30 December 2026: a companion's gift
+
+**What I did.** Whoever walks into a gate beside you now brings one gift of their own into the level-up offers, under their name. An archer or a fighter offers "Mara's aim" (looses more often, the arrow goes through more enemies); a mage or a scholar, "Corin's fire" (the bolts burst); a priest or a monk, "Ilse's care" (mends you and throws a short ward over you every few seconds). Three ranks each. They take none of your seven kinds, because they are theirs.
+
+**Why.** Companions were dots that followed you and fired. The build research (R12) says the offers should follow what the character brings into the run, and the attachment research (R5) says a companion matters when the player has put something into them. Choosing to make Mara stronger, by name, at the cost of making yourself stronger, is a small version of both.
+
+**Measured.** All automatic checks pass (three runs), two new. No balance run with companions: the simulator starts a life with nobody in the party, so how much these gifts change a gate is not yet known. Android run 52648937912 (cycles 15 to 17) succeeded.
+
+**Departed from.** Nothing. D-08 (companions with gear and skills) is extended, not changed.
+
+**What to try.** Take one or two companions into a gate. When their gift is offered, do you take it? Can you see the difference in what they do?
+
+**Not done or not sure.** A companion's own gear and skills still do not show in the gate. Their gift has no pairing with yours yet. Strengths are first guesses.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%. (Newest figure issued 00:11 UTC; none newer.)
+
+**Next.** Second list, item 4: reading the battle at phone size, and a button that hands the camera back.
+
 ## Cycle 17, 30 December 2026: the lord breaks
 
 **What I did.** A gate's lord that is still alive after seventy seconds now starts to break: each blow against it counts for more and more, and it strikes faster. A line says so when it begins. The fight ends, one way or the other, instead of dragging. Also two gifts retuned after measuring them again with pairings in: Second breath mends a little less, and Keen eye, which was the weakest, now also makes critical hits stronger.
