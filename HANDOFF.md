@@ -268,3 +268,10 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - Bold captain in a mirror, 24 each: opening plan 5, wall 18, captains 18.
 - Scratch harnesses: `steep66.js '[i]'` (one lord across ratings), `heal66.js` (one lord taken apart by variant).
 
+### First minutes of a life (cycle 67)
+
+- `become` (`town.js`): a life starts with `pp.in` set to its home site, so the bottom button reads "Enter", not "Make camp".
+- `openShow` (`opening.js`): `co` is shown as soon as `p.tr` has an entry, `bag` as soon as `p.inv` has one, whatever the opening stage.
+- Seen and not fixed, by harm: the fight card is untested against monsters and bandits (one case rated "they have the edge" was won easily); on the plan screen at 360 px high the third plan and the captains switch are below the fold; what-beats-what is not shown on the plan screen; creation page says "blue hair" beside a white-haired portrait.
+- Scratch play-through scripts: `first67.js` to `first67f.js` (title, creation, first scene, map, town, fight card, plan, battle, result, village, company).
+

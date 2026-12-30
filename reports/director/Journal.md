@@ -32,6 +32,43 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 67, 30 December 2026: the first ten minutes, as a new player
+
+The automatic runs for the last version were green. After nine cycles of battle numbers I stopped and looked at what a new player sees, screen by screen, on a phone-sized landscape window (800 by 360).
+
+**Fixed (two things, both small and certain).**
+1. **A new life began just outside its own home town.** The big button read "Make camp", and nothing said how to go into the town you were standing beside. A life now begins inside its home town, so the button reads "Enter".
+2. **You could recruit soldiers and then not find them.** The Company and Bag buttons stay hidden until the first gate is done, which is deliberate (fewer buttons at first). But a village sells recruits from the first minute. Now Company appears once you have a soldier, and Bag once you carry something.
+
+**What I saw that is fine.** Title, the life-creation page, the mother's first scene, the gate page with its plain odds line, the map with its one-line tip, the town page with its picture, the village page (recruits, food, work, rest), the battle plan screen with the captain's hint in words ("Their captain is wild. No plan at all."), the result banner with losses on both sides. Four fresh lives with no soldiers rode to the nearest village and none was caught on the way.
+
+**Seen and not fixed, in order of harm.**
+1. The fight card called eight gate monsters "they have the edge" against a company of nine recruits; the company won, losing two. One case. I have only ever tested the card against lords, never monsters or bandits.
+2. On the plan screen the third plan ("All-out charge") and the captains switch sit below the fold, behind the Begin button; you must scroll a panel that does not look scrollable.
+3. The what-beats-what rule is on the company page and when you tap an enemy, but not on the plan screen where you need it.
+4. In the first scene only one of three answers shows without scrolling.
+5. On the creation page the words say "blue hair" beside a portrait with white hair (in play the portrait is blue). Not looked into.
+6. The fight card shows a painting of mounted lords above a pack of gate monsters. Art; the art worker's.
+7. Two icon buttons under the name (world, menu) have no words.
+
+**Where the owner's directions stand.** From the handoff and from memory of my own cycles; only the last four rows were re-checked by play in the last days.
+
+| Direction | State |
+|---|---|
+| Towns each with their own feel | Partly: pages differ by trade and services (cycles 43 to 45); the pictures are shared |
+| Duels need a reason; a sweet spot for where you stand; duellists and bosses dodge | Built in cycles 34 to 42 (arena duels, styles, slips). Not re-checked since; I could not find the sweet spot by searching today |
+| Unique skills for bosses; more items; art slots mapped | Done (cycles 38 to 41); the art worker has since filled many slots |
+| Bigger battles in squads | Done: squads of ten or fewer, reserves, plans, captains with tempers |
+| Heroes slightly scaled down | Done (cycle 46); the owner has not said whether to keep it |
+| Ways out by stat and chance; confess and surrender; thieves' guild | Done (cycles 52 to 56) |
+| A mapped place for sounds; code put in order; handoff trimmed; old screens retired | Done (cycles 54 to 58) |
+| What beats what, with rank outweighing it | Done (cycle 59), spears raised (cycle 64) |
+| Synergies as passives that act by themselves | Done (cycle 60), numbers a first guess |
+
+**Doubts.** I looked at about a dozen screens out of many; the character page, bonds, the gate itself and the bag were not looked at this cycle. The table's first three rows rest on memory and the handoff, not on fresh play.
+
+**Next.** Play a duel and a gate boss and check the three duel directions against what is really there.
+
 ## Cycle 66, 30 December 2026: three checks, nothing changed
 
 No game code changed. The automatic runs for the last version (8c5ffe5, with the art worker's 362 sounds merged) were green, play test and Android.

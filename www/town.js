@@ -33,7 +33,7 @@ function timed(fn,days){const p=S.p;p.acts=maxActs();const a0=p.acts;fn();if(S.p
  const q0=doQuest;doQuest=function(i){timed(()=>q0(i),4)};const g0=enterGate;enterGate=function(i){timed(()=>g0(i),1)};const t0=enterTower;enterTower=function(){timed(()=>t0(),.5)};
  const c0=courtAct;courtAct=function(a,x){timed(()=>c0(a,x),a==='send'?3:0)};
  const st0=step;step=function(n){st0(n);if(S.camp)campSync()};
- const b0=become;become=function(c,k,n){b0(c,k,n);if(!S.camp||S.camp.v!==1)campInit();coInit();const pp=S.camp.pp,s=mainOf(c.loc);pp.x=s.x;pp.y=s.y+2.5;pp.in=null;pp.path=null;pp.dest=null;S.camp.enc=null;const q=parties().find(q=>q.lead===c.id);if(q)delParty(q);for(const g of S.p.gates)gatePlace(g);MV.inited=0;MV.W=0;if(!S.p.kit){S.p.kit=1;c.gold+=60;S.p.food=12}};
+ const b0=become;become=function(c,k,n){b0(c,k,n);if(!S.camp||S.camp.v!==1)campInit();coInit();const pp=S.camp.pp,s=mainOf(c.loc);pp.x=s.x;pp.y=s.y+2.5;pp.in=s.id;/* cycle 67: a life begins inside its home town, so the first button reads Enter and not Make camp */pp.path=null;pp.dest=null;S.camp.enc=null;const q=parties().find(q=>q.lead===c.id);if(q)delParty(q);for(const g of S.p.gates)gatePlace(g);MV.inited=0;MV.W=0;if(!S.p.kit){S.p.kit=1;c.gold+=60;S.p.food=12}};
  const l0=A.load;A.load=function(i){l0(i);if(S){MV.inited=0;MV.W=0;MV.base=null;MV.run=false;MV.wait=false}};const w0=A.watch;A.watch=function(){w0();MV.inited=0;MV.W=0;MV.base=null};
  const e0=A.exit;A.exit=function(){MV.run=false;MV.wait=false;e0()}}
 /* ---------- who is within reach ---------- */
