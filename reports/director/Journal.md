@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 75, 30 December 2026: what a first victory leaves you with
+
+All three automatic runs for the last version (3846b4b) were green.
+
+**Is a won even fight worth fighting?** Five militia and the hero against an "even" band of seven to nine, in three worlds (the script broke on the fourth; three results, not six):
+
+| Band | Dead | Wounded | Gold | Also |
+|---|---|---|---|---|
+| 2 Reavers, 7 Looters | 2 | 1 | +149 | 2 prisoners, 1 ready for promotion, renown +5 |
+| 3 Reavers, 6 Looters | 1 | 2 | +111 | 2 prisoners, 1 ready for promotion, renown +5 |
+| 6 Reavers, 1 Looter | 1 | 3 | +70 | 2 prisoners, renown +6 |
+
+Yes. The five cost about 80 gold; a win pays 70 to 149, kills one or two of them, and the wounded come back. The battle's own banner says "Your losses: 4 of 5", which counts everyone who went down; the card after it separates dead from wounded. The first figure frightens more than it should, but the second is honest, and I left both.
+
+**Fixed.**
+- **The hero's portrait hid a small fight.** In a small fight the camera sits about 9 paces from the hero, in a large one about 24, and the portrait was the same size in the world for both. It now shrinks as the camera comes close (to half at most) and is as before from 20 paces out. I looked at the small fight again: the knot is in plain view with the portrait above it.
+- **"Mountain Reavers breaks."** Now "break" when the name is a plural.
+
+**Why every new character has Wit highest.** The creation page starts on the first origin in the list, "Summoned from another world", which gives Wit +12. A player who taps another origin gets another shape (the regressor: Wit and Luck; and so on). So it is the default, not a fault. A question for the owner: should the page start on a random origin, so that people who press Begin without reading do not all play the same clever nobody?
+
+**Doubts.** Three fights. The portrait was checked in one small fight and by its distance figure in one large one, not by a picture of the large one.
+
 ## Cycle 74, 30 December 2026: a beginner's first battle, watched
 
 **A failed run first.** For the last version one of the two automatic play-test runs failed and the other passed. The failing check was an old one of mine: "after a defeat some of the lost scatter and come back". Chance decides who scatters, and now and then nobody does; the check assumed somebody always would, and a second check failed after it because the first left the calendar wrong. The check now tries again when nobody scattered. I also found the game left an empty "scattered" record behind in that case, and stopped it. The game itself was not broken for a player.

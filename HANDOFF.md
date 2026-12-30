@@ -321,3 +321,7 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - `bt3Add` (`battle3d.js`): `helm1..3` are steel mixed half with the team colour (heroes keep plain steel or gold); pauldrons stay steel. From the battle camera a low-rank soldier is mostly helmet, and both sides were the same grey. If the art style changes, keep some team colour on whatever is seen from above.
 - `coLosses` (`town.js`) only sets `p.strag` when somebody did scatter. The smoke check for stragglers retries up to eight times, since chance decides who scatters.
 
+### Hero portrait in battle (cycle 75)
+
+`bt3Sync` loop (`battle3d.js`, where `u.sp` is placed): for non-boss heroes the sprite's size is `1.25 × clamp(camera distance / 20, .5, 1)` and it sits just above the head. Small fights (camera ~9 away) get a half-size portrait; large ones (~24) are unchanged.
+
