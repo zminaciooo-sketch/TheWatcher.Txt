@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 131, 30 December 2026: leaders who fight in their own way (D-35)
+
+Owner: "last rank enemies should have diversity, some will be really strong commanders, some will be expert as subterfuge and will nerf you or your army, some will be all men armies, some will be balanced (once again add factions, characters and map size if need be)".
+
+All automatic runs for the last version were green.
+
+**Built.** Every leader of rank S or above, and everyone who leads a faction, now has one of four ways of fighting. It is read from what they are (charm, wit, or their best fighting stat, nudged by temper), so it stays the same all their life.
+
+| Kind | Read from | What it does in battle |
+|---|---|---|
+| A commander | charm highest | his army fights about a fifth harder and is slow to break |
+| A schemer | wit highest | before the first blow your company fights a tenth weaker and shaken, unless you see it coming |
+| A one-man army | a fighting stat far above the rest | the rules that keep a hero mortal in a crowd lift for him in full (half for others) |
+| A balanced captain | nothing stands out | as before |
+
+- Seeing through a schemer: sharper wits than his, or a few steps of the Shadow way.
+- It is told before the fight: a line on the meeting card ("A schemer. Works on your camp before the battle: bribes, bad water, false orders. Your company will fight a tenth weaker and shaken, unless...") and on the person's page ("In the field: a commander").
+
+**Counted, three worlds:** commanders 5, 5, 3; schemers 2, 3, 2; one-man armies 1, 0, 1; balanced 1, 1, 3. About nine such leaders a world. All four kinds exist, but one-man armies are rare and one world had none.
+
+**Measured, and what the measure is worth.** The same fight against the same leader with his stats shifted to each kind, three times each. I lost every one, so this is a poor test.
+- Schemer, not seen through: my side broke in 13 to 14 seconds, against 20 to 25 for the balanced captain. Seen through: 24 seconds. That effect is real.
+- Commander and one-man army: no clear difference from balanced in a fight already lost. Their effects are in the code and checked by the play test (the one-man lift is 1.0 against 0.5), but **I have not shown that a player would feel them.** Owed: a fair, close battle per kind.
+
+**Not done.** No new factions, characters or map. Nine ranked leaders in sixteen regions is enough to meet all four kinds in most worlds, not all. No picture of the card.
+
+**The automatic test failed here once more**, the same check as cycle 122 ("a gate closed for someone"). This time it printed why: after 260 seconds of stand-in play the gate was still running. The time allowed was shorter than a slow run needs. Allowed time is now 600 seconds, and it prints the gate's clock and the lord's health if it ever fails again. Fourth row for the table in cycle 123: my fix there cured one cause and not this one.
+
+**Doubts.**
+- Commanders are half of all ranked leaders. Charm may be too common a top stat among them.
+- "A fifth harder" is a quiet effect. The owner's "really strong commanders" may want more: bigger armies, reserves, a plan the player can read and counter.
+- The schemer has one trick. Three or four (bribed squad changes sides, false retreat order, poisoned stores) would make the kind worth fearing.
+
 ## Cycle 130, 30 December 2026: the house you grew up in (D-38, second part)
 
 Owner: "we should have a couple different options for who and how out parents are".

@@ -577,3 +577,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `life.js`: `HOUSE` (farm, soldier, trader, healer: parents' `cls`, `tr` traits, `bond` delta, `lean`, `gold`/`food`, `par` count, `kin` sex of the parent who leads the day, intro lines `day`/`yard`/`spar`, bout strength `pw`), `HOUSE_OK(origin)`, `houseOf()`. `mkFamily` reads `UI.setup.house`; stored as `S.p.house` (absent in old saves = farm wording).
 - `ui.js`: creation row `set house:<k>` / `house:random`. `opening.js`: intro reads the house; `openKin` prefers the house's leading parent; `A.quick` picks a random house.
 
+### Cycle 131 (D-35)
+
+- `town.js`: `FOE_KIND`, `foeKind(c)` ('' unless rank S+ or a faction leader; commander/schemer/one/even from cha, wit, best combat stat ×.8, traits ×1.18, 'even' within 7%), `foeSeen(c)` (wayK('slip')>=.1 or wit), `foeLine(c)` on the lord's encounter card. `fieldBattle`: commander `B.mul×1.22`, `B.morale=8`; schemer unseen `A.mul×.9`, `A.morale−8`; one-man `u.one=1`.
+- `battle.js` `heroEase`: team 1 gets the full lift when `u.one`. `ui.js`: person page line "In the field".
+- `smoke.js`: gate-for-someone loop allowed 600 s and prints more on failure.
+
