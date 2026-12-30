@@ -1,0 +1,482 @@
+{
+  "actual_generic_atlas_keys": 48,
+  "new_masks": 30,
+  "reused_red_semantic_masks": 18,
+  "frames": 2112,
+  "palette": {
+    "crown": "#d9a441",
+    "ashen": "#6f9fe0",
+    "red": "#e0523f",
+    "dawn": "#eadfc4",
+    "hollow": "#9a7fc0",
+    "free": "#3fb8ae"
+  },
+  "coverage": {
+    "directional-front-red": {
+      "minimum_cloth_pixels": 332,
+      "changed_pixels": 15711,
+      "unmasked_changed": 0
+    },
+    "directional-front-blue": {
+      "minimum_cloth_pixels": 229,
+      "changed_pixels": 11995,
+      "unmasked_changed": 0
+    },
+    "directional-rear-red": {
+      "minimum_cloth_pixels": 417,
+      "changed_pixels": 18938,
+      "unmasked_changed": 0
+    },
+    "directional-rear-blue": {
+      "minimum_cloth_pixels": 219,
+      "changed_pixels": 10254,
+      "unmasked_changed": 0
+    },
+    "levy-sword-front-red": {
+      "minimum_cloth_pixels": 466,
+      "changed_pixels": 22192,
+      "unmasked_changed": 0
+    },
+    "levy-sword-front-blue": {
+      "minimum_cloth_pixels": 354,
+      "changed_pixels": 17287,
+      "unmasked_changed": 0
+    },
+    "levy-sword-rear-red": {
+      "minimum_cloth_pixels": 900,
+      "changed_pixels": 40830,
+      "unmasked_changed": 0
+    },
+    "levy-sword-rear-blue": {
+      "minimum_cloth_pixels": 499,
+      "changed_pixels": 23348,
+      "unmasked_changed": 0
+    },
+    "levy-spear-front-red": {
+      "minimum_cloth_pixels": 502,
+      "changed_pixels": 23214,
+      "unmasked_changed": 0
+    },
+    "levy-spear-front-blue": {
+      "minimum_cloth_pixels": 498,
+      "changed_pixels": 23070,
+      "unmasked_changed": 0
+    },
+    "levy-spear-rear-red": {
+      "minimum_cloth_pixels": 881,
+      "changed_pixels": 39918,
+      "unmasked_changed": 0
+    },
+    "levy-spear-rear-blue": {
+      "minimum_cloth_pixels": 882,
+      "changed_pixels": 40051,
+      "unmasked_changed": 0
+    },
+    "spear-front-red": {
+      "minimum_cloth_pixels": 344,
+      "changed_pixels": 15780,
+      "unmasked_changed": 0
+    },
+    "spear-front-blue": {
+      "minimum_cloth_pixels": 346,
+      "changed_pixels": 15871,
+      "unmasked_changed": 0
+    },
+    "spear-rear-red": {
+      "minimum_cloth_pixels": 386,
+      "changed_pixels": 17758,
+      "unmasked_changed": 0
+    },
+    "spear-rear-blue": {
+      "minimum_cloth_pixels": 381,
+      "changed_pixels": 17476,
+      "unmasked_changed": 0
+    },
+    "ranged-bow-front-red": {
+      "minimum_cloth_pixels": 478,
+      "changed_pixels": 21971,
+      "unmasked_changed": 0
+    },
+    "ranged-bow-front-blue": {
+      "minimum_cloth_pixels": 475,
+      "changed_pixels": 21841,
+      "unmasked_changed": 0
+    },
+    "ranged-bow-rear-red": {
+      "minimum_cloth_pixels": 864,
+      "changed_pixels": 39365,
+      "unmasked_changed": 0
+    },
+    "ranged-bow-rear-blue": {
+      "minimum_cloth_pixels": 862,
+      "changed_pixels": 39500,
+      "unmasked_changed": 0
+    },
+    "ranged-crossbow-front-red": {
+      "minimum_cloth_pixels": 504,
+      "changed_pixels": 22878,
+      "unmasked_changed": 0
+    },
+    "ranged-crossbow-front-blue": {
+      "minimum_cloth_pixels": 501,
+      "changed_pixels": 22746,
+      "unmasked_changed": 0
+    },
+    "ranged-crossbow-rear-red": {
+      "minimum_cloth_pixels": 840,
+      "changed_pixels": 38226,
+      "unmasked_changed": 0
+    },
+    "ranged-crossbow-rear-blue": {
+      "minimum_cloth_pixels": 839,
+      "changed_pixels": 38357,
+      "unmasked_changed": 0
+    },
+    "ranged-staff-front-red": {
+      "minimum_cloth_pixels": 486,
+      "changed_pixels": 23412,
+      "unmasked_changed": 0
+    },
+    "ranged-staff-front-blue": {
+      "minimum_cloth_pixels": 486,
+      "changed_pixels": 23412,
+      "unmasked_changed": 0
+    },
+    "ranged-staff-rear-red": {
+      "minimum_cloth_pixels": 847,
+      "changed_pixels": 38632,
+      "unmasked_changed": 0
+    },
+    "ranged-staff-rear-blue": {
+      "minimum_cloth_pixels": 847,
+      "changed_pixels": 38632,
+      "unmasked_changed": 0
+    },
+    "melee-dagger-front-red": {
+      "minimum_cloth_pixels": 491,
+      "changed_pixels": 22761,
+      "unmasked_changed": 0
+    },
+    "melee-dagger-front-blue": {
+      "minimum_cloth_pixels": 491,
+      "changed_pixels": 22761,
+      "unmasked_changed": 0
+    },
+    "melee-dagger-rear-red": {
+      "minimum_cloth_pixels": 906,
+      "changed_pixels": 40920,
+      "unmasked_changed": 0
+    },
+    "melee-dagger-rear-blue": {
+      "minimum_cloth_pixels": 906,
+      "changed_pixels": 40920,
+      "unmasked_changed": 0
+    },
+    "line-halberd-front-red": {
+      "minimum_cloth_pixels": 329,
+      "changed_pixels": 15326,
+      "unmasked_changed": 0
+    },
+    "line-halberd-front-blue": {
+      "minimum_cloth_pixels": 331,
+      "changed_pixels": 15417,
+      "unmasked_changed": 0
+    },
+    "line-halberd-rear-red": {
+      "minimum_cloth_pixels": 377,
+      "changed_pixels": 17384,
+      "unmasked_changed": 0
+    },
+    "line-halberd-rear-blue": {
+      "minimum_cloth_pixels": 372,
+      "changed_pixels": 17098,
+      "unmasked_changed": 0
+    },
+    "mounted-sword-front-red": {
+      "minimum_cloth_pixels": 175,
+      "changed_pixels": 8111,
+      "unmasked_changed": 0
+    },
+    "mounted-sword-front-blue": {
+      "minimum_cloth_pixels": 175,
+      "changed_pixels": 8107,
+      "unmasked_changed": 0
+    },
+    "mounted-sword-rear-red": {
+      "minimum_cloth_pixels": 162,
+      "changed_pixels": 7639,
+      "unmasked_changed": 0
+    },
+    "mounted-sword-rear-blue": {
+      "minimum_cloth_pixels": 159,
+      "changed_pixels": 7537,
+      "unmasked_changed": 0
+    },
+    "mounted-lance-front-red": {
+      "minimum_cloth_pixels": 168,
+      "changed_pixels": 8024,
+      "unmasked_changed": 0
+    },
+    "mounted-lance-front-blue": {
+      "minimum_cloth_pixels": 168,
+      "changed_pixels": 8020,
+      "unmasked_changed": 0
+    },
+    "mounted-lance-rear-red": {
+      "minimum_cloth_pixels": 158,
+      "changed_pixels": 7588,
+      "unmasked_changed": 0
+    },
+    "mounted-lance-rear-blue": {
+      "minimum_cloth_pixels": 155,
+      "changed_pixels": 7484,
+      "unmasked_changed": 0
+    },
+    "ranged-sling-front-red": {
+      "minimum_cloth_pixels": 475,
+      "changed_pixels": 22304,
+      "unmasked_changed": 0
+    },
+    "ranged-sling-front-blue": {
+      "minimum_cloth_pixels": 475,
+      "changed_pixels": 22304,
+      "unmasked_changed": 0
+    },
+    "ranged-sling-rear-red": {
+      "minimum_cloth_pixels": 900,
+      "changed_pixels": 40740,
+      "unmasked_changed": 0
+    },
+    "ranged-sling-rear-blue": {
+      "minimum_cloth_pixels": 900,
+      "changed_pixels": 40740,
+      "unmasked_changed": 0
+    }
+  },
+  "protected_checks": [
+    {
+      "key": "directional-front-red",
+      "frame": 0,
+      "protected_interior": 173,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 5
+    },
+    {
+      "key": "directional-front-red",
+      "frame": 35,
+      "protected_interior": 185,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "directional-front-blue",
+      "frame": 0,
+      "protected_interior": 425,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 21
+    },
+    {
+      "key": "directional-front-blue",
+      "frame": 35,
+      "protected_interior": 413,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 12
+    },
+    {
+      "key": "directional-rear-red",
+      "frame": 0,
+      "protected_interior": 177,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 4
+    },
+    {
+      "key": "directional-rear-red",
+      "frame": 35,
+      "protected_interior": 190,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "directional-rear-blue",
+      "frame": 0,
+      "protected_interior": 449,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 7
+    },
+    {
+      "key": "directional-rear-blue",
+      "frame": 35,
+      "protected_interior": 458,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 4
+    },
+    {
+      "key": "levy-sword-front-red",
+      "frame": 0,
+      "protected_interior": 174,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 4
+    },
+    {
+      "key": "levy-sword-front-red",
+      "frame": 35,
+      "protected_interior": 184,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 4
+    },
+    {
+      "key": "levy-sword-front-blue",
+      "frame": 0,
+      "protected_interior": 618,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 4
+    },
+    {
+      "key": "levy-sword-front-blue",
+      "frame": 35,
+      "protected_interior": 601,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "levy-sword-rear-red",
+      "frame": 0,
+      "protected_interior": 179,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 8
+    },
+    {
+      "key": "levy-sword-rear-red",
+      "frame": 35,
+      "protected_interior": 194,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 6
+    },
+    {
+      "key": "levy-sword-rear-blue",
+      "frame": 0,
+      "protected_interior": 598,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 16
+    },
+    {
+      "key": "levy-sword-rear-blue",
+      "frame": 35,
+      "protected_interior": 608,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 9
+    },
+    {
+      "key": "ranged-bow-front-red",
+      "frame": 0,
+      "protected_interior": 183,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 1
+    },
+    {
+      "key": "ranged-bow-front-red",
+      "frame": 35,
+      "protected_interior": 161,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 1
+    },
+    {
+      "key": "ranged-bow-front-blue",
+      "frame": 0,
+      "protected_interior": 199,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "ranged-bow-front-blue",
+      "frame": 35,
+      "protected_interior": 178,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "ranged-bow-rear-red",
+      "frame": 0,
+      "protected_interior": 193,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 13
+    },
+    {
+      "key": "ranged-bow-rear-red",
+      "frame": 35,
+      "protected_interior": 208,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 5
+    },
+    {
+      "key": "ranged-bow-rear-blue",
+      "frame": 0,
+      "protected_interior": 186,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 13
+    },
+    {
+      "key": "ranged-bow-rear-blue",
+      "frame": 35,
+      "protected_interior": 203,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 7
+    },
+    {
+      "key": "mounted-lance-front-red",
+      "frame": 0,
+      "protected_interior": 808,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 9
+    },
+    {
+      "key": "mounted-lance-front-red",
+      "frame": 35,
+      "protected_interior": 811,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "mounted-lance-front-blue",
+      "frame": 0,
+      "protected_interior": 799,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 9
+    },
+    {
+      "key": "mounted-lance-front-blue",
+      "frame": 35,
+      "protected_interior": 802,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 3
+    },
+    {
+      "key": "mounted-lance-rear-red",
+      "frame": 0,
+      "protected_interior": 969,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 2
+    },
+    {
+      "key": "mounted-lance-rear-red",
+      "frame": 35,
+      "protected_interior": 965,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 2
+    },
+    {
+      "key": "mounted-lance-rear-blue",
+      "frame": 0,
+      "protected_interior": 968,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 2
+    },
+    {
+      "key": "mounted-lance-rear-blue",
+      "frame": 35,
+      "protected_interior": 965,
+      "cloth_overlap": 0,
+      "max_cloth_on_protected": 2
+    }
+  ]
+}

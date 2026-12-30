@@ -1,0 +1,459 @@
+{
+  "new_combinations": 25,
+  "art_atlases": 50,
+  "mask_atlases": 50,
+  "poses": 2200,
+  "compressed_bytes": 15622552,
+  "coverage": {
+    "heavy-ranged-bow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        313
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1341
+    },
+    "heavy-ranged-bow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        384
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1392
+    },
+    "robe-ranged-bow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        714
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 726
+    },
+    "robe-ranged-bow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        892
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 415
+    },
+    "heavy-ranged-crossbow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        313
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1343
+    },
+    "heavy-ranged-crossbow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        389
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1392
+    },
+    "robe-ranged-crossbow-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        710
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 720
+    },
+    "robe-ranged-crossbow-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        862
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 393
+    },
+    "heavy-ranged-staff-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        320
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1351
+    },
+    "heavy-ranged-staff-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        380
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1397
+    },
+    "heavy-ranged-wand-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        323
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1349
+    },
+    "heavy-ranged-wand-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        383
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1394
+    },
+    "robe-ranged-wand-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        735
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 715
+    },
+    "robe-ranged-wand-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        882
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 367
+    },
+    "heavy-ranged-knives-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        308
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1329
+    },
+    "heavy-ranged-knives-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        375
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1391
+    },
+    "robe-ranged-knives-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        736
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 734
+    },
+    "robe-ranged-knives-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        922
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 397
+    },
+    "heavy-melee-dagger-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        313
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1332
+    },
+    "heavy-melee-dagger-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        387
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1392
+    },
+    "robe-melee-dagger-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        734
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 714
+    },
+    "robe-melee-dagger-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        921
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 387
+    },
+    "heavy-melee-fan-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        278
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1309
+    },
+    "heavy-melee-fan-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        319
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1385
+    },
+    "robe-melee-fan-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        696
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 685
+    },
+    "robe-melee-fan-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        869
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 377
+    },
+    "heavy-melee-whip-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        305
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1327
+    },
+    "heavy-melee-whip-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        355
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1387
+    },
+    "robe-melee-whip-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        706
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 722
+    },
+    "robe-melee-whip-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        878
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 376
+    },
+    "light-melee-axe-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        2,
+        84,
+        365
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1341
+    },
+    "light-melee-axe-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        2,
+        103,
+        787
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1389
+    },
+    "robe-melee-axe-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        2,
+        84,
+        689
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1387
+    },
+    "robe-melee-axe-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        2,
+        103,
+        838
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1422
+    },
+    "light-melee-hammer-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        5,
+        103,
+        384
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1344
+    },
+    "light-melee-hammer-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        5,
+        127,
+        832
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1387
+    },
+    "robe-melee-hammer-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        5,
+        103,
+        717
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1390
+    },
+    "robe-melee-hammer-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        5,
+        127,
+        884
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1420
+    },
+    "heavy-line-rapier-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        315
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1337
+    },
+    "heavy-line-rapier-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        391
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1385
+    },
+    "robe-line-rapier-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        725
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 728
+    },
+    "robe-line-rapier-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        912
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 396
+    },
+    "light-line-halberd-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        416
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1330
+    },
+    "light-line-halberd-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        827
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1384
+    },
+    "robe-line-halberd-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        744
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1375
+    },
+    "robe-line-halberd-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        880
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1417
+    },
+    "light-line-glaive-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        423
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1333
+    },
+    "light-line-glaive-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        851
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1387
+    },
+    "robe-line-glaive-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        758
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1379
+    },
+    "robe-line-glaive-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        904
+      ],
+      "minimum_changed_pixels_vs_existing_kit": 1420
+    }
+  }
+}
