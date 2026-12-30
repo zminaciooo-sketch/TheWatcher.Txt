@@ -1,0 +1,238 @@
+{
+  "front-hf": {
+    "bald": {
+      "headPixelsChanged": 60,
+      "bodyPixelsChanged": 0
+    },
+    "buzz": {
+      "headPixelsChanged": 69,
+      "bodyPixelsChanged": 0
+    },
+    "short": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "slick": {
+      "headPixelsChanged": 78,
+      "bodyPixelsChanged": 0
+    },
+    "curtain": {
+      "headPixelsChanged": 77,
+      "bodyPixelsChanged": 0
+    },
+    "fringe": {
+      "headPixelsChanged": 112,
+      "bodyPixelsChanged": 0
+    },
+    "messy": {
+      "headPixelsChanged": 95,
+      "bodyPixelsChanged": 0
+    },
+    "sidepart": {
+      "headPixelsChanged": 102,
+      "bodyPixelsChanged": 0
+    },
+    "swept": {
+      "headPixelsChanged": 89,
+      "bodyPixelsChanged": 0
+    },
+    "spiky": {
+      "headPixelsChanged": 91,
+      "bodyPixelsChanged": 0
+    },
+    "hime": {
+      "headPixelsChanged": 125,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-acc": {
+    "none": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "glasses": {
+      "headPixelsChanged": 2,
+      "bodyPixelsChanged": 0
+    },
+    "monocle": {
+      "headPixelsChanged": 5,
+      "bodyPixelsChanged": 0
+    },
+    "eyepatch": {
+      "headPixelsChanged": 18,
+      "bodyPixelsChanged": 0
+    },
+    "blindfold": {
+      "headPixelsChanged": 28,
+      "bodyPixelsChanged": 0
+    },
+    "mask": {
+      "headPixelsChanged": 41,
+      "bodyPixelsChanged": 0
+    },
+    "earring": {
+      "headPixelsChanged": 2,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "front-head": {
+    "none": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "circlet": {
+      "headPixelsChanged": 28,
+      "bodyPixelsChanged": 0
+    },
+    "crown": {
+      "headPixelsChanged": 53,
+      "bodyPixelsChanged": 0
+    },
+    "horns": {
+      "headPixelsChanged": 62,
+      "bodyPixelsChanged": 0
+    },
+    "demonhorns": {
+      "headPixelsChanged": 51,
+      "bodyPixelsChanged": 0
+    },
+    "halo": {
+      "headPixelsChanged": 49,
+      "bodyPixelsChanged": 0
+    },
+    "hood": {
+      "headPixelsChanged": 161,
+      "bodyPixelsChanged": 0
+    },
+    "hat": {
+      "headPixelsChanged": 76,
+      "bodyPixelsChanged": 0
+    },
+    "headband": {
+      "headPixelsChanged": 39,
+      "bodyPixelsChanged": 0
+    },
+    "hairpin": {
+      "headPixelsChanged": 10,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-hf": {
+    "bald": {
+      "headPixelsChanged": 135,
+      "bodyPixelsChanged": 0
+    },
+    "buzz": {
+      "headPixelsChanged": 55,
+      "bodyPixelsChanged": 0
+    },
+    "short": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "slick": {
+      "headPixelsChanged": 70,
+      "bodyPixelsChanged": 0
+    },
+    "curtain": {
+      "headPixelsChanged": 58,
+      "bodyPixelsChanged": 0
+    },
+    "fringe": {
+      "headPixelsChanged": 87,
+      "bodyPixelsChanged": 0
+    },
+    "messy": {
+      "headPixelsChanged": 79,
+      "bodyPixelsChanged": 0
+    },
+    "sidepart": {
+      "headPixelsChanged": 80,
+      "bodyPixelsChanged": 0
+    },
+    "swept": {
+      "headPixelsChanged": 78,
+      "bodyPixelsChanged": 0
+    },
+    "spiky": {
+      "headPixelsChanged": 83,
+      "bodyPixelsChanged": 0
+    },
+    "hime": {
+      "headPixelsChanged": 90,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-acc": {
+    "none": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "glasses": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "monocle": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "eyepatch": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "blindfold": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "mask": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "earring": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    }
+  },
+  "rear-head": {
+    "none": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "circlet": {
+      "headPixelsChanged": 0,
+      "bodyPixelsChanged": 0
+    },
+    "crown": {
+      "headPixelsChanged": 71,
+      "bodyPixelsChanged": 0
+    },
+    "horns": {
+      "headPixelsChanged": 69,
+      "bodyPixelsChanged": 0
+    },
+    "demonhorns": {
+      "headPixelsChanged": 60,
+      "bodyPixelsChanged": 0
+    },
+    "halo": {
+      "headPixelsChanged": 56,
+      "bodyPixelsChanged": 0
+    },
+    "hood": {
+      "headPixelsChanged": 163,
+      "bodyPixelsChanged": 0
+    },
+    "hat": {
+      "headPixelsChanged": 88,
+      "bodyPixelsChanged": 0
+    },
+    "headband": {
+      "headPixelsChanged": 45,
+      "bodyPixelsChanged": 0
+    },
+    "hairpin": {
+      "headPixelsChanged": 14,
+      "bodyPixelsChanged": 0
+    }
+  }
+}

@@ -50,6 +50,33 @@ P.camMove=(dx,dy,z)=>{
  let c=P.cam;if(dx||dy||z!==1)c.free=true;
  c.zoom=clamp(c.zoom/(z||1),1,4);const s=P.scale();c.x-=dx/s;c.y-=dy/s;fitBounds()
 };
+// Select the visual body kit from the same real armour slot/fit precedence as portraits.
+// This read-only lookup deliberately does not call eqOf(), which may initialise NPC equipment.
+const identityOutfitKit=actor=>{
+ if(!actor?.look||actor.cal)return null;const eq=actor.id===S.me?S.p?.eq:(S.p?.party||[]).includes(actor.id)?actor.eq:null;
+ const arm=itemBase(eq?.a),fit=ARMFIT[arm]||actor.look.fit;
+ return fit==='armor'?'heavy':fit==='robe'||fit==='gown'?'robe':'light'
+};
+P.identityOutfitKit=identityOutfitKit;
+// The 16 native weapon names share 15 distinct authored clip families (Saber and
+// Longsword share sword). Reuse original art for matching kits; only missing named
+// red variants are baked. Missing/unavailable variants keep the original correct weapon.
+const NATIVE_BODY={
+ 'ranged-bow':'light','ranged-crossbow':'light','ranged-staff':'light','ranged-wand':'light','ranged-knives':'light',
+ 'melee-dagger':'light','melee-axe':'heavy','melee-hammer':'heavy','melee-fan':'light','melee-whip':'light',
+ 'line-rapier':'light','line-halberd':'heavy','line-glaive':'heavy'
+};
+let outfitManifest=null,outfitAvailable=null;
+const outfitHas=family=>{if(!ART.list)return true;if(outfitManifest!==ART.list){outfitManifest=ART.list;outfitAvailable=new Set(ART.list)}return outfitAvailable.has('combat/'+family+'-front-red.png')&&outfitAvailable.has('combat/'+family+'-rear-red.png')};
+const identityOutfitFamily=(base,kit)=>{
+ if(!kit)return base;let chosen=base;
+ if(base==='directional'||base==='levy-sword')chosen=kit==='heavy'?'directional':kit==='robe'?'robe-sword':'levy-sword';
+ else if(base==='spear'||base==='levy-spear')chosen=kit==='heavy'?'spear':kit==='robe'?'robe-spear':'levy-spear';
+ else if(base==='ranged-staff'&&kit==='robe')chosen='robe-staff';
+ else if(NATIVE_BODY[base]&&NATIVE_BODY[base]!==kit)chosen=kit+'-'+base;
+ return outfitHas(chosen)?chosen:base
+};
+P.identityOutfitFamily=identityOutfitFamily;
 const atlasKey=u=>{
  if(u.type==='cav')return packKey('mounted-'+(['r3c','r4c'].includes(u.tid)?'lance':'sword'),u.a||0,u.team?'blue':'red');
  if(u.type==='arc'&&u.tid==='h2b')return packKey('ranged-sling',u.a||0,u.team?'blue':'red');
@@ -94,6 +121,61 @@ const identityHairShape=(tile,mask,shape,im,hair,rear)=>{
  }
  if(!over)g.drawImage(tile,0,0);return dest
 };
+// Reuse the canonical portrait fringe and accessories at the per-frame semantic head anchor.
+// A rear view never shows frontal face accessories; only the outer crest and head ornaments.
+const FRONT_HAIR=new Set(['short','messy','sidepart','curtain','fringe','swept','spiky','slick','hime','buzz','bald']);
+const HEAD_ORNAMENT=new Set(['circlet','crown','horns','demonhorns','halo','hood','hat','headband','hairpin']);
+const FACE_ORNAMENT=new Set(['glasses','monocle','eyepatch','blindfold','mask','earring']);
+const REAR_HEAD=new Set(['crown','horns','demonhorns','halo','hood','hat','headband','hairpin']);
+const identityHeadKey=(t,id,actor)=>'part/v2/'+(actor.sex==='f'?'f':'m')+'/'+t+'/'+id;
+const identityHeadParts=(L,actor,rear)=>{
+ const front=FRONT_HAIR.has(L.hf)?L.hf:null;
+ const keys={front:front&&front!=='bald'&&identityHeadKey('hf',front,actor),acc:!rear&&FACE_ORNAMENT.has(L.acc)&&identityHeadKey('acc',L.acc,actor),head:HEAD_ORNAMENT.has(L.head)&&(!rear||REAR_HEAD.has(L.head))&&identityHeadKey('head',L.head,actor)};
+ const result={front,keys};for(const k of Object.keys(keys))result[k+'Img']=keys[k]&&artImg(keys[k]);return result
+};
+const identityHeadFrames=(mask,W)=>{
+ const frames=[];for(let f=0;f<44;f++){const bx=f%4*96,by=Math.floor(f/4)*96;let minX=96,maxX=-1,minY=96,maxY=-1;
+  for(let y=0;y<96;y++)for(let x=0;x<96;x++){const i=((by+y)*W+bx+x)*4;if(mask[i+1]>100){minX=Math.min(minX,x);maxX=Math.max(maxX,x);minY=Math.min(minY,y);maxY=Math.max(maxY,y)}}
+  if(maxX<minX||maxY<minY)continue;const w=maxX-minX+1,h=maxY-minY+1;frames.push({bx,by,minX,maxX,minY,maxY,w,h,cx:bx+(minX+maxX)/2,cy:by+minY})
+ }return frames
+};
+const identityFringe=(tile,mask,parts,hair,skin,rear,frames)=>{
+ if(!parts.front||parts.front!=='bald'&&!parts.frontImg)return tile;
+ const g=tile.getContext('2d',{willReadFrequently:true}),W=tile.width,bald=parts.front==='bald';
+ // Turn just the old hair region into a shaded scalp; untouched eye/face, cloth, and weapons.
+ // On the rear the generic nape is a convincing base for a crest, and is only cleared for bald.
+ if(!rear||bald){const D=g.getImageData(0,0,W,tile.height),p=D.data,c=identityRGB(skin);
+  for(const a of frames)for(let y=a.minY;y<=a.maxY;y++)for(let x=a.minX;x<=a.maxX;x++){
+   const i=((a.by+y)*W+a.bx+x)*4,weight=mask[i+1]/255;if(!weight||!p[i+3])continue;
+   const nx=(x-(a.minX+a.maxX)/2)/(a.w/2),ny=(y-a.minY)/(a.h-1||1),shade=.75+.31*(1-Math.abs(nx+.2))+.13*(1-ny);
+   for(let j=0;j<3;j++)p[i+j]=p[i+j]*(1-weight)+Math.max(0,Math.min(255,c[j]*shade))*weight
+  }g.putImageData(D,0,0)
+ }
+ if(bald)return tile;
+ const im=partTone(parts.frontImg,hair,'hair');
+ for(const a of frames){const sc=a.w/255,top=a.cy-55*sc;g.save();g.beginPath();g.rect(a.bx+1,a.by+1,94,94);g.clip();if(rear){g.beginPath();g.rect(a.bx,a.cy-a.w*.35,96,a.h*.55+a.w*.35);g.clip()}
+  g.drawImage(im,a.cx-257*sc,top,512*sc,512*sc);g.restore()
+ }return tile
+};
+const identityHeadOrnaments=(tile,parts,rear,frames)=>{
+ if(!parts.accImg&&!parts.headImg)return tile;const g=tile.getContext('2d');
+ for(const a of frames){const sc=a.w/255,top=a.cy-55*sc;g.save();g.beginPath();g.rect(a.bx+1,a.by+1,94,94);g.clip();
+  // Eyes/lower face follow the actual canonical portrait alignment. The renderer is tiny;
+  // keep spectacles and patches front-only instead of drawing false eyes on the rear.
+  if(parts.accImg){
+   if(parts.keys.acc.endsWith('/earring')){const I=partInfo(parts.accImg),w=I.w*sc,h=I.h*sc;g.drawImage(parts.accImg,I.x,I.y,I.w,I.h,a.cx+(I.x-257)*sc-w*.3,top+I.y*sc+a.h*.11-h*.12,w*1.6,h*1.24)}
+   else g.drawImage(parts.accImg,a.cx-257*sc,top+a.h*.11,512*sc,512*sc)
+  }
+  if(parts.headImg){
+   if(rear&&parts.keys.head.endsWith('/hood')){
+    // The front hood has an open face; its rear is a continuous cloth panel.
+    // Draw the portrait crown, and use its cloth palette for the closed back, not a second face opening.
+    g.save();g.beginPath();g.rect(a.bx,a.cy-a.w*.6,96,a.h*.85+a.w*.6);g.clip();g.drawImage(parts.headImg,a.cx-257*sc,top,512*sc,512*sc);g.restore();
+    const grad=g.createLinearGradient(a.cx-a.w*.45,a.cy,a.cx+a.w*.45,a.cy+a.h);grad.addColorStop(0,'#a17a63');grad.addColorStop(.4,'#79503e');grad.addColorStop(1,'#48292b');g.fillStyle=grad;g.beginPath();g.moveTo(a.cx,a.cy-a.w*.07);g.quadraticCurveTo(a.cx-a.w*.46,a.cy+a.h*.17,a.cx-a.w*.40,a.cy+a.h*.85);g.quadraticCurveTo(a.cx,a.cy+a.h*1.03,a.cx+a.w*.40,a.cy+a.h*.85);g.quadraticCurveTo(a.cx+a.w*.46,a.cy+a.h*.17,a.cx,a.cy-a.w*.07);g.fill();
+   }else g.drawImage(parts.headImg,a.cx-257*sc,top,512*sc,512*sc)
+  }g.restore()
+ }return tile
+};
 // Restrained stature/width proof from the existing body editor's actual fields. Scaling is
 // renderer-only around the established ground anchor. It does not change hitboxes or simulation.
 const identityBody=actor=>{
@@ -109,7 +191,7 @@ const identityAtlas=(k,actor,baseImage,teamColor)=>{
  const L=actor.look;if(!identityHex(L.skin)||!identityHex(L.hair))return baseImage;
  const cloth=identityHex(L.fitc)?L.fitc:identityHex(S.facs[actor.fac]?.color)?S.facs[actor.fac].color:identityHex(teamColor)?teamColor:'#8a3345';
  const hair=actor.age>58&&!L.ageless?mix(L.hair,'#d9d9de',clamp((actor.age-58)/24,0,.85)):L.hair;
- const shape=identityShape(L),shapeKey=identityShapeKey(shape,actor),shapeImg=shapeKey&&artImg(shapeKey),key=[source,L.skin,hair,cloth,shapeImg?shapeKey:'base'].join(':');
+ const rear=source.includes('-rear-'),parts=identityHeadParts(L,actor,rear),shape=parts.front==='bald'?null:identityShape(L),shapeKey=identityShapeKey(shape,actor),shapeImg=shapeKey&&artImg(shapeKey),key=[source,L.skin,hair,cloth,shapeImg?shapeKey:'base',parts.front==='bald'?'bald':parts.frontImg?parts.keys.front:'base',parts.accImg?parts.keys.acc:'none',parts.headImg?parts.keys.head:'none'].join(':');
  if(identityCache.has(key)){const hit=identityCache.get(key);identityCache.delete(key);identityCache.set(key,hit);P.identityStats.hits++;return hit}
  const img=get(source),mask=get(maskKey);if(!img||!mask||img.width!==mask.width||img.height!==mask.height)return baseImage;
  // A bounded LRU plus a creation rate limit prevents large battles from rebuilding many atlases per frame.
@@ -122,7 +204,7 @@ const identityAtlas=(k,actor,baseImage,teamColor)=>{
    const sum=weights[0]+weights[1]+weights[2];if(sum<=0)continue;const div=Math.max(1,sum);
    for(let j=0;j<3;j++){let v=p[i+j]*(1-Math.min(1,sum));for(let a=0;a<3;a++)v+=Math.min(255,targets[a][j]*Math.max(0,lum/refs[a]))*weights[a]/div;p[i+j]=v}
   }
-  ctx.putImageData(pixels,0,0);const finalTile=identityHairShape(tile,m,shape,shapeImg,hair,source.includes('-rear-'));identityCache.set(key,finalTile);P.identityStats.builds++;if(shapeImg)P.identityStats.shapeBuilds=(P.identityStats.shapeBuilds||0)+1;
+  ctx.putImageData(pixels,0,0);const headFrames=identityHeadFrames(m,tile.width),fringeTile=identityFringe(tile,m,parts,hair,L.skin,rear,headFrames),backTile=identityHairShape(fringeTile,m,shape,shapeImg,hair,rear),finalTile=identityHeadOrnaments(backTile,parts,rear,headFrames);if(parts.front==='bald'||parts.frontImg)P.identityStats.frontBuilds=(P.identityStats.frontBuilds||0)+1;if(parts.accImg||parts.headImg)P.identityStats.ornamentBuilds=(P.identityStats.ornamentBuilds||0)+1;identityCache.set(key,finalTile);P.identityStats.builds++;if(shapeImg)P.identityStats.shapeBuilds=(P.identityStats.shapeBuilds||0)+1;
   if(identityCache.size>identityMax){const old=identityCache.keys().next().value;identityCache.delete(old);P.identityStats.evictions++}return finalTile
  }catch{return baseImage}
 };
@@ -138,13 +220,43 @@ const fallback=(c,u)=>{
  else c.rect(u.x-u.r*.8,u.y-u.r*.8,u.r*1.6,u.r*1.6);
  c.fill();c.stroke();c.restore()
 };
+// Generic troop cloth follows actual side/banner colours, never the named hero identity route.
+// A side may recruit mixed culture IDs, so the battle spec is authoritative (as for squad badges).
+const troopTintCache=new Map(),troopTintMax=24;let troopTintBattle=null,troopTintLast=-Infinity,troopTintColorKey='',troopTintColors=[null,null];
+P.troopTintStats={builds:0,hits:0,deferred:0,capped:0};
+const troopTintHex=h=>/^#[0-9a-f]{6}$/i.test(h||''),troopTintRGB=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function clearTroopTint(){troopTintCache.clear();troopTintBattle=null;troopTintLast=-Infinity;troopTintColorKey='';troopTintColors=[null,null];P.troopTintStats={builds:0,hits:0,deferred:0,capped:0}}
+function troopTintColor(team){const key=BT.spec.A.color+':'+BT.spec.B.color;if(key!==troopTintColorKey){troopTintColorKey=key;const a=troopTintHex(BT.spec.A.color)?BT.spec.A.color:'#3fb8ae',b=troopTintHex(BT.spec.B.color)?BT.spec.B.color:'#d9503e',A=troopTintRGB(a),B=troopTintRGB(b);troopTintColors=Math.hypot(A[0]-B[0],A[1]-B[1],A[2]-B[2])<40?[null,null]:[a.toLowerCase(),b.toLowerCase()]}return troopTintColors[team?1:0]}
+const troopMaskKey=k=>{const reuse=k.endsWith('-red')&&!k.startsWith('mounted-')&&!k.startsWith('ranged-sling-');return{key:reuse?'identity-'+k.slice(0,-4):'cloth-'+k,channel:reuse?2:0}};
+function troopClothAtlas(k,img,color){
+ if(!k||!img||!color)return img;
+ if(troopTintBattle!==BT.spec){clearTroopTint();troopTintBattle=BT.spec}
+ const cacheKey=k+':'+color,ready=troopTintCache.get(cacheKey);if(ready){P.troopTintStats.hits++;return ready}
+ // Do not thrash/evict live atlases during a battle; an unusually diverse late-facing kit retains its native red/blue fallback.
+ if(troopTintCache.size>=troopTintMax){P.troopTintStats.capped++;return img}
+ const mkey=troopMaskKey(k),mask=get(mkey.key);if(!mask||mask.width!==img.width||mask.height!==img.height)return img;
+ const now=performance.now();if(now-troopTintLast<32){P.troopTintStats.deferred++;return img}troopTintLast=now;
+ try{const tile=document.createElement('canvas'),mc=document.createElement('canvas');tile.width=mc.width=img.width;tile.height=mc.height=img.height;
+  const ctx=tile.getContext('2d',{willReadFrequently:true}),mctx=mc.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0);mctx.drawImage(mask,0,0);
+  const data=ctx.getImageData(0,0,tile.width,tile.height),p=data.data,m=mctx.getImageData(0,0,tile.width,tile.height).data,t=troopTintRGB(color),l=t[0]*.2126+t[1]*.7152+t[2]*.0722;
+  const ref=Math.max(1,l),baseLum=clamp(l,65,155),ratio=baseLum/69;
+  for(let i=0;i<p.length;i+=4){if(!p[i+3])continue;const w=m[i+mkey.channel]/255;if(w<.09)continue;const lum=p[i]*.2126+p[i+1]*.7152+p[i+2]*.0722,lit=Math.min(235,lum*ratio)/ref;
+   p[i]=p[i]*(1-w)+Math.min(255,t[0]*lit)*w;p[i+1]=p[i+1]*(1-w)+Math.min(255,t[1]*lit)*w;p[i+2]=p[i+2]*(1-w)+Math.min(255,t[2]*lit)*w;
+  }
+  ctx.putImageData(data,0,0);troopTintCache.set(cacheKey,tile);P.troopTintStats.builds++;return tile
+ }catch{return img}
+}
+P.troopTintInfo=()=>({size:troopTintCache.size,max:troopTintMax,...P.troopTintStats});
+// Read-only test inspection of the exact cache routed by the real renderer.
+P.troopTintLookup=(k,color)=>troopTintCache.get(k+':'+String(color).toLowerCase())||null;
+P.troopMaskKey=troopMaskKey;
 // Exact registered field creature IDs. Reuse shared gate art for compatible skeletal silhouettes.
 const fieldBeast={m1:['grunt',28,10,1],m2:['field-hound',31,16,1],m3:['fast',28,13,1.15],m4:['field-wraith',31,9,1],m5:['brute',39,8,1.18],sh:['field-shade',31,10,1]};
 // Public read-only visual routing audit for every registered troop type; used by soldier() below.
-P.fieldAsset=u=>{const creature=fieldBeast[u.tid];return creature?creature[0]+'-'+direction(u.a||0):atlasKey(u)};
+P.fieldAsset=u=>{const creature=fieldBeast[u.tid],k=creature?creature[0]+'-'+direction(u.a||0):atlasKey(u);if(!u.hero||!u.id||!k)return k;const kit=identityOutfitKit(S.chars[u.id]),m=k.match(/^(.*)-(front|rear)-(red|blue)$/);return kit&&m?packKey(identityOutfitFamily(m[1],kit),u.a||0,'red'):k};
 const soldier=(c,u)=>{
  if(u.st===3)return;
- const monster=fieldBeast[u.tid],action=u.swing>0?'attack':u.mv?'walk':'idle',k=P.fieldAsset(u),raw=k&&get(k),im=u.hero&&u.id?identityAtlas(k,S.chars[u.id],raw,u.team?BT.spec.B.color:BT.spec.A.color):raw;
+ const monster=fieldBeast[u.tid],action=u.swing>0?'attack':u.mv?'walk':'idle',k=P.fieldAsset(u),raw=k&&get(k),im=u.hero&&u.id?identityAtlas(k,S.chars[u.id],raw,u.team?BT.spec.B.color:BT.spec.A.color):!u.hero&&!monster&&u.tid?troopClothAtlas(k,raw,troopTintColor(u.team)):raw;
  if(!im){P.stats.fallback++;fallback(c,u);return}
  P.stats.illustrated++;const count=monster?(action==='idle'?8:12):clip[action],frame=(monster?gruntOffset[action]:baseOffset[action])+frameIndex(action,BT.t*(monster?monster[2]/14:u.type==='cav'&&u.cg>.5?1.4:1),u.swing,u.idx,count),size=monster?monster[1]:u.type==='cav'?39:u.hero?34:25,flip=Math.cos(u.a)<0;
  shadow(c,u,size);if(monster){c.save();c.strokeStyle=u.team?(BT.spec.B.color||'#d9503e'):(BT.spec.A.color||'#3fb8ae');c.globalAlpha=.55;c.lineWidth=.85;c.beginPath();c.ellipse(u.x,u.y,size*.16,size*.05,0,0,Math.PI*2);c.stroke();c.restore()}c.save();try{c.globalAlpha=u.st===2?.35:1;if(u.flash>0&&META.set.flash!==0)c.filter='brightness(1.5)';else if(monster&&monster[3]!==1)c.filter='saturate(.45) brightness('+monster[3]+')';drawFrame(c,im,frame,u.x,u.y,size,flip,C,u.hero&&u.id?identityBody(S.chars[u.id]):null)}finally{c.restore()}
@@ -192,7 +304,7 @@ btOpen=function(spec){
  catch(e){restore();throw e}
 };
 function restore(){
- if(!P.session)return;const p=P.prev;P.active=P.session=false;P.cam=null;BT.no3d=p.no3d;BT.cam=p.cam;btPoint=p.point
+ if(!P.session)return;clearTroopTint();const p=P.prev;P.active=P.session=false;P.cam=null;BT.no3d=p.no3d;BT.cam=p.cam;btPoint=p.point
 }
 btClose=function(){if(!P.session)return base.close();restore();return base.close()};
 // An accepted single-combat offer leaves the field directly (without btClose).
@@ -216,7 +328,7 @@ P.gateFloor=g=>{
 P.gateHero=(g,hero,t)=>{
  if(!P.enabled())return false;
  const name=SV.w?.name,ranged={'War Bow':'bow',Crossbow:'crossbow',Staff:'staff',Wand:'wand','Throwing Knives':'knives'}[name],melee={'Twin Daggers':'dagger','War Hammer':'hammer',Greataxe:'axe','Iron Fan':'fan','Chain Whip':'whip'}[name],line={Rapier:'rapier',Halberd:'halberd',Glaive:'glaive'}[name];if(!ranged&&!melee&&!line&&!['Saber','Longsword','Spear'].includes(name))return false;
- const w=name==='Spear'?'spear':'sword',arm=itemBase(S.p.eq.a),low=!arm||['Gambeson','Leathers','Hide Armour','Pilgrim Coat','Duelling Coat','Shadow Wrap'].includes(arm),family=ranged?'ranged-'+ranged:melee?'melee-'+melee:line?'line-'+line:low?'levy-'+w:w==='sword'?'directional':'spear';
+ const w=name==='Spear'?'spear':'sword',kit=identityOutfitKit(me()),baseFamily=ranged?'ranged-'+ranged:melee?'melee-'+melee:line?'line-'+line:w==='sword'?'directional':'spear',family=identityOutfitFamily(baseFamily,kit);
  // Actual player equipment family; ranged action follows the native freshly emitted projectile, never creates one.
  let fx=null,shot=null;
  if(ranged){for(let i=SV.SH.length-1;i>=0;i--){const sh=SV.SH[i];if(sh.life>1.10&&sh.life<=1.4&&sh.col===(SV.w.kind==='shot'?'#e8dcc0':'#b79cff')&&Math.hypot(sh.x-hero.x,sh.y-hero.y)<190){shot=sh;break}}}
@@ -238,7 +350,7 @@ P.gatePal=(g,pal,lead,t)=>{
  palMotion.set(pal,prev);
  const elapsed=t-(pal.visualAttackAt??-100),attack=elapsed>=0&&elapsed<.32,action=attack?'attack':prev.moving?'walk':'idle',a=attack?pal.visualAttackAngle:prev.a;
  // Companion native role remains ranged: bow for shot, staff for blast, wand for ward.
- const family=pal.kind==='blast'?'ranged-staff':pal.kind==='ward'?'ranged-wand':'ranged-bow',k=packKey(family,a,'red'),im=identityAtlas(k,S.chars[pal.id],get(k));if(!im)return false;
+ const baseFamily=pal.kind==='blast'?'ranged-staff':pal.kind==='ward'?'ranged-wand':'ranged-bow',family=identityOutfitFamily(baseFamily,identityOutfitKit(S.chars[pal.id])),k=packKey(family,a,'red'),im=identityAtlas(k,S.chars[pal.id],get(k));if(!im)return false;
  try{const n=baseOffset[action]+frameIndex(action,t,attack?.32-elapsed:0,0,clip[action]),size=72;shadow(g,pal,size);drawFrame(g,im,n,pal.x,pal.y,size,Math.cos(a)<0,C,identityBody(S.chars[pal.id]));P.palStats[action]++;return true}catch{return false}
 };
 // Shared 96px packed gate-enemy atlases; visual size is separate from unchanged collision radius.
@@ -266,8 +378,8 @@ P.gateDuel=(g,e,hero,t)=>{
  if(!P.enabled()||!SV.duel||!e.duel)return false;
  const u=SV.duel.spec?.B?.heroes?.[0],actor=u?.id&&S.chars[u.id];if(!actor?.look)return false;
  const a=Math.atan2(hero.y-e.y,hero.x-e.x),name=itemBase(actor.eq?.w);
- const family=({'Saber':'directional','Longsword':'directional','Spear':'spear','Twin Daggers':'melee-dagger','War Hammer':'melee-hammer','Greataxe':'melee-axe','Iron Fan':'melee-fan','Chain Whip':'melee-whip','Rapier':'line-rapier','Halberd':'line-halberd','Glaive':'line-glaive','War Bow':'ranged-bow','Crossbow':'ranged-crossbow','Staff':'ranged-staff','Wand':'ranged-wand','Throwing Knives':'ranged-knives'})[name]||(u.type==='arc'?'ranged-bow':u.type==='mag'?'ranged-staff':'directional');
- const key=packKey(family,a,'red'),im=identityAtlas(key,actor,get(key));if(!im)return false;
+ const baseFamily=({'Saber':'directional','Longsword':'directional','Spear':'spear','Twin Daggers':'melee-dagger','War Hammer':'melee-hammer','Greataxe':'melee-axe','Iron Fan':'melee-fan','Chain Whip':'melee-whip','Rapier':'line-rapier','Halberd':'line-halberd','Glaive':'line-glaive','War Bow':'ranged-bow','Crossbow':'ranged-crossbow','Staff':'ranged-staff','Wand':'ranged-wand','Throwing Knives':'ranged-knives'})[name]||(u.type==='arc'?'ranged-bow':u.type==='mag'?'ranged-staff':'directional');
+ const family=identityOutfitFamily(baseFamily,identityOutfitKit(actor)),key=packKey(family,a,'red'),im=identityAtlas(key,actor,get(key));if(!im)return false;
  try{const attack=e.oa>t,n=attack?28+Math.floor(clamp(1-(e.oa-t)/1.2,0,.999)*16):12+Math.floor((t*12)%16),size=90;
   shadow(g,e,size);g.save();try{if(e.fl>0&&META.set.flash!==0)g.filter='brightness(1.7)';drawFrame(g,im,n,e.x,e.y,size,Math.cos(a)<0,C,identityBody(actor))}finally{g.restore()}
   g.strokeStyle='#f3d98a';g.lineWidth=2.5;g.beginPath();g.arc(e.x,e.y,e.r+5,0,7);g.stroke();g.fillStyle='#000a';g.fillRect(e.x-e.r,e.y-e.r-10,e.r*2,5);g.fillStyle='#e0564b';g.fillRect(e.x-e.r,e.y-e.r-10,e.r*2*clamp(e.hp/e.mhp,0,1),5);

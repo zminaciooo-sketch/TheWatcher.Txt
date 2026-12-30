@@ -1,0 +1,243 @@
+{
+  "fixture": {
+    "actors": 202,
+    "colors": [
+      "#d9a441",
+      "#9a7fc0"
+    ],
+    "cultures": [
+      "crown",
+      "red",
+      "ashen"
+    ]
+  },
+  "warm": {
+    "unchanged": true,
+    "cache": {
+      "size": 10,
+      "max": 24,
+      "builds": 10,
+      "hits": 18090,
+      "deferred": 1120,
+      "capped": 0
+    },
+    "stats": {
+      "illustrated": 202,
+      "fallback": 0,
+      "culled": 0
+    },
+    "p95": 8.899999999441206
+  },
+  "pixel": [
+    {
+      "team": 0,
+      "key": "levy-sword-rear-red",
+      "color": "#d9a441",
+      "changed": 36113,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        201,
+        150,
+        64
+      ],
+      "strongCloth": 16974
+    },
+    {
+      "team": 0,
+      "key": "levy-spear-rear-red",
+      "color": "#d9a441",
+      "changed": 34875,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        199,
+        149,
+        63
+      ],
+      "strongCloth": 15951
+    },
+    {
+      "team": 0,
+      "key": "mounted-lance-rear-red",
+      "color": "#d9a441",
+      "changed": 7062,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        181,
+        134,
+        59
+      ],
+      "strongCloth": 1994
+    },
+    {
+      "team": 0,
+      "key": "ranged-bow-rear-red",
+      "color": "#d9a441",
+      "changed": 33811,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        202,
+        151,
+        64
+      ],
+      "strongCloth": 16280
+    },
+    {
+      "team": 0,
+      "key": "ranged-staff-rear-red",
+      "color": "#d9a441",
+      "changed": 33938,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        201,
+        150,
+        64
+      ],
+      "strongCloth": 14600
+    },
+    {
+      "team": 1,
+      "key": "mounted-lance-front-blue",
+      "color": "#9a7fc0",
+      "changed": 6722,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        112,
+        98,
+        146
+      ],
+      "strongCloth": 1286
+    },
+    {
+      "team": 1,
+      "key": "levy-sword-front-blue",
+      "color": "#9a7fc0",
+      "changed": 14847,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        150,
+        130,
+        195
+      ],
+      "strongCloth": 2858
+    },
+    {
+      "team": 1,
+      "key": "ranged-staff-front-blue",
+      "color": "#9a7fc0",
+      "changed": 20861,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        150,
+        129,
+        194
+      ],
+      "strongCloth": 3143
+    },
+    {
+      "team": 1,
+      "key": "levy-spear-front-blue",
+      "color": "#9a7fc0",
+      "changed": 20160,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        148,
+        128,
+        192
+      ],
+      "strongCloth": 3309
+    },
+    {
+      "team": 1,
+      "key": "ranged-bow-front-blue",
+      "color": "#9a7fc0",
+      "changed": 19276,
+      "unmaskedChanged": 0,
+      "alphaChanged": 0,
+      "mean": [
+        151,
+        130,
+        195
+      ],
+      "strongCloth": 3687
+    }
+  ],
+  "perf": {
+    "untouched": true,
+    "tinted": {
+      "median": 1.6000000005587935,
+      "p95": 4.2999999998137355
+    },
+    "native": {
+      "median": 1.400000000372529,
+      "p95": 2.2000000001862645
+    },
+    "before": {
+      "size": 10,
+      "max": 24,
+      "builds": 10,
+      "hits": 18090,
+      "deferred": 1120,
+      "capped": 0
+    },
+    "after": {
+      "size": 10,
+      "max": 24,
+      "builds": 10,
+      "hits": 30290,
+      "deferred": 1120,
+      "capped": 0
+    },
+    "sameColorHitsUnchanged": true
+  },
+  "combat": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 202,
+      "fallback": 0,
+      "culled": 0
+    },
+    "cache": {
+      "size": 10,
+      "max": 24,
+      "builds": 10,
+      "hits": 46290,
+      "deferred": 1120,
+      "capped": 0
+    }
+  },
+  "cap": {
+    "info": {
+      "size": 24,
+      "max": 24,
+      "builds": 24,
+      "hits": 74888,
+      "deferred": 1988,
+      "capped": 18520
+    },
+    "unchanged": true,
+    "cleared": true
+  },
+  "requests": [
+    "identity-levy-sword-front.png",
+    "identity-levy-sword-rear.png",
+    "cloth-levy-spear-front-blue.png",
+    "cloth-ranged-staff-front-blue.png",
+    "cloth-ranged-bow-front-blue.png",
+    "cloth-mounted-lance-front-blue.png",
+    "cloth-levy-sword-front-blue.png",
+    "identity-levy-spear-rear.png",
+    "cloth-mounted-lance-rear-red.png",
+    "identity-ranged-bow-rear.png",
+    "identity-ranged-staff-rear.png"
+  ],
+  "errors": []
+}

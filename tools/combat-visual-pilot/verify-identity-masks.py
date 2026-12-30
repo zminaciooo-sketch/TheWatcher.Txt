@@ -3,7 +3,8 @@ from pathlib import Path
 from PIL import Image,ImageDraw
 import numpy as np,json
 P=Path(__file__).parent;ART=P.parent.parent/'www/art/combat'
-files=sorted(ART.glob('identity-*.png'));assert len(files)==34
+# The original palette proof covers 17 families; the separately verified robe kit has its own QA.
+files=sorted(f for f in ART.glob('identity-*.png') if not f.name.startswith(('identity-robe-','identity-heavy-','identity-light-')));assert len(files)==34
 summary={}
 for f in files:
  mask=np.array(Image.open(f).convert('RGB'));source=np.array(Image.open(ART/(f.stem.removeprefix('identity-')+'-red.png')).convert('RGBA'));assert mask.shape==(1056,384,3) and source.shape==(1056,384,4)

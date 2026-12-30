@@ -1,0 +1,55 @@
+{
+  "atlases": 6,
+  "poses": 264,
+  "masks": 6,
+  "coverage": {
+    "robe-sword-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        39,
+        124,
+        723
+      ]
+    },
+    "robe-sword-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        166,
+        918
+      ]
+    },
+    "robe-spear-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        745
+      ]
+    },
+    "robe-spear-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        900
+      ]
+    },
+    "robe-staff-front-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        40,
+        126,
+        732
+      ]
+    },
+    "robe-staff-rear-red.png": {
+      "frames": 44,
+      "minimum_skin_hair_cloth_pixels": [
+        14,
+        169,
+        871
+      ]
+    }
+  }
+}

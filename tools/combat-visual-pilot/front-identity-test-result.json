@@ -1,0 +1,881 @@
+{
+  "fixture": {
+    "hero": {
+      "id": "c105",
+      "name": "Petra Han",
+      "sex": "f"
+    },
+    "companion": {
+      "id": "c6",
+      "name": "Aldric Vael",
+      "sex": "m"
+    },
+    "native": [
+      {
+        "id": "c6",
+        "kind": "shot"
+      }
+    ]
+  },
+  "styles": [
+    {
+      "view": "front",
+      "cache": {
+        "size": 3,
+        "hits": 17,
+        "builds": 3,
+        "evictions": 0,
+        "frontBuilds": 3
+      },
+      "shape": "bald",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 5,
+        "hits": 27,
+        "builds": 5,
+        "evictions": 0,
+        "frontBuilds": 4
+      },
+      "shape": "buzz",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 5,
+        "hits": 39,
+        "builds": 5,
+        "evictions": 0,
+        "frontBuilds": 4
+      },
+      "shape": "short",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 6,
+        "hits": 50,
+        "builds": 6,
+        "evictions": 0,
+        "frontBuilds": 5
+      },
+      "shape": "slick",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 7,
+        "hits": 61,
+        "builds": 7,
+        "evictions": 0,
+        "frontBuilds": 6
+      },
+      "shape": "curtain",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 8,
+        "hits": 72,
+        "builds": 8,
+        "evictions": 0,
+        "frontBuilds": 7
+      },
+      "shape": "fringe",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 9,
+        "hits": 83,
+        "builds": 9,
+        "evictions": 0,
+        "frontBuilds": 8
+      },
+      "shape": "messy",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 10,
+        "hits": 94,
+        "builds": 10,
+        "evictions": 0,
+        "frontBuilds": 9
+      },
+      "shape": "sidepart",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 11,
+        "hits": 105,
+        "builds": 11,
+        "evictions": 0,
+        "frontBuilds": 10
+      },
+      "shape": "swept",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 12,
+        "hits": 116,
+        "builds": 12,
+        "evictions": 0,
+        "frontBuilds": 11
+      },
+      "shape": "spiky",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "front",
+      "cache": {
+        "size": 13,
+        "hits": 127,
+        "builds": 13,
+        "evictions": 0,
+        "frontBuilds": 12
+      },
+      "shape": "hime",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 14,
+        "hits": 137,
+        "builds": 14,
+        "evictions": 0,
+        "frontBuilds": 13
+      },
+      "shape": "bald",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 15,
+        "hits": 148,
+        "builds": 15,
+        "evictions": 0,
+        "frontBuilds": 14
+      },
+      "shape": "buzz",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 16,
+        "hits": 159,
+        "builds": 16,
+        "evictions": 0,
+        "frontBuilds": 15
+      },
+      "shape": "short",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 17,
+        "hits": 170,
+        "builds": 17,
+        "evictions": 0,
+        "frontBuilds": 16
+      },
+      "shape": "slick",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 18,
+        "hits": 181,
+        "builds": 18,
+        "evictions": 0,
+        "frontBuilds": 17
+      },
+      "shape": "curtain",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 19,
+        "hits": 192,
+        "builds": 19,
+        "evictions": 0,
+        "frontBuilds": 18
+      },
+      "shape": "fringe",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 203,
+        "builds": 20,
+        "evictions": 0,
+        "frontBuilds": 19
+      },
+      "shape": "messy",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 214,
+        "builds": 21,
+        "evictions": 1,
+        "frontBuilds": 20
+      },
+      "shape": "sidepart",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 225,
+        "builds": 22,
+        "evictions": 2,
+        "frontBuilds": 21
+      },
+      "shape": "swept",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 236,
+        "builds": 23,
+        "evictions": 3,
+        "frontBuilds": 22
+      },
+      "shape": "spiky",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    },
+    {
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 247,
+        "builds": 24,
+        "evictions": 4,
+        "frontBuilds": 23
+      },
+      "shape": "hime",
+      "body": {
+        "x": 0.9322,
+        "y": 0.9944
+      }
+    }
+  ],
+  "ornaments": [
+    {
+      "field": "acc",
+      "value": "none",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 258,
+        "builds": 25,
+        "evictions": 5,
+        "frontBuilds": 24
+      }
+    },
+    {
+      "field": "acc",
+      "value": "glasses",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 269,
+        "builds": 26,
+        "evictions": 6,
+        "frontBuilds": 25,
+        "ornamentBuilds": 1
+      }
+    },
+    {
+      "field": "acc",
+      "value": "eyepatch",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 280,
+        "builds": 27,
+        "evictions": 7,
+        "frontBuilds": 26,
+        "ornamentBuilds": 2
+      }
+    },
+    {
+      "field": "acc",
+      "value": "blindfold",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 291,
+        "builds": 28,
+        "evictions": 8,
+        "frontBuilds": 27,
+        "ornamentBuilds": 3
+      }
+    },
+    {
+      "field": "acc",
+      "value": "mask",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 302,
+        "builds": 29,
+        "evictions": 9,
+        "frontBuilds": 28,
+        "ornamentBuilds": 4
+      }
+    },
+    {
+      "field": "acc",
+      "value": "earring",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 313,
+        "builds": 30,
+        "evictions": 10,
+        "frontBuilds": 29,
+        "ornamentBuilds": 5
+      }
+    },
+    {
+      "field": "acc",
+      "value": "monocle",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 324,
+        "builds": 31,
+        "evictions": 11,
+        "frontBuilds": 30,
+        "ornamentBuilds": 6
+      }
+    },
+    {
+      "field": "head",
+      "value": "none",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 336,
+        "builds": 31,
+        "evictions": 11,
+        "frontBuilds": 30,
+        "ornamentBuilds": 6
+      }
+    },
+    {
+      "field": "head",
+      "value": "circlet",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 347,
+        "builds": 32,
+        "evictions": 12,
+        "frontBuilds": 31,
+        "ornamentBuilds": 7
+      }
+    },
+    {
+      "field": "head",
+      "value": "crown",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 358,
+        "builds": 33,
+        "evictions": 13,
+        "frontBuilds": 32,
+        "ornamentBuilds": 8
+      }
+    },
+    {
+      "field": "head",
+      "value": "horns",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 369,
+        "builds": 34,
+        "evictions": 14,
+        "frontBuilds": 33,
+        "ornamentBuilds": 9
+      }
+    },
+    {
+      "field": "head",
+      "value": "demonhorns",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 380,
+        "builds": 35,
+        "evictions": 15,
+        "frontBuilds": 34,
+        "ornamentBuilds": 10
+      }
+    },
+    {
+      "field": "head",
+      "value": "halo",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 391,
+        "builds": 36,
+        "evictions": 16,
+        "frontBuilds": 35,
+        "ornamentBuilds": 11
+      }
+    },
+    {
+      "field": "head",
+      "value": "hood",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 402,
+        "builds": 37,
+        "evictions": 17,
+        "frontBuilds": 36,
+        "ornamentBuilds": 12
+      }
+    },
+    {
+      "field": "head",
+      "value": "hat",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 413,
+        "builds": 38,
+        "evictions": 18,
+        "frontBuilds": 37,
+        "ornamentBuilds": 13
+      }
+    },
+    {
+      "field": "head",
+      "value": "headband",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 424,
+        "builds": 39,
+        "evictions": 19,
+        "frontBuilds": 38,
+        "ornamentBuilds": 14
+      }
+    },
+    {
+      "field": "head",
+      "value": "hairpin",
+      "view": "front",
+      "cache": {
+        "size": 20,
+        "hits": 435,
+        "builds": 40,
+        "evictions": 20,
+        "frontBuilds": 39,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "none",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 446,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "glasses",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 458,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "eyepatch",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 470,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "blindfold",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 482,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "mask",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 494,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "earring",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 506,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "acc",
+      "value": "monocle",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 518,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "head",
+      "value": "none",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 530,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "head",
+      "value": "circlet",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 542,
+        "builds": 41,
+        "evictions": 21,
+        "frontBuilds": 40,
+        "ornamentBuilds": 15
+      }
+    },
+    {
+      "field": "head",
+      "value": "crown",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 553,
+        "builds": 42,
+        "evictions": 22,
+        "frontBuilds": 41,
+        "ornamentBuilds": 16
+      }
+    },
+    {
+      "field": "head",
+      "value": "horns",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 564,
+        "builds": 43,
+        "evictions": 23,
+        "frontBuilds": 42,
+        "ornamentBuilds": 17
+      }
+    },
+    {
+      "field": "head",
+      "value": "demonhorns",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 575,
+        "builds": 44,
+        "evictions": 24,
+        "frontBuilds": 43,
+        "ornamentBuilds": 18
+      }
+    },
+    {
+      "field": "head",
+      "value": "halo",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 586,
+        "builds": 45,
+        "evictions": 25,
+        "frontBuilds": 44,
+        "ornamentBuilds": 19
+      }
+    },
+    {
+      "field": "head",
+      "value": "hood",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 597,
+        "builds": 46,
+        "evictions": 26,
+        "frontBuilds": 45,
+        "ornamentBuilds": 20
+      }
+    },
+    {
+      "field": "head",
+      "value": "hat",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 608,
+        "builds": 47,
+        "evictions": 27,
+        "frontBuilds": 46,
+        "ornamentBuilds": 21
+      }
+    },
+    {
+      "field": "head",
+      "value": "headband",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 619,
+        "builds": 48,
+        "evictions": 28,
+        "frontBuilds": 47,
+        "ornamentBuilds": 22
+      }
+    },
+    {
+      "field": "head",
+      "value": "hairpin",
+      "view": "rear",
+      "cache": {
+        "size": 20,
+        "hits": 630,
+        "builds": 49,
+        "evictions": 29,
+        "frontBuilds": 48,
+        "ornamentBuilds": 23
+      }
+    }
+  ],
+  "companion": [
+    {
+      "hf": "slick",
+      "head": "none",
+      "acc": "none",
+      "cache": {
+        "size": 20,
+        "hits": 640,
+        "builds": 51,
+        "evictions": 31,
+        "frontBuilds": 49,
+        "ornamentBuilds": 23
+      }
+    },
+    {
+      "hf": "hime",
+      "head": "halo",
+      "acc": "mask",
+      "cache": {
+        "size": 20,
+        "hits": 651,
+        "builds": 52,
+        "evictions": 32,
+        "frontBuilds": 50,
+        "ornamentBuilds": 24
+      }
+    },
+    {
+      "hf": "spiky",
+      "head": "horns",
+      "acc": "eyepatch",
+      "cache": {
+        "size": 20,
+        "hits": 662,
+        "builds": 53,
+        "evictions": 33,
+        "frontBuilds": 51,
+        "ornamentBuilds": 25
+      }
+    }
+  ],
+  "state": {
+    "unchanged": true,
+    "cache": {
+      "size": 20,
+      "hits": 678,
+      "builds": 53,
+      "evictions": 33,
+      "frontBuilds": 51,
+      "ornamentBuilds": 25
+    }
+  },
+  "requests": [
+    "part/v2/f/hf/messy.png",
+    "part/v2/f/hf/swept.png",
+    "part/v2/f/acc/earring.png",
+    "part/v2/f/head/circlet.png",
+    "part/v2/f/hf/short.png",
+    "part/v2/m/hf/short.png",
+    "part/v2/f/hf/buzz.png",
+    "part/v2/f/hf/slick.png",
+    "part/v2/f/hf/curtain.png",
+    "part/v2/f/hf/fringe.png",
+    "part/v2/f/hf/sidepart.png",
+    "part/v2/f/hf/spiky.png",
+    "part/v2/f/hf/hime.png",
+    "part/v2/f/acc/glasses.png",
+    "part/v2/f/acc/eyepatch.png",
+    "part/v2/f/acc/blindfold.png",
+    "part/v2/f/acc/mask.png",
+    "part/v2/f/acc/monocle.png",
+    "part/v2/f/head/crown.png",
+    "part/v2/f/head/horns.png",
+    "part/v2/f/head/demonhorns.png",
+    "part/v2/f/head/halo.png",
+    "part/v2/f/head/hood.png",
+    "part/v2/f/head/hat.png",
+    "part/v2/f/head/headband.png",
+    "part/v2/f/head/hairpin.png",
+    "part/v2/m/hf/slick.png",
+    "part/v2/m/hf/hime.png",
+    "part/v2/m/head/halo.png",
+    "part/v2/m/hf/spiky.png",
+    "part/v2/m/head/horns.png"
+  ],
+  "errors": []
+}

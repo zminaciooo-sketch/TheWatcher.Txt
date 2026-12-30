@@ -1,0 +1,893 @@
+{
+  "mappings": {
+    "rows": [
+      {
+        "weapon": "Saber",
+        "base": "directional",
+        "kit": "light",
+        "f": "levy-sword",
+        "present": true
+      },
+      {
+        "weapon": "Saber",
+        "base": "directional",
+        "kit": "heavy",
+        "f": "directional",
+        "present": true
+      },
+      {
+        "weapon": "Saber",
+        "base": "directional",
+        "kit": "robe",
+        "f": "robe-sword",
+        "present": true
+      },
+      {
+        "weapon": "Longsword",
+        "base": "directional",
+        "kit": "light",
+        "f": "levy-sword",
+        "present": true
+      },
+      {
+        "weapon": "Longsword",
+        "base": "directional",
+        "kit": "heavy",
+        "f": "directional",
+        "present": true
+      },
+      {
+        "weapon": "Longsword",
+        "base": "directional",
+        "kit": "robe",
+        "f": "robe-sword",
+        "present": true
+      },
+      {
+        "weapon": "Spear",
+        "base": "spear",
+        "kit": "light",
+        "f": "levy-spear",
+        "present": true
+      },
+      {
+        "weapon": "Spear",
+        "base": "spear",
+        "kit": "heavy",
+        "f": "spear",
+        "present": true
+      },
+      {
+        "weapon": "Spear",
+        "base": "spear",
+        "kit": "robe",
+        "f": "robe-spear",
+        "present": true
+      },
+      {
+        "weapon": "War Bow",
+        "base": "ranged-bow",
+        "kit": "light",
+        "f": "ranged-bow",
+        "present": true
+      },
+      {
+        "weapon": "War Bow",
+        "base": "ranged-bow",
+        "kit": "heavy",
+        "f": "heavy-ranged-bow",
+        "present": true
+      },
+      {
+        "weapon": "War Bow",
+        "base": "ranged-bow",
+        "kit": "robe",
+        "f": "robe-ranged-bow",
+        "present": true
+      },
+      {
+        "weapon": "Crossbow",
+        "base": "ranged-crossbow",
+        "kit": "light",
+        "f": "ranged-crossbow",
+        "present": true
+      },
+      {
+        "weapon": "Crossbow",
+        "base": "ranged-crossbow",
+        "kit": "heavy",
+        "f": "heavy-ranged-crossbow",
+        "present": true
+      },
+      {
+        "weapon": "Crossbow",
+        "base": "ranged-crossbow",
+        "kit": "robe",
+        "f": "robe-ranged-crossbow",
+        "present": true
+      },
+      {
+        "weapon": "Staff",
+        "base": "ranged-staff",
+        "kit": "light",
+        "f": "ranged-staff",
+        "present": true
+      },
+      {
+        "weapon": "Staff",
+        "base": "ranged-staff",
+        "kit": "heavy",
+        "f": "heavy-ranged-staff",
+        "present": true
+      },
+      {
+        "weapon": "Staff",
+        "base": "ranged-staff",
+        "kit": "robe",
+        "f": "robe-staff",
+        "present": true
+      },
+      {
+        "weapon": "Wand",
+        "base": "ranged-wand",
+        "kit": "light",
+        "f": "ranged-wand",
+        "present": true
+      },
+      {
+        "weapon": "Wand",
+        "base": "ranged-wand",
+        "kit": "heavy",
+        "f": "heavy-ranged-wand",
+        "present": true
+      },
+      {
+        "weapon": "Wand",
+        "base": "ranged-wand",
+        "kit": "robe",
+        "f": "robe-ranged-wand",
+        "present": true
+      },
+      {
+        "weapon": "Throwing Knives",
+        "base": "ranged-knives",
+        "kit": "light",
+        "f": "ranged-knives",
+        "present": true
+      },
+      {
+        "weapon": "Throwing Knives",
+        "base": "ranged-knives",
+        "kit": "heavy",
+        "f": "heavy-ranged-knives",
+        "present": true
+      },
+      {
+        "weapon": "Throwing Knives",
+        "base": "ranged-knives",
+        "kit": "robe",
+        "f": "robe-ranged-knives",
+        "present": true
+      },
+      {
+        "weapon": "Twin Daggers",
+        "base": "melee-dagger",
+        "kit": "light",
+        "f": "melee-dagger",
+        "present": true
+      },
+      {
+        "weapon": "Twin Daggers",
+        "base": "melee-dagger",
+        "kit": "heavy",
+        "f": "heavy-melee-dagger",
+        "present": true
+      },
+      {
+        "weapon": "Twin Daggers",
+        "base": "melee-dagger",
+        "kit": "robe",
+        "f": "robe-melee-dagger",
+        "present": true
+      },
+      {
+        "weapon": "Greataxe",
+        "base": "melee-axe",
+        "kit": "light",
+        "f": "light-melee-axe",
+        "present": true
+      },
+      {
+        "weapon": "Greataxe",
+        "base": "melee-axe",
+        "kit": "heavy",
+        "f": "melee-axe",
+        "present": true
+      },
+      {
+        "weapon": "Greataxe",
+        "base": "melee-axe",
+        "kit": "robe",
+        "f": "robe-melee-axe",
+        "present": true
+      },
+      {
+        "weapon": "War Hammer",
+        "base": "melee-hammer",
+        "kit": "light",
+        "f": "light-melee-hammer",
+        "present": true
+      },
+      {
+        "weapon": "War Hammer",
+        "base": "melee-hammer",
+        "kit": "heavy",
+        "f": "melee-hammer",
+        "present": true
+      },
+      {
+        "weapon": "War Hammer",
+        "base": "melee-hammer",
+        "kit": "robe",
+        "f": "robe-melee-hammer",
+        "present": true
+      },
+      {
+        "weapon": "Iron Fan",
+        "base": "melee-fan",
+        "kit": "light",
+        "f": "melee-fan",
+        "present": true
+      },
+      {
+        "weapon": "Iron Fan",
+        "base": "melee-fan",
+        "kit": "heavy",
+        "f": "heavy-melee-fan",
+        "present": true
+      },
+      {
+        "weapon": "Iron Fan",
+        "base": "melee-fan",
+        "kit": "robe",
+        "f": "robe-melee-fan",
+        "present": true
+      },
+      {
+        "weapon": "Chain Whip",
+        "base": "melee-whip",
+        "kit": "light",
+        "f": "melee-whip",
+        "present": true
+      },
+      {
+        "weapon": "Chain Whip",
+        "base": "melee-whip",
+        "kit": "heavy",
+        "f": "heavy-melee-whip",
+        "present": true
+      },
+      {
+        "weapon": "Chain Whip",
+        "base": "melee-whip",
+        "kit": "robe",
+        "f": "robe-melee-whip",
+        "present": true
+      },
+      {
+        "weapon": "Rapier",
+        "base": "line-rapier",
+        "kit": "light",
+        "f": "line-rapier",
+        "present": true
+      },
+      {
+        "weapon": "Rapier",
+        "base": "line-rapier",
+        "kit": "heavy",
+        "f": "heavy-line-rapier",
+        "present": true
+      },
+      {
+        "weapon": "Rapier",
+        "base": "line-rapier",
+        "kit": "robe",
+        "f": "robe-line-rapier",
+        "present": true
+      },
+      {
+        "weapon": "Halberd",
+        "base": "line-halberd",
+        "kit": "light",
+        "f": "light-line-halberd",
+        "present": true
+      },
+      {
+        "weapon": "Halberd",
+        "base": "line-halberd",
+        "kit": "heavy",
+        "f": "line-halberd",
+        "present": true
+      },
+      {
+        "weapon": "Halberd",
+        "base": "line-halberd",
+        "kit": "robe",
+        "f": "robe-line-halberd",
+        "present": true
+      },
+      {
+        "weapon": "Glaive",
+        "base": "line-glaive",
+        "kit": "light",
+        "f": "light-line-glaive",
+        "present": true
+      },
+      {
+        "weapon": "Glaive",
+        "base": "line-glaive",
+        "kit": "heavy",
+        "f": "line-glaive",
+        "present": true
+      },
+      {
+        "weapon": "Glaive",
+        "base": "line-glaive",
+        "kit": "robe",
+        "f": "robe-line-glaive",
+        "present": true
+      }
+    ],
+    "fallback": "ranged-bow"
+  },
+  "results": [
+    {
+      "hero": "c106",
+      "weapon": "War Bow",
+      "armor": "Plate",
+      "kit": "heavy",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "heavy-ranged-bow",
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 2,
+          "hits": 9,
+          "builds": 2,
+          "evictions": 0
+        },
+        "after": {
+          "size": 2,
+          "hits": 21,
+          "builds": 2,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Crossbow",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "robe-ranged-crossbow",
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 4,
+          "hits": 30,
+          "builds": 4,
+          "evictions": 0
+        },
+        "after": {
+          "size": 4,
+          "hits": 42,
+          "builds": 4,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Staff",
+      "armor": "Plate",
+      "kit": "heavy",
+      "kind": "bolt",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "heavy-ranged-staff",
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 380,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 6,
+          "hits": 51,
+          "builds": 6,
+          "evictions": 0
+        },
+        "after": {
+          "size": 6,
+          "hits": 63,
+          "builds": 6,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Wand",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "kind": "bolt",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "robe-ranged-wand",
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 380,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 8,
+          "hits": 72,
+          "builds": 8,
+          "evictions": 0
+        },
+        "after": {
+          "size": 8,
+          "hits": 84,
+          "builds": 8,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Throwing Knives",
+      "armor": "Plate",
+      "kit": "heavy",
+      "kind": "shot",
+      "R": 0,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "heavy-ranged-knives",
+      "action": {
+        "fx": [],
+        "shots": [
+          {
+            "speed": 560,
+            "life": 1.3666666666666665
+          }
+        ]
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 10,
+          "hits": 93,
+          "builds": 10,
+          "evictions": 0
+        },
+        "after": {
+          "size": 10,
+          "hits": 105,
+          "builds": 10,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Twin Daggers",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "kind": "arc",
+      "R": 74,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "robe-melee-dagger",
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 74,
+            "a": -0.7229793534014914
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 12,
+          "hits": 114,
+          "builds": 12,
+          "evictions": 0
+        },
+        "after": {
+          "size": 12,
+          "hits": 126,
+          "builds": 12,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Greataxe",
+      "armor": "Gambeson",
+      "kit": "light",
+      "kind": "arc",
+      "R": 118,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "light-melee-axe",
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 118,
+            "a": -0.7229793534014971
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 14,
+          "hits": 135,
+          "builds": 14,
+          "evictions": 0
+        },
+        "after": {
+          "size": 14,
+          "hits": 147,
+          "builds": 14,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "War Hammer",
+      "armor": "Gambeson",
+      "kit": "light",
+      "kind": "arc",
+      "R": 96,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "light-melee-hammer",
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 96,
+            "a": -0.7229793534015175
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 16,
+          "hits": 156,
+          "builds": 16,
+          "evictions": 0
+        },
+        "after": {
+          "size": 16,
+          "hits": 168,
+          "builds": 16,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Rapier",
+      "armor": "Plate",
+      "kit": "heavy",
+      "kind": "line",
+      "R": 122,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "heavy-line-rapier",
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 122,
+            "a": -0.7229793534014842
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 18,
+          "hits": 177,
+          "builds": 18,
+          "evictions": 0
+        },
+        "after": {
+          "size": 18,
+          "hits": 189,
+          "builds": 18,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Halberd",
+      "armor": "Gambeson",
+      "kit": "light",
+      "kind": "line",
+      "R": 165,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "light-line-halberd",
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 165,
+            "a": -0.7229793534014944
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 198,
+          "builds": 20,
+          "evictions": 0
+        },
+        "after": {
+          "size": 20,
+          "hits": 210,
+          "builds": 20,
+          "evictions": 0
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Glaive",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "kind": "line",
+      "R": 150,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "robe-line-glaive",
+      "action": {
+        "fx": [
+          {
+            "k": "line",
+            "R": 150,
+            "a": -0.7229793534014682
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 219,
+          "builds": 22,
+          "evictions": 2
+        },
+        "after": {
+          "size": 20,
+          "hits": 231,
+          "builds": 22,
+          "evictions": 2
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Iron Fan",
+      "armor": "Plate",
+      "kit": "heavy",
+      "kind": "arc",
+      "R": 96,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "heavy-melee-fan",
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 96,
+            "a": -0.7229793534014859
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 240,
+          "builds": 24,
+          "evictions": 4
+        },
+        "after": {
+          "size": 20,
+          "hits": 252,
+          "builds": 24,
+          "evictions": 4
+        },
+        "draws": 12
+      }
+    },
+    {
+      "hero": "c106",
+      "weapon": "Chain Whip",
+      "armor": "Battle Robe",
+      "kit": "robe",
+      "kind": "arc",
+      "R": 150,
+      "r": 12,
+      "x": 1300,
+      "y": 1300,
+      "family": "robe-melee-whip",
+      "action": {
+        "fx": [
+          {
+            "k": "arc",
+            "R": 150,
+            "a": -0.7229793534014682
+          }
+        ],
+        "shots": []
+      },
+      "check": {
+        "unchanged": true,
+        "cache": {
+          "size": 20,
+          "hits": 261,
+          "builds": 26,
+          "evictions": 6
+        },
+        "after": {
+          "size": 20,
+          "hits": 273,
+          "builds": 26,
+          "evictions": 6
+        },
+        "draws": 12
+      }
+    }
+  ],
+  "requests": [
+    "gate-floor-beast.png",
+    "gate-floor.png",
+    "heavy-ranged-bow-front-red.png",
+    "identity-heavy-ranged-bow-front.png",
+    "grunt-front.png",
+    "heavy-ranged-bow-rear-red.png",
+    "identity-heavy-ranged-bow-rear.png",
+    "robe-ranged-crossbow-front-red.png",
+    "identity-robe-ranged-crossbow-front.png",
+    "robe-ranged-crossbow-rear-red.png",
+    "identity-robe-ranged-crossbow-rear.png",
+    "heavy-ranged-staff-front-red.png",
+    "identity-heavy-ranged-staff-front.png",
+    "heavy-ranged-staff-rear-red.png",
+    "identity-heavy-ranged-staff-rear.png",
+    "robe-ranged-wand-front-red.png",
+    "identity-robe-ranged-wand-front.png",
+    "robe-ranged-wand-rear-red.png",
+    "identity-robe-ranged-wand-rear.png",
+    "heavy-ranged-knives-front-red.png",
+    "identity-heavy-ranged-knives-front.png",
+    "heavy-ranged-knives-rear-red.png",
+    "identity-heavy-ranged-knives-rear.png",
+    "robe-melee-dagger-front-red.png",
+    "identity-robe-melee-dagger-front.png",
+    "robe-melee-dagger-rear-red.png",
+    "identity-robe-melee-dagger-rear.png",
+    "vfx.png",
+    "light-melee-axe-front-red.png",
+    "identity-light-melee-axe-front.png",
+    "light-melee-axe-rear-red.png",
+    "identity-light-melee-axe-rear.png",
+    "light-melee-hammer-front-red.png",
+    "identity-light-melee-hammer-front.png",
+    "light-melee-hammer-rear-red.png",
+    "identity-light-melee-hammer-rear.png",
+    "heavy-line-rapier-front-red.png",
+    "identity-heavy-line-rapier-front.png",
+    "heavy-line-rapier-rear-red.png",
+    "identity-heavy-line-rapier-rear.png",
+    "light-line-halberd-front-red.png",
+    "identity-light-line-halberd-front.png",
+    "light-line-halberd-rear-red.png",
+    "identity-light-line-halberd-rear.png",
+    "robe-line-glaive-front-red.png",
+    "identity-robe-line-glaive-front.png",
+    "robe-line-glaive-rear-red.png",
+    "identity-robe-line-glaive-rear.png",
+    "heavy-melee-fan-front-red.png",
+    "identity-heavy-melee-fan-front.png",
+    "heavy-melee-fan-rear-red.png",
+    "identity-heavy-melee-fan-rear.png",
+    "robe-melee-whip-front-red.png",
+    "identity-robe-melee-whip-front.png",
+    "robe-melee-whip-rear-red.png",
+    "identity-robe-melee-whip-rear.png"
+  ],
+  "errors": []
+}
