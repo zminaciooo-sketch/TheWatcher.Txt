@@ -6,9 +6,9 @@ const TWN_TRADE={
  smith:['its smiths','Hammers from first light. Half the swords in the realm were born in this smoke.','w','food',1,'Blades and hafts are a fifth cheaper here. Food costs more: nobody farms.'],
  loom:['its looms and tanneries','The river runs three colours below the dye works, and the whole town smells of oak bark.','a','w',1,'Armour and coats are a fifth cheaper here. Weapons are brought in, and cost it.'],
  charm:['its charm-makers','Every second door has a bead curtain and somebody behind it who can fix your luck for a price.','t','a',1,'Trinkets are a fifth cheaper here. Armour is dear.'],
- grain:['its granaries','Wagons queue at the weigh-house from dawn. Bread here is the cheapest you will ever eat.','food','t',0,'Food is a third cheaper here. Trinkets are a luxury, and priced like one.'],
+ grain:['its granaries','Wagons queue at the weigh-house from dawn. Bread here is the cheapest you will ever eat.','food','t',0,'Food is a fifth cheaper here. Trinkets are a luxury, and priced like one.'],
  herb:['its apothecaries','Drying racks on every roof, and a smell that is half kitchen and half sickroom.','potion','food',0,'Potions are a quarter cheaper here. Food costs more.'],
- salt:['its salt pans and fish sheds','Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted.','food','a',0,'Food is a third cheaper here. Armour rusts on the shelf and is priced for the trouble.'],
+ salt:['its salt pans and fish sheds','Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted.','food','a',0,'Food is a fifth cheaper here. Armour rusts on the shelf and is priced for the trouble.'],
  book:['its copyists','Quiet streets, ink-stained thumbs, and more people who can read than anywhere else you have been.','tome','potion',0,'Skill tomes are a quarter cheaper here. Potions are dear.']};
 const TWN_TAV1=['Drowned','Three','Laughing','Blind','Gilded','Crooked','Last','Honest','Black','Sleeping','Red','Seventh'],TWN_TAV2=['Mule','Crowns','Widow','Heron','Anchor','Lantern','Ox','Pilgrim','Goose','Hound','Bell','Sister'];
 const TWN_MOOD={
@@ -36,8 +36,8 @@ function townOf(s){if(!s||s.kind!=='town')return null;const C0=townOf.c&&townOf.
 const twnHere=()=>{const cp=S&&S.camp,id=cp&&cp.pp&&cp.pp.in;return id?townOf(site(id)):null};
 /* the kind of thing an item is, for the purposes of a town's trade */
 const twnCat=it=>it.k==='eq'?it.slot:it.id==='tome'||it.k==='tome'||/tome/i.test(it.n||'')?'tome':/potion|draught|elixir/i.test(it.n||'')||it.id==='potion'?'potion':'';
-const twnK=cat=>{const t=twnHere();if(!t||!cat)return 1;const d=TWN_TRADE[t.trade];return cat===d[2]?(cat==='food'?.67:d[4]?.8:.75):cat===d[3]?1.2:1};
-{const p0=price;price=it=>Math.max(1,Math.round(p0(it)*twnK(twnCat(it))));const f0=foodPrice;foodPrice=s=>f0(s)*(s.kind==='town'&&townOf(s)?(()=>{const d=TWN_TRADE[townOf(s).trade];return d[2]==='food'?.67:d[3]==='food'?1.2:1})():1)}
+const twnK=cat=>{const t=twnHere();if(!t||!cat)return 1;const d=TWN_TRADE[t.trade];return cat===d[2]?(cat==='food'?.8:d[4]?.8:.75):cat===d[3]?1.2:1};
+{const p0=price;price=it=>Math.max(1,Math.round(p0(it)*twnK(twnCat(it))));const f0=foodPrice;foodPrice=s=>f0(s)*(s.kind==='town'&&townOf(s)?(()=>{const d=TWN_TRADE[townOf(s).trade];return d[2]==='food'?.8:d[3]==='food'?1.2:1})():1)}
 /* goods found only in that town: three of its own trade, a rank better than the travelling stock, renewed each season */
 function twnStock(s){const t=townOf(s),st=sst(s.id),d=TWN_TRADE[t.trade],T=S.p.tier;if(st.twnS===S.tick&&st.twn)return st.twn;st.twnS=S.tick;const c=d[2];
  st.twn=c==='food'?[]:c==='potion'?[mkUse('potion'),mkUse('potion'),mkUse('potion')]:c==='tome'?[0,1].map(()=>mkUse('tome',pick(skPool(['D','C','B','A','S'][clamp(T-1+ri(0,1),0,4)])))):[0,1,2].map(()=>mkItem(clamp(T+ri(0,1),0,5),c));return st.twn}
