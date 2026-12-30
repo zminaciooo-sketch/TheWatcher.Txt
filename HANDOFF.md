@@ -892,3 +892,10 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 - `www/town.js` `heroQ`: `3.6 x (health x blow / (interval x (1-armour)))^0.55`, x1.5 for casters and archers.
 - Testing note for anyone measuring battles headless: click the `auto` preset or give orders; a `wall` preset with no orders measures a passive player.
 
+### Fixed: cautious authored characters were unkillable in field battles (cycle 48)
+
+- `www/cast.js` `heroUnit` wrapper: for `tend(c,'bold')<=3` it scaled `u.hp` before `hp` existed, giving not-a-number health. In a battle that unit could not be hurt, and `BT.mor` became not-a-number so neither side routed. Now it only scales `hp` when set. `btAdd` also treats any `hp` that is not a number >= 0 as full health.
+- Smoke: "every character enters a battle with real health".
+- `www/town.js` `heroQ`: caster factor 2.5 (was 1.5).
+- Anyone testing battles: results against real lords before this commit are unreliable whenever the lord was a cautious authored character.
+

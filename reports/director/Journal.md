@@ -24,11 +24,39 @@ One version of the game, on `main`; the art worker pushes there too. Entries bel
 Then Menu, Play log, Copy, and send it.
 
 **The biggest open questions.**
-- **Lords on the field.** Cycles 40 and 41 said a lord was a one-man army; that came from a test that never gave orders (corrected in cycle 47). A lord alone falls to forty soldiers; his host is what must be beaten. Heroes were still scaled down slightly at the owner's word (cycle 46), which the owner may want to revisit knowing this.
+- **Lords on the field.** Cycles 40 and 41 said a lord was a one-man army. That came from two faults: tests that never gave orders (cycle 47) and cautious authored characters being unkillable in battle (found and fixed in cycle 48). A real lord with his host can now be beaten by 40 to 90 soldiers depending on his strength. Heroes were scaled down slightly at the owner's word (cycle 46) before this was known; the owner may want that eased.
 - Nothing here has been held in a hand. Every number is the game playing itself on a simulated 800 by 360 screen.
 - A lost battle still costs about half the company even after stragglers return.
 - No horse in two years.
 - Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
+
+## Cycle 48, 30 December 2026: some lords could not be killed at all
+
+**Why.** Last cycle's table used lords I built by hand. This one tested the world's real lords, with their real hosts, under active play.
+
+**What I found.** The first run was absurd: ninety soldiers against a weak lord with twenty-four men, and every one of the ninety died, eight times in eight. Tracing one battle showed the lord's health was not a number. No blow could lower it. He could not die, and because the sum that decides when an army breaks included him, neither side could ever break either.
+
+**The cause** is a real fault in the game, there since 29 December: any of the 101 authored characters whose nature is cautious was given extra health by multiplying a value that had not been set yet. Every cautious authored character, as an enemy leader or a companion, was unkillable in a field battle, and battles with one in them were fought to the last soldier. This, together with the passive shield wall found last cycle, is where "a lord is a one-man army" came from. It is fixed, a second guard is in the battle itself, and a check now fails if any character enters a battle without real health.
+
+**Measured after the fix** (real lords and hosts, your company of rank 2 and 3, active play, eight battles each, two worlds):
+
+| lord | host | you bring 40 | 60 | 90 |
+|---|---|---|---|---|
+| 333, caster | 39 | 0 | 7 | 8 |
+| 360, shield | 29 | 8 | 8 | 8 |
+| 593, shield | 23 | 5 | 8 | 8 |
+| 602, caster | 34 | 0 | 0 | 6 |
+| 1,077, shield | 28 | 0 | 0 | 2 |
+| 1,079, striker | 28 | 0 | 0 | 8 |
+
+A proper ladder, and a winnable one: a company you can have in two years beats the lesser lords, and ninety can beat most. Casters are the hard ones. The card's odds agreed in 15 of the 18 rows; the misses were both casters, so the card now weighs a caster leader more.
+
+**Doubts.**
+- Anyone who has played a battle against a cautious authored lord since 29 December met an unkillable enemy. Nobody reported it, which says how little hands-on play there has been.
+- The owner's scale-down of heroes was decided on findings that were two faults of mine and the game's, not the design. It is still in. With the faults fixed, I would ease it back if asked; I have not, because it was their word.
+- Two worlds, eight battles a row.
+
+**Not done.** Re-checking warband fights under active play; the played life that goes after a lesser lord.
 
 ## Cycle 47, 30 December 2026: a correction about lords, and a line that fights as one
 

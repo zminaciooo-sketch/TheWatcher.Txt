@@ -97,7 +97,7 @@ function castAsk(){const m=me(),p=S.p;if(!S.cast||!m||S.tick<(S.cast.askT||0))re
    else{x=Math.round(d*(.6+tend(c,'warm')*.08))-d;if(a==='gift'||a==='help')x+=Math.round(d*(tend(c,'greed')-4)*.06);why=x>2?`${first} warms to you easily`:x<-2?`${first} is slow to warm`:''}}
   if(x){bond(m,c,x);if(r&&why)r.n=(r.n?r.n+' · ':'')+`${why} (${x>0?'+':''}${x})`}}}
 /* in your party the bold hit harder and the careful last longer */
-{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(c&&c.cid&&c.id!==S.me){const B=tend(c,'bold');if(B>=7)u.atk*=1+(B-6)*.03;else if(B<=3){u.mhp=Math.round(u.mhp*(1+(4-B)*.04));u.hp=Math.min(u.mhp,Math.round(u.hp*(1+(4-B)*.04)))}}return u}}
+{const h0=heroUnit;heroUnit=function(c,team){const u=h0(c,team);if(c&&c.cid&&c.id!==S.me){const B=tend(c,'bold');if(B>=7)u.atk*=1+(B-6)*.03;else if(B<=3){u.mhp=Math.round(u.mhp*(1+(4-B)*.04));/* health is only set once the unit joins a battle; scaling an unset one made it not-a-number, which no blow could lower: every cautious authored character was unkillable on the field, and neither army could break (fixed cycle 48) */if(u.hp!=null)u.hp=Math.min(u.mhp,Math.round(u.hp*(1+(4-B)*.04)))}}return u}}
 /* where they are: at home they keep to their own place in it, and stand at their own door */
 const castSiteId=c=>{const e=castOf(c);if(!e||c.loc!==c.home)return null;const v=e.vil&&site('v'+c.home+'a');return v?v.id:'m'+c.home};
 {const n0=nearMe;nearMe=function(c){const r=n0(c);if(!r||!c||!c.cid||!S.cast||!S.p||c.id===S.me||S.p.party.includes(c.id)||c.id===S.p.held)return r;if(typeof lordParty==='function'&&lordParty(c))return r;if(['spouse','lover'].includes(rel(me(),c).t))return r;const s=castSiteId(c),pp=S.camp.pp;return!s||!pp.in||pp.in===s}}
