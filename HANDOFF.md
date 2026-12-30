@@ -520,3 +520,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 - `town.js` "Left for dead": company lines only when there was a company. Scratch harness `lib.js` now exports `top()` and `pressCard(i)`.
 
+### Cycle 122
+
+- `town.js`: `rideAway(q)` = clamp(35+150×(mySpd/pSpd−1), 10, 80). Caught: option `outrun` (chance, fails into `fightParty`); `leave` is free only when not caught. Lone hero's Attack line reworded.
+- `smoke.js`: "A gate for someone" now answers gift picks mid-run (CI failure on main for 80aa475); new check for the outrun chance.
+

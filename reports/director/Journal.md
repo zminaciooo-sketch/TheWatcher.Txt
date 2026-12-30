@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 122, 30 December 2026: no more free escape once caught; another chance failure in the automatic test
+
+**The automatic run failed on main** for the last version (80aa475); the same version passed on my branch and built for Android. A different check from last time: "A gate for someone… closing it changes that person". The log showed the test's stand-in player did not finish the gate. The test only stepped the fight itself; when a gift choice came up mid-run it stopped and called that a loss. Chance again, in the test and not the game. The test now answers those choices and, if it still fails, prints the state it ended in. Two chance failures in three versions: the test suite has more of these than I had found, and each one costs a cycle's trust in a green run.
+
+**"Ride away" was a free exit.** Read from the code: when bandits had run the hero down, "Ride away: Your horses are fresher" appeared whenever the hero's pace beat theirs by 2%, and it always worked, at no cost. A lone hero is always faster than a band. So for the lone merchant of last cycle, being caught meant nothing, and paying, talking and slipping were choices nobody would make.
+
+**The change** (owner, D-24: "Options should often be stat and percentage based").
+- Before being caught: "Ride away" is free, as before.
+- Once caught: "Outrun them: Your pace against theirs: 73% you get clear. If not, it is a fight".
+- The chance comes from the two paces. Measured: a lone hero 73%, a hero with sixty soldiers on foot 32%. Slipping away for the same lone hero was 50%, talking 22 to 26%.
+- A hero alone now reads "Attack: Fight them alone", not "Deploy your company".
+- The play test checks all three.
+
+**Not done.** A gate with six companions (owed since cycle 114; it keeps losing to things found on the way). I did not see the new button by picture.
+
+**Doubts.**
+- 73% to outrun against 50% to slip: outrunning is the better button for anyone alone, so slipping matters only to those with Shadow steps or a slow company. That may be fine.
+- Lords: the same button now shows when a lord's party has caught the hero. Before, a slower hero got "Surrender" or the rearguard only. I did not test lords.
+
 ## Cycle 121, 30 December 2026: the merchant's road, walked for real
 
 All automatic runs for the last version (673c428) were green, on main and on my branch. Neither log printed the new "something was waiting on top" line, so the cause of the earlier single failure is still unknown.
