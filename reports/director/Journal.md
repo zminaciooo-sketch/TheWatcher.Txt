@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 70, 30 December 2026: castles
+
+All three automatic runs for the last version (e971d7d) were green.
+
+**Built.** Every castle was a yard, a keep and a barracks. Each now has a sentence of its own, says whose levies man it, and has one thing to do there once a week:
+
+| Castle | What you can do | How it is decided |
+|---|---|---|
+| The yard | Call out the champion: renown, or bruises | Strength against the size of the garrison; your chance is shown |
+| The open table | Talk your way to the high table: food and morale | Charm, and how that faction regards you; chance shown |
+| The armoury | Kit seen to: morale | Gold |
+| The chapel | A vigil: a fifth of your health | Half a day |
+| The stables | Faster for three days | Gold |
+| The watchtower | Who is on the roads nearby, how many, which way | Gold |
+
+A faction that is hunting you shuts its gate to all of it, and nothing is offered during a siege. In the world I tried, 12 castles fell into five of the six kinds. A new character had about an even chance at the champion (48%) and at the table (52%). I tried each one and looked at a page.
+
+**Looked at, as a new player:** the town page, and the tavern (hired swords with price and wage, four things to do in the common room, and talk of the road that names real people). Both read well. I did not get to the market and the job board: my script closed the page under them.
+
+**Doubts.**
+- Prices and gains are guesses, as with the villages.
+- The champion's and the table's chances use the same square-root-of-stat rule as the ways out; I did not tabulate them across stats.
+- The castle's own thing sits low on its page, under the yard, the keep and the barracks.
+- I planned to play a whole first season with pictures and did a third of it.
+
+**Not done.** The rest of the first-season play (market, job board, a job, the ride home); the creation page's hair colour; monsters on the card.
+
 ## Cycle 69, 30 December 2026: villages were all one sentence
 
 **A failed check first.** One of the two automatic play-test runs for the last version failed, the other passed, on the same code. The cause was mine, from cycle 67: I had made the Bag button appear as soon as a new life carries anything, and some lives begin carrying something, so on those worlds the first morning showed a button it is meant to hide. I took that half back. The Company button still appears once you have a soldier.
@@ -103,7 +130,7 @@ The automatic runs for the last version were green. After nine cycles of battle 
 
 | Direction | State |
 |---|---|
-| Towns each with their own feel | Towns: done in words and offers (trade, tavern, maker, sight). Villages: done in cycle 69. Castles: bare. Pictures are the art worker's |
+| Towns each with their own feel | Towns: done in words and offers (trade, tavern, maker, sight). Villages: done in cycle 69. Castles: done in cycle 70. Pictures are the art worker's |
 | Duels need a reason; a sweet spot for where you stand; duellists and bosses dodge | Done, and checked by the play test on every run (confirmed in cycle 68) |
 | Unique skills for bosses; more items; art slots mapped | Done (cycles 38 to 41); the art worker has since filled many slots |
 | Bigger battles in squads | Done: squads of ten or fewer, reserves, plans, captains with tempers |

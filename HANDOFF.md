@@ -292,5 +292,13 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - `siteRule(function siteVillage…)` replaces the stock sentence and adds an "Only in <name>" card before Supplies. `A.vil` does it; `vilWhy(s)` says why not (raided, once a week via `sst(s.id).vilD`, cannot pay, nobody wounded, not hurt); `vilCost(k)` scales with tier.
 - Gains: `mor` +10 morale; `food` +6; `wound` two wounded back; `heal` a fifth of health; `speed` sets `p.vilFast` (read in `mySpd`, `camp.js`, ×1.12 for three days); `hide` sets `p.vilHide` (read at the top of `sendHunters`, `town.js`, for a week).
 - Art: villages still share one picture. If Dot wants one per living, the natural slot key would be `site/village-<kind>`; not registered yet.
-- Castles are still bare. Two towns of one trade share the trade paragraph and the maker's offer.
+- Two towns of one trade share the trade paragraph and the maker's offer.
+
+### Castles differ (cycle 70)
+
+`towns.js`, after the village block:
+- `CAS_KIND` (yard, armoury, table, chapel, stables, watch), each `[sentence, offer, what it says, gain]`; `casKind(s)` by hash of id and seed.
+- `siteRule(function siteCastle…)` (main page only, `sh.t` empty) adds the sentence and "The garrison is drawn from the <culture> levies" after the first paragraph, and an "Only in <name>" card before "Here now". `A.cas` acts; `casWhy(s)`: hunted by the holder (`p.fh[f.id] <= -20`), siege, once a week (`sst(s.id).casD`), cannot pay, not hurt.
+- Chance offers use `casPct(s,'champ'|'table')`: `outStat` of Strength or Charm ×9, less a share of the garrison, plus half the faction's regard for the table; shown on the button.
+- `speed` reuses `p.vilFast`. `watch` lists up to three bandit or monster parties within 70 of the castle with a compass word.
 

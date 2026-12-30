@@ -134,6 +134,31 @@ A.vil=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='
  else if(e==='speed'){p.vilFast=cp.d+3;t='Every hoof seen to. The company will ride faster for a few days.'}
  sfx('coin');note(t,'up');UI.toast(t);keepSheet()};
 
+/* ---------- castles: each has a character and one thing to do there (cycle 70) ----------
+   [the sentence, the offer, what it says, kind]. Chosen by the castle's id and the world's seed. Closed to anyone the holding faction hunts or has reason to hate (p.fh <= -20). */
+const CAS_KIND={
+ yard:['The yard is never empty. Somebody is always being knocked down in it, and somebody else is always laughing.','Call out the yard champion','Strength against the garrison\'s best. Renown if you put them down, bruises if not','champ'],
+ armoury:['The armourer here will tell you what is wrong with your company\'s kit before you have dismounted.','Let the armourer at your company','gold. Straps mended, edges seen to: morale','mor'],
+ table:['The hall keeps an open table, and a seat at it says a good deal about where you stand.','Talk your way to the high table','Charm. A meal, four days of food, and a company that feels noticed','table'],
+ chapel:['A chapel is cut into the rock under the keep, cold in summer and quiet always.','Keep a vigil in the chapel','Half a day. A fifth of your health back','heal'],
+ stables:['The stables are finer than the hall, and the grooms know it.','Have the grooms see to the mounts','gold. Your company rides faster for three days','speed'],
+ watch:['From the watchtower you can see two days\' ride in every direction, and the watch misses nothing.','Ask the watch what they have seen','gold. Who is on the roads near here, and how many','watch']};
+const casKind=s=>Object.keys(CAS_KIND)[twnHash('cas|'+s.id+'|'+S.seed)%6],casCost=k=>Math.round(({mor:12,speed:12,watch:6})[CAS_KIND[k][3]]*GM[S.p.tier-1])||0;
+const casPct=(s,k)=>{const m=me(),g=sst(s.id).gar||30;return k==='champ'?outPct(18+outStat(m,'str')*9-g*.35):outPct(22+outStat(m,'cha')*9+(S.p.fh[(siteFac(s)||{}).id]||0)*.5-g*.2)};
+function casWhy(s){const k=casKind(s),e=CAS_KIND[k][3],st=sst(s.id),p=S.p,m=me(),f=siteFac(s);if(f&&(p.fh[f.id]||0)<=-20)return'The gate guard knows your face';if(st.siege)return'Not during a siege';if(!twnWeek(st,'casD'))return'Once a week';if(m.gold<casCost(k))return'You cannot pay';if(e==='heal'&&m.hp>=m.mhp)return'You are not hurt';return''}
+siteRule(function siteCastle(sh,r){const s=site(sh.id);if(!s||s.kind!=='castle'||(sh.t&&sh.t!=='')||!r||typeof r[1]!=='string')return r;const k=casKind(s),d=CAS_KIND[k],e=d[3],why=casWhy(s),c=casCost(k),f=siteFac(s),base=f&&CULT[cultOf(f)]?.[1],pc=e==='champ'||e==='table'?casPct(s,e):0;
+ const line=`<p>${d[0]}${base&&TR[base]?` The garrison is drawn from the ${esc(CULT[cultOf(f)][0])} levies.`:''}</p>`,card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[1]}<small>${c?c+' ':''}${d[2]}${pc?`. Your chance: ${pc}%`:''}${why?'. '+why:''}</small>`,'cas','go','choice',why?'disabled':'')}`;
+ const i=r[1].indexOf('</p>');if(i<0)return r;const j=r[1].indexOf('<h3>Here now</h3>');r[1]=r[1].slice(0,i+4)+line+(j>i?r[1].slice(i+4,j)+card+r[1].slice(j):r[1].slice(i+4)+card);return r});
+A.cas=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='castle'||busy()||casWhy(s))return;const k=casKind(s),e=CAS_KIND[k][3],st=sst(s.id),c=casCost(k);m.gold-=c;st.casD=cp.d;let t='',kind='up';
+ if(e==='champ'){if(rnd()*100<casPct(s,e)){m.fame+=Math.round(6*GM[p.tier-1]);t='The champion goes down in the dust and the whole yard goes quiet, then loud. Renown.'}else{m.hp=Math.max(1,m.hp-m.mhp*.2);kind='bad';t='You get up more slowly than you went down. The yard is kind about it, which is worse.'}}
+ else if(e==='mor'){p.mor=Math.min(100,p.mor+8);t='The company rides out looking like one.'}
+ else if(e==='table'){if(rnd()*100<casPct(s,e)){p.food+=4;p.mor=Math.min(100,p.mor+6);t='A place near the salt, and the company fed from the lord\'s kitchen.'}else{kind='bad';t='You are shown, politely, to the lower hall.'}}
+ else if(e==='heal'){if(typeof passNow==='function')passNow(.5);m.hp=Math.min(m.mhp,m.hp+m.mhp*.2);t='Half a day on cold stone, and you come up mended.'}
+ else if(e==='speed'){p.vilFast=cp.d+3;t='Every mount groomed and shod. The company will ride faster for a few days.'}
+ else if(e==='watch'){const L=parties().filter(q=>(q.k==='bandit'||q.k==='mon')&&Math.hypot(q.x-s.x,q.y-s.y)<70).sort((a,b2)=>Math.hypot(a.x-s.x,a.y-s.y)-Math.hypot(b2.x-s.x,b2.y-s.y)).slice(0,3),dir=q=>{const dx=q.x-s.x,dy=q.y-s.y;return Math.abs(dx)>Math.abs(dy)?(dx>0?'east':'west'):(dy>0?'south':'north')};
+  t=L.length?'The watch has seen: '+L.map(q=>`${q.name||'a band'}, about ${stN(q.tr)}, to the ${dir(q)}`).join('; ')+'.':'The watch has seen nothing on the roads worth the telling.'}
+ sfx(kind==='up'?'coin':'bad');note(t,kind);UI.toast(t);keepSheet()};
+
 const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x=>Math.round(clamp(x,5,90)),
  outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10))},
  outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
