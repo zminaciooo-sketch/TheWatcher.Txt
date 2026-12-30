@@ -31,6 +31,34 @@ Then Menu, Play log, Copy, and send it.
 - The people in towns are names, not people.
 - I cannot test saves as files on a phone.
 
+## Cycle 36, 30 December 2026: how long until a real battle
+
+**Why.** I rebuilt battles for a hundred a side without checking when a life gets there. I went and looked.
+
+**What I found, from three fresh lives with no shortcuts.**
+- A new life has 100 gold. Volunteers cost 12 each, so the purse buys 8 peasants, all on foot, and leaves 4 gold against a weekly wage of 16.
+- A new life could lead 16 soldiers at most. The limit grew by 8 a tier, 3 a rank, and one for every 12 renown. A hundred was only possible at the very end of a life.
+- The bands on the map at the start are 5 to 10 strong, with a "wild" captain.
+- So the first battle of a life was one squad of eight against one mob. No squads to place, nothing to hold back, no kinds of troop. None of what the last ten cycles built was in it.
+
+I did not play a life forward for years as I had planned; these facts were enough to act on, and they came from the real actions (riding to the three nearest villages and recruiting).
+
+**What changed.**
+- A small company is split finer: under 16 soldiers into fours, under 30 into fives, under 60 into eights, tens above that. Eight peasants are now two squads; twenty are four.
+- A new life can lead 24, and the limit grows by 12 a tier instead of 8. The end of a life reaches about 140, of which a hundred take the field and the rest wait.
+
+**Measured** (the game playing itself, same troops each side, attacking):
+- 16 a side against a bold captain: 8 of 16 won with nothing held back, 16 of 16 with one squad held and sent in when ripe.
+- 24 a side: 10 of 16 without, 14 of 16 with.
+- 8 against 8: 16 of 20 without, 11 of 20 with. 12 against 12: 11 of 20 without, 9 of 20 with.
+So below about sixteen, holding half or a third of your people back is a mistake, and from sixteen up it is worth it. I think that is the right way round: a reserve is something an army has, not a gang. But the button does not warn you.
+
+**Doubts.** I raised the size of company without measuring what it does to money: wages are what really limit a company, and I have not followed a purse through a year. A first battle is still eight peasants; it now has two squads, which is a small thing. The first hour still does not contain a battle with a reserve worth holding unless the player earns about 200 gold beyond the start.
+
+**What to try.** Start a life, recruit, fight the first band, and say whether it felt like commanding anything.
+
+**Not done.** Following money and company size through a played year. A line on the reserve button for small companies. A starting company with one or two bowmen so the first battle has two kinds.
+
 ## Cycle 35, 30 December 2026: gate lords that move, and a reason to ride to one town
 
 **Gate lords.** A lord used to walk straight at you between attacks, like everything else in the gate. Now it keeps a distance that suits it (the ones whose skill is a rush stay close, the ones that pull or drain keep off), circles there, turns the other way when it is hurt, steps in as its next attack comes due, and stands its ground for a breath after striking, which is the moment to hit it. Once it starts to break it comes straight at you as before.

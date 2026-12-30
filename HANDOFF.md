@@ -822,3 +822,10 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - `www/towns.js`: `TWN_GOOD[trade]` (what for, button, base cost, what it does), `twnGoodCost(s)`, `twnGoodWhy(s)` (why it is unavailable, or ''), `A.twn('good')`, once a season per town (`sst(id).twnG===S.tick`). A tempered weapon carries `tmp:1`. The charm sets `S.p.twnCharm`, spent by a wrapper round `svOpen` on the next gate (`SV.rr=SV_RR+1`). The town page gains "Come here for ..." and a section headed with the maker's name.
 - Smoke: one check covering all seven services.
 
+### Small companies get squads; a larger company (cycle 36)
+
+- `www/battle.js` `btDeploy`: squad size depends on how many soldiers the side has (heroes aside): under 8 one squad, under 16 fours, under 30 fives, under 60 eights, else `SQ` (10). Dot: squad counts at small sizes are higher than before (8 soldiers are 2 squads, 20 are 4).
+- `www/troops.js` `partyCap`: `12+tier*12+...` (was `8+tier*8`). A new life leads 24.
+- Measured: a held squad helps from about 16 a side and hurts below it (see Journal, cycle 36).
+- Smoke: one check for the split and the cap.
+

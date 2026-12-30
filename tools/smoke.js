@@ -418,6 +418,10 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    dlFinish('leave');SV.bot=false}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{p.battle=keep.battle;p.result=keep.result}return o});
   if(Object.values(ds).some(v=>v!==true))console.log(JSON.stringify(ds));check(ds.style&&ds.open&&ds.pips&&ds.differ,'a duellist fights by what they are: the quick slip more, and the quick, the strong and the gifted attack differently')}
 
+ {const sm=await page.evaluate(()=>{const o={};try{BT.no3d=true;const sq=(A)=>{btOpen({title:'t',A:{name:'A',troops:[['c1',A]],heroes:[]},B:{name:'B',troops:[['c1',6]],heroes:[]},terrain:'plain',done(){}});const n=Object.values(BT.G[0]).filter(g=>g.k==='inf').map(g=>g.n);btClose();return n};
+   const a=sq(6),b=sq(8),c=sq(20),d=sq(100);o.tiny=a.length===1;o.small=b.length===2&&b[0]===4;o.mid=c.length===4&&c[0]===5;o.big=d.length===10&&d[0]===10;o.cap=partyCap()>=24}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});
+  if(Object.values(sm).some(v=>v!==true))console.log(JSON.stringify(sm));check(sm.tiny&&sm.small&&sm.mid&&sm.big&&sm.cap,'a small company is split into finer squads, a large one into tens, and a new life can lead twenty-four')}
+
  console.log('Towns that differ');
  {const tw=await page.evaluate(()=>{const o={},p=S.p,m=me(),cp=S.camp,pp0={...cp.pp},g0=m.gold;try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;const T=campSites().filter(s=>s.kind==='town'),D=T.map(townOf);
    o.each=T.length>=2&&D.every(d=>d&&TWN_TRADE[d.trade]&&TWN_MOOD[d.mood]&&TWN_SIGHT[d.sight]&&d.tav)&&new Set(D.map(d=>d.sight)).size===Math.min(T.length,7)&&new Set(D.map(d=>d.mood)).size===Math.min(T.length,5);
