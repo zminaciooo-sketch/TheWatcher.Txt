@@ -54,6 +54,7 @@ const twnCat=it=>it.k==='eq'?it.slot:it.id==='tome'||it.k==='tome'||/tome/i.test
 const twnVisits=s=>sst(s.id).twnVis||0,twnRegular=s=>twnVisits(s)>=3;
 function twnSeen(s){const st=sst(s.id),d=Math.floor(S.camp.d);if(st.twnDay!==d){st.twnDay=d;st.twnVis=(st.twnVis||0)+1}}
 const twnK=cat=>{const t=twnHere();if(!t||!cat)return 1;const d=TWN_TRADE[t.trade];return cat===d[2]?(cat==='food'?.8:d[4]?.8:.75):cat===d[3]?1.2:1};
+sellHere=it=>{const k=twnK(twnCat(it));return k>1?1.4:k<1?.8:1};
 {const p0=price;price=it=>{const id=S.camp&&S.camp.pp&&S.camp.pp.in,s=id&&site(id);return Math.max(1,Math.round(p0(it)*twnK(twnCat(it))*(it.twn&&s&&townOf(s)&&twnRegular(s)?.9:1)))};const f0=foodPrice;foodPrice=s=>f0(s)*(s.kind==='town'&&townOf(s)?(()=>{const d=TWN_TRADE[townOf(s).trade];return d[2]==='food'?.8:d[3]==='food'?1.2:1})():1)}
 /* goods found only in that town: three of its own trade, a rank better than the travelling stock, renewed each season */
 function twnStock(s){const t=townOf(s),st=sst(s.id),d=TWN_TRADE[t.trade],T=S.p.tier;if(st.twnS===S.tick&&st.twn)return st.twn;st.twnS=S.tick;const c=d[2];

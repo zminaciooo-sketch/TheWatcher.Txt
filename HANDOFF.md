@@ -499,3 +499,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - **Dot: the six land ground slots are live. Add the file, run `node tools/art-manifest.js`. (My earlier note that nothing needs registering was wrong.)**
 - Lord lift kept at half for team 1 after a same-world comparison (figures in the Journal).
 
+### Cycle 117 (a trade loop)
+
+- `player.js`: `sellHere(it)` (1 by default) and `sellFor(it)` = half worth × `sellHere` × Trade gift, capped at 0.9 × `price(it)` here. `sell()` and the pack button use it. `towns.js` sets `sellHere` from `twnK`: 1.4 where the category is dear, .8 where cheap.
+- Smoke: "nothing can be sold for as much as the same town asks" and "carrying goods loses money untrained and does better with the Trade way".
+

@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 117, 30 December 2026: a merchant had nothing to trade; now there is a small loop
+
+All automatic runs for the last version (4a0f9f6) were green.
+
+**The question.** D-31 gave the merchant a branch ("some are for trading for example"). Is there any trading in the game for it to reward?
+
+**What I found, by reading the code and printing prices.** No. Towns already charge different prices to buy (a smith town sells weapons a fifth cheaper, a loom town charges a fifth more for them), but every town paid the same flat half of an item's worth when the player sold. Carrying goods from one town to another always lost money. The only "trade" was selling loot from fights, so the Trade way rewarded fighters.
+
+**The change.** A town now pays more for what it has to bring in (40% more) and less for what it makes itself (20% less). The pack's Sell button shows the real price and says "dear here" or "cheap here". Nothing can be sold for as much as the same town asks for it, so buying and selling on the spot can never make gold.
+
+**What that gives, measured on a 200-gold piece.**
+
+| Who | Buy where it is made | Sell where it is dear | Per trip |
+|---|---|---|---|
+| No Trade steps | 160 | 140 | loses 20 |
+| Two Trade steps | 150 | 161 | gains 11 |
+| The whole Trade way | 102 | 138 | gains 36 |
+
+So carrying goods pays only for someone on the Trade way, and modestly. The play test checks both rules in every world it makes.
+
+**Not done.** I did not play the merchant's year. So I still cannot say how many skill points a life without fighting earns; by the formula, at most 3 to start, 4 from goods sold, 3 from bonds, 6 from quests and whatever rank gives. That looks thin. How a player comes to hold land (the Crown question), a gate with six companions, and the ways named on the Character page are also still owed.
+
+**Doubts.**
+- The world I measured had four towns and no loom town, so not every good has both a cheap and a dear town in every world.
+- Shops hold few pieces and restock by the season. A merchant's year may be a handful of trips. If so the loop is real but small, and a proper trade good (grain, salt, cloth by the sack) would be the next step. That is a design decision for the owner.
+- 36 gold a trip against a company's wages of hundreds a week: trade will not fund an army.
+
 ## Cycle 116, 30 December 2026: the map is ready for painted ground; the gifts measured
 
 All automatic runs for the last version (90547fa) were green.

@@ -520,6 +520,12 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   const he=await page.evaluate(()=>{const e=P=>heroEase({pw:P,team:0});return{v:[200,700,2000,5500,9000].map(e),foe:heroEase({pw:5500,team:1}),boss:heroEase({pw:5500,team:0,boss:1})}});
   console.log('  crowd rules fade with power (200, 700, 2000, 5500, 9000): '+he.v.map(x=>x.toFixed(2)).join(', '));
   check(he.v[0]===0&&he.v[3]===1&&he.v[4]===1&&he.v[1]<=he.v[2]&&he.v[2]<he.v[3]&&he.foe===.5&&he.boss===0,'the rules that keep a hero mortal in a crowd fade with power, and only half as far for the other side');
+  const tr=await page.evaluate(()=>{const p=S.p,o={},keep={tree:JSON.stringify(p.tree),pin:S.camp.pp.in};try{campSites();const towns=Object.values(CAMP.by).filter(s=>s.kind==='town'&&townOf(s)),t=treeSt(),its=[{k:'eq',n:'Iron Longsword',v:200,slot:'w',r:0},{k:'eq',n:'Chainmail',v:200,slot:'a',r:0},{k:'eq',n:'Ring',v:200,slot:'t',r:0}];
+    const scan=()=>{let spot=true,best=-1e9;for(const it of its){const B=[],Sl=[];for(const s of towns){S.camp.pp.in=s.id;const b=price(it),v=sellFor(it);if(v>=b)spot=false;B.push(b);Sl.push(v)}best=Math.max(best,Math.max(...Sl)-Math.min(...B))}return{spot,best}};
+    t.got=[];t.pick={};t.add={};t.syn=[];const a=scan();t.got=['trade.t1','trade.t2','trade.t3','trade.t4','trade.t5','trade.s1','trade.u'];const z=scan();o.fig=[towns.length,a.best,z.best];o.spot=a.spot&&z.spot;o.plain=a.best<=0;o.way=z.best>a.best;
+   }catch(e){o.err=String(e)}p.tree=JSON.parse(keep.tree);S.camp.pp.in=keep.pin;return o});
+  console.log('  trade figures (towns, best gain on a 200-gold piece carried between towns: untrained, whole Trade way): '+JSON.stringify(tr.fig));if(tr.err)console.log(tr.err);
+  check(tr.spot,'nothing can be sold for as much as the same town asks for it');check(tr.plain&&tr.way,'carrying goods between towns loses money untrained and does better with the Trade way');
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})
