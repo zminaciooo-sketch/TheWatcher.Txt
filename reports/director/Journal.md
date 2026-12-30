@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 51, 30 December 2026: a way back to peace, and a slip of mine put right
+
+**Why.** Last cycle showed that attacking a lord makes his whole faction your enemy. I looked at what that means and how it ends.
+
+**What I found.** It never ended. A faction you struck shut every gate it holds to you for good; the only road back was to save one of its towns from somebody else's siege. One raid on a caravan could close a third of the map for the rest of a life.
+
+**What changed.**
+- *Time.* A faction you have not struck for twenty days cools by one point a day. From the usual depth that reopens its gates after about forty days in all, with a line of news when it does.
+- *A gift.* At any shut gate you can send a gift and ask for peace: about 480 gold after one attack, more if you have struck often. It ends the hunt and opens the gates at once, though they stay cold. Not within a week of striking them, and not while your own faction is at war with theirs.
+- Both are covered by a check.
+
+**A slip of mine, put right.** In cycle 46 I wrote that scaling heroes down touched field battles only. It did not: gates and duels build the player from the same figures, so any leader above power 120 was also weaker in gates and against duellists. A new life (power 80) was unaffected, which is why my gate tests did not show it. The scale-down now happens only as a unit joins a field battle; gates and duels have full strength again, and a check holds that.
+
+**Checked.** Duels against all four styles with four weapons: all won, 33 to 80 seconds, as before. Gate lords: 52 of 56 closed, as before.
+
+**Doubts.** Forty days and 480 gold are guesses. I have not watched a hostile faction's lords actually hunt the player over weeks.
+
+**Not done.** The table of card odds against real lords (24 fights); it is first next cycle.
+
 ## Cycle 50, 30 December 2026: what beating a lord gets you
 
 **Why.** Lords can now be beaten. The question was whether it is worth doing.

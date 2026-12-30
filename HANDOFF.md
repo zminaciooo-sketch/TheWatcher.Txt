@@ -910,3 +910,8 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 
 - `www/town.js` `lordBeaten(c,i,n,held)`, called from `fightParty`'s `onWin` for a lord whether captured or not: renown `(2+power/150) x FM[tier]`, doubled for a faction leader, plus the normal battle renown when captured (the captured path used `spoils(...,true)`, which skipped it); `p.fh[enemy]+=6` for the faction his is at war with. Adds to the capture message, or a note when he gets away.
 
+### Peace with a faction; the hero scale-down confined to field battles (cycle 51)
+
+- `www/town.js` (end): `peaceCost(f)`, `peaceWhy(f)`, `peaceLine(f)` (button on the shut-gates page, action `site:peace` handled in `siteAct`, sets `p.fh[f]=-20`); wrapper round `angerFac` stamps `p.fhT[fid]` (day last struck); wrapper round `campDaily` cools `p.fh` by 1 a day after 20 quiet days unless the player's faction is at war with them.
+- `www/battle.js`: `heroUnit` returns FULL strength again plus `pw`; `heroField(u)` applies the scale-down (health, blow, `str=heroP*1.2`, flag `fs`) and is called from `btAdd` and from `heroQ`. Cycle 46's version scaled inside `heroUnit`, which also weakened the player in gates and duels above power 120. Dot: nothing to change.
+
