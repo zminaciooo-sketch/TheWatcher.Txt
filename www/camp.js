@@ -117,7 +117,7 @@ function siteDay(s){const cp=S.camp,st=sst(s.id),g=S.regions[s.reg];
 /* a company with nothing its own size to fight is a parade. Once a week, if you lead twelve or more and no band on the map is at least
    half your size, one of the bands out of your sight gathers others to it and becomes a warband of about your strength */
 function warband(){const cp=S.camp,p=S.p;if(!p||!S.me||cp.d%7!==3)return null;const mine=stN(p.tr);if(mine<12)return null;const B=parties().filter(q=>q.k==='bandit');const ms=myFight();if(B.some(q=>pFight(q)>=ms*.5))return null;
- const q=pick(B.filter(q=>Math.hypot(q.x-cp.pp.x,q.y-cp.pp.y)>45));if(!q)return null;const want=ms*(.6+rnd()*.3),qq=clamp((p.tier-1)*.22+rnd()*.3,0,1);let g=0;
+ const q=pick(B.filter(q=>Math.hypot(q.x-cp.pp.x,q.y-cp.pp.y)>45));if(!q)return null;const want=ms*(.7+rnd()*.3),qq=clamp((p.tier-1)*.22+rnd()*.3,0,1);let g=0;
  while(pFight(q)<want&&stN(q.tr)<90&&g++<60)for(const x of mkBand(q.bk||'forest',3,qq))stAdd(q.tr,x.id,x.n);q.war=1;q.name=String(q.name).replace(/ warband$/,'')+' warband';q.gold=Math.round(stN(q.tr)*(10+qq*20));
  if(typeof UI!=='undefined')UI.toast(`A warband is gathering: ${stN(q.tr)} strong`);if(typeof note==='function')note(`Word on the road: the ${q.name.toLowerCase()} are gathering, ${stN(q.tr)} strong.`,'bad');return q}
 /* ---------- time ---------- */

@@ -2,33 +2,54 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
-## State of the game, 30 December 2026, after cycle 40 (read this first)
+## State of the game, 30 December 2026, after cycle 49 (read this first)
 
 One version of the game, on `main`; the art worker pushes there too. Entries below are newest first. The plan is in `Vision.md`; what each file does is in `HANDOFF.md`.
 
-**What a life contains now** (numbers from lives the game played forward by itself, real actions only):
+**Read this before trusting older entries.** Battle numbers in cycles 36 to 46 were measured with two faults in place: my tests left the player's line holding with no orders, and cautious authored characters could not be killed in a field battle (a real fault in the game, fixed in cycle 48). Numbers from cycle 47 on are measured with the player's side fighting actively.
+
+**What a life contains now** (from lives the game played forward by itself):
 - *First five minutes:* one tap, a scene at home, one gentle gate a relative asks you to close. It pays about 120 gold.
-- *First month:* 100 gold buys eight peasants; with the gate money the company is at its limit of 24 to 31 by day 30. The first bowmen come from promoting, around day 28 to 58. Battles are against bands of 5 to 10 and are easy.
-- *First two years:* the company grows to 50 to 70, about a third bows and mages, no horse. Gold is never short. Once you lead twelve, a warband of about your own strength gathers somewhere on the island each week there is nothing else to match you; those fights are 35 to 55 a side and can be lost. Tier 2 comes at about a year and a half if you train.
+- *First month:* the company reaches its limit of 24 to 31. First bowmen from promotion around day 28 to 58. Bands of 5 to 10 are easy.
+- *First two years:* 50 to 60 soldiers, gold never short. Once you lead twelve, a warband of about your strength gathers each week nothing else matches you. In one played life: 23 battles, 21 won, 2 lost, each loss costing 27 soldiers.
+- *Lords:* a lord's host is what you must beat. Forty to sixty soldiers of rank 2 and 3 beat a lesser lord (power 200 to 600 with 20 to 30 men); ninety beat most; the great ones (power over 1,000) and caster lords are the hardest.
 - *Gates:* gifts and pairings, companions, a lord that keeps its distance, circles, breaks after seventy seconds and has one skill of its own.
-- *Duels:* only for a reason (honour, a hand, hatred), a place to stand that matters, an opponent who is quick, strong or gifted and fights accordingly, and something settled afterwards.
-- *Field battles:* squads (fours for a small company, tens for a large one), a captain opposite whose temper you are told, a reserve that pays from about sixteen soldiers, single combat instead of the battle, leaders' signature skills.
-- *Towns:* a trade, a named tavern, a sight, a landlord and a maker by name, a memory of your visits, and one service worth the ride.
-- *The odds you are told* before a fight now match who wins.
+- *Duels:* only for a reason, a place to stand that matters, an opponent who is quick, strong or gifted, something settled afterwards.
+- *Field battles:* squads, a captain opposite whose temper you are told, a reserve, single combat instead of the battle, signature skills. A holding line now meets an attack together.
+- *Towns:* a trade, a named tavern, a landlord and a maker, a memory of your visits, one service worth the ride.
+- *The odds on the card* are fitted to active play against bands and lords.
 
 **What to test first.**
 1. One tap, ten minutes, reading nothing here. Where were you lost?
-2. Recruit, promote some to bows, wait for word of a warband, read the odds, and fight it. Hold a squad back and send it in on "now".
-3. One duel with a reason against someone "quick" and one against someone "strong".
-4. Two towns: could you say what each is good for?
+2. Recruit, promote some to bows, wait for word of a warband, read the odds, fight it. Hold a squad back and send it in on "now".
+3. Find a lesser lord whose card says you have the edge, and fight him.
+4. One duel with a reason. Two towns: could you say what each is good for?
 Then Menu, Play log, Copy, and send it.
 
-**The biggest open questions.**
-- **Lords on the field.** Cycles 40 and 41 said a lord was a one-man army. That came from two faults: tests that never gave orders (cycle 47) and cautious authored characters being unkillable in battle (found and fixed in cycle 48). A real lord with his host can now be beaten by 40 to 90 soldiers depending on his strength. Heroes were scaled down slightly at the owner's word (cycle 46) before this was known; the owner may want that eased.
-- Nothing here has been held in a hand. Every number is the game playing itself on a simulated 800 by 360 screen.
-- A lost battle still costs about half the company even after stragglers return.
-- No horse in two years.
-- Town people are names, not people. Town pictures are shared until the art worker draws the twelve listed.
+**Open questions.**
+- **Hero strength.** Heroes were scaled down slightly at the owner's word (cycle 46), on a finding that turned out to be the two faults above. The owner may want that eased or undone; it is three numbers.
+- Nothing here has been held in a hand. The unkillable-lord fault sat in the game for a day and a half of work without anyone meeting it.
+- A lost battle still costs about half the company.
+- No horse in two years. Town people are names, not people.
+
+## Cycle 49, 30 December 2026: the odds refitted to active play
+
+**Why.** After the two faults found in cycles 47 and 48, everything fitted earlier needed checking with the player's side actually fighting.
+
+**Measured.** The same 31 kinds of fight as cycle 40, under active play. The card was now too gloomy: fights it rated 0.7 to 0.95 were won every time. The earlier fit had learned from a line that stood still.
+
+**What changed.**
+- The odds: a soldier's worth grows more slowly with rank than I had it (power 0.65, was 0.85); bows no longer marked down. Of the 31 kinds of fight, all but one now fall on the right side. Against three real lords in a fresh world the card was right in 8 of 9 rows; the miss was a caster, so caster leaders weigh more again.
+- Warbands gather to 70 to 100% of your strength by the new measure (was 60 to 90% by the old).
+- A guard: no unit may enter a battle with a broken number; it is mended and the fault written to the console.
+- I looked through the other places that alter a unit before battle (gear, skills) for the same fault as the cautious characters; they are sound.
+- "State of the game" above is rewritten.
+
+**Checked and left alone.** The small-battle reserve tests and the played lives already had the player's side on automatic, so their numbers stand, except where an unkillable leader was in the fight.
+
+**Doubts.** The card now overrates a great caster lord caught alone (says 0.8, forty soldiers win). He is never alone in the game. Twelve battles a cell.
+
+**Not done, again.** The played life that goes after a lesser lord. It has slipped three cycles; it is first next time.
 
 ## Cycle 48, 30 December 2026: some lords could not be killed at all
 

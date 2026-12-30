@@ -899,3 +899,10 @@ Owner: "They should be slightly scaled down, so the battles have weight to them"
 - `www/town.js` `heroQ`: caster factor 2.5 (was 1.5).
 - Anyone testing battles: results against real lords before this commit are unreliable whenever the lord was a cautious authored character.
 
+### Odds refitted to active play; a guard on unit numbers (cycle 49)
+
+- `www/town.js` `fightQ`: exponent .65 (was .85), only horse x0.8. `heroQ` caster factor 3.5.
+- `www/camp.js` `warband`: 70 to 100% of `myFight()`.
+- `www/battle.js` `btSane(u)` runs in `btAdd`: non-finite `mhp/atk/str/def/iv/spd/range/hp` are replaced and reported with `console.warn`.
+- "State of the game" in the Journal is current as of cycle 49 and says which older numbers not to trust.
+
