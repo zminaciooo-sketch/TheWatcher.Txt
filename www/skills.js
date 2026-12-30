@@ -204,7 +204,7 @@ A.skuse=function(x){const[k,arg]=String(x).split(':'),p=S.p,m=me(),cp=S.camp,e=c
 {const f0=fightParty;fightParty=function(q){const amb=S.ambushNext;S.ambushNext=0;if(!amb)return f0(q);const o=btOpen;btOpen=function(spec){btOpen=o;spec.ambush=1;return o(spec)};try{return f0(q)}finally{btOpen=o}};
  const e0=encV;encV=function(){const h=e0(),x=h&&S.p&&me()?skEnc():'';if(!x)return h;const i=h.lastIndexOf('</div>');return i<0?h+x:h.slice(0,i)+x+h.slice(i)};
  const c0=SH.camp;SH.camp=function(sh){const r=c0(sh);if(r)r[1]+=skCamp();return r};
- const s0=SH.site;SH.site=function(sh){const r=s0(sh);if(r&&!sh.t){const s=site(sh.id),f=siteFac(s);r[1]+=skSite(s,f&&facHostile(f.id))}return r}}
+ siteRule(function siteSkills(sh,r){if(r&&!sh.t){const s=site(sh.id),f=siteFac(s);r[1]+=skSite(s,f&&facHostile(f.id))}return r})}
 /* ---------- the tree sheet ---------- */
 /* what your blows carry once elements are joined */
 /* the marks a blow carries. Four at full strength; someone carrying more spreads the same strength across them all */

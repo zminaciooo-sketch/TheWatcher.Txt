@@ -60,3 +60,4 @@ Out of the last 100 automatic runs, 7 failed. Failing is the check doing its job
 ## Since then
 
 - Cycle 56: `campDaily` flattened from six layers to one function and a list of named rules. Play test passed before and after.
+- Cycle 57: `SH.site` flattened from five layers to one function and a list. `enterGate` read and left: its layers depend on running before and after one another.

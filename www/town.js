@@ -288,3 +288,7 @@ function sendHunters(){const p=S.p,cp=S.camp;if(!p||!p.fh||p.jail>0)return;
   const q=L.filter(q=>!q.in&&!q.sg&&dist(q,cp.pp)<120&&fightRate(q)<.87).sort((a,b)=>dist(a,cp.pp)-dist(b,cp.pp))[0];if(!q)continue;q.hunt=cp.d+12;q.chase='me';q.goal=null;q.rest=0;
   note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}}
 dayRule(function dayHunters(){if(S.p&&S.camp.d%7===5)sendHunters()})
+/* Things other files add to a site's page. Each rule gets the page so far, [title, html, ...], and returns it; they run in the order registered (load order).
+   Add one with siteRule(function myName(sh,r){...return r}); do not wrap SH.site. A rule that throws is logged and the page stays as it was */
+const SITE_RULES=[];function siteRule(f){SITE_RULES.push(f)}
+{const s0=SH.site;SH.site=function(sh){let r=s0(sh);for(const f of SITE_RULES)try{r=f(sh,r)}catch(e){console.warn('site rule '+f.name,e)}return r}}

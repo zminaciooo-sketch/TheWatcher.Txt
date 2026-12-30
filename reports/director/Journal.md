@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 57, 30 December 2026: town pages made one list; the owed soak
+
+**Code.** A town's page was five layers in four files; it is now one function and a list of five named rules. Play test passed afterwards. I read the five layers on entering a gate and left them: they are not additions but each needs to look at the gate before the one below removes it, so a list would change what happens.
+
+**Soak.** 1,000 random taps in two runs: no errors. A life carrying the new fields (struck faction, hunter, guild membership) saves and reloads intact; a save without them loads and the caught card still works.
+
+**Sound.** With the art worker's 73 clips: every slot my code fires plays or falls back without error. A fifteen-second gate started 43 clips, six in the busiest second. I cannot hear them; whether the mix is pleasant on a phone speaker is for the owner's ears.
+
+**Illustrated combat.** One field battle at 60 frames a second, looked at; orders and the reserve button show.
+
+**Automatic runs.** The last pushed version (0713be7) was green, play test and Android.
+
+**Doubts.** None new.
+
+**Not done.** Four functions remain four or five layers deep (`enterGate` deliberately). Trimming the handoff and retiring the doubled town and duel screens wait for the owner, as does the hero scale-down question.
+
 ## Cycle 56, 30 December 2026: the caught card looked at; a day passing made one list
 
 **Looked at.** The card when a lord runs you down, scrolled to its end at phone size; the confession result; the tavern back room. All read cleanly and the chances are on the buttons. No errors.
