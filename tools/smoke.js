@@ -468,6 +468,8 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
     m.gold=999;m.hp=m.mhp*.5;const st=sst(a.id);delete st.casD;const sg=st.siege;st.siege=null;cp.pp.in=a.id;o.open=casWhy(a)==='';A.cas();o.once=casWhy(a)==='Once a week';delete st.casD;const f=siteFac(a);if(f){p.fh[f.id]=-30;o.shut=/knows your face/.test(casWhy(a))}else o.shut=true;st.siege=sg}catch(e){o.err=String(e)}finally{cp.pp.in=keep.in;m.gold=keep.g;p.mor=keep.mor;p.food=keep.food;m.hp=keep.hp;m.fame=keep.fame;p.fh=JSON.parse(keep.fh);UI.sheets=keep.sheets;p.scene=keep.sc;p.result=keep.rs;delete p.vilFast;draw()}return o})
   if(!(cs.two&&cs.line&&cs.offer&&cs.open&&cs.once&&cs.shut&&!cs.err))console.log(JSON.stringify(cs))
   check(cs.two&&cs.line&&cs.offer&&cs.open&&cs.once&&cs.shut&&!cs.err,'two castles read differently, each has one thing to do once a week, and a faction that hunts you shuts its gate')
+  const hn=await page.evaluate(()=>[hueName('#34303c'),hueName('#cfd6e6'),hueName('#c0392b'),hueName('#5a3826')].join(','))
+  check(hn==='black,white,red,brown','near-black hair is called black and pale hair white, as the portrait shows them: '+hn)
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

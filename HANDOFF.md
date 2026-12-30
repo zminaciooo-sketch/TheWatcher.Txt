@@ -302,3 +302,7 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - Chance offers use `casPct(s,'champ'|'table')`: `outStat` of Strength or Charm ×9, less a share of the garrison, plus half the faction's regard for the table; shown on the button.
 - `speed` reuses `p.vilFast`. `watch` lists up to three bandit or monster parties within 70 of the castle with a compass word.
 
+### Colour names (cycle 71)
+
+`hueName` (`core.js`): near-black with little colour is "black" (`l<.24&&s<.3`), and a very pale tint is "white" (`l>.8&&s<.4`), so `lookText` agrees with the portrait. Smoke checks four colours.
+

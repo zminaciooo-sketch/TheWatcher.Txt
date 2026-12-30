@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 71, 30 December 2026: the rest of a first visit, and what would make someone stop
+
+All three automatic runs for the last version (fba2d2a) were green.
+
+**Looked at, as a new life with 100 gold:** market, job board, guild halls, arena, temple, back alleys, lord's hall, the character page, bonds, and the first gate up to its first level-up choice. I read the text of each and looked at pictures of the character page and the gate.
+
+| Screen | How it reads |
+|---|---|
+| Market | Clear. Food prices, five goods, a line on what is cheap here |
+| Job board | Clear, and discouraging: the three jobs showed 47%, 27% and 29% for a new character |
+| Guild halls | Clear. Five guilds, 25 gold each, what each gives |
+| Arena | Clear. A pit fight and six kinds of training |
+| Temple | Clear. Tells you nobody is wounded |
+| Back alleys | Thin: two lines |
+| Lord's hall | Empty in a town nobody holds: one sentence and a way back |
+| Character page | Clear; portrait, figure and stats fit the screen |
+| Bonds | Clear. Foster family and one rival from the first day |
+| Gate | Plays. The level-up choice (three gifts with pictures) is the best-looking screen in the game. The field itself is dots on a dark grid |
+
+**Fixed.** The creation page could say "grey hair" beside a portrait with black hair, and name a pale tint by its colour beside a portrait that showed white. The words now agree with what is drawn (near-black is black, very pale is white). This was the "blue hair" I noted in cycle 67.
+
+**What would make a real player stop in the first half hour.** Judged from the pictures I have looked at, not from numbers:
+1. **The gate field.** The first thing the game asks you to play is a pale dot among brown dots. The owner has said the art style is changing and not to spend on it, so this is known and waiting, but it is the first impression and nothing else I can do weighs as much.
+2. **The first job is more likely to fail than not.** A new character reads the job board and sees 47%, 27%, 29%. The honest numbers are a good thing; that all three are under a coin toss on day one is not. A first posting a beginner can expect to finish would cost little.
+3. **A town opens with eleven doors and no word on which one matters today.** Each door reads well. Nothing says "you have 100 gold and one sword: start at the job board". The opening scenes stop guiding at the town wall.
+
+Not on the list, on purpose: battles. A new player does not reach one in the first half hour.
+
+**Doubts.** One world, one character, and I read text for most screens and looked at pictures for only two. I did not take a job, buy anything, or finish the gate. Monsters on the odds card are still unchecked.
+
+**Next.** Items 2 and 3 above.
+
 ## Cycle 70, 30 December 2026: castles
 
 All three automatic runs for the last version (e971d7d) were green.
