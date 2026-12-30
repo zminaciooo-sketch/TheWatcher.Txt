@@ -32,6 +32,40 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 61, 30 December 2026: why the hero fell, and a clock that was never reset
+
+**Why.** Last cycle's test showed the hero falling in every battle, synergy or not.
+
+**What I found.** Two things, one on top of the other.
+1. On "advance" your own squad is faster than your foot, arrived alone, and was shot and swarmed.
+2. A real fault: four battle clocks (when the lines met, the last blow, the last nudge, a rally's end) were not reset when a new battle opened. From the second battle of a sitting, the game believed the lines had already met. That is why the first battle of every series looked fine and the rest did not, and it would have defeated the fix for the first point.
+
+**What changed.** The clocks are reset. Your squad now keeps a few paces behind your leading foot until the lines meet, then goes in.
+
+**Measured** (hero with an equal-rank company of 28 against 26, "advance in line", eight battles each):
+
+| Hero power | Before: hero fell | After: hero fell | Health left after | Battle length before / after |
+|---|---|---|---|---|
+| about 140 | 8 of 8, at 9 s | 0 of 8 | 72% | 55 s / 40 s |
+| about 250 | 8 of 8, at 9 s | 0 of 8 | 56% | 65 s / 40 s |
+| about 480 | 8 of 8, at 10 s | 1 of 8 | 69% | 45 s / 38 s |
+
+Holding the hero back by hand kept him at full health but out of the fight altogether; the new rule is between the two.
+
+**Synergies, measured again with the hero alive** (power about 490, eight battles each):
+
+| Synergies | Won | Bursts per battle | Length | Hero health left |
+|---|---|---|---|---|
+| none | 8 of 8 | 0 | 35 s | 68% |
+| one | 8 of 8 | 4.3 at a measure of 8 | 26 s | 88% |
+| two | 8 of 8 | 3.5 at a measure of 8 | 23 s | 93% |
+
+A quarter to a third off the length of a battle is strong, and four bursts in 26 seconds is busy, so the field measure is back to 12 (about three a battle; not re-run). One burst on twenty fresh soldiers in reach: 29% of their health, none killed. Gates at a measure of 36: ten bursts in ninety seconds, kills 211 without and 213 with.
+
+**Doubts.** Every series of battles I have run in one page since the start carried the stale clock after its first battle. What it touched before today was small (when a reserve counts as fresh, one warning), so I do not think earlier conclusions move, but I have not re-run them. Enemy lords still run ahead of their own foot; that makes them easier to catch than they should be, and fixing it would change the odds on the card, so it needs measuring first. A synergy holder ends battles with more health than without; with two synergies he is hard to hurt.
+
+**Not done.** Captains and the "auto" plan using what-beats-what; mixed armies by kind; the card's "even fight" re-checked after this cycle's two changes. Next cycle.
+
 ## Cycle 60, 30 December 2026: synergies act by themselves
 
 **The owner said:** synergies "should be passives as I said but with an active effect to them ... their basic attacks have passive lightining imbued and a poison aoe around them and after a certain threshold of attacks or kills, they unleash the skill automatically."

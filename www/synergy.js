@@ -7,7 +7,7 @@
       With several synergies there is still one measure, and they go off in turn.
    Everything is derived from the two elements (the eight keys below are ELEM[e][9]), so all 28 pairings work without being written one by one.
    Numbers are in SYN_K. A burst cannot kill a fresh soldier outright: it goes through btHit's cap on what a hero may take from one. */
-const SYN_K={need:8,kill:3,auraR:48,aura:.06,burstR:90,burst:2.5,gNeed:36,gKill:2,gAuraR:70,gAura:.12,gBurstR:170,gBurst:3,gImbue:.15},
+const SYN_K={need:12,kill:3,auraR:48,aura:.06,burstR:90,burst:2.5,gNeed:36,gKill:2,gAuraR:70,gAura:.12,gBurstR:170,gBurst:3,gImbue:.15},
  SYN_EL={burn:['#ff8a3c','burns'],arc:['#ffe27a','leaps between them'],twice:['#9fe3d0','throws them back'],leech:['#fff0b0','mends you and yours'],chill:['#9fd0ff','freezes'],cleave:['#c9ced6','cuts deep'],venom:['#9be36a','poisons'],curse:['#c08bff','curses']};
 const synPairs=()=>S&&S.p&&S.p.tree&&Array.isArray(S.p.tree.syn)?S.p.tree.syn.filter(q=>ELEM[q[0]]&&ELEM[q[1]]):[],synProcOf=e=>ELEM[e][9],synName=q=>SYN_N[synKey(q[0],q[1])]||'Synergy';
 /* the three parts in plain words, for the tree */

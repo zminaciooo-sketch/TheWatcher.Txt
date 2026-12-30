@@ -212,3 +212,10 @@ Final combined director cycle-54 smoke suite passed, including exact/parent/shar
 - **Dot, sound:** a burst fires `sfx('syn.<a>+<b>', 'ult')` in the field and `svSnd` with the same slot in gates (for example `syn.light+poison`; the 28 keys are those of `SYN_N` in `skills.js`). It falls back to the synthesized `ult`. One family clip `syn` would cover them all. No slot for the aura pulse; say if you want one.
 - State is not saved: `BT.syn` and `SV.syn` live for one battle or gate. `S.p.tree.syn` is unchanged, so old saves need nothing.
 
+### The leader no longer outruns the foot; stale battle clocks (cycle 61)
+
+- **Bug fixed:** `btOpen` did not reset `BT.contact`, `BT.lastHit`, `BT.nag`, `BT.holdT`. From the second battle of a session they held the previous battle's times. Now reset in the `Object.assign(BT,{...})` list. When adding a `BT.x=BT.t` stamp, add it to that list.
+- `grpStep` (`battle.js`), order `advance`: the player's hero squad keeps 18 paces further from the nearest enemy than the leading foot squad until `BT.contact`. Player's side only; enemy lords move as before, so the fight rating is untouched.
+- `SYN_K.need` is 12 in the field (it was briefly 8), 36 in gates.
+- Test note: a series of battles in one page was not independent before this fix. Numbers from such series taken before 30 Dec that depend on the reserve's tiredness or on warnings are suspect.
+
