@@ -361,6 +361,24 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  check(dl.breath,'a foe kept at a distance gets its breath back');check(dl.won,'winning ends it and reports the result');
  check(dl.none&&dl.honour&&dl.hate&&dl.refused,'a duel to the end needs a reason');check(dl.lord,'a gate lord slips a blow now and then');
 
+ console.log('Signature skills and more items');
+ const sg=await page.evaluate(()=>{const p=S.p,m=me(),o={};try{for(const k of['result','scene','boon','cpick','battle'])p[k]=null;UI.sheets=[];m.hp=m.mhp;SV.bot=true;
+   const ids=new Set([...Object.values(SIG_MON),...Object.values(SIG_NAME),...SIG_CAST,...Object.values(SIG_CLS),'c_any','breathin']);o.table=[...ids].every(id=>SIG[id]&&SIGP[SIG[id][2]])&&MON.every(x=>SIG_MON[x[0]])&&GODS.every(g=>sigOfName(g[0]));
+   const names=Object.values(SIG).map(x=>x[0]);o.unique=new Set(names).size===names.length;
+   o.cast=S.cast?SIG_CAST.every(id=>!!S.cast.ids[id]):true;const cc=S.cast&&C(S.cast.ids.garrick);o.whose=!cc||(sigOfChar(cc)==='garrick'&&SH.char({id:cc.id})[1].includes('Twenty Years Unbeaten'));
+   const a=heroUnit(m,0),b=Object.assign({},a,{id:null,name:'the First Smith'});btOpen({title:'t',flee:true,A:{name:'You',heroes:[a],troops:[]},B:{name:'x',heroes:[b],troops:[]},done(){}});const f=SV.boss,P=SV.P;o.named=f.sig==='firstsmith';
+   f.cd=0;f.acts=3;SV.TG.length=0;P.inv=9;svStep(1/30);o.used=f.sigN===1&&/The Bellows/.test(SV.msg)&&SV.TG.length>0&&f.oa>SV.t;
+   let bad='';for(const k in SIGP){SV.TG.length=0;SV.B.length=0;SV.sq=[];f.hp=f.mhp;f.cd=99;f.sig=Object.keys(SIG).find(id=>SIG[id][2]===k);P.inv=9;try{sigUse(f);for(let i=0;i<150;i++){P.inv=9;f.cd=99;svStep(1/30)}}catch(e){bad+=k+':'+e.message+' '}if(!SV.on){bad+=k+':closed ';break}}o.patterns=!bad;if(bad)o.bad=bad;
+   SV.TG.length=0;SV.B.length=0;SV.sq=[];f.sig='c_any';f.acts=0;f.cd=0;f.step=1;P.inv=0;P.sp=0;P.x=f.x-60;P.y=f.y;const h0=P.hp;for(let i=0;i<240&&SV.on&&P.hp>=h0;i++)svStep(1/30);o.hurts=P.hp<h0||SV.dead;SV.duel=null;svClose();
+   const all=[...IBASE.w,...IBASE.a,...IBASE.t];o.items=all.length>=41&&all.every(n=>ITEMK[n]&&IFX[n])&&IBASE.w.every(n=>SVWPN[n])&&IBASE.a.every(n=>ARMFIT[n])&&new Set(Object.values(ITEMK)).size===Object.keys(ITEMK).length;
+   let seen=0;for(let i=0;i<200;i++){const it=mkItem(1);if(['War Hammer','Rapier','Gambeson','Signet','Compass','Wand'].includes(itemBase(it)))seen++}o.found=seen>0&&all.every(n=>itemBase({n:'Fine '+n})===n)}
+  catch(e){o.err=String(e&&e.stack||e).slice(0,400)}finally{SV.bot=false;SV.duel=null;if(SV.on)svClose();p.run=null;p.result=null;p.battle=null;m.hp=m.mhp;draw()}return o});
+ if(Object.values(sg).some(v=>v!==true))console.log(JSON.stringify(sg));
+ check(sg.table&&sg.unique&&sg.cast,'every gate lord, guardian, god and leading person has a signature of their own, and every calling has one');
+ check(sg.named&&sg.used&&sg.whose,'a foe uses its signature by name, with a warning on the floor, and a person\'s page names theirs');
+ check(sg.patterns,'every signature pattern runs');check(sg.hurts,'a duellist you do not avoid hurts you');
+ check(sg.items&&sg.found,'the new kinds of item are complete: an effect, an arena shape for weapons, an outfit for armour, and they turn up');
+
  console.log('Save safety');
  const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;
    localStorage.setItem(SKEY(i),'{"v":2,"brok');const x=readSlot(i);o.mend=!!x&&x.chars[x.me].name===nm&&localStorage.getItem(SKEY(i)).length>1000;o.slot=i;o.name=nm;S=null;localStorage.clear()}catch(e){o.err=String(e&&e.stack||e).slice(0,300)}return o});

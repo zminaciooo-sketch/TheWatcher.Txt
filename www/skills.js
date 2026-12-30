@@ -93,7 +93,10 @@ function treeCap(){return S.p?treeMods().cap||0:0}
 /* ---------- equipment: every kind of piece does something of its own, and rarity makes it do more ---------- */
 const IFX={Saber:{fast:.04},Spear:{atk:.03,def:.012},Longsword:{atk:.05},'Twin Daggers':{crit:.04},'War Bow':{atk:.03,crit:.02},Staff:{skp:.06},Glaive:{atk:.04,hp:.03},'Iron Fan':{def:.02,cdr:.02},
  Leathers:{spd:.03},Chainmail:{def:.025},'Scale Coat':{def:.02,hp:.03},'Battle Robe':{cdr:.03,skp:.03},Plate:{def:.04,spd:-.015},'Shadow Wrap':{crit:.025,spd:.02},
- Ring:{crit:.02},Amulet:{hp:.05},Talisman:{skp:.04},Bracer:{atk:.03},Earring:{cdr:.03},'Jade Seal':{mor:2}};
+ Ring:{crit:.02},Amulet:{hp:.05},Talisman:{skp:.04},Bracer:{atk:.03},Earring:{cdr:.03},'Jade Seal':{mor:2},
+ 'War Hammer':{atk:.07,fast:-.02},Halberd:{atk:.04,def:.015},Rapier:{crit:.03,fast:.03},Crossbow:{atk:.05},'Throwing Knives':{crit:.03,fast:.02},Wand:{skp:.04,cdr:.03},Greataxe:{atk:.07,def:-.01},'Chain Whip':{fast:.03,crit:.02},
+ Gambeson:{hp:.03,spd:.01},Brigandine:{def:.03,crit:.01},Lamellar:{def:.03,hp:.02},'Pilgrim Coat':{cdr:.02,skp:.02},'Hide Armour':{hp:.05,spd:-.01},'Duelling Coat':{crit:.02,fast:.02},
+ Brooch:{def:.02},Circlet:{skp:.03,cdr:.01},Charm:{crit:.015,spd:.01},'Prayer Beads':{hp:.03,cdr:.02},'War Horn':{mor:3},Compass:{spd:.03},Signet:{atk:.02,mor:1}};
 function itemFx(it){const o={};if(!it||it.k!=='eq')return o;const base=Object.keys(IFX).find(n=>it.n.endsWith(n));if(!base)return o;const s=1+(it.r||0)*.35;for(const k in IFX[base])o[k]=IFX[base][k]*s;return o}
 const modText=o=>Object.keys(o).filter(k=>MODN[k]).map(k=>`${MODN[k]} ${o[k]>0?'+':'−'}${k==='mor'||k==='cap'?Math.abs(Math.round(o[k])):Math.abs(Math.round(o[k]*100))+'%'}`).join(', '),itemFxText=it=>modText(itemFx(it));
 function heroMods(){const o=treeMods();if(S.p)for(const k in S.p.eq){const f=itemFx(S.p.eq[k]);for(const j in f)o[j]=(o[j]||0)+f[j]}return o}

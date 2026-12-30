@@ -9,9 +9,12 @@
    Every kind of item and every relic has an art key (itemKey) for its icon and for what it looks like when worn. */
 const ITEMK={Saber:'saber',Spear:'spear',Longsword:'longsword','Twin Daggers':'daggers','War Bow':'bow',Staff:'staff',Glaive:'glaive','Iron Fan':'fan',
  Leathers:'leathers',Chainmail:'chainmail','Scale Coat':'scale','Battle Robe':'battlerobe',Plate:'plate','Shadow Wrap':'wrap',
- Ring:'ring',Amulet:'amulet',Talisman:'talisman',Bracer:'bracer',Earring:'earring','Jade Seal':'seal'},
+ Ring:'ring',Amulet:'amulet',Talisman:'talisman',Bracer:'bracer',Earring:'earring','Jade Seal':'seal',
+ 'War Hammer':'hammer',Halberd:'halberd',Rapier:'rapier',Crossbow:'crossbow','Throwing Knives':'knives',Wand:'wand',Greataxe:'greataxe','Chain Whip':'whip',
+ Gambeson:'gambeson',Brigandine:'brigandine',Lamellar:'lamellar','Pilgrim Coat':'pilgrimcoat','Hide Armour':'hide','Duelling Coat':'duelcoat',
+ Brooch:'brooch',Circlet:'circlet',Charm:'charm','Prayer Beads':'beads','War Horn':'horn',Compass:'compass',Signet:'signet'},
  /* the outfit layer an armour stands in for on a portrait until it has a picture of its own */
- ARMFIT={Leathers:'tunic',Chainmail:'armor','Scale Coat':'armor','Battle Robe':'robe',Plate:'armor','Shadow Wrap':'cloak'},
+ ARMFIT={Leathers:'tunic',Chainmail:'armor','Scale Coat':'armor','Battle Robe':'robe',Plate:'armor','Shadow Wrap':'cloak',Gambeson:'tunic',Brigandine:'armor',Lamellar:'armor','Pilgrim Coat':'robe','Hide Armour':'tunic','Duelling Coat':'cloak'},
  RSC=[1,1.5,2.1,2.8],RARE_MAX=3,
  /* the power a random piece adds: a share of what a person is usually worth at the stage of the game it was found in */
  PW_STAGE=[170,450,1300,3500,8000],PW_SHARE=[.01,.02,.035,.05];

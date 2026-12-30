@@ -25,7 +25,8 @@ const SV={on:false,phase:'',raf:0,last:0,el:null,keys:{},joy:null,bot:false,rate
  SVE={tempest:['storm','keen','Tempest','Every bolt leaps on to a second enemy'],wheel:['orbit','reach','Great wheel','Your blades turn twice as fast and cut twice as deep'],
   winter:['nova','mend','Deep winter','The ring comes twice as often, and each one mends you'],reaper:['might','multi','Reaping','Blows hit twice as hard against anything under a third of its health'],
   bulwark:['guard','vigor','Bulwark','When you are hurt, the blow bursts back at everything near you']},
- SVWPN={Saber:['arc',.95,100,1],Longsword:['arc',1.1,112,1.2],'Twin Daggers':['arc',.5,74,.55],'Iron Fan':['arc',.7,96,.7],Spear:['line',1,170,1.05],Glaive:['line',1.15,150,1.25],'War Bow':['shot',.8,0,.9],Staff:['bolt',1.15,0,.85]};
+ SVWPN={Saber:['arc',.95,100,1],Longsword:['arc',1.1,112,1.2],'Twin Daggers':['arc',.5,74,.55],'Iron Fan':['arc',.7,96,.7],Spear:['line',1,170,1.05],Glaive:['line',1.15,150,1.25],'War Bow':['shot',.8,0,.9],Staff:['bolt',1.15,0,.85],
+ 'War Hammer':['arc',1.4,96,1.7],Halberd:['line',1.25,165,1.35],Rapier:['line',.6,122,.6],Crossbow:['shot',1.25,0,1.5],'Throwing Knives':['shot',.45,0,.5],Wand:['bolt',.8,0,.6],Greataxe:['arc',1.3,118,1.55],'Chain Whip':['arc',.85,150,.75]};
 /* how long a gate lasts follows its rank; the same arc is played faster in a short one. Three acts: each builds, peaks and lets go,
    and at the end of each what you carry is made safe */
 const svLen=rank=>rank<2?330:rank<4?540:SV_BOSS,SV_ACTS=3,svM=()=>SV.t*SV.k/60,svActN=()=>Math.min(SV_ACTS-1,Math.floor(SV.t/(SV.len/SV_ACTS)));
@@ -138,7 +139,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  for(const s of SV.SH){s.x+=s.vx*dt;s.y+=s.vy*dt;s.life-=dt;for(const e of SV.E){if(e.hp>0&&e!==s.last&&Math.hypot(e.x-s.x,e.y-s.y)<e.r+s.r){if(s.boom){svBoom(s.x,s.y,s.boom,s.dm,s.col);s.life=0}else{svHit(e,s.dm);s.last=e;if(s.pierce-->0)continue;s.life=0}break}}}
  SV.SH=SV.SH.filter(s=>s.life>0);
  for(const b of SV.B){b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(Math.hypot(b.x-P.x,b.y-P.y)<b.r+P.r-2){svHurt(b.d);b.life=0}}SV.B=SV.B.filter(b=>b.life>0);
- for(const g of SV.TG){g.t-=dt;if(g.t<=0){if(g.k==='circ'){if(Math.hypot(P.x-g.x,P.y-g.y)<g.r+P.r-4)svHurt(g.d);svFx({k:'ring',x:g.x,y:g.y,R:g.r,t:.3,c:'#ff5f4d'})}else{const lx=g.x2-g.x,ly=g.y2-g.y,L=Math.hypot(lx,ly)||1,al=clamp(((P.x-g.x)*lx+(P.y-g.y)*ly)/L,0,L),px=g.x+lx/L*al,py=g.y+ly/L*al;if(g.d&&Math.hypot(P.x-px,P.y-py)<g.w+P.r-4)svHurt(g.d);if(g.mover&&g.mover.hp>0){g.mover.x=g.x2;g.mover.y=g.y2}}}}SV.TG=SV.TG.filter(g=>g.t>0);
+ for(const g of SV.TG){g.t-=dt;if(g.t<=0){if(g.k==='circ'){if(Math.hypot(P.x-g.x,P.y-g.y)<g.r+P.r-4){const h0=P.hp;svHurt(g.d);if(g.drain&&g.drain.hp>0&&P.hp<h0)g.drain.hp=Math.min(g.drain.mhp,g.drain.hp+g.drain.mhp*.05)}svFx({k:'ring',x:g.x,y:g.y,R:g.r,t:.3,c:'#ff5f4d'})}else{const lx=g.x2-g.x,ly=g.y2-g.y,L=Math.hypot(lx,ly)||1,al=clamp(((P.x-g.x)*lx+(P.y-g.y)*ly)/L,0,L),px=g.x+lx/L*al,py=g.y+ly/L*al;if(g.d&&Math.hypot(P.x-px,P.y-py)<g.w+P.r-4)svHurt(g.d);if(g.mover&&g.mover.hp>0){g.mover.x=g.x2;g.mover.y=g.y2}}}}SV.TG=SV.TG.filter(g=>g.t>0);
  SV.E=SV.E.filter(e=>e.hp>0);
  /* what lies on the floor */
  const mag=(70+45*svUp('magnet'));for(const g of SV.G){const dx=P.x-g.x,dy=P.y-g.y,d=Math.hypot(dx,dy)||1;if(d<mag||g.pull){g.pull=Math.min(1,(g.pull||0)+dt*3.2);const v=Math.min(d,(160+760*g.pull*g.pull)*dt);g.x+=dx/d*v;g.y+=dy/d*v}

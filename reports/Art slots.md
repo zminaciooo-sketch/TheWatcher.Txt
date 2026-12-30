@@ -91,6 +91,27 @@ Shown in the pack, the market and the relic list, inside a frame in the colour o
 | `item/bracer.png` | Bracer | trinket | an engraved bracer | yes |
 | `item/earring.png` | Earring | trinket | a single long earring | yes |
 | `item/seal.png` | Jade Seal | trinket | a carved jade seal | yes |
+| `item/hammer.png` | War Hammer | weapon | a long-hafted war hammer |  |
+| `item/halberd.png` | Halberd | weapon | a halberd: axe blade, spike and hook on a long shaft |  |
+| `item/rapier.png` | Rapier | weapon | a slim thrusting sword with a swept guard |  |
+| `item/crossbow.png` | Crossbow | weapon | a heavy crossbow with a steel prod |  |
+| `item/knives.png` | Throwing Knives | weapon | a bandolier of flat throwing knives |  |
+| `item/wand.png` | Wand | weapon | a short wand of pale wood with a metal cap |  |
+| `item/greataxe.png` | Greataxe | weapon | a two-handed axe with a broad bearded blade |  |
+| `item/whip.png` | Chain Whip | weapon | a segmented chain whip, coiled |  |
+| `item/gambeson.png` | Gambeson | armour | a quilted padded coat |  |
+| `item/brigandine.png` | Brigandine | armour | a riveted coat of plates under cloth |  |
+| `item/lamellar.png` | Lamellar | armour | a coat of laced lamellar plates |  |
+| `item/pilgrimcoat.png` | Pilgrim Coat | armour | a long travelling coat with prayer cords |  |
+| `item/hide.png` | Hide Armour | armour | a heavy coat of furred hide |  |
+| `item/duelcoat.png` | Duelling Coat | armour | a close-cut fencing coat with one padded shoulder |  |
+| `item/brooch.png` | Brooch | trinket | a cloak brooch |  |
+| `item/circlet.png` | Circlet | trinket | a thin metal circlet |  |
+| `item/charm.png` | Charm | trinket | a small carved charm on a cord |  |
+| `item/beads.png` | Prayer Beads | trinket | a loop of prayer beads |  |
+| `item/horn.png` | War Horn | trinket | a banded signal horn |  |
+| `item/compass.png` | Compass | trinket | a brass compass |  |
+| `item/signet.png` | Signet | trinket | a seal stamp worn on a cord |  |
 | `item/oathkeeper.png` | Oathkeeper (Legendary relic) | weapon | a straight two-handed sword. A sword that was sworn on so often the oaths wore into the steel. | yes |
 | `item/windreaver.png` | Windreaver (Legendary relic) | weapon | a curved single-edged sword. Light as a held breath. It has never been parried twice by the same hand. | yes |
 | `item/heartstring.png` | Heartstring (Legendary relic) | weapon | a tall war bow. Strung with something that still remembers being loved. | yes |
@@ -141,6 +162,27 @@ The player's gear shows on their portrait. Same canvas, pose and anchors as the 
 | `trk/bracer.png` | Bracer | not shown | yes | yes |
 | `trk/earring.png` | Earring | not shown | yes | yes |
 | `trk/seal.png` | Jade Seal | not shown | yes | yes |
+| `wpn/hammer.png` | War Hammer | not shown |  |  |
+| `wpn/halberd.png` | Halberd | not shown |  |  |
+| `wpn/rapier.png` | Rapier | not shown |  |  |
+| `wpn/crossbow.png` | Crossbow | not shown |  |  |
+| `wpn/knives.png` | Throwing Knives | not shown |  |  |
+| `wpn/wand.png` | Wand | not shown |  |  |
+| `wpn/greataxe.png` | Greataxe | not shown |  |  |
+| `wpn/whip.png` | Chain Whip | not shown |  |  |
+| `fit/gambeson.png` | Gambeson | outfit `tunic` |  |  |
+| `fit/brigandine.png` | Brigandine | outfit `armor` |  |  |
+| `fit/lamellar.png` | Lamellar | outfit `armor` |  |  |
+| `fit/pilgrimcoat.png` | Pilgrim Coat | outfit `robe` |  |  |
+| `fit/hide.png` | Hide Armour | outfit `tunic` |  |  |
+| `fit/duelcoat.png` | Duelling Coat | outfit `cloak` |  |  |
+| `trk/brooch.png` | Brooch | not shown |  |  |
+| `trk/circlet.png` | Circlet | not shown |  |  |
+| `trk/charm.png` | Charm | not shown |  |  |
+| `trk/beads.png` | Prayer Beads | not shown |  |  |
+| `trk/horn.png` | War Horn | not shown |  |  |
+| `trk/compass.png` | Compass | not shown |  |  |
+| `trk/signet.png` | Signet | not shown |  |  |
 | `wpn/oathkeeper.png` | Oathkeeper (Legendary relic) | `wpn/longsword.png` | yes | yes |
 | `wpn/windreaver.png` | Windreaver (Legendary relic) | `wpn/saber.png` | yes | yes |
 | `wpn/heartstring.png` | Heartstring (Legendary relic) | `wpn/bow.png` | yes | yes |
@@ -161,6 +203,118 @@ The player's gear shows on their portrait. Same canvas, pose and anchors as the 
 | `wpn/prayerspear.png` | The Spear That Was a Prayer (Mythic relic) | `wpn/spear.png` | yes | yes |
 | `trk/emptythrone.png` | The Empty Throne (Mythic relic) | `trk/seal.png` | yes | yes |
 
+## Signature skills: `skill/sig-<id>.png`, 256 × 256
+
+One named skill that belongs to one foe (`www/sigs.js`). Shown on the person's page and named on screen when it is used. Same rules as the skill icons. These are counted with the slots above.
+
+| File | Skill | Whose | What the player sees | Drawn |
+|---|---|---|---|---|
+| `skill/sig-portcullis.png` | Portcullis | Gate Warden | A wall of force crosses the floor. There is one gap in it. |  |
+| `skill/sig-antler.png` | Antler Rush | Bonewood Stag | Three charges, one after another. Step aside from each. |  |
+| `skill/sig-lastverse.png` | The Last Verse | Drowned Choir | The song turns outward in a spiral. Walk between the notes. |  |
+| `skill/sig-lightsout.png` | Lights Out | Lantern Eater | The lanterns go out one by one, each over your head. |  |
+| `skill/sig-brine.png` | Brine Furrow | Salt Wyrm | Two furrows cross where you stand, then two more. |  |
+| `skill/sig-toground.png` | Run to Ground | Ash Hound | It is behind you. Move before it lands. |  |
+| `skill/sig-oathiron.png` | Oath of Iron | Rust Paladin | The ground round it is about to break. Get clear. |  |
+| `skill/sig-secondself.png` | Second Self | Mirror Fiend | It is behind you, and then it is behind you again. |  |
+| `skill/sig-flies.png` | Benediction of Flies | Carrion Saint | Do not be standing there when it settles: what it takes from you, it keeps. |  |
+| `skill/sig-everyeye.png` | Every Eye Opens | Thousand-Eyed Toad | Three volleys, each aimed where you are. |  |
+| `skill/sig-shatter.png` | Shatter Coil | Glass Serpent | A ring closes round you. Stay in the middle, then leave. |  |
+| `skill/sig-planting.png` | Planting Season | Night Gardener | What it plants comes up all at once. Remember where. |  |
+| `skill/sig-footfall.png` | Footfall | Marrow Colossus | One step breaks the ground near it. The second breaks more. |  |
+| `skill/sig-undertow.png` | Undertow | Laughing Tide | It drags you in. Fight the pull and get out from under it. |  |
+| `skill/sig-breathin.png` | The Gate Breathes In | the Heart of the Gate | Everything is pulled toward the Heart, and then the roof comes down. |  |
+| `skill/sig-oathbound.png` | Two Hundred Years | the oathbound | It has stood guard this long. Its charges do not stop at one. |  |
+| `skill/sig-galelost.png` | The Race Run Again | the gale that lost | The wind crosses the floor twice. Do not be in its lanes. |  |
+| `skill/sig-bowshadow.png` | An Answer With Teeth | the bow's shadow | Three flights of arrows, each where you stand. |  |
+| `skill/sig-archmage.png` | What She Was Casting | the ashen archmage | The spell she died in the middle of, finished at last. |  |
+| `skill/sig-castellan.png` | The Gate Stays Shut | the first castellan | A wall with one gap. He has held it against better than you. |  |
+| `skill/sig-graveless.png` | By What Right | the king without a grave | He calls you to him, and judges what arrives. |  |
+| `skill/sig-firstsmith.png` | The Bellows | the first smith | The forge floor breaks, and breaks wider. |  |
+| `skill/sig-oru.png` | Every Door At Once | oru, keeper of doors | Doors open under your feet, one after another. |  |
+| `skill/sig-selvane.png` | The Kind Lie | selvane, the kind lie | She is not where you see her. |  |
+| `skill/sig-watcher.png` | It Looks Back | the one who watches | You are seen from every side at once. |  |
+| `skill/sig-aldric.png` | The King's Peace | Aldric Vael | A line is drawn across the floor. One place is left to stand. |  |
+| `skill/sig-ysolde.png` | Vael's Daughter | Ysolde Vael | She comes three times. She has practised this since she could walk. |  |
+| `skill/sig-garrick.png` | Twenty Years Unbeaten | Garrick Hale | He is behind you before you saw him move. |  |
+| `skill/sig-veyra.png` | The Spire Falls | Veyra Namgung | Ash rains where you stand. |  |
+| `skill/sig-kael.png` | Dokgo Lattice | Kael Dokgo | Two lines of fire cross, then two more. |  |
+| `skill/sig-hyerin.png` | White Lotus Wheel | Hyerin Baek | A wheel of light turns outward from her. |  |
+| `skill/sig-rurik.png` | Drake Standard | Rurik Drake | He calls the charge three times, and leads each one. |  |
+| `skill/sig-corvin.png` | Ashdown Feint | Corvin Ashdown | He steps out of your sight and into your back. |  |
+| `skill/sig-jaeho.png` | Ten Thousand Steps | Jaeho Kwon | The floor shakes where he lands, and again. |  |
+| `skill/sig-matthias.png` | Fairweather Sermon | Matthias Fairweather | A ring of light closes round you. |  |
+| `skill/sig-liora.png` | Mercy Withheld | Liora Yoon | What her light takes from you mends her. |  |
+| `skill/sig-dorian.png` | Grave Oath | Dorian Graves | The ground round him breaks. |  |
+| `skill/sig-vesna.png` | The Drowned Bell | Vesna Graves | It tolls, and you are pulled toward the sound. |  |
+| `skill/sig-ravenna.png` | Rook's Gambit | Ravenna Rook | She has already left knives where you mean to stand. |  |
+| `skill/sig-cassian.png` | Voss Flourish | Cassian Voss | Three fans of knives, each thrown where you are. |  |
+| `skill/sig-lucan.png` | Plum Blossom Palm | Lucan Moyong | He is behind you. Then he is behind you. |  |
+| `skill/sig-bastien.png` | Kingsgrave Stillness | Bastien Oake | He does not move. The ground does. |  |
+| `skill/sig-kestrel.png` | Salt Market Snare | Kestrel Ryu | Snares, laid where you were going. |  |
+| `skill/sig-c_sword.png` | Cross Cut | anyone who is a sword, blade, warlord | Two cuts cross where you stand. |  |
+| `skill/sig-c_mage.png` | Falling Stars | anyone who is a mage, arcanist | Fire falls where you stand. |  |
+| `skill/sig-c_rogue.png` | Back Step | anyone who is a rogue | They are behind you. |  |
+| `skill/sig-c_priest.png` | Closing Prayer | anyone who is a priest, saint | A ring of light closes round you. |  |
+| `skill/sig-c_monk.png` | Earth Step | anyone who is a monk | The ground round them breaks. |  |
+| `skill/sig-c_hunter.png` | Three Flights | anyone who is a hunter | Three flights of arrows. |  |
+| `skill/sig-c_noble.png` | Stand Aside | anyone who is a noble | A line is drawn across the floor with one gap. |  |
+| `skill/sig-c_scholar.png` | Worked Example | anyone who is a scholar | A spiral of sparks, exactly as written. |  |
+| `skill/sig-c_smith.png` | Hammerfall | anyone who is a smith | The ground round them breaks. |  |
+| `skill/sig-c_farmer.png` | Bull Rush | anyone who is a farmer | They come at you three times. |  |
+| `skill/sig-c_any.png` | All In | anyone who is a person without a calling | They come at you three times. |  |
+
+## Inside a gate and a duel: style pending, do not draw yet
+
+Everything in the arena is drawn in code as plain shapes. The owner has said the art style of gates and battles may change, so these names are set aside and nothing should be made for them until the style is settled. They are not counted above.
+
+| File | What it is |
+|---|---|
+| `gate/player.png` | You, seen from above |
+| `gate/duellist.png` | A person fought in single combat, seen from above |
+| `gate/companion.png` | A companion beside you |
+| `gate/enemy-grunt.png` | Enemy kind: grunt |
+| `gate/enemy-fast.png` | Enemy kind: fast |
+| `gate/enemy-brute.png` | Enemy kind: brute |
+| `gate/enemy-spit.png` | Enemy kind: spit |
+| `gate/enemy-dash.png` | Enemy kind: dash |
+| `gate/enemy-elite.png` | Enemy kind: elite |
+| `gate/enemy-boss.png` | Enemy kind: boss |
+| `gate/lord-gate-warden.png` | Gate lord: Gate Warden |
+| `gate/lord-bonewood-stag.png` | Gate lord: Bonewood Stag |
+| `gate/lord-drowned-choir.png` | Gate lord: Drowned Choir |
+| `gate/lord-lantern-eater.png` | Gate lord: Lantern Eater |
+| `gate/lord-salt-wyrm.png` | Gate lord: Salt Wyrm |
+| `gate/lord-ash-hound.png` | Gate lord: Ash Hound |
+| `gate/lord-rust-paladin.png` | Gate lord: Rust Paladin |
+| `gate/lord-mirror-fiend.png` | Gate lord: Mirror Fiend |
+| `gate/lord-carrion-saint.png` | Gate lord: Carrion Saint |
+| `gate/lord-thousand-eyed-toad.png` | Gate lord: Thousand-Eyed Toad |
+| `gate/lord-glass-serpent.png` | Gate lord: Glass Serpent |
+| `gate/lord-night-gardener.png` | Gate lord: Night Gardener |
+| `gate/lord-marrow-colossus.png` | Gate lord: Marrow Colossus |
+| `gate/lord-laughing-tide.png` | Gate lord: Laughing Tide |
+| `gate/lord-heart.png` | The Heart of the Gate |
+| `gate/gift-might.png` | Gift: Might. Your blows and skills hit 20% harder |
+| `gate/gift-haste.png` | Gift: Quick hands. You strike 12% more often |
+| `gate/gift-reach.png` | Gift: Long reach. Everything you do reaches 15% further |
+| `gate/gift-swift.png` | Gift: Fleet. You move 10% faster |
+| `gate/gift-vigor.png` | Gift: Vigour. Health +20%, and you are healed that much |
+| `gate/gift-mend.png` | Gift: Second breath. You mend every second, once four seconds have passed without being hit |
+| `gate/gift-magnet.png` | Gift: Gathering. Shards come to you from further away |
+| `gate/gift-guard.png` | Gift: Thick hide. Blows hurt 8% less |
+| `gate/gift-keen.png` | Gift: Keen eye. Critical hits +10%, and they hit harder |
+| `gate/gift-multi.png` | Gift: Twin stroke. Your weapon strikes once more each time |
+| `gate/gift-orbit.png` | Gift: Circling blades. A blade circles you and cuts what it touches. One more each level |
+| `gate/gift-storm.png` | Gift: Calling storm. Lightning falls on something near you. One more bolt each level |
+| `gate/gift-nova.png` | Gift: Winter ring. A ring of cold bursts from you, hurting and slowing |
+| `gate/gift-arcane.png` | Gift: Open channels. Your battle skills come 15% sooner |
+| `gate/pair-tempest.png` | Pairing: Tempest. Every bolt leaps on to a second enemy |
+| `gate/pair-wheel.png` | Pairing: Great wheel. Your blades turn twice as fast and cut twice as deep |
+| `gate/pair-winter.png` | Pairing: Deep winter. The ring comes twice as often, and each one mends you |
+| `gate/pair-reaper.png` | Pairing: Reaping. Blows hit twice as hard against anything under a third of its health |
+| `gate/pair-bulwark.png` | Pairing: Bulwark. When you are hurt, the blow bursts back at everything near you |
+
 ## In battle
 
 The 3D figure of the player already shows the kind of weapon and armour worn (sword, spear, daggers, bow or staff; plate, scale, mail, leather, robe or wrap) and tints the weapon by rarity. That needs no pictures. Relics use the shape of their kind.
@@ -169,4 +323,4 @@ The 3D figure of the player already shows the kind of weapon and armour worn (sw
 
 These names are set aside so pictures can be made ahead of the code: element emblems `skill/el-<element>.png` (fire, light, wind, div, ice, steel, poison, chaos) and synergy emblems `skill/syn-<a>+<b>.png` (28 pairs, such as `skill/syn-fire+ice.png` for Frostfire).
 
-**171 of 171 slots drawn.**
+**171 of 288 slots drawn.** 44 more are set aside as style pending.

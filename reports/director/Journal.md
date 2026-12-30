@@ -22,6 +22,24 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 25, 30 December 2026: signature skills, more items, and where the pictures go
+
+**What I did, on the owner's "first order of business".** (1) Fifty-four signature skills. Each of the 14 gate lords, the 7 guardians of the legends, the 3 gods and 18 leading people of the cast has one that is theirs alone, by name; everyone else has the one of their calling. In a gate or a duel the foe uses it every fourth or fifth action: its name and what to do appear on screen, the warning is drawn on the floor, and the foe is open afterwards. A person's page names theirs. (2) Twenty-one new kinds of item, forty-one in all, each with its own effect; the eight new weapons each swing differently in a gate (a war hammer is slow and heavy, a rapier quick and long, throwing knives fast and light). (3) The slot list now shows what has no picture: 117 open slots, and 44 gate things set aside until the art style is settled.
+
+**Also.** The owner said "Yes, make it main": main now equals this branch and I push each cycle to both.
+
+**Measured.** Duels at even strength 50 seconds (46 before signatures); gates at equal power 7 of 8 won, at 1.4 times 3 of 8, the same as before within noise. All automatic checks pass, five new. The art worker's portrait-modes check failed in one of two runs again; not mine and not found.
+
+**Departed from.** Nothing. No graphics were drawn, as asked.
+
+**What to try.** Spar with one of the named people (Garrick, Hyerin, Lucan) and with an ordinary villager. Do they feel like different opponents?
+
+**Not done or not sure.** Signatures do not appear in field battles. Fourteen patterns carry fifty-four names, so some people share a shape under different words; more patterns are cheap to add. The new items have not been balanced against the old beyond giving them effects of the same size.
+
+**Usage.** Weekly, this model: 9%. Weekly, all models: 18%. Stop line is 75%.
+
+**Next.** The battle rework: ten squads of ten, a deploy phase, a reserve, four orders, enemy temperaments, single combat offered between leaders.
+
 ## Cycle 24, 30 December 2026: single combat
 
 **What I did, on the owner's words.** A duel is now fought in the gate's arena, not on the battlefield: you and one foe in a ring nobody can leave. Your weapon has a band of distance where blows land in full, drawn round the foe; too close or too far they land weak, and a foe you run from gets its breath back. The foe slips blows while it has wind (three pips over its head), finds that harder when you stand in the band, and cannot slip just after its own attack. Gate lords slip too, a little. And you can no longer challenge anyone just because: there must be contempt, a wrong done to your family, a rival for someone's hand, or nothing left between you.

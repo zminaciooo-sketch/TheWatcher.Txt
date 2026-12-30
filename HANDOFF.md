@@ -647,3 +647,17 @@ A fight of one against one no longer opens the 3D field. `www/duel.js` (loaded a
 - Hooks in `www/surv.js`: `svFrame` keeps running when `SV.duel`; `svHit`, the boss's movement, `svBossAct` and `svBossDown` call the duel functions.
 
 **For whoever does artwork next.** `node tools/art-slots.js` reports 171 of 171 skill and item slots drawn. Nothing registered is missing; what is missing is slots. These have no picture slot yet and are drawn as plain shapes: everything inside a gate (the player, the seven kinds of enemy, lords, duellists, the fourteen gifts and five pairings), and anything particular to one town. The owner has said the art style may change, so these stay as shapes for now; the next cycles add unique skills and more items, which will appear in `reports/Art slots.md` by themselves.
+
+### Signature skills, twenty-one more kinds of item, and the slot list (cycle 25)
+
+**Signature skills** are in `www/sigs.js` (loaded after `duel.js`). It is data first: `SIG[id]=[name, what the player sees, pattern]`, and four tables saying whose each is: `SIG_MON` (the 14 gate lords by name), `SIG_NAME` (the seven legend guardians and the three gods), `SIG_CAST` (the 18 cast members of rank A or S or who lead a faction), `SIG_CLS` (one per calling for everyone else). 54 in all, every name different.
+
+- A pattern is one of the 14 functions in `SIGP` (wall, charge3, spiral, rain, cross, blink, blink2, quake, quake2, drain, volley, cage, mines, pull, heart). Each puts its warning on the arena floor before it lands and returns how long until the foe is open. `sgQ(t,f)` schedules a later step on `SV.sq`.
+- `sigUse(b)` shows "Name: Skill. What to do." on screen, runs the pattern and sets the opening. A duellist uses it on every fourth action, a gate lord on every fifth. `b.sig` is set when a lord arrives (`svBoss` wrapper) and when a duel opens (`dlOpen` wrapper).
+- A person's page ends with their signature and whether nobody else has it.
+- To add one: a row in `SIG` and a row in one of the four tables. A new pattern is a function in `SIGP`.
+- Not done: signatures are used only in the arena (gates and duels), not in field battles. The player has none of their own beyond the existing SSS skill.
+
+**Items.** 21 new kinds, 41 in all. Weapons: War Hammer, Halberd, Rapier, Crossbow, Throwing Knives, Wand, Greataxe, Chain Whip. Armour: Gambeson, Brigandine, Lamellar, Pilgrim Coat, Hide Armour, Duelling Coat. Trinkets: Brooch, Circlet, Charm, Prayer Beads, War Horn, Compass, Signet. A kind needs a row in each of: `IBASE` (`www/data.js`), `ITEMK` and for armour `ARMFIT` (`www/items.js`), `IFX` (`www/skills.js`), for weapons `SVWPN` (`www/surv.js`: swing shape, interval, reach, damage, which also sets the duel band), and a drawing brief in `KIND` (`tools/art-slots.js`). A kind's name must not end with another kind's name (`itemBase` matches on the ending); the smoke test checks this.
+
+**Slots.** `node tools/art-slots.js` now reports 288 slots, 171 drawn. The 117 open ones are 21 item icons, 42 worn layers for the new kinds, and 54 signature icons (`skill/sig-<id>.png`). A further 44 names for things inside a gate (enemy kinds, lords, gifts, pairings, the player) are listed under "style pending, do not draw yet" and are not counted: the owner has said gate and battle graphics may change. `reports/Artwork production backlog.md` was not regenerated; it is made by the art worker's own script.
