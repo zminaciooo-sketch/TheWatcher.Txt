@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 130, 30 December 2026: the house you grew up in (D-38, second part)
+
+Owner: "we should have a couple different options for who and how out parents are".
+
+All automatic runs for the last version were green.
+
+**Built.** The creation page has a new choice, "The house you grew up in", with a "Let chance decide" button. The one-tap start picks a house at random.
+
+| House | Who raised you | Temper | Lean | Starts with | In the day at home |
+|---|---|---|---|---|---|
+| A farm | two farmers | warm | Strength +2 | 8 more food | as built last cycle |
+| An old soldier's house | a father who drilled spears twenty years; a farming mother | strict (bond 55, not 70) | Agility +2, Strength +1 | nothing | he leads the day; chalk square in the yard; a harder bout |
+| A trader's house | a mother with a market stall; a quiet father | sharp | Charm +2, Wit +1 | 25 more gold | she leads the day and "looks you over like stock" |
+| A healer's cottage | one parent, alone | gentle (bond 80) | Magic +2, Wit +1 | nothing | "Today I get four hands"; an easier bout |
+
+- Parents get the trade and the two traits of their house, so they behave that way for the rest of the life, not only in the opening.
+- Offered for three origins: born here, summoned (the foster couple), the regressor. The other three (fallen noble, reborn villain, not quite human) come with their own family; the page says so and shows that family's line.
+
+**Seen.** Three lives made by taps. Soldier's house: father a swordsman, Stoic and Proud, bond 55, leads the first card ("has been up since before light, as on every day of his life"). Healer's cottage: one mother, a priest, Gentle and Pious, bond 80. Fallen noble: no choice shown, both parents dead, a sibling runs the day. Picture of the creation row: reads well; each house is one line.
+
+**Fixed on the way.** For an origin with no living parent the first card said "An ordinary day at home". It now says "An ordinary day, the last of its kind."
+
+**Doubts.**
+- The larder errand is the same in every house. The trader's house should send you to sell before you buy; not built.
+- The leans are small (three points on stats of 10 to 20). Felt at the start, gone by year two. That is the intent ("never power"), but it means the house matters mostly as story and as who your parents are afterwards.
+- The trader's house was not played by taps, only by the play test.
+- The harder bout in the soldier's house was not fought by a person.
+
 ## Cycle 129, 30 December 2026: the painted map (D-32)
 
 Owner: "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)".

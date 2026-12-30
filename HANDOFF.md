@@ -572,3 +572,8 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - Not wired: `map/road.png` (native dashed roads kept) and `map/frame.png` (edges sit under the HUD on a phone). Not a fault in the art.
 - Pictures: `reports/director/pictures/c129-map-*.png`. The stamps and ground sit well together.
 
+### Cycle 130 (D-38, households)
+
+- `life.js`: `HOUSE` (farm, soldier, trader, healer: parents' `cls`, `tr` traits, `bond` delta, `lean`, `gold`/`food`, `par` count, `kin` sex of the parent who leads the day, intro lines `day`/`yard`/`spar`, bout strength `pw`), `HOUSE_OK(origin)`, `houseOf()`. `mkFamily` reads `UI.setup.house`; stored as `S.p.house` (absent in old saves = farm wording).
+- `ui.js`: creation row `set house:<k>` / `house:random`. `opening.js`: intro reads the house; `openKin` prefers the house's leading parent; `A.quick` picks a random house.
+

@@ -76,17 +76,29 @@ FAMILY={
  villain:{par:2,sib:[1,1],bond:15,sibBond:-25,cls:'noble',t:'Your family keeps a careful distance from you, and one of them has never pretended otherwise.'},
  regressor:{par:2,sib:[1,2],bond:90,cls:'farmer',t:'They are alive. All of them. You remember burying them.'},
  monster:{par:1,sib:[0,0],bond:85,cls:'hunter',t:'Your mother hid what you are for fifteen years, and paid for it.'}};
-function mkFamily(c,origin){const p=S.p,F0=FAMILY[origin]||FAMILY.native,parts=c.name.trim().split(/\s+/),own=parts.length>1?parts.at(-1):'',ln=F0.foster?pick(LN):own||pick(LN),fam=[];
+/* D-38: who raised you. Chosen at creation where the origin leaves room for it (born here, summoned, regressor); the other origins keep their own story.
+   A house sets the parents' trades and tempers, how warm the home is, a small lean and one small thing to start with: never power. */
+const HOUSE={
+ farm:{n:'A farm',d:'Two farmers, warm and tired. Strength, and a fuller larder',cls:['farmer','farmer'],tr:[['Kind','Patient'],['Loyal','Stoic']],bond:0,lean:{str:2},food:8,
+  day:'is already out in the yard',yard:'hands you the work nobody else wants. "You can do it badly or you can do it properly. Pick how."',spar:'"Yard. Before the light goes. I will not hurt you, and you will not manage to hurt me, so there is nothing to be afraid of. Stand close and keep moving."',pw:.45},
+ soldier:{n:"An old soldier's house",d:'A father who drilled spears for twenty years. Strict. Agility, and a harder bout',cls:['farmer','sword'],tr:[['Patient','Loyal'],['Stoic','Proud']],bond:-15,lean:{agi:2,str:1},kin:'m',
+  day:'has been up since before light, as on every day of his life',yard:'has chalked a square on the yard stones. "Three things a soldier does all day. None of them is fighting. Pick one and do it until I say stop."',spar:'"Yard. I held a line for twenty years; I will go easy, and easy from me is still more than you have met. Stand close. If you back away I will know what you are."',pw:.62},
+ trader:{n:"A trader's house",d:'A mother with a market stall and a sharp eye. Charm and wit, and a few more coins',cls:['merchant','farmer'],tr:[['Charming','Cunning'],['Gentle','Patient']],bond:-5,lean:{cha:2,wit:1},gold:25,kin:'f',
+  day:'is counting yesterday\'s takings twice, as always',yard:'looks you over like stock. "A stall needs a back, a pair of legs and a head. I have not decided which of yours is worth the most. Show me."',spar:'"Yard. Your mother thinks you can talk your way out of anything. Sometimes you cannot. I will not hurt you. Stand close and keep moving."',pw:.45},
+ healer:{n:"A healer's cottage",d:'One parent, alone, who mends the village. Gentle. Magic and wit, and a closer bond',cls:['priest'],par:1,tr:[['Gentle','Pious']],bond:10,lean:{mag:2,wit:1},kin:'f',
+  day:'has had someone at the door since dawn with a child\'s fever',yard:'ties her hair back. "People come here hurt and I have two hands. Today I get four. Choose what you would rather learn by doing."',spar:'"Yard. I mend what fighting breaks, so I learned how it breaks. I will not hurt you. Stand close, and watch my feet, not my hands."',pw:.4}},
+ HOUSE_OK=o=>['native','summoned','regressor'].includes(o),houseOf=()=>HOUSE[S.p&&S.p.house]||HOUSE.farm;
+function mkFamily(c,origin){const p=S.p,H0=HOUSE_OK(origin)&&typeof UI!=='undefined'&&UI.setup&&HOUSE[UI.setup.house]?UI.setup.house:'',H=H0?HOUSE[H0]:null,F0=H?{...(FAMILY[origin]||FAMILY.native),par:H.par||2}:FAMILY[origin]||FAMILY.native,parts=c.name.trim().split(/\s+/),own=parts.length>1?parts.at(-1):'',ln=F0.foster?pick(LN):own||pick(LN),fam=[];
  if(!own&&!F0.foster)c.name=(c.name+' '+ln).slice(0,40);
  const put=x=>{x.loc=c.loc;x.fac=null;fam.push(x);return x},par=[];
- for(let i=0;i<F0.par;i++){const x=put(mk({sex:F0.par===1?'f':['f','m'][i],age:ri(34,47),ln,cls:CLS[F0.cls]?F0.cls:'farmer'}));par.push(x);
+ for(let i=0;i<F0.par;i++){const hc=H&&H.cls[i],x=put(mk({sex:F0.par===1?'f':['f','m'][i],age:ri(34,47),ln,cls:hc&&CLS[hc]?hc:CLS[F0.cls]?F0.cls:'farmer'}));if(H&&H.tr[i])x.traits=H.tr[i].slice();par.push(x);
   if(i<(F0.dead||0)){x.alive=false;x.died=year()-1;x.cause='the night the house fell'}}
  if(par.length===2)bond(par[0],par[1],70,'spouse');
  const sibs=[];for(let i=0,n=ri(F0.sib[0],F0.sib[1]);i<n;i++){const old=i===0&&rnd()<.5,x=put(old?mk({age:ri(17,21),ln,cls:CLS[F0.cls]?F0.cls:'farmer'}):mk({child:1,age:ri(6,13),ln}));x.par=par.map(q=>q.id);sibs.push(x)}
  c.par=par.map(q=>q.id);
- for(const x of par){bond(c,x,F0.bond,'kin');for(const s of sibs)bond(s,x,60,'kin')}
+ for(const x of par){bond(c,x,clamp(F0.bond+(H?H.bond:0),5,95),'kin');for(const s of sibs)bond(s,x,60,'kin')}
  for(const s of sibs){bond(c,s,F0.sibBond??Math.round(F0.bond*.8),'kin');for(const t of sibs)if(t!==s&&!rel(s,t).t)bond(s,t,45,'kin')}
- p.fam=fam.map(x=>x.id);p.famT=F0.t;p.foster=F0.foster?1:0;return fam}
+ p.fam=fam.map(x=>x.id);p.famT=F0.t;p.foster=F0.foster?1:0;if(H){p.house=H0;for(const k in H.lean)c.stats[k]+=H.lean[k];if(H.gold)c.gold=(c.gold||0)+H.gold;if(H.food)p.food=(p.food||0)+H.food}return fam}
 /* what a relative is to you, for lists */
 function kinName(m,c){const w=(f,ma,n)=>c.sex==='f'?f:c.sex==='m'?ma:n,fo=S.p&&S.p.foster&&(S.p.fam||[]).includes(c.id)?'Foster ':'';const low=s=>fo?fo+s.toLowerCase():s;
  if((m.par||[]).includes(c.id))return low(w('Mother','Father','Parent'));if((c.par||[]).includes(m.id))return w('Daughter','Son','Child');if(c.par&&m.par&&c.par.some(i=>m.par.includes(i)))return low(w('Sister','Brother','Sibling'));return'Kin'}

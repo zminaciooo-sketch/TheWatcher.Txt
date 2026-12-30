@@ -147,3 +147,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 30 Dec 2026 (director, cycle 119): trade goods by the sack built without the owner's word, as the footing for D-31's Trade way; asked the owner in cycles 117 and 118. Remove or change if they say so.
 - 30 Dec 2026: D-33 to D-38 added from the owner's answers to the director's six open questions (trade goods kept; five ways confirmed, with depth wanted; varied last-rank enemies; land pays by its importance; year and journey length to be calculated; the introduction with family is the tutorial).
 - 30 Dec 2026: D-32 wired by the director (cycle 129): painted sea, trees, peaks and fields live; road and frame pictures not used. Open for the owner's eye.
+- 30 Dec 2026: D-38 built (cycles 128 and 130): the day at home with a skip, and four houses to grow up in. Open for the owner's eye.
