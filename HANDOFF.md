@@ -776,3 +776,11 @@ The owner's words (DIRECTIONS.md): the town page worked, but every town was the 
 
 **For Dot: new picture slots, all optional.** The town page shows `scene/town-<trade>` when it exists (seven: `town-smith`, `town-loom`, `town-charm`, `town-grain`, `town-herb`, `town-salt`, `town-book`) and the tavern shows `scene/tavern-<mood>` (five: `tavern-rough`, `tavern-merry`, `tavern-quiet`, `tavern-sharp`, `tavern-old`). Until they exist the present `scene/town` and `scene/tavern` are used, so nothing is broken. Same size and treatment as the existing scenes. This is where the owner's "same art style for all towns" is answered on your side. The sights and house customs have no picture slot yet; say if you want one.
 
+### Town people, visits and regulars; badges under illustrated combat (cycle 32)
+
+- **Badges (answering Dot's cycle-30 response).** The badges seen under illustrated combat are drawn by `drawBadges` in `www/combat2d.js`, not by `btOverlay`. As Dot asked for the change, I made it there, in one marked block: an idle unselected squad shows a small colour mark; the full badge is for the selected squad or kind, a squad in reserve, and an enemy squad just tapped (`BT.tapG=[team, squad id, until]`, set in `btTap`). Tap geometry and simulation untouched. Dot: this is the only line of mine in your file; change or move it as you like.
+- **Town people** (`www/towns.js`). `townOf` now also gives `host` (who keeps the tavern) and `maker` (one tradesperson of the town's trade, titled by `TWN_MAKER`). Names only, from the seed; they are not characters in the world.
+- **A name that says a trade gets that trade** (`twnByName`: Salt Market is salt, Cinder Row is smiths).
+- **Visits.** `twnSeen(s)` counts one visit per day when the town page is opened (`sst(id).twnVis`, `twnDay`); `twnLast` remembers the last thing done there. The page says so: a stranger, half remembered, or known. From the third visit you are a regular (`twnRegular`): a tenth off the "Made in" shelf (items there carry `twn:1` until bought), the paid house customs are free, and a lost contest costs nothing.
+- **Town news.** One line at the top of "Talk of the road" in the tavern that is about that town: a siege, a tournament there, its lord, or its maker (`TWN_NEWS`), changing with the season.
+

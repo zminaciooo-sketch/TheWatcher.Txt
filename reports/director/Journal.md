@@ -23,6 +23,26 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 32, 30 December 2026: people in the towns, and being known there
+
+**Why.** Last cycle a town was a trade, a tavern and a sight, but nobody lived there and it did not notice you. The owner asked for interactions with a unique feel in each town.
+
+**What changed.**
+- Each town has someone who keeps the tavern and one maker of its trade, by name. In one world: Cinder Row has Bela Orrel the smith, and Ulf Sallow behind the bar of The Seventh Pilgrim.
+- The town counts your visits (one a day at most) and remembers the last thing you did there. The page says so: "Nobody here knows your face", then "The gate guard half remembers you", then "You are known here now... Last time you rang the bell."
+- From the third visit you are a regular: a tenth off the goods made there, the house stew or stories are free, and losing at the board or the arm-wrestling costs you nothing.
+- The tavern's talk starts with one line that is about that town: the army outside, the tournament, its lord, or what its maker is grumbling about this season.
+- A town whose name says a trade now has that trade. Salt Market is salt.
+- For the art worker, at their request: under the illustrated combat an idle squad now carries a small colour mark, and only the selected squad, a reserve, or an enemy squad you just tapped shows the full badge. I looked at it with a hundred a side; the figures are visible now.
+
+**Measured.** Nothing about feel. Checks confirm the names exist and differ, a visit counts once a day, the regular's line and prices apply, and the news line is there once.
+
+**Doubts.** The people are names and one line each. They do not age, die, or know anyone, which in a game about a world of people who do is a thin spot. Three visits to become a regular is a guess. The regular's favours are small, like everything in towns so far.
+
+**What to try.** Go back to the same town three times and see whether being recognised makes you prefer it.
+
+**Not done.** Making the tavern-keeper and maker real people in the world. Signature picture in the gate and duel warning. Marriage duels having consequences.
+
 ## Cycle 31, 30 December 2026: towns that differ
 
 **What the owner asked.** The town page worked, but every town was the same. Shops, taverns and interactions should feel unique in each.

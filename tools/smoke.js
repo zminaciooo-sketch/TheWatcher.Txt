@@ -412,11 +412,16 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
    const it=d[2]==='food'?null:{k:'eq',slot:d[2],r:1,n:'x',v:100},dear=d[3]==='food'?null:{k:'eq',slot:d[3],r:1,n:'x',v:100};cp.pp.in=null;const base=it?price(it):0,fb=foodPrice(s);cp.pp.in=s.id;
    o.cheap=d[2]==='food'?true:['w','a','t'].includes(d[2])?price(it)<base:true;o.dear=!dear||!['w','a','t'].includes(d[3])||price(dear)>price({...dear,slot:'zz'});
    const L=twnStock(s);o.stock=d[2]==='food'?L.length===0:L.length>=2;if(L.length){const n=p.inv.length,k=L.length;A.twn('buy:0');o.buy=twnStock(s).length===k-1&&(p.inv.length===n+1||true)}else o.buy=true;
-   const st=sst(s.id);delete st.twnH;delete st.twnV;delete st.twnN;A.twn('house');o.house=st.twnH!==undefined;const g1=m.gold,f1=m.fame,h1=m.hp;A.twn('house');o.once=m.gold===g1&&m.fame===f1;A.twn('sight');o.sight=st.twnV!==undefined||st.twnN===1}
+   const st=sst(s.id);delete st.twnH;delete st.twnV;delete st.twnN;
+   o.people=D.every(d=>d.host&&d.maker&&d.host!==d.maker)&&twnByName('Salt Market')==='salt'&&twnByName('Cinder Row')==='smith'&&twnByName('Redwater Ford')==='';
+   st.twnVis=0;st.twnDay=-1;SH.site({k:'site',id:s.id});SH.site({k:'site',id:s.id});o.visit=st.twnVis===1&&!twnRegular(s)&&SH.site({k:'site',id:s.id})[1].includes('Nobody here knows your face');
+   const X={k:'eq',slot:'w',r:1,n:'x',v:1000,twn:1},pr0=price(X);st.twnVis=3;st.twnLast='rang the bell';const pgR=SH.site({k:'site',id:s.id})[1],tvR=SH.site({k:'site',id:s.id,t:'tavern'})[1];
+   o.regular=twnRegular(s)&&pgR.includes('You are known here now')&&pgR.includes('Last time you rang the bell')&&pgR.includes(esc(t.maker))&&tvR.includes(esc(t.host)+' keeps the bar, and has your corner free')&&Math.abs(price(X)-pr0*.9)<=1&&(tvR.match(/class="dim twn"/g)||[]).length===1;
+   A.twn('house');o.house=st.twnH!==undefined;const g1=m.gold,f1=m.fame,h1=m.hp;A.twn('house');o.once=m.gold===g1&&m.fame===f1;A.twn('sight');o.sight=st.twnV!==undefined||st.twnN===1}
   catch(e){o.err=String(e&&e.stack||e).slice(0,300)}finally{cp.pp.in=pp0.in;m.gold=g0;p.result=null;UI.sheets=[];draw()}return o});
   if(Object.values(tw).some(v=>v!==true))console.log(JSON.stringify(tw));
   check(tw.each&&tw.stable&&tw.village,'every town has a trade, a tavern and a sight of its own, the same each time it is asked, and villages have none');check(tw.page&&tw.tavern&&tw.market,'the town page, its tavern and its market say what that town is');
-  check(tw.cheap&&tw.dear&&tw.stock&&tw.buy,'a town sells its own trade cheaper, something else dearer, and a few goods found only there');check(tw.house&&tw.once&&tw.sight,'the house custom and the sight work, and the custom only once a week')}
+  check(tw.cheap&&tw.dear&&tw.stock&&tw.buy,'a town sells its own trade cheaper, something else dearer, and a few goods found only there');check(tw.people&&tw.visit&&tw.regular,'a town has its own landlord and maker, counts your visits once a day, and treats a regular as one');check(tw.house&&tw.once&&tw.sight,'the house custom and the sight work, and the custom only once a week')}
 
  console.log('Save safety');
  const sf=await page.evaluate(async()=>{const o={};try{for(const k of['result','scene','boon','cpick','battle'])S.p[k]=null;UI.sheets=[];saveGame();await new Promise(r=>setTimeout(r,700));const i=META.slot,nm=me().name;o.copy=SAFE.ok&&!!SAFE.cache[i]&&JSON.parse(SAFE.cache[i]).me===S.me;

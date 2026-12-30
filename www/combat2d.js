@@ -271,7 +271,9 @@ const drawBadges=()=>{
   const pts=live.map(u=>P.project(u.x,u.y));let x=pts.reduce((a,p)=>a+p[0],0)/pts.length,y=Math.min(...pts.map(p=>p[1]))-18;
   if(x<-15||x>BT.vw+15||y<-20||y>BT.vh+20)continue;
   x=clamp(x,12,BT.vw-28);y=clamp(y,14,BT.vh-15);for(let n=0;n<6&&placed.some(p=>Math.abs(p[0]-x)<30&&Math.abs(p[1]-y)<20);n++)y=y>BT.vh-35?y-24:y+20;placed.push([x,y])
-  const color=team?(BT.spec.B.color||'#d9503e'):(BT.spec.A.color||'#3fb8ae');c.save();c.fillStyle='#17120edc';c.strokeStyle=!team&&(BT.sel===g.id||BT.sel==='k:'+g.k)?'#f2c94c':color;c.lineWidth=1.3;c.fillRect(x-9,y-7,29,14);c.strokeRect(x-9,y-7,29,14);c.font='bold 10px sans-serif';c.fillStyle=color;c.fillRect(x-6,y-4,5,8);c.fillStyle='#f3e5c4';c.textAlign='left';c.fillText(String(live.length),x+2,y+3);c.restore()
+  const color=team?(BT.spec.B.color||'#d9503e'):(BT.spec.A.color||'#3fb8ae');c.save();/* director, at Dot's request (HANDOFF, cycle 30 response): an idle squad nobody is looking at carries a small colour mark; the full badge is for the selected squad, a reserve, and a squad just tapped */
+  {const full=(!team&&(BT.sel===g.id||BT.sel==='k:'+g.k||g.res))||(BT.tapG&&BT.tapG[0]===team&&BT.tapG[1]===g.id&&BT.tapG[2]>BT.t);if(!full){c.globalAlpha=.85;c.fillStyle=color;c.fillRect(x-3,y-3,6,8);c.strokeStyle='#17120e';c.lineWidth=1;c.strokeRect(x-3,y-3,6,8);c.restore();continue}}
+  c.fillStyle='#17120edc';c.strokeStyle=!team&&(BT.sel===g.id||BT.sel==='k:'+g.k)?'#f2c94c':color;c.lineWidth=1.3;c.fillRect(x-9,y-7,29,14);c.strokeRect(x-9,y-7,29,14);c.font='bold 10px sans-serif';c.fillStyle=color;c.fillRect(x-6,y-4,5,8);c.fillStyle='#f3e5c4';c.textAlign='left';c.fillText(String(live.length),x+2,y+3);c.restore()
  }
 };
 P.draw=()=>{

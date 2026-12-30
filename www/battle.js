@@ -150,7 +150,7 @@ function btTap(e){const r=$('btwrap').getBoundingClientRect(),[x,y]=btPoint(e.cl
  if(best&&(BT.sel==='all'||BT.sel!==best.sq)&&!BT.duel){BT.sel=best.sq;btSlow(1);sfx('tap');return btCtl()}
  /* a tap on one of theirs says what that group is; any order to your own group still goes through */
  {let foe=null,fd=26;for(const u of BT.U)if(u.team===1&&u.st===0&&!u.hero){const d=Math.hypot(u.x-x,u.y-y);if(d<fd){fd=d;foe=u}}
-  if(foe&&!BT.duel){const n=BT.U.filter(u=>u.team===1&&u.grp===foe.grp&&u.st===0).length;BT.msg=`Their ${BT_FOE[foe.grp][0]}: ${n} standing. ${BT_FOE[foe.grp][1]}`;BT.msgT=3.5}}
+  if(foe&&!BT.duel){const n=BT.U.filter(u=>u.team===1&&u.grp===foe.grp&&u.st===0).length;BT.msg=`Their ${BT_FOE[foe.grp][0]}: ${n} standing. ${BT_FOE[foe.grp][1]}`;BT.msgT=3.5;BT.tapG=[1,foe.sq,BT.t+3.5]}}
  if(BT.sel==='all'||BT.auto||BT.duel||BT.spec.watch)return;const g=BT.G[0][BT.sel];if(!g||!g.n)return;
  if(g.res&&BT.phase!=='plan')return;if(BT.phase==='plan'){const[z0,z1]=btZone();g.ax=clamp(x,24,FW-24);g.ay=clamp(y,z0,z1);grpSlots(g);for(const u of g.units)btSnap(u)}
  else{g.ax=clamp(x,16,FW-16);g.ay=clamp(y,16,FH-16);g.order='hold';g.wp=null;const E=BT.U.filter(u=>u.team===1&&u.st===0);if(E.length){const ex=E.reduce((s,u)=>s+u.x,0)/E.length,ey=E.reduce((s,u)=>s+u.y,0)/E.length,d=Math.hypot(ex-g.ax,ey-g.ay)||1;g.fx=(ex-g.ax)/d;g.fy=(ey-g.ay)/d}grpSlots(g);BT.fx.push({k:'r',x:g.ax,y:g.ay,t:.5,c:'#f2c94c',R:26});btSlow(0)}sfx('tap');btCtl()}
