@@ -20,7 +20,7 @@ function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v
  if(!META.mig){META.mig=1;try{const p=JSON.parse(localStorage.getItem('watched-world-packs'));if(Array.isArray(p))for(const x of p)if(!META.packs.some(y=>y.name===x.name))META.packs.push(x)}catch{}}}
 const TSCALE=[.9,1,1.15,1.3],TSNAME=['small','normal','large','largest'];
 function applySet(){document.documentElement.style.setProperty('--ts',TSCALE[META.set.ts]??1)}
-function saveMeta(){try{localStorage.setItem(MKEY,JSON.stringify(META))}catch{}}
+function saveMeta(){window.WWSound?.syncMute();try{localStorage.setItem(MKEY,JSON.stringify(META))}catch{}}
 function saveGame(){if(!S)return;const m=S.me&&S.chars[S.me];META.slots[META.slot]={name:m?m.name:'The Watcher',year:S.start+Math.floor(S.tick/4),mode:m?'life':'watch'};
  try{localStorage.setItem(SKEY(META.slot),JSON.stringify(S))}catch{try{S.log=S.log.slice(-120);if(S.p)S.p.cp=null;localStorage.setItem(SKEY(META.slot),JSON.stringify(S))}catch{}}saveMeta()}
 function readSlot(i){try{const o=JSON.parse(localStorage.getItem(SKEY(i)));if(o&&o.v===2)return o}catch{}return null}
@@ -40,7 +40,7 @@ const SFX={clash:()=>{const f=2200+Math.random()*1800;noise(.07,f,6,.07);tone(f*
  up:()=>[523,659,784,1047].forEach((f,i)=>tone(f,.34,'triangle',.09,i*.09)),big:()=>[392,523,659,784,1047,1319].forEach((f,i)=>tone(f,.5,'triangle',.08,i*.08)),
  death:()=>{tone(196,1.4,'sine',.12,0,.5);tone(98,1.8,'sine',.1,.25)},coin:()=>{tone(1319,.07,'square',.04);tone(1760,.12,'square',.04,.06)},bad:()=>tone(180,.3,'sawtooth',.07,0,.55),
  god:()=>{tone(110,1.2,'sine',.12);tone(165,1.2,'sine',.08,.05);tone(220,1.4,'triangle',.05,.1)},ult:()=>{tone(220,.5,'sawtooth',.08,0,4);tone(880,.6,'sine',.08,.3)}};
-function sfx(n){if(META.set.sfx)try{SFX[n]?.()}catch{}}
+function sfx(n,fallback=n,opt){if(META.set.sfx)try{if(!window.WWSound?.play(n,opt)){const k=fallback===n&&!SFX[n]?window.WWSound?.fallback(n):fallback;SFX[k]?.()}}catch{}}
 /* a short tap in the hand. Uses the native plugin inside the app, the browser's vibration elsewhere */
 function buzz(ms){if(!META.set.hap)return;try{const H=window.Capacitor?.Plugins?.Haptics;if(H&&window.Capacitor.isNativePlatform?.())H.impact({style:ms>=40?'HEAVY':ms>=20?'MEDIUM':'LIGHT'}).catch(()=>{});else navigator.vibrate?.(ms)}catch{}}
 function music(on){clearInterval(musicT);musicT=null;if(!on||!ac())return;const sc=[196,220,261.6,293.7,329.6,392,440,523.3,587.3];

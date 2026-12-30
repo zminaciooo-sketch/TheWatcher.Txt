@@ -16,7 +16,7 @@ function dlHit(e,o){const duel=!!SV.duel,z=duel?dlZone(e):0;let k=duel?(z===0?1.
  if(e.dgM===undefined){e.dgM=duel?DL_STY[e.sty||'plain'][1]:1;e.dg=e.dgM;e.dgI=0}
  if(e.dgI>0)return 0;const cost=duel&&z===0?2:1;
  if(e.dg>=cost&&!(o&&o.sure)){e.dg-=cost;e.dgI=.28;const P=SV.P,dx=e.x-P.x,dy=e.y-P.y,d=Math.hypot(dx,dy)||1,s=Math.random()<.5?1:-1,st=duel?64:46;e.x=clamp(e.x-dy/d*s*st+dx/d*10,30,SV_W-30);e.y=clamp(e.y+dx/d*s*st+dy/d*10,30,SV_H-30);
-  svFx({k:'num',x:e.x,y:e.y-e.r-6,t:.6,v:'slips',c:'#9fd8ff'});svTick(880,.02,.04);return 0}
+  svFx({k:'num',x:e.x,y:e.y-e.r-6,t:.6,v:'slips',c:'#9fd8ff'});svSampleTick('dodge',880,.02,.04);return 0}
  return k}
 /* how a duellist moves: it wants to stand just outside your band, and circles */
 function dlMove(e,dx,dy,d,sp,dt){const[lo,hi]=dlBand(),melee=SV.w.kind==='arc'||SV.w.kind==='line',want=melee?hi+(e.sty==='gift'?34:8):e.sty==='gift'?Math.max(60,lo-10):Math.max(40,lo-24);if(!e.sd||Math.random()<dt*.35)e.sd=Math.random()<.5?1:-1;
