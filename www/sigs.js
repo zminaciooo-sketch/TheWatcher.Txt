@@ -69,7 +69,8 @@ function sigUse(b){const s=SIG[b.sig];if(!s)return false;const dm=SV.P.mhp*(b.du
   if(SV.pullT>0){SV.pullT-=dt;const b=SV.pullB,P=SV.P;if(b&&sgLive(b)){const dx=b.x-P.x,dy=b.y-P.y,d=Math.hypot(dx,dy)||1;if(d>30){P.x+=dx/d*P.sp*.72*dt;P.y+=dy/d*P.sp*.72*dt}}}};
  const o0=svOpen;svOpen=function(run,back){SV.sq=[];SV.pullT=0;return o0(run,back)};
  /* in a field battle: a leader's every third cast is the signature, in a plainer form than the arena's. One effect per family of pattern */
- if(typeof btCast==='function'){const SIGF={wall:'area',cross:'area',quake:'area',quake2:'area',rain:'area',mines:'area',volley:'area',cage:'area',spiral:'area',charge3:'rush',blink:'rush',blink2:'rush',pull:'pull',drain:'mend',heart:'mend'};
+ const SIGFAM={wall:'area',cross:'area',quake:'area',quake2:'area',rain:'area',mines:'area',volley:'area',cage:'area',spiral:'area',charge3:'rush',blink:'rush',blink2:'rush',pull:'pull',drain:'mend',heart:'mend'},sigFam=id=>SIG[id]?SIGFAM[SIG[id][2]]||'area':'';
+if(typeof btCast==='function'){const SIGF=SIGFAM;
   const c0=btCast;btCast=function(u,t){if(u.me||BT.duel||!u.hero)return c0(u,t);if(u.sig===undefined)u.sig=(u.id&&C(u.id)?sigOfChar(C(u.id)):sigOfName(u.name))||'c_any';const g=SIG[u.sig];u.casts=(u.casts||0)+1;if(!g||u.casts%3!==2)return c0(u,t);
    const E=BT.U.filter(e=>e.st<2&&e.team!==u.team),F=BT.U.filter(e=>e.st<2&&e.team===u.team),fam=SIGF[g[2]]||'area',near=(L,x,y,R)=>L.filter(e=>Math.hypot(e.x-x,e.y-y)<R),col=u.team?'#ff8f6d':'#e6c36a';
    BT.fx.push({k:'t',vfxSig:u.sig,x:u.x,y:u.y,t:1.8,s:g[0]});btSay(`${u.name}: ${g[0]}.`);u.sigN=(u.sigN||0)+1;

@@ -31,6 +31,28 @@ Then Menu, Play log, Copy, and send it.
 - The people in towns are names, not people.
 - I cannot test saves as files on a phone.
 
+## Cycle 35, 30 December 2026: gate lords that move, and a reason to ride to one town
+
+**Gate lords.** A lord used to walk straight at you between attacks, like everything else in the gate. Now it keeps a distance that suits it (the ones whose skill is a rush stay close, the ones that pull or drain keep off), circles there, turns the other way when it is hurt, steps in as its next attack comes due, and stands its ground for a breath after striking, which is the moment to hit it. Once it starts to break it comes straight at you as before.
+
+**Measured.** My first version made lords keep too far away and circle too fast: arrows missed, and the fight on the lord went from about 55 seconds to about 85. I halved the circling and shortened the distances. With that, over 56 gates each way (sword and bow, the game playing itself): the old lord fell in 65 to 79 seconds and the gate was closed 53 times; the new one in 68 to 78 seconds, closed 51 times. No difference I can measure, so it has not become a chase. Whether it looks cleverer is for the eye; the self-player cannot say.
+
+**A reason to choose a town.** Each trade's maker now does one thing for you, once a season in each town, and the town page says what to come for:
+- smiths: temper the weapon in your hand, a tenth stronger for good (once per weapon)
+- apothecaries: every wounded soldier back on their feet, and you
+- grain: twenty days of food at a village price
+- salt: eight days of food and a company in better heart
+- looms: one colour for the company: morale and a little renown
+- books: two days with the copyists, magic as if trained
+- charms: one more "offer others" in the next gate
+Town food at the stalls is still dearer than a village's.
+
+**Doubts.** These are seven small, useful things, and which one you want does depend on what you are about to do, which is what was missing. But a world has four or five towns and seven trades, so some services will not exist in a given world. Prices are guesses.
+
+**What to try.** Before a gate or a march, ask yourself which town you would stop at, and whether the answer changes.
+
+**Not done.** Town people as real people. Weapon tempering shown on the item's page.
+
 ## Cycle 34, 30 December 2026: people fight differently in a duel
 
 **Why.** The owner asked for lords and duellists to dodge rather than only come at you, and for different weapons to give different attacks. I went to see what was already there before adding anything.

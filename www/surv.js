@@ -95,6 +95,15 @@ function svSkill(s){const P=SV.P;if(s.dmg){const t=SV.near;if(!t||Math.hypot(t.x
 /* the lord of the gate: everything it does is shown on the floor first */
 function svBoss(){const P=SV.P,a=Math.random()*6.283,mon=SV.run.cur&&SV.run.cur.mon||pick(MON),hp=P.atk*(SV.deep?850:620)*SV.q*(SV.run.red?1.25:1)*(SV.deep?1:SV.len>=900?1:SV.len>=540?.65:.4);SV.bossT=SV.t;SV.E=SV.E.filter(e=>e.k==='elite');
  SV.boss=svSpawn('boss',clamp(P.x+Math.cos(a)*420,80,SV_W-80),clamp(P.y+Math.sin(a)*420,80,SV_H-80),{hp,mhp:hp,n:SV.deep?'The Heart of the Gate':'Gate Lord: '+mon[0],cd:2.5,step:0});svSay(`${SV.boss.n} has come.`);svSnd('horn');svJolt(.5);svHud(true)}
+/* how a gate lord moves between its attacks. It no longer walks straight at you: it keeps a distance that suits what it is
+   (the ones that rush stay close, the ones that pull or drain stay off), circles there, turns the other way when it is hurt,
+   comes in as its next attack nears, and stands its ground for a breath after striking, which is when to hit it. Once it is breaking it only comes at you */
+const SV_LORDW={rush:64,area:105,pull:145,mend:130};
+function svLordMove(e,dx,dy,d,sp,dt){if(SV.plainLord||svRage()>0){e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt;return}
+ if(typeof dlIsOpen==='function'&&dlIsOpen(e))return;if(e.want===undefined){const f=typeof SIG!=='undefined'&&SIG[e.sig]&&typeof sigFam==='function'?sigFam(e.sig):'';e.want=SV_LORDW[f]||100;e.sd=Math.random()<.5?1:-1}
+ if(e.fl>0&&!e.flT){e.flT=1;if(Math.random()<.6)e.sd=-e.sd}else if(!(e.fl>0))e.flT=0;if(Math.random()<dt*.25)e.sd=-e.sd;
+ const want=e.cd<.7?Math.min(e.want,90):e.want,r=d>want+14?1:d<want-14?-.4:0,k=r>0?.25:r<0?.4:.5;
+ e.x=clamp(e.x+(dx/d*r+-dy/d*e.sd*k)*sp*dt,40,SV_W-40);e.y=clamp(e.y+(dy/d*r+dx/d*e.sd*k)*sp*dt,40,SV_H-40)}
 function svBossAct(b){if(b.duel)return dlAct(b);b.oa=SV.t+1.05;const P=SV.P,dm=P.mhp*(SV.deep?.3:.24),k=b.step++%4;
  if(k===0){for(let i=0;i<3;i++)SV.TG.push({k:'circ',x:P.x+(i?(Math.random()-.5)*260:0),y:P.y+(i?(Math.random()-.5)*260:0),r:92,t:1.05+i*.25,T:1.05+i*.25,d:dm})}
  else if(k===1){const n=18,off=Math.random()*6.283,gap=Math.floor(Math.random()*n);for(let i=0;i<n;i++){if(i===gap||i===(gap+1)%n||i===(gap+9)%n)continue;const a=off+i/n*6.283;SV.B.push({x:b.x,y:b.y,vx:Math.cos(a)*135,vy:Math.sin(a)*135,r:9,d:dm*.55,life:6})}}
@@ -122,7 +131,7 @@ function svStep(dt){if(!SV.on||SV.phase!=='run')return;const P=SV.P,K=SV.keys;SV
  for(const e of SV.E){const dx=P.x-e.x,dy=P.y-e.y,d=Math.hypot(dx,dy)||1;e.hitT-=dt;e.oT-=dt;e.cd-=dt;if(e.fl>0)e.fl-=dt;if(e.slow>0)e.slow-=dt;const sp=e.sp*(e.slow>0?.5:1);if(d<nd){nd=d;near=e}
   if(e.k==='spit'){if(d>250)e.x+=dx/d*sp*dt,e.y+=dy/d*sp*dt;else if(d<170)e.x-=dx/d*sp*dt,e.y-=dy/d*sp*dt;if(e.cd<=0&&d<420){e.cd=2.6;SV.B.push({x:e.x,y:e.y,vx:dx/d*165,vy:dy/d*165,r:6,d:P.mhp*.05*SV.q,life:4})}}
   else if(e.k==='dash'){if(e.st===1){e.x=clamp(e.x+e.vx*dt,10,SV_W-10);e.y=clamp(e.y+e.vy*dt,10,SV_H-10);e.dt-=dt;if(e.dt<=0)e.st=0}else if(e.st===2){e.dt-=dt;if(e.dt<=0){e.st=1;e.dt=.5}}else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt;if(e.cd<=0&&d<280&&d>90){e.cd=4;e.st=2;e.dt=.7;e.vx=dx/d*430;e.vy=dy/d*430;SV.TG.push({k:'line',x:e.x,y:e.y,x2:e.x+dx/d*230,y2:e.y+dy/d*230,w:16,t:.7,T:.7,d:0})}}}
-  else if(e.k==='boss'){if(e.duel)dlMove(e,dx,dy,d,sp,dt);else if(!e.mv){e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}if(e.cd<=0){e.cd=(e.hp<e.mhp*.4?2.3:3.1)/(1+svRage()/140);svBossAct(e)}if(!e.rage&&svRage()>0){e.rage=1;svSay('It is breaking, and it knows. It comes at you with everything it has left.');svSnd('horn');svJolt(.4)}}
+  else if(e.k==='boss'){if(e.duel)dlMove(e,dx,dy,d,sp,dt);else if(!e.mv)svLordMove(e,dx,dy,d,sp,dt);if(e.cd<=0){e.cd=(e.hp<e.mhp*.4?2.3:3.1)/(1+svRage()/140);svBossAct(e)}if(!e.rage&&svRage()>0){e.rage=1;svSay('It is breaking, and it knows. It comes at you with everything it has left.');svSnd('horn');svJolt(.4)}}
   else{e.x+=dx/d*sp*dt;e.y+=dy/d*sp*dt}
   if(d<e.r+P.r-3&&e.hitT<=0){e.hitT=.8;svHurt(P.mhp*.03*e.dm*SV.q*(1+svM()*.04))}
   const key=(e.x/cell|0)*4096+(e.y/cell|0);let L=grid.get(key);if(!L)grid.set(key,L=[]);for(const o of L){const ox=e.x-o.x,oy=e.y-o.y,od=Math.hypot(ox,oy)||.01,want=e.r+o.r;if(od<want){const k=(want-od)/od*.5;e.x+=ox*k;e.y+=oy*k;o.x-=ox*k;o.y-=oy*k}}L.push(e)}

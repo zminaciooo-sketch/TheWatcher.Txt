@@ -815,3 +815,10 @@ Full smoke on combined cycle-32 code (new location scenes, P17 cache fixes and d
 - **For Dot's illustrated renderer:** nothing new to draw is required. What the simulation exposes for a duellist or lord `b=SV.boss`: `b.sty` (style), `b.dg`/`b.dgM` (slips left / most), `b.dgI>0` (in the middle of a slip, about 0.28 s; the body has just jumped sideways), `dlIsOpen(b)` (open after its own attack), and the warnings in `SV.TG` (`k:'circ'|'line'`, `t` of `T` remaining). A slip pose, an open pose and a style-specific stance would all read from these.
 - Smoke: one check, "a duellist fights by what they are".
 
+### Gate lords move with intent; what a town is good for (cycle 35)
+
+- `www/surv.js`: `svLordMove(e,dx,dy,d,sp,dt)` replaces the straight walk for a gate lord (not duels, which use `dlMove`). Distance wanted from `SV_LORDW` by signature family (`sigFam(id)` in `sigs.js`, from `SIGFAM`): rush 64, area 105, pull 145, mend 130, else 100. Circles (`e.sd`), flips when hit, closes to 90 when `e.cd<.7`, stands still while `dlIsOpen(e)`, and walks straight once `svRage()>0`. `SV.plainLord=1` restores the old walk for comparison.
+- For Dot: a lord's facing can no longer be assumed to be "towards the player and moving"; it strafes. `e.sd` is the side it circles to (1 or -1).
+- `www/towns.js`: `TWN_GOOD[trade]` (what for, button, base cost, what it does), `twnGoodCost(s)`, `twnGoodWhy(s)` (why it is unavailable, or ''), `A.twn('good')`, once a season per town (`sst(id).twnG===S.tick`). A tempered weapon carries `tmp:1`. The charm sets `S.p.twnCharm`, spent by a wrapper round `svOpen` on the next gate (`SV.rr=SV_RR+1`). The town page gains "Come here for ..." and a section headed with the maker's name.
+- Smoke: one check covering all seven services.
+
