@@ -34,7 +34,7 @@ Everything here is on the branch `claude/director-vision`; nothing is merged any
 
 **Not done or not sure.** Twenty days may be too long or too short; the play log's "put away while" line will say.
 
-**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%. (Newest figure issued 00:11 UTC; none newer has appeared since.)
+**Usage.** Weekly, this model: 9%. Weekly, all models: 17%. Stop line is 75%. (Figure issued 01:09 UTC.) Android run for this cycle: 52652588282.
 
 **Next.** A short third list, of things I shipped without measuring: companions in the gate simulator, then whatever that shows.
 
