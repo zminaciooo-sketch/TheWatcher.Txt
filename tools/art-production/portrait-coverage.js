@@ -17,8 +17,8 @@ const server=http.createServer((q,r)=>{const p=path.join(root,decodeURIComponent
     if(!partHas(t,row.want[t],0,p)){const k='part/'+p+t+'/'+row.want[t]+'.png';missing[k]=(missing[k]||0)+1;}}
    }return{exactV2,v1Fallback,missing:Object.entries(missing).sort((a,b)=>b[1]-a[1])}};
   const current=run();
-  const added=f=>/^part\/v2\/[mf]\/(head\/(circlet|headband|hairpin|hat)|acc\/(mask|blindfold))\.png$/.test(f);
+  const added=f=>/^part\/v2\/[mf]\/head\/(crown|horns|demonhorns|halo|hood)\.png$/.test(f);
   ART.list=list.filter(f=>!added(f));const before=run();ART.list=list;
-  return {sample:n,exact_v2:current.exactV2,v1_fallback:current.v1Fallback,before_headwear_a_exact_v2:before.exactV2,missing:current.missing};
- });fs.writeFileSync(out,JSON.stringify(data,null,2)+'\n');console.log(JSON.stringify({n:data.sample,exactV2:data.exact_v2,before:data.before_headwear_a_exact_v2,v1Fallback:data.v1_fallback,topMissing:data.missing.slice(0,12)}));
+  return {sample:n,exact_v2:current.exactV2,v1_fallback:current.v1Fallback,before_special_headwear_exact_v2:before.exactV2,missing:current.missing};
+ });fs.writeFileSync(out,JSON.stringify(data,null,2)+'\n');console.log(JSON.stringify({n:data.sample,exactV2:data.exact_v2,before:data.before_special_headwear_exact_v2,v1Fallback:data.v1_fallback,topMissing:data.missing.slice(0,12)}));
  }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});

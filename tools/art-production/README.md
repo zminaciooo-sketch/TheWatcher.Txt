@@ -64,3 +64,7 @@ Original six-cell atlas `batch4-ears-accessory-sheet.png`; `extract-ears-accesso
 ## Batch 4 everyday headwear and last accessories
 
 `batch4-headwear-a-sheet.png` contains four everyday headwear types and two face covers. `extract-headwear.py --batch a` crops transparent art and registers both v2 body sets. `verify-headwear-a.js head|acc` produced and checked 32 exact portraits; both galleries reviewed. All random-look slots are now illustrated in the 5,000-look audit; custom special headwear remains.
+
+## Portrait backlog final
+
+`batch4-headwear-b-sheet.png`, `extract-headwear.py --batch b` and `verify-headwear-b.js` prepare and verify all five special headwear options in both sets. Actual game galleries `batch4-head-b-rendered.jpg`, `batch4-final-random-people.jpg`, `batch4-final-colours.jpg`, and `batch4-final-features.jpg` reviewed. 172/172 registered portrait files present; 5,000/5,000 random looks match v2. Gear layers remain pending.

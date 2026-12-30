@@ -13,7 +13,11 @@ batch_a={'circlet':((0,.03,.333,.48),(154,140,206,62)),
 'hat':((0,.51,.333,1),(137,54,240,153)),
 'mask':((.34,.51,.66,1),(169,245,176,112)),
 'blindfold':((.67,.52,1,1),(171,201,171,47))}
-batch_b={}
+batch_b={'crown':((0,0,.333,.48),(147,24,220,137)),
+'horns':((.333,0,.666,.48),(123,23,268,129)),
+'demonhorns':((.667,0,1,.49),(119,0,276,169)),
+'halo':((0,.51,.333,1),(141,8,232,72)),
+'hood':((.34,.49,.665,1),(76,20,360,374))}
 for name,(box,placement) in (batch_a if a.batch=='a' else batch_b).items():
     im=sheet.crop(tuple(round(v*(sheet.width if i%2==0 else sheet.height)) for i,v in enumerate(box)))
     z=np.array(im,dtype=float);alpha=z[:,:,3]
