@@ -432,3 +432,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 
 - `player.js` tower result: one line, "Floor N cleared, the Tower pays G gold" (was two entries, the second a bare "Gold +G").
 
+### Cycle 102
+
+- `player.js` line 83 fall card: Tower "Health low · Your best is still floor N"; gate "Health low · Loot lost".
+- Measured: in the duel ring (pit, Tower floor 1) a hero who stands still or walks straight in falls in 13 to 22 s; one who keeps the band wins unhurt. A fall costs health only.
+

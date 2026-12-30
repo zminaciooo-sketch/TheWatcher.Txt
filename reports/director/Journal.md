@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 102, 30 December 2026: falling in the ring, and a careless player
+
+All automatic runs for the last version (db738bd) were green.
+
+**Why.** Last cycle left three things unmeasured in the pit and on the Tower's first floor: what a fall costs, how a careless player fares, and whether a slipped blow is shown.
+
+**A fall.**
+- Pit: "Carried out of the pit. Sand in your mouth and a healer saying something about ribs. Health low." Health 12, gold and fame untouched, the hero lives.
+- Tower: "Thrown from the Tower. You wake at the foot of the Tower. It will let you try again. Loot lost." Health 5, gold, fame and floor count untouched, the hero lives.
+Both are cheap and kind. That is right for a first hour.
+
+**A careless player** (one new life each):
+
+| Where | How | Outcome | Time | Foe's health left |
+|---|---|---|---|---|
+| Pit | never moves | fell | 22 s | all of it |
+| Pit | walks straight at the foe | fell | 19 s | 270 of 392 |
+| Tower floor 1 | walks straight at the foe | fell | 13 s | 416 of 524 |
+| Tower floor 1 | never moves | fell | 16 s | all of it |
+
+Against that, the practised stand-in won every one of five fights without losing health. So these fights are all skill: the band of distance and stepping out of the foe's attack decide everything, and the power figures on the Tower's card ("78 against your 77") say little about the outcome. A real beginner sits between my two extremes; I cannot say where from here.
+
+**A slip.** My script watched the wrong counter and caught none. From the code: a slipped blow moves the foe sideways and floats the word "slips" in pale blue over it. Not seen by picture.
+
+**Fixed.** The Tower's fall card said "Loot lost" with nothing lost and did not mention health 5. It now says "Health low · Your best is still floor N". The gate's fall card says "Health low · Loot lost".
+
+**Doubts.**
+- One run per row. The direction is clear (all four fell fast); the times are not exact.
+- Whether a first duel should forgive more than this is a judgement I would want a human hand for. The first line of help ("Stand where the ring is bright and your blows land in full") is there, and a fall costs almost nothing, so I left the numbers alone.
+
 ## Cycle 101, 30 December 2026: the Tower's first floor and the arena's pit
 
 All automatic runs for the last version (b2c72be) were green.
