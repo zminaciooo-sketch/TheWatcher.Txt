@@ -11,7 +11,7 @@ const TIPS={
  fight:'Tap a group\'s card to pick it. Time slows while you choose its order. Spears stop horse, horse rides down archers, and a shield wall shrugs off arrows.',
  amb:'Choose an ambition from the chip at the top of the map. It gives you something to aim for and pays a reward when you reach it.'};
 const tipCtx=()=>(typeof BT!=='undefined'&&BT.on?'bt'+BT.phase:UI.view+UI.sheets.length+(UI.sheets.at(-1)?.k||''));
-function tip(id){if(!META.set.tips||(META.tips||(META.tips={}))[id]||!TIPS[id])return;let e=$('tip');if(e&&!e.hidden)return;
+function tip(id){if(!META.set.tips||(META.tips||(META.tips={}))[id]||!TIPS[id])return;if(typeof S!=='undefined'&&S&&S.camp&&S.camp.enc)return;/* not over a meeting on the road: it comes back at the next call */let e=$('tip');if(e&&!e.hidden)return;
  if(!e){e=document.createElement('div');e.id='tip';e.setAttribute('role','status');document.body.appendChild(e)}
  e.dataset.ctx=tipCtx();e.innerHTML=`<p>${esc(TIPS[id])}</p><button class="go" data-tip="${id}">Got it</button>`;e.hidden=false;e.classList.toggle('high',id==='deploy'||id==='fight')}
 document.addEventListener('click',e=>{const x=e.target.closest('[data-tip]');if(!x)return;META.tips[x.dataset.tip]=1;saveMeta();$('tip').hidden=true;sfx('tap');if(S&&UI.view==='game'&&!BT.on)setTimeout(guideTick,250)});

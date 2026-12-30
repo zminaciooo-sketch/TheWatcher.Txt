@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 73, 30 December 2026: the road after the first job
+
+All three automatic runs for the last version (798e399) were green.
+
+**What I set out to do** was follow the new player past the first job: hire, leave town, meet the first band, fight with a tiny company, and look at every screen. I got as far as the meeting card and the battle's plan screen. My script for the rest kept breaking on worlds that differ each run (once nothing could be hired, once the ride to the band took a year), so I have no pictures of a small battle in motion or of its result. That is unfinished, not checked.
+
+**Seen and fixed.**
+- **A tip opened on top of a meeting.** Riding into bandits, the player got the card "Mountain Reavers… it would be an even fight" with a tutorial tip about Ambitions laid across the bottom of it and a notice across the top. Tips now wait while a meeting on the road is open and come back afterwards.
+- **"5 Mountain Reaver, 4 Looter."** Bands are now counted in plurals (Reavers, Looters, Swordsmen, Levies), on the meeting card, at the tavern and in a village.
+
+**Seen and not changed.**
+- With about 155 gold after the first job, a new player can hire four to six second-rank soldiers and is left with almost nothing. The first bands met were 7 to 9 strong and the card said "even", "they have the edge" or "they would crush you". So the first fight offered to a beginner is usually one to walk away from. That may be right, but nothing tells the player that walking away is the expected answer.
+- The plan screen with only the hero on the field shows all four plans and the order buttons. It reads cleanly, but three of the plans mean nothing with no soldiers.
+- All five new characters last cycle had Wit as their best stat. I looked for the reason and did not find it in the time I gave it. Still open.
+
+**Doubts.** The plural rule is general (adds s, es, ies, men); I checked it against every soldier name in the game in the play test and none comes out wrong, but a new name could.
+
+**Next.** A sturdier script that fixes the world's seed, so a small battle can be watched from the plan to the result.
+
 ## Cycle 72, 30 December 2026: a first job that works, and a word at the town gate
 
 All three automatic runs for the last version (35e6f24) were green.

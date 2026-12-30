@@ -311,3 +311,8 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - `genQuests` (`player.js`): at tier 1 the first (Simple) posting is moved to one whose stat is the character's best (luck left out). Later tiers draw as before.
 - `siteRule(function siteNewHere…)` (`towns.js`): one `<p class="newhere">` line at the top of a town's main page while `tier===1`, no company, `p.n.quests===0`, and tips are on.
 
+### Plurals, and tips off the meeting card (cycle 73)
+
+- `trPl(name,n)` (`town.js`, beside `stText`): plural of a soldier's name. Used by `stText`, the tavern's hire list and a village's recruit button. Smoke checks every `TR` name.
+- `tip(id)` (`guide.js`) returns without marking the tip seen while `S.camp.enc` is set, so it shows at the next call instead of over the meeting.
+
