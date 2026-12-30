@@ -89,7 +89,7 @@ function castAsk(){const m=me(),p=S.p;if(!S.cast||!m||S.tick<(S.cast.askT||0))re
 /* ---------- dealing with them: what lands, what they remember, who will travel with you ---------- */
 {const s0=soc;soc=function(a,id){const c=C(id),e=castOf(c),m=me(),p=S.p;if(!e||!c||busy()||p.acts<1)return s0(a,id);castMet(c);const tag={talk0:'chat',gift:'gift',help:'help',spar:'spar'}[a],v0=rel(m,c).v,pm=c.pm;
   if(a==='party'&&!p.party.includes(id)){if(power(c)>power(m)*2.5&&v0<70)return UI.toast(`${c.name.split(' ')[0]} is not ready to follow someone ${sub(c)[0]} would have to carry`);if(tend(c,'honor')>=7&&m.karma<-25)return UI.toast(`${c.name.split(' ')[0]} will not travel with someone of your reputation`);
-   if(!e.major&&v0>=22&&v0<40&&p.party.length<3&&c.age>=16&&!isLeader(c)){p.acts--;p.party.push(id);bond(m,c,8);const t=`${c.name} looks you over. "${e.say}" ${cap(sub(c)[0])} ${sub(c)[0]==='they'?'fetch':'fetches'} ${sub(c)[2]} things.`;note(t);res(c.name,t,'Joined your party');return prog()}}
+   if(!e.major&&v0>=22&&v0<40&&p.party.length<3+wayK('pcap')&&c.age>=16&&!isLeader(c)){p.acts--;p.party.push(id);bond(m,c,8);const t=`${c.name} looks you over. "${e.say}" ${cap(sub(c)[0])} ${sub(c)[0]==='they'?'fetch':'fetches'} ${sub(c)[2]} things.`;note(t);res(c.name,t,'Joined your party');return prog()}}
   s0(a,id);if(a==='talk'||a==='talk0')pm.talk=(pm.talk||0)+1;if(a==='gift')pm.gift=(pm.gift||0)+1;if(a==='spar')pm.spar=(pm.spar||0)+1;
   const d=rel(m,c).v-v0,r=p.result;if(!tag||!c.alive)return;let x=0,why='';const lk=castLikes(c,tag),first=c.name.split(' ')[0];
   if(a==='spar'&&!d){x=lk>0?8:lk<0?-6:tend(c,'bold')>=7?4:0;why=x>0?`${first} enjoyed that`:x<0?`${first} did not want to fight you`:''}

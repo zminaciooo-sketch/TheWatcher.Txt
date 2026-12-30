@@ -63,7 +63,7 @@ function fx(o,w){const m=me(),p=S.p,n=[],T=p.tier-1;if(!o)return'';if(o.spawn){w
   if(o.love&&romOK(m,w)&&!partner(m))bond(m,w,0,'lover');if(o.marry&&romOK(m,w)){bond(m,w,0,'spouse');say(`${m.name} marries ${w.name}.`,2,[m.id,w.id],'love')}
   if(o.pact&&F(w.fac)&&F(m.fac)){F(w.fac).host[m.fac]=F(m.fac).host[w.fac]=0;n.push('Alliance with the '+F(w.fac).name)}
   if(o.join&&m.fac&&!isLeader(w))w.fac=m.fac;if(o.buff)for(const k of['str','agi','mag'])w.stats[k]+=Math.round(o.buff*TM[T]*.6);
-  if(o.party&&w.alive&&w.age>=16&&!p.party.includes(w.id)&&p.party.length<3){p.party.push(w.id);n.push(w.name+' joins your party')}if(o.unparty)p.party=p.party.filter(i=>i!==w.id);
+  if(o.party&&w.alive&&w.age>=16&&!p.party.includes(w.id)&&p.party.length<3+wayK('pcap')){p.party.push(w.id);n.push(w.name+' joins your party')}if(o.unparty)p.party=p.party.filter(i=>i!==w.id);
   if(o.learn&&w.sid){n.push('Learned '+learn(w.sid))}if(o.kill){kill(w,'executed on the order of '+m.name,m,true);p.n.kills++}}
  if(o.follow)p.queue.push({id:o.follow.id,at:S.tick+(+o.follow.in||8),who:w?.id});
  if(o.hp){m.hp=clamp(m.hp+Math.round(o.hp*m.mhp/100),0,m.mhp);n.push(`Health ${o.hp>0?'+':''}${o.hp}%`);if(m.hp<=0){if(S.diff===0)m.hp=5;else{die('wounds that would not close');return''}}}

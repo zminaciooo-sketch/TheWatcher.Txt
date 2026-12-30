@@ -32,6 +32,44 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 114, 30 December 2026: the one-man army was impossible; now it is not
+
+All automatic runs for the last version (1c388de) were green.
+
+**What I set out to test.** The owner, D-31: "the commander branches for example, can rival the power of a player that focuses on becoming a one man army". And D-28: "the more powerful the hero, the less their nerfed (this way late game if the player wants and built their character this way, they can be a 1 man army".
+
+**What I found.** A lone hero could not win a field battle at any power. Two older rules, separate from the nerf I eased in cycle 111, kept every hero mortal in a crowd:
+- a hero's blow could remove at most 55% of a soldier's health, so every soldier took two blows however strong the hero;
+- a soldier's blow always removed a share of the hero's health, however much health the hero had.
+Measured before the change: a hero of 5,700 power, alone, fell to 28 raiders in 15 seconds. My cycle 111 report said D-28 was done. It was only half done.
+
+**The change.** Both rules now fade on the same curve as the nerf: in full below the second rank, gone at the last rank.
+
+**Measured after (a bare hero: no gear, skills or tree; raiders of the third tier).**
+
+| Who | Against 20 raiders | Against 60 raiders |
+|---|---|---|
+| Lone hero, power 740 | falls in 10 s | falls in 9 s |
+| Lone hero, power 2,050 | wins with 8% health left (28 raiders) | falls in 21 s |
+| Lone hero, power 3,600 | wins, 88% left | wins in 40 s, 39% left |
+| Lone hero, power 5,700 | wins, 93% left | wins in 37 s, 64% left |
+| Hero of 700 with the whole Command way and 70 soldiers | not run | wins in about 36 s, 3 soldiers lost (three runs) |
+| Hero of 700 with 37 soldiers, no Command | not run | loses (two runs) |
+
+So the commander does rival the one-man army, and gets there far earlier in a life; the lone hero needs the last two ranks.
+
+**Also this cycle.**
+- A fourth, fifth and sixth companion can now also join through kin and events, not only by invitation.
+- On the "Ways of life" wheel the battle loadout section is replaced by one line, since nothing there is chosen before a battle.
+- Paymaster measured: a company's weekly wage fell from 420 to 378.
+
+**Not done.** Pictures of a four-to-six companion party in a battle and a gate (the strip may overflow). Land income, selling and the slip and talk chances with their gifts, by figures. Battle length at the longer pace. A line on the Character page naming the ways taken.
+
+**Doubts.**
+- An enemy lord of the last rank now cuts through the player's soldiers one blow each. Symmetric, but I have not watched it.
+- One run per cell in the lone-hero table. The direction is clear; the exact thresholds are not.
+- My first runs this cycle were wrong: leftover test bands joined each later battle, so foes numbered up to 100. I found it from the printed counts and reran everything cleanly.
+
 ## Cycle 113, 30 December 2026: five ways of life on the skill tree
 
 All automatic runs for the last version (f5a38fd) were green. The owner had not answered whether the five branches are right, so I built the five I proposed; they are data and can be renamed or swapped.

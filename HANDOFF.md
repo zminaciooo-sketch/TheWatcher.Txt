@@ -482,3 +482,9 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - Read by: `price` and `sell` (player.js), `weekWage` (troops.js), land income (depth.js, depthui.js), `outCharm/outSlip/outNight/outBand` (towns.js), party limit on invitation (player.js). TODO: cast.js:92 and player.js:66 still cap the party at 3; `sell` wrappers in life.js count the trade bonus once more on guild sales (harmless, small).
 - **Dot: 40 more slots, `www/art/tree/<way>.<step>.png`, listed in `ART.md`.**
 
+### Cycle 114 (D-28 second half)
+
+- `battle.js`: `heroEase(u)` (0 below power 250, 1 at 5,500+) fades two rules in `btHit`: the 55% cap on a hero's blow against a soldier (`.55+1.5*heroEase`) and the minimum share of a hero's health a soldier's blow removes (`*(1-heroEase)`).
+- Party limit is `3+wayK('pcap')` in cast.js and player.js too. `SH.tree` hides the loadout section on the ways wheel.
+- Test trap: `fightParty(q)` pulls in same-kind parties within 7 of `q`; delete scratch parties between test battles.
+

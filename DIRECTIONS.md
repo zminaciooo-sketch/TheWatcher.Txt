@@ -129,3 +129,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 2026-12-29: D-18 and D-19 added from owner’s artwork-manager instructions. (Dot)
 - 2026-12-29: D-17 added, the director agent. (Claude)
 - 2026-12-29: File created from what the owner has said so far in the project. (Claude)
+- 30 Dec 2026 (director, cycle 114): D-28 was half done in cycle 111; two crowd rules in `btHit` still made a one-man army impossible. Both now fade with power (`heroEase`). D-31 built in cycle 113 pending the owner's word on the five ways.
