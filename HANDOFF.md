@@ -615,3 +615,9 @@ In `www/surv.js`. Each companion beside you in a gate (`SV.pals`) has a `kind` f
 - In the side-on view during a fight, `btOverlay` (`www/battle.js`) draws a badge above every group of both sides: a square for foot, a triangle for bows, a diamond for horse, in the side's colour, with the number still standing. Your selected group's badge has a gold edge.
 - `#btrecam` ("◎ Follow") appears at the bottom right of the field whenever the player has dragged or pinched the 3D view during a fight; pressing it sets `BT.cam.free=false` so the view frames itself again.
 - Smoke: the landscape battle also drags the field and presses the button.
+
+### One thing at a time, continued; play log widened (cycle 20)
+
+- `www/opening.js`: `openShow(k)` for `k` in `bag`, `co`, `amb`. In a life begun through the new opening, after the first gate: the Bag button appears with the first item carried; the Company button and chip with the first person or troop marching with you, or the first village or town entered; the ambition chip and its tip with the first town or castle entered (or once an ambition is already chosen). Each is remembered in `S.p.flags.rvbag / rvco / rvamb` and announced once by a toast (`OPEN_SAY`). After `OPEN_ALL` (20) days everything is shown without a toast. Lives without `flags.first` are untouched.
+- `www/playlog.js`: also records `battles` (end, length, duel, siege, side view, losses; watched battles are not counted), `open` (which answer was given on the first morning, how many lives entered the first gate) and `where` (what was on screen each time the app was put away, from `plWhere()`). The page prints three more lines from these. Still no network calls.
+- Smoke: the fall check now makes the stand-in stand still with no companions, because a lucky stand-in at 1 health sometimes survived the whole test.

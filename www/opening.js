@@ -6,10 +6,17 @@
 const OPEN_Q=.8,OPEN_DAYS=6;
 /* 0 while the first days of a first life are still being shown one thing at a time, 1 afterwards */
 function openStage(){const p=S&&S.p;if(!p||!p.flags||!p.flags.first||p.flags.g1)return 1;return S.camp&&S.camp.d-(p.flags.d0||0)>=OPEN_DAYS?1:0}
+/* after the first gate each part of the game arrives when it first matters: the Bag with the first thing in it, the Company with
+   the first person who marches with you or the first village or town you enter, ambitions with the first town or castle.
+   Everything is shown after OPEN_ALL days whatever happened, and always in lives begun before this existed. */
+const OPEN_ALL=20,OPEN_SAY={bag:'Your Bag: what you carry and wear',co:'Company: who marches with you',amb:'Ambitions: something to aim for'};
+function openShow(k){const p=S&&S.p;if(!p||!p.flags||!p.flags.first)return true;if(openStage()===0)return false;const f=p.flags;if(f['rv'+k])return true;const pp=S.camp&&S.camp.pp,s=pp&&pp.in&&site(pp.in),late=S.camp&&S.camp.d-(f.d0||0)>=OPEN_ALL;
+ const now=late||(k==='bag'?p.inv.length>0:k==='co'?(typeof troopN==='function'&&troopN()>0)||!!s:k==='amb'?!!(s&&s.kind!=='village')||!!(typeof ambState==='function'&&ambState().cur):true);
+ if(now){f['rv'+k]=1;if(!late&&typeof UI!=='undefined'&&UI.toast){const t=OPEN_SAY[k];setTimeout(()=>{try{UI.toast(t)}catch{}},700+['bag','co','amb'].indexOf(k)*1600)}}return now}
 const openGateI=()=>S&&S.p?S.p.gates.findIndex(g=>g.first):-1;
 function openKin(){const m=me(),L=(S.p.fam||[]).map(C).filter(c=>c&&c.alive);return L.find(c=>(m.par||[]).includes(c.id))||L.find(c=>c.age>=16)||L[0]||null}
 function openDone(){const p=S.p;if(!p||!p.flags.first||p.flags.g1)return;p.flags.g1=1;if(!p.flags.awk){p.flags.awk=1;if(!p.scene)p.scene={gen:'wake'}}
- if(typeof UI!=='undefined'&&UI.toast)setTimeout(()=>{try{UI.toast('Bag and Company are open now')}catch{}},600)}
+}
 const HOME={
  warm:['Home, before light',`{Who} is already up, standing in the doorway with a coat on over a nightshirt. "Something tore open past the far field in the night. The dogs will not go near it." A long look, the kind usually kept for weather. "Fifteen is old enough to be told. It is not old enough to be sent. So I am only telling you."`],
  cool:['Home, before light',`{Who} is at the window and does not turn round. "There is a tear in the air past the far field. It came in the night." A pause. "Somebody in this house will have to go and look at it, and I notice you are awake."`],
@@ -35,8 +42,8 @@ function threadGate(){const p=S.p,m=me();if(!p||!m)return-1;const f=openGateI();
  const e0=enterGate;enterGate=function(i){const g=S.p.gates[i],first=g&&g.first;e0(i);const r=S.p.run;if(first&&r&&r.kind==='gate'){r.first=1;r.base=Math.min(r.base,Math.max(20,power(me())*OPEN_Q));if(SV.on&&SV.run===r){SV.q=clamp(r.base/Math.max(1,power(me())),.35,3.5);SV.msg='Drag to move. You strike by yourself.';SV.msgT=9}}};
  const f0=finishRun;finishRun=function(clear){const first=S.p.run&&S.p.run.first;f0(clear);if(first)openDone()};
  const v0=svEnd;svEnd=function(how){const first=SV.run&&SV.run.first&&S.p.run===SV.run;v0(how);if(first&&S.p&&!S.p.run)openDone()};
- const o0=botV;botV=function(){let h=o0();if(me()&&openStage()===0)h=h.replace(/<button[^>]*data-x="(people|bag)"[^>]*>.*?<\/button>/g,'');return h};
+ const o0=botV;botV=function(){let h=o0();if(me()){if(!openShow('co'))h=h.replace(/<button[^>]*data-x="people"[^>]*>.*?<\/button>/g,'');if(!openShow('bag'))h=h.replace(/<button[^>]*data-x="bag"[^>]*>.*?<\/button>/g,'')}return h};
  const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!me()||!S.p)return;const st=openStage();
-  for(const c of[...e.querySelectorAll('.chip')])if(st?/^Morale/.test(c.textContent)&&S.p.mor>=30:/^(Company|Morale|Choose an ambition)/.test(c.textContent))c.remove();
+  for(const c of[...e.querySelectorAll('.chip')]){const t=c.textContent;if(/^Morale/.test(t)?(!st||S.p.mor>=30):/^Company/.test(t)?!openShow('co'):c.classList.contains('amb')?!openShow('amb'):false)c.remove()}
   const i=threadGate();if(i>=0){const g=S.p.gates[i],a=g.ask,w=a&&C(a.who);e.insertAdjacentHTML('beforeend',`<button class="chip ${st?'':'warn'} thread" data-a="first" data-x="${i}">${g.first?'The gate near home':'Gate at '+esc(S.regions[g.reg].n)}${w?' · '+esc(w.name.split(' ')[0])+' asked':''}</button>`)}};
- const t0=tip;tip=function(id){if(S&&S.p&&me()&&openStage()===0&&id!=='map'&&id!=='gate')return;t0(id)}}
+ const t0=tip;tip=function(id){if(S&&S.p&&me()&&id!=='map'&&id!=='gate'&&(openStage()===0||id==='amb'&&!openShow('amb')||id==='company'&&!openShow('co')))return;t0(id)}}

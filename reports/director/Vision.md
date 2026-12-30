@@ -95,3 +95,12 @@ All thirteen items above have had one pass each; the journal says what each pass
 ## How I will know it is working
 
 The three predictions in `Expertise check.md` are the test, and only the owner's phone can run them. Each journal entry will say exactly what to try (D-16).
+
+## The third list (30 December 2026)
+
+The second list is through one pass except saves as files. What is left is what I shipped on a guess:
+
+1. **Companions in the simulator.** `tools/gate-sim.js` starts with nobody beside the stand-in. Give it a party, measure what companion gifts do to win rates, and set their strengths from that.
+2. **Second breath, reshaped.** Mending that pauses for a few seconds after being hit, so it rewards not being hit, measured against the gift table.
+3. **Battle badges that do not overlap, and a tap on an enemy group that says what it is.**
+4. Wait for the owner's play log before anything larger.

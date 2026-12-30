@@ -2,6 +2,42 @@
 
 Newest entry first. One entry per work cycle. Written for the owner to read on a phone in a minute.
 
+## State of the game, 30 December 2026 (read this first)
+
+Everything here is on the branch `claude/director-vision`; nothing is merged anywhere else. The research is in `reports/director/`, the plan and its reasons in `Vision.md`, and each change has an entry below, newest first. Both of my lists are now through one pass, except keeping saves as files on the phone, which needs a real device.
+
+**What exists that did not before.**
+- A first five minutes: one tap starts a life, a scene at home, one gentle gate that a relative asks you to close, then the rest of the game arrives a piece at a time.
+- Gates that are asked for by people you know, and remembered by them afterwards.
+- Inside a gate: seven kinds of gift at most, five pairings that turn two gifts into one stronger thing, a limited "offer others", companions who bring a gift of their own, a lord that breaks after seventy seconds, a gentler pace and a flashes switch in the menu.
+- "Word of" your family and friends: news about people you know, and births, deaths and weddings you can travel to or miss.
+- Field battles seen from the side when the phone is held sideways, with a badge on each group and a Follow button.
+- A play log in the menu, kept only on the phone, and a second copy of every save.
+
+**What to test first, in this order.** (1) Start a new life with the one-tap button and play ten minutes without reading anything here. Where did you not know what to do? (2) Two or three gates at "Hard": do the gifts feel like choices, does the lord's end feel sharp? (3) Answer one piece of news and ignore another. (4) One field battle held sideways. Then open Menu, Play log, Copy, and send me the text: it replaces most of my guessing.
+
+**Open doubts.** All balance was measured with a stand-in that dodges perfectly and never gets bored; a person will find gates harder and some gifts duller than my tables say. Companion gifts are not measured at all. Second breath is still the safest gift. I have not seen any of this on a real phone: every picture I looked at came from a simulated 800 by 360 screen. One automatic check of the art worker's (portrait modes) fails about one run in ten for reasons I did not find.
+
+**Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
+
+## Cycle 20, 30 December 2026: one thing at a time, and a wider play log
+
+**What I did.** After the first gate the game used to open everything at once. Now the Bag appears with the first thing you carry, the Company with the first person who marches with you or the first village you enter, and ambitions with the first town. Each arrives with one line saying what it is. After twenty days everything is there regardless. The play log now also keeps how battles ended and how long they took, which answer was given on the first morning and whether the first gate was entered, and what was on screen each time the game was put away.
+
+**Why.** The onboarding research (R6) is consistent: introduce a system at the moment the player has a use for it. "Where the game was put away" is the cheapest honest signal of where it bores or confuses, and it stays on the phone.
+
+**Measured.** All automatic checks pass four runs in a row; two new. I also fixed one of the older checks that failed now and then because the stand-in occasionally survived a test in which it is supposed to fall. Android run 52650605111 (cycles 18 and 19) succeeded.
+
+**Departed from.** Nothing. D-03 (plain words) and D-12 applied.
+
+**What to try.** A new life: do Bag, Company and ambitions each turn up at a moment that makes sense, or did you look for one before it existed?
+
+**Not done or not sure.** Twenty days may be too long or too short; the play log's "put away while" line will say.
+
+**Usage.** Weekly, this model: 8%. Weekly, all models: 16%. Stop line is 75%. (Newest figure issued 00:11 UTC; none newer has appeared since.)
+
+**Next.** A short third list, of things I shipped without measuring: companions in the gate simulator, then whatever that shows.
+
 ## Cycle 19, 30 December 2026: reading the battle at phone size
 
 **What I did.** Two things I listed as doubts in cycle 9. When the side-on view pulls back and soldiers get small, every group on both sides now carries a badge above it: a square for foot, a triangle for bows, a diamond for horse, in that side's colour, with how many still stand. And after you drag or pinch the field, a "Follow" button appears in the corner; one press hands the camera back so it frames the fight by itself again.
