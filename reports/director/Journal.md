@@ -22,6 +22,33 @@ Since the owner's word on 30 December this is the main version: `main` is kept e
 
 **Android builds of this branch.** Latest run numbers are in the entries below; each produces an installable file under the run's artifacts.
 
+## Cycle 27, 30 December 2026: an answer for each captain, and what a reserve is worth
+
+**Why.** Last cycle ended with four doubts: holding a line beat every captain; the careful captain's advice was untrue; I had no number for the reserve; a full army was eleven chips.
+
+**What I found first.** The slippery captain did nothing slippery. Its bows were told to skirmish but never walked into range, so it stood and waited. That is why holding beat it. Fixed: the bows come into range, back away from what chases them, and come back.
+
+**Each captain now has an answer** (even armies, a hundred a side, eight battles a line):
+- Bold: hold a line and let them come, 8 of 8. Attacking 2 of 8, skirmishing 4 of 8.
+- Careful: hold or skirmish, 7 of 8 each. Attacking 2 of 8. The advice on screen now says to send bows forward to skirmish, which is true.
+- Slippery: attack, 6 of 8. Holding 2 of 8 (it was 7 of 8).
+
+**The reserve.** As built last cycle it was a trap: holding two squads of foot back and sending them in late lost every time, because a thinner line dies much faster than a full one and the reserve stood so far back it took twenty seconds to arrive. I tried making soldiers tire so that fresh ones would matter. It did not rescue the reserve and it made the two sides uneven, so I took it out. What I kept:
+- The reserve stands a short walk behind the line.
+- When it goes in, those soldiers hit harder and take less for twenty-two seconds, runaways turn back, and heart moves from the other side to yours for a while.
+- Measured, both sides attacking: no reserve won 2 of 10; reserve sent in as the lines meet won 6 of 10; sent in eighteen seconds later, 0 of 10. Against the careful captain while attacking, nothing helped (attacking them is wrong anyway).
+- So the truth, which the screen now says: a reserve is worth having if you send it in soon after the lines meet, and it keeps your best soldiers out of the first exchange. Holding it for a dramatic late moment loses. That is a narrower thing than I hoped for.
+
+**Chips.** Foot, Bows and Horse are one chip each when there are several squads; tapping one gives the order to all of them and opens a second row with each squad.
+
+**A correction to last cycle.** I wrote that a mirror test showed no tilt toward either side (13 of 24). With sixty battles the player's side won 18. Its soldiers run away far more often (99 against 12 over 24 battles) and its morale is lower although it has lost fewer. I looked for the cause for some time and did not find it. It is written into HANDOFF.md as known and not fixed. It means an "even" battle is harder for the player than it looks, and that every number above is on that slope.
+
+**Doubts.** All measurements are the game playing itself with fixed plans; a person changes orders mid-battle. The reserve numbers are ten battles a line, which is thin. The late reserve losing every time may partly be the tilt above.
+
+**What to try.** Against a bold captain, hold. Against a slippery one, go straight in. Hold your best squad in reserve and send it the moment the lines touch.
+
+**Not done.** The uneven treatment of the two sides. Signature skills in field battles.
+
 ## Cycle 26, 30 December 2026: battles in squads, with a reserve and a captain to read
 
 **What the owner asked.** Bigger battles (a hundred troops as ten squads of ten), a strategy phase to place them, simple buttons for when and how they attack, a way to save the best troops, an enemy that has a way of fighting (aggressive, cautious, kite), and single combat between leaders as an option instead of the battle. Also: mind the art worker's tests, and spend nothing on graphics.
