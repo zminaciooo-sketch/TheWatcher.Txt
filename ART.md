@@ -219,3 +219,75 @@ Source sheets and extraction layout: `tools/art-production/settlement-scenes/`.
 
 ### Short landscape scene focus (director cycles 81 and 85)
 The 52px modal and 84px page strips use the per-key subject focus in `SCENE_FOCUS` (`www/town.js`), applied only at viewport heights ≤430px. All 40 existing scene images remain unchanged, and upright banners retain the original centered 118px presentation. New scene images should have their focus reviewed at both compact heights; the shared `scenePicture` helper handles both native and optional settlement art. See `tools/art-production/banner-focus/`.
+
+## Skill tree steps (owner direction D-30, for Dot)
+
+The owner: "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them."
+
+**What the tree shows now.** Every step is a small round or diamond node, 28 to 48 pixels across on a phone. The 24 skill steps already show `skill/<id>.png` (the skill chosen there, or the first of the two on offer), cut to a circle. The 40 steps that give a boon instead of a skill show a plain "+" until they have a picture of their own.
+
+**Wanted: 40 pictures, `www/art/tree/<element>.<step>.png`, 256 × 256, PNG.** Same style as the skill icons: one bold shape on a dark ground, readable at 30 pixels, in the element's colour. The game cuts it to a circle, so keep the subject inside the middle 80%. Nothing needs registering: drop the file in and it shows.
+
+| File | Element | Name | What it gives |
+| --- | --- | --- | --- |
+| `tree/fire.t1.png` | Fire | Fire affinity | Strength +6 |
+| `tree/fire.t3.png` | Fire | Hot blood | Attack +6% |
+| `tree/fire.t5.png` | Fire | Forge heart | Attack +10% |
+| `tree/fire.s1.png` | Fire | Searing | Critical hits +6% |
+| `tree/fire.s2.png` | Fire | Embers | Skills hit 6% harder |
+| `tree/light.t1.png` | Lightning | Lightning affinity | Magic +6 |
+| `tree/light.t3.png` | Lightning | Charged | Skills hit 10% harder |
+| `tree/light.t5.png` | Lightning | Live wire | Skills are ready 10% sooner |
+| `tree/light.s1.png` | Lightning | Overload | Skills hit 8% harder |
+| `tree/light.s2.png` | Lightning | Crackle | Critical hits +6% |
+| `tree/wind.t1.png` | Wind | Wind affinity | Agility +6 |
+| `tree/wind.t3.png` | Wind | Fleet | You move 8% faster in battle |
+| `tree/wind.t5.png` | Wind | Gale hands | You attack 8% faster |
+| `tree/wind.s1.png` | Wind | Sharp air | Critical hits +6% |
+| `tree/wind.s2.png` | Wind | Featherstep | You move 6% faster in battle |
+| `tree/div.t1.png` | Divinity | Divinity affinity | Charm +6 |
+| `tree/div.t3.png` | Divinity | Blessed | Health +10% |
+| `tree/div.t5.png` | Divinity | Anointed | Blows hurt 5% less |
+| `tree/div.s1.png` | Divinity | Shepherd | Your side starts every battle with better morale |
+| `tree/div.s2.png` | Divinity | Vigil | Your soldiers have 8% more health |
+| `tree/ice.t1.png` | Ice | Ice affinity | Wit +6 |
+| `tree/ice.t3.png` | Ice | Cold skin | Blows hurt 5% less |
+| `tree/ice.t5.png` | Ice | Glacier | Blows hurt 8% less |
+| `tree/ice.s1.png` | Ice | Winter heart | Health +8% |
+| `tree/ice.s2.png` | Ice | Clear head | Skills are ready 8% sooner |
+| `tree/steel.t1.png` | Steel | Steel affinity | Strength +6 |
+| `tree/steel.t3.png` | Steel | Drilled | Your soldiers hit 6% harder |
+| `tree/steel.t5.png` | Steel | Veterans | Your soldiers have 10% more health |
+| `tree/steel.s1.png` | Steel | Quartermaster | Room for 6 more in the company |
+| `tree/steel.s2.png` | Steel | Whetstone | Attack +6% |
+| `tree/poison.t1.png` | Poison | Poison affinity | Luck +6 |
+| `tree/poison.t3.png` | Poison | Patient | Critical hits +6% |
+| `tree/poison.t5.png` | Poison | Virulent | Skills hit 8% harder |
+| `tree/poison.s1.png` | Poison | Bitter | Attack +5% |
+| `tree/poison.s2.png` | Poison | Mithridate | Blows hurt 4% less |
+| `tree/chaos.t1.png` | Chaos | Chaos affinity | Magic +6 |
+| `tree/chaos.t3.png` | Chaos | Unbound | Skills hit 8% harder |
+| `tree/chaos.t5.png` | Chaos | Ruinous | Attack +8% |
+| `tree/chaos.s1.png` | Chaos | Wild | Critical hits +8% |
+| `tree/chaos.s2.png` | Chaos | Thick blood | Health +8% |
+
+Five more branches for other ways of playing (command, trade, shadow, crown, fellowship) are planned under D-31. Their slots will be added here when the steps have names; do not draw them yet.
+
+## The world map (owner direction D-32, for Dot)
+
+The owner: "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)".
+
+**What is drawn today.** The ground is painted by code from flat colours per kind of country (wood, peak, ruin, town, port, keep), with small triangles for trees and hatched patches for fields; roads and borders are plain lines. Places and riding parties already use pictures (`icon/<name>.png`, listed above under "Map icons").
+
+**What the map could take, in the order that would change its look most.** None of these slots is read by the game yet; the director adds the code for a slot when its first picture arrives, with today's painting as the fallback. Say in `HANDOFF.md` which you start with.
+
+| Slot | Size | What |
+| --- | --- | --- |
+| `map/ground-<kind>.jpg` for `wood`, `peak`, `ruin`, `town`, `port`, `keep`, plus `sea` | 512 × 512, must tile on all four edges | The ground of each kind of country, seen from above, in the painted style of the scenes. Low contrast: names and icons sit on top |
+| `map/trees.png`, `map/peaks.png`, `map/fields.png` | 512 × 512, transparent, 4 × 4 grid of 128-pixel stamps | Small stamps scattered over the ground in place of the triangles and hatching: sixteen variants each |
+| `map/road.png` | 256 × 64, transparent, tiles left to right | A dirt road drawn along its length |
+| `map/frame.png` | 1600 × 720, transparent middle | An optional aged-paper edge laid over the map's border |
+| `icon/<name>.png` (existing) | 256 × 256 | Redraw only if the new ground makes the old icons look out of place |
+
+Questions for Dot to answer in `HANDOFF.md` before drawing: whether tiling ground textures or one large painted island suits the style better (the island's shape is made from a seed, so one fixed painting cannot be used as it is; a painted texture set can).
+

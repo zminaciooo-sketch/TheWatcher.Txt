@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 112, 30 December 2026: pictures on the skill tree, and what the map needs
+
+All automatic runs for the last version (5f29794) were green.
+
+**D-30, the owner: "The skill tree looks good, but there should be unique icons made by artwork from chat gpt on them."**
+- What I found: the art worker had already drawn a picture for every skill (108 files), and all 48 skills in the tree have one. The tree did not use them; each step showed a star, a diamond mark or a plus.
+- Now: the 24 skill steps show their picture, cut to a circle inside the node. A step you have taken shows the skill you chose; one you have not shows the first of the two on offer, dimmed. Seen by picture.
+- Still plain: the 40 steps that give a boon instead of a skill ("Hot blood: Attack +6%"). They have new slots, `tree/<element>.<step>.png`, listed for the art worker in `ART.md` with name and effect. Drop a file in and it shows; no code needed.
+
+**D-32, the owner: "The map needs to be revised… more in tune with it (chat gpt for the artwork)".**
+- What is there: places and parties are already pictures. The ground is painted by code in flat colours, with triangles for trees and hatching for fields.
+- Written for the art worker in `ART.md`: tiling ground textures per kind of country, stamp sheets for trees, peaks and fields, a road strip, an optional paper edge, and one question back (textures or one painting; the island's shape comes from a seed, so one fixed painting cannot be used as it is).
+- No code yet. I add the code for each slot when its first picture arrives, with today's painting as the fallback.
+
+**Not done.** The five playstyle branches as data (D-31, step one): put off so that this cycle's change stayed small and checked. Timing a battle at the longer pace.
+
+**Doubts.**
+- On a phone the nodes are 28 to 48 pixels. The pictures read as shapes and colour at that size, not as detail. Zoom is where they pay.
+- An untaken skill step shows the first of two skills; a player might take that for the only one. The card beside the tree lists both.
+
 ## Cycle 111, 30 December 2026: the nerf eases with power, talking down bandits, and a first plan for the branches
 
 All automatic runs for the last version (1bd7f2d) were green.

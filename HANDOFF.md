@@ -471,3 +471,8 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - D-29: `towns.js` `outBand(q)` and option/handler `otalk` for a caught hostile party without a lord.
 - D-31: plan only, in `reports/director/Journal.md` cycle 111 (five playstyle branches, new costs, wider sources of points). Not built.
 
+### Cycle 112 (for Dot: two new lists in ART.md)
+
+- D-30: `skills.js` tree nodes draw `skill/<id>.png` for skill steps and `tree/<el>.<step>.png` for boon steps, clipped to a circle, glyph as fallback. **Dot: 40 new slots `www/art/tree/*.png`, listed under "Skill tree steps" in `ART.md`.**
+- D-32: **Dot: "The world map" in `ART.md` lists what the map could take and asks one question; answer here before drawing.** No map code changed.
+
