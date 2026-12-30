@@ -1,0 +1,365 @@
+{
+  "bosses": {
+    "results": [
+      {
+        "name": "Gate Warden",
+        "id": "portcullis",
+        "started": {
+          "realName": "Gate Lord: Gate Warden",
+          "signature": "portcullis",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 0,
+          "projectiles": 11
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Bonewood Stag",
+        "id": "antler",
+        "started": {
+          "realName": "Gate Lord: Bonewood Stag",
+          "signature": "antler",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 3,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-beast",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Glass Serpent",
+        "id": "shatter",
+        "started": {
+          "realName": "Gate Lord: Glass Serpent",
+          "signature": "shatter",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 8,
+          "scheduled": 1,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-wyrm",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Rust Paladin",
+        "id": "oathiron",
+        "started": {
+          "realName": "Gate Lord: Rust Paladin",
+          "signature": "oathiron",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 1,
+          "scheduled": 0,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Ash Hound",
+        "id": "toground",
+        "started": {
+          "realName": "Gate Lord: Ash Hound",
+          "signature": "toground",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 1,
+          "scheduled": 0,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-beast",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Drowned Choir",
+        "id": "lastverse",
+        "started": {
+          "realName": "Gate Lord: Drowned Choir",
+          "signature": "lastverse",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 26,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-wraith",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Lantern Eater",
+        "id": "lightsout",
+        "started": {
+          "realName": "Gate Lord: Lantern Eater",
+          "signature": "lightsout",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 6,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-wraith",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Mirror Fiend",
+        "id": "secondself",
+        "started": {
+          "realName": "Gate Lord: Mirror Fiend",
+          "signature": "secondself",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 1,
+          "scheduled": 1,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-demon",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Carrion Saint",
+        "id": "flies",
+        "started": {
+          "realName": "Gate Lord: Carrion Saint",
+          "signature": "flies",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 1,
+          "scheduled": 1,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-demon",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Night Gardener",
+        "id": "planting",
+        "started": {
+          "realName": "Gate Lord: Night Gardener",
+          "signature": "planting",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 6,
+          "scheduled": 0,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-wraith",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Marrow Colossus",
+        "id": "footfall",
+        "started": {
+          "realName": "Gate Lord: Marrow Colossus",
+          "signature": "footfall",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 1,
+          "scheduled": 1,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Salt Wyrm",
+        "id": "brine",
+        "started": {
+          "realName": "Gate Lord: Salt Wyrm",
+          "signature": "brine",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 2,
+          "scheduled": 1,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-wyrm",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Laughing Tide",
+        "id": "undertow",
+        "started": {
+          "realName": "Gate Lord: Laughing Tide",
+          "signature": "undertow",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 1,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-wyrm",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "Thousand-Eyed Toad",
+        "id": "everyeye",
+        "started": {
+          "realName": "Gate Lord: Thousand-Eyed Toad",
+          "signature": "everyeye",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 3,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor-beast",
+          "floorLoaded": true
+        }
+      },
+      {
+        "name": "The Heart of the Gate",
+        "id": "breathin",
+        "started": {
+          "realName": "The Heart of the Gate",
+          "signature": "breathin",
+          "radius": 44,
+          "signatureUsed": 1,
+          "telegraphs": 0,
+          "scheduled": 2,
+          "projectiles": 0
+        },
+        "proof": {
+          "unchanged": true,
+          "draws": 121,
+          "mismatched": true,
+          "deepFallback": true,
+          "duelFallback": true,
+          "floor": "gate-floor",
+          "floorLoaded": true
+        }
+      }
+    ],
+    "errors": [],
+    "limitations": "Headless desktop; only exact supported named gate lord models; unrelated bosses and duels retain current glyphs."
+  },
+  "namedDuel": {
+    "start": {
+      "realDuel": true,
+      "opponent": "Aldric Vael",
+      "opponentId": "c6",
+      "radius": 16,
+      "telegraphs": 1,
+      "projectiles": 0
+    },
+    "proof": {
+      "unchanged": true,
+      "draws": 140,
+      "identity": {
+        "size": 2,
+        "hits": 278,
+        "builds": 2,
+        "evictions": 0,
+        "faceBuilds": 2,
+        "frontBuilds": 2,
+        "ornamentBuilds": 2,
+        "shapeBuilds": 1
+      },
+      "warn": 1
+    },
+    "errors": [],
+    "limitations": "Headless desktop; unknown or nonhuman duel opponents retain fallback."
+  }
+}

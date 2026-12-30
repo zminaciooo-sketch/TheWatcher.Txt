@@ -441,16 +441,51 @@ const ENEMY_STYLE={grunt:[72,10],fast:[54,17],brute:[108,7],spit:[72,10],dash:[8
 const BOSS_STYLE={'Gate Warden':['portcullis',198],'Bonewood Stag':['antler',210],'Glass Serpent':['shatter',205],'Rust Paladin':['oathiron',198],'Ash Hound':['toground',205],'Drowned Choir':['lastverse',200],'Lantern Eater':['lightsout',200],'Mirror Fiend':['secondself',198],'Carrion Saint':['flies',200],'Night Gardener':['planting',200],'Marrow Colossus':['footfall',220],'Salt Wyrm':['brine',205],'Laughing Tide':['undertow',205],'Thousand-Eyed Toad':['everyeye',218],'The Heart of the Gate':['breathin',228]};
 P.gateBossKey=(name,sig)=>{const style=BOSS_STYLE[String(name||'').replace(/^Gate Lord: /,'')];return style&&style[0]===sig?style[0]:null};
 P.gateEnemyKey=k=>ENEMY_STYLE[k]?k:null;
+// Native cycles 34–35: lords and duellists circle, retreat, slip and open after an attack.
+// Only observe actual positions and native deadlines. Repeated draws at the same simulation
+// time are deterministic; no movement fields, hit windows, warnings or random state are changed.
+const bossMotion=new WeakMap(),duelPace={quick:17,heavy:8,gift:11,plain:12};
+const bossVisualPose=(e,hero,t,duel=false)=>{
+ const aim=Math.atan2(hero.y-e.y,hero.x-e.x),old=bossMotion.get(e),dx=old?e.x-old.x:0,dy=old?e.y-old.y:0,dist=Math.hypot(dx,dy),fresh=!old||t!==old.t||dist>.001;
+ const moving=fresh?dist>.08:old.moving,travel=fresh&&moving?Math.atan2(dy,dx):old?.travel??aim;
+ const slipping=e.dgI>0,attack=Number.isFinite(e.oa)&&e.oa>t,open=!attack&&typeof dlIsOpen==='function'&&dlIsOpen(e);
+ // A native attack deadline may change only on another attack. Capture the aim and observed
+ // start, then play the authored frames over that real window, rather than a fixed 1.2s loop.
+ let attackStart=old?.attackStart??t,attackAim=old?.attackAim??aim;
+ if(attack&&(!old||old.oa!==e.oa||!old.attack)){
+  attackStart=t;let line=null;for(let i=SV.TG.length-1;i>=0;i--){const q=SV.TG[i];if(q.k==='line'&&q.mover===e&&q.t>0){line=q;break}}
+  attackAim=line?Math.atan2(line.y2-line.y,line.x2-line.x):aim;
+ }
+ const newSlip=slipping&&(!old||!old.slipping||(e.dgI>old.slipRemaining+.02));
+ const slipAngle=newSlip?(moving?travel:aim):old?.slipAngle??travel;
+ // The faint echo is only drawn when we actually observed the native side jump. It is
+ // cosmetic, lasts precisely the native slip interval and never creates a target or warning.
+ const echo=newSlip?(old&&dist>12&&dist<120?{x:old.x,y:old.y}:null):slipping?old?.echo:null;
+ const pose=slipping?'slip':attack?'attack':open?'open':moving?'walk':'idle';
+ const a=slipping?slipAngle:attack?(e.mv&&moving?travel:attackAim):moving?travel:aim;
+ const phase=attack?clamp((t-attackStart)/Math.max(.001,e.oa-attackStart),0,.999):0;
+ const pace=duel?(duelPace[e.sty]||duelPace.plain):8;
+ const idleN=duel?12:8,walkN=duel?16:12,attackN=duel?16:12,walk0=idleN,attack0=idleN+walkN;
+ let n=pose==='attack'?attack0+Math.floor(phase*attackN):pose==='slip'?walk0+Math.min(walkN-1,Math.floor(clamp(1-e.dgI/.28,0,.999)*walkN)):
+  moving?walk0+Math.floor((t*pace*(open?.65:1))%walkN):Math.floor((t*(open?2:duel?5:3))%idleN);
+ const out={pose,a,n,moving,travel,echo,slipRemaining:e.dgI||0,slipping,attack,attackStart,attackAim,oa:e.oa,t,x:e.x,y:e.y};
+ bossMotion.set(e,out);return out
+};
+P.bossVisualInfo=e=>{const m=bossMotion.get(e);return m?{pose:m.pose,angle:m.a,dir:direction(m.a),frame:m.n,moving:m.moving,echo:!!m.echo}:null};
+const drawBossPose=(g,im,e,size,m,cell,body)=>{
+ const sx=m.pose==='slip'?1.035:m.pose==='open'?1.02:1,sy=m.pose==='slip'?.94:m.pose==='open'?.96:1;
+ const scale=body||sx!==1||sy!==1?{x:(body?.x||1)*sx,y:(body?.y||1)*sy}:null;
+ if(m.pose==='slip'&&m.echo){g.save();try{g.globalAlpha*=.25*clamp(m.slipRemaining/.28,0,1);drawFrame(g,im,m.n,m.echo.x,m.echo.y,size,Math.cos(m.a)<0,cell,scale)}finally{g.restore()}}
+ drawFrame(g,im,m.n,e.x,e.y,size,Math.cos(m.a)<0,cell,scale)
+};
 P.gateBoss=(g,e,hero,t)=>{
  if(!P.enabled()||e.duel||SV.duel)return false;
  const deep=SV.deep&&e.n==='The Heart of the Gate'&&e.sig==='breathin',ordinary=!SV.deep&&String(e.n).startsWith('Gate Lord: ');if(!deep&&!ordinary)return false;
  const style=BOSS_STYLE[deep?'The Heart of the Gate':String(e.n).slice('Gate Lord: '.length)];
  if(!style||e.sig!==style[0])return false;
- const [key,size]=style,a=Math.atan2(hero.y-e.y,hero.x-e.x),im=get('boss-'+key+'-'+direction(a));if(!im)return false;
+ const [key,size]=style,m=bossVisualPose(e,hero,t),im=get('boss-'+key+'-'+direction(m.a));if(!im)return false;
  try{
-  // Visual-only motion cue based on the real boss opening deadline; never changes the warning clock.
-  const attacking=e.oa>t,n=attacking?20+Math.floor(clamp(1-(e.oa-t)/1.2,0,.999)*12):8+Math.floor((t*8)%12);
-  shadow(g,e,size);g.save();try{if(e.fl>0&&META.set.flash!==0)g.filter='brightness(1.7)';else if(e.slow>0)g.filter='hue-rotate(35deg)';drawFrame(g,im,n,e.x,e.y,size,Math.cos(a)<0,160)}finally{g.restore()}
+  shadow(g,e,size);g.save();try{if(e.fl>0&&META.set.flash!==0)g.filter='brightness(1.7)';else if(e.slow>0)g.filter='hue-rotate(35deg)';drawBossPose(g,im,e,size,m,160,null)}finally{g.restore()}
   g.strokeStyle='#f3d98a';g.lineWidth=2.5;g.beginPath();g.arc(e.x,e.y,e.r+5,0,7);g.stroke();g.fillStyle='#000a';g.fillRect(e.x-e.r,e.y-e.r-10,e.r*2,5);g.fillStyle='#e0564b';g.fillRect(e.x-e.r,e.y-e.r-10,e.r*2*clamp(e.hp/e.mhp,0,1),5);
   P.gateStats['boss-'+key]=(P.gateStats['boss-'+key]||0)+1;return true
  }catch{return false}
@@ -460,11 +495,11 @@ P.gateBoss=(g,e,hero,t)=>{
 P.gateDuel=(g,e,hero,t)=>{
  if(!P.enabled()||!SV.duel||!e.duel)return false;
  const u=SV.duel.spec?.B?.heroes?.[0],actor=u?.id&&S.chars[u.id];if(!actor?.look)return false;
- const a=Math.atan2(hero.y-e.y,hero.x-e.x),name=itemBase(actor.eq?.w);
+ const m=bossVisualPose(e,hero,t,true),name=itemBase(actor.eq?.w);
  const baseFamily=({'Saber':'directional','Longsword':'directional','Spear':'spear','Twin Daggers':'melee-dagger','War Hammer':'melee-hammer','Greataxe':'melee-axe','Iron Fan':'melee-fan','Chain Whip':'melee-whip','Rapier':'line-rapier','Halberd':'line-halberd','Glaive':'line-glaive','War Bow':'ranged-bow','Crossbow':'ranged-crossbow','Staff':'ranged-staff','Wand':'ranged-wand','Throwing Knives':'ranged-knives'})[name]||(u.type==='arc'?'ranged-bow':u.type==='mag'?'ranged-staff':'directional');
- const family=identityOutfitFamily(baseFamily,identityOutfitKit(actor)),key=packKey(family,a,'red'),im=identityAtlas(key,actor,get(key));if(!im)return false;
- try{const attack=e.oa>t,n=attack?28+Math.floor(clamp(1-(e.oa-t)/1.2,0,.999)*16):12+Math.floor((t*12)%16),size=90;
-  shadow(g,e,size);g.save();try{if(e.fl>0&&META.set.flash!==0)g.filter='brightness(1.7)';drawFrame(g,im,n,e.x,e.y,size,Math.cos(a)<0,C,identityBody(actor))}finally{g.restore()}
+ const family=identityOutfitFamily(baseFamily,identityOutfitKit(actor)),key=packKey(family,m.a,'red'),im=identityAtlas(key,actor,get(key));if(!im)return false;
+ try{const size=90;
+  shadow(g,e,size);g.save();try{if(e.fl>0&&META.set.flash!==0)g.filter='brightness(1.7)';drawBossPose(g,im,e,size,m,C,identityBody(actor))}finally{g.restore()}
   g.strokeStyle='#f3d98a';g.lineWidth=2.5;g.beginPath();g.arc(e.x,e.y,e.r+5,0,7);g.stroke();g.fillStyle='#000a';g.fillRect(e.x-e.r,e.y-e.r-10,e.r*2,5);g.fillStyle='#e0564b';g.fillRect(e.x-e.r,e.y-e.r-10,e.r*2*clamp(e.hp/e.mhp,0,1),5);
   P.gateStats.duellist=(P.gateStats.duellist||0)+1;return true
  }catch{return false}

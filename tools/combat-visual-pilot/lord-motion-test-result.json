@@ -1,0 +1,555 @@
+{
+  "idle": {
+    "m": {
+      "pose": "idle",
+      "angle": 3.141592653589793,
+      "dir": "front",
+      "frame": 0,
+      "moving": false,
+      "echo": false
+    },
+    "unchanged": {
+      "native": true,
+      "visual": true
+    }
+  },
+  "gateMove": [
+    {
+      "dx": 0,
+      "dy": -1.1256493310056612,
+      "m": {
+        "pose": "walk",
+        "angle": -1.5707963267948966,
+        "dir": "rear",
+        "frame": 8,
+        "moving": true,
+        "echo": false
+      },
+      "expected": "rear",
+      "angle": -1.5707963267948966,
+      "unchanged": {
+        "native": true,
+        "visual": true
+      }
+    },
+    {
+      "dx": 0.012670061486232953,
+      "dy": 1.125578023033313,
+      "m": {
+        "pose": "walk",
+        "angle": 1.559540308880347,
+        "dir": "front",
+        "frame": 8,
+        "moving": true,
+        "echo": false
+      },
+      "expected": "front",
+      "angle": 1.559540308880347,
+      "unchanged": {
+        "native": true,
+        "visual": true
+      }
+    }
+  ],
+  "gateSlip": {
+    "k": 0,
+    "m": {
+      "pose": "slip",
+      "angle": -1.3567363562204602,
+      "dir": "rear",
+      "frame": 8,
+      "moving": true,
+      "echo": true
+    },
+    "jump": 47.074409183759435,
+    "hp": true,
+    "dg": 0,
+    "dgI": 0.28,
+    "unchanged": {
+      "native": true,
+      "visual": true
+    }
+  },
+  "gateAttack": {
+    "a": {
+      "pose": "attack",
+      "angle": 2.834790639428417,
+      "dir": "front",
+      "frame": 20,
+      "moving": true,
+      "echo": false
+    },
+    "b": {
+      "pose": "attack",
+      "angle": 2.834790639428417,
+      "dir": "front",
+      "frame": 21,
+      "moving": true,
+      "echo": false
+    },
+    "warning": [
+      [
+        "circ",
+        1450,
+        1300,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1406.0684739988392,
+        1406.0635603002163,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1300.006949019232,
+        1449.9999998390372,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1193.9413536260372,
+        1406.0733874698208,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1150.0000006438515,
+        1300.013898038449,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1193.9216992868494,
+        1193.9462677799108,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1299.9791529423637,
+        1150.0000014486661,
+        66,
+        null,
+        1,
+        1
+      ],
+      [
+        "circ",
+        1406.048817838606,
+        1193.9167862711815,
+        66,
+        null,
+        1,
+        1
+      ]
+    ],
+    "state": {
+      "native": true,
+      "visual": true
+    },
+    "sig": "shatter",
+    "sigN": 1,
+    "openAt": 2.416666666666667
+  },
+  "gateOpen": {
+    "nativeOpen": true,
+    "pose": {
+      "pose": "open",
+      "angle": -2.8536106374187433,
+      "dir": "rear",
+      "frame": 5,
+      "moving": false,
+      "echo": false
+    },
+    "distance": 0,
+    "unchanged": {
+      "native": true,
+      "visual": true
+    }
+  },
+  "duel": [
+    {
+      "setup": {
+        "real": true,
+        "radius": 16,
+        "style": "quick",
+        "who": "Ysolde Vael"
+      },
+      "movement": {
+        "dx": 0,
+        "dy": -4.63760000000002,
+        "m": {
+          "pose": "walk",
+          "angle": -1.5707963267948966,
+          "dir": "rear",
+          "frame": 12,
+          "moving": true,
+          "echo": false
+        },
+        "expected": "rear",
+        "angle": -1.5707963267948966,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "slip": {
+        "result": 0,
+        "pose": {
+          "pose": "slip",
+          "angle": 1.3900408390264207,
+          "dir": "front",
+          "frame": 12,
+          "moving": true,
+          "echo": true
+        },
+        "jump": 64.77653896280677,
+        "pips": 4,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "attack": {
+        "a": {
+          "pose": "attack",
+          "angle": -3.012147537997753,
+          "dir": "rear",
+          "frame": 28,
+          "moving": true,
+          "echo": false
+        },
+        "b": {
+          "pose": "attack",
+          "angle": -3.012147537997753,
+          "dir": "rear",
+          "frame": 32,
+          "moving": true,
+          "echo": false
+        },
+        "warn": [
+          [
+            "line",
+            null,
+            24,
+            0.3846153846153846,
+            0.3846153846153846
+          ]
+        ],
+        "time": 0.2646153846153846,
+        "before": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "opening": {
+        "nativeOpen": true,
+        "pose": {
+          "pose": "open",
+          "angle": 2.808530851781611,
+          "dir": "front",
+          "frame": 20,
+          "moving": true,
+          "echo": false
+        },
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      }
+    },
+    {
+      "setup": {
+        "real": true,
+        "radius": 16,
+        "style": "heavy",
+        "who": "Rurik Drake"
+      },
+      "movement": {
+        "dx": 0,
+        "dy": -3.410000000000082,
+        "m": {
+          "pose": "walk",
+          "angle": -1.5707963267948966,
+          "dir": "rear",
+          "frame": 12,
+          "moving": true,
+          "echo": false
+        },
+        "expected": "rear",
+        "angle": -1.5707963267948966,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "slip": {
+        "result": 0,
+        "pose": {
+          "pose": "slip",
+          "angle": 1.3968574062749772,
+          "dir": "front",
+          "frame": 12,
+          "moving": true,
+          "echo": true
+        },
+        "jump": 64.77653896280658,
+        "pips": 2,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "attack": {
+        "a": {
+          "pose": "attack",
+          "angle": -2.9490919592155347,
+          "dir": "rear",
+          "frame": 28,
+          "moving": true,
+          "echo": false
+        },
+        "b": {
+          "pose": "attack",
+          "angle": -2.9490919592155347,
+          "dir": "rear",
+          "frame": 30,
+          "moving": true,
+          "echo": false
+        },
+        "warn": [
+          [
+            "circ",
+            150,
+            null,
+            0.7692307692307692,
+            0.7692307692307692
+          ]
+        ],
+        "time": 0.6492307692307692,
+        "before": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "opening": {
+        "nativeOpen": true,
+        "pose": {
+          "pose": "open",
+          "angle": -1.8474274397809454,
+          "dir": "rear",
+          "frame": 18,
+          "moving": true,
+          "echo": false
+        },
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      }
+    },
+    {
+      "setup": {
+        "real": true,
+        "radius": 16,
+        "style": "gift",
+        "who": "Odile Sterling"
+      },
+      "movement": {
+        "dx": 3.81919999999991,
+        "dy": -1.7186400000000503,
+        "m": {
+          "pose": "walk",
+          "angle": -0.4228539261329605,
+          "dir": "rear",
+          "frame": 12,
+          "moving": true,
+          "echo": false
+        },
+        "expected": "rear",
+        "angle": -0.4228539261329605,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "slip": {
+        "result": 0,
+        "pose": {
+          "pose": "slip",
+          "angle": -1.4251489342538057,
+          "dir": "rear",
+          "frame": 12,
+          "moving": true,
+          "echo": true
+        },
+        "jump": 64.77653896280648,
+        "pips": 3,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "attack": {
+        "a": {
+          "pose": "attack",
+          "angle": 2.6467457436047717,
+          "dir": "front",
+          "frame": 28,
+          "moving": true,
+          "echo": false
+        },
+        "b": {
+          "pose": "attack",
+          "angle": 2.6467457436047717,
+          "dir": "front",
+          "frame": 30,
+          "moving": true,
+          "echo": false
+        },
+        "warn": [
+          [
+            "circ",
+            78,
+            null,
+            0.6538461538461539,
+            0.6538461538461539
+          ]
+        ],
+        "time": 0.5338461538461539,
+        "before": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "opening": {
+        "nativeOpen": true,
+        "pose": {
+          "pose": "open",
+          "angle": -2.4644377026946445,
+          "dir": "rear",
+          "frame": 19,
+          "moving": true,
+          "echo": false
+        },
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      }
+    },
+    {
+      "setup": {
+        "real": true,
+        "radius": 16,
+        "style": "plain",
+        "who": "Aldric Vael"
+      },
+      "movement": {
+        "dx": 0,
+        "dy": -4.092000000000098,
+        "m": {
+          "pose": "walk",
+          "angle": -1.5707963267948966,
+          "dir": "rear",
+          "frame": 12,
+          "moving": true,
+          "echo": false
+        },
+        "expected": "rear",
+        "angle": -1.5707963267948966,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "slip": {
+        "result": 0,
+        "pose": {
+          "pose": "slip",
+          "angle": -1.4385290031889626,
+          "dir": "rear",
+          "frame": 12,
+          "moving": true,
+          "echo": true
+        },
+        "jump": 64.7765389628066,
+        "pips": 3,
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "attack": {
+        "a": {
+          "pose": "attack",
+          "angle": 2.645921788371527,
+          "dir": "front",
+          "frame": 28,
+          "moving": true,
+          "echo": false
+        },
+        "b": {
+          "pose": "attack",
+          "angle": 2.645921788371527,
+          "dir": "front",
+          "frame": 31,
+          "moving": true,
+          "echo": false
+        },
+        "warn": [
+          [
+            "line",
+            null,
+            34,
+            0.6153846153846154,
+            0.6153846153846154
+          ]
+        ],
+        "time": 0.4953846153846154,
+        "before": {
+          "native": true,
+          "visual": true
+        }
+      },
+      "opening": {
+        "nativeOpen": true,
+        "pose": {
+          "pose": "open",
+          "angle": 2.207809412690797,
+          "dir": "front",
+          "frame": 20,
+          "moving": true,
+          "echo": false
+        },
+        "unchanged": {
+          "native": true,
+          "visual": true
+        }
+      }
+    }
+  ],
+  "off": {
+    "fallback": true,
+    "unchanged": true
+  },
+  "errors": []
+}
