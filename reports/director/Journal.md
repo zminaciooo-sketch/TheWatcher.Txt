@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 81, 30 December 2026: every card held sideways
+
+The automatic runs for the last version (7d701b9) were green on my branch and for Android; the run on main was still going when I looked.
+
+**Why.** The opening scene hid two of its three answers for eighty cycles because the play test runs at an upright phone size and I seldom looked at cards sideways. So I measured the other cards that open over the map, at the sideways size.
+
+**Measured.**
+- **Scenes:** all 89 now fit with every answer in sight, after last cycle's tightening.
+- **Result card** ("Victory… Gold +149 · 2 prisoners…"): fits.
+- **Meeting a lord:** did not fit. The banner picture took a third of the card, the lord's troop list four lines, and of the three answers (Speak, Attack, Ride on) only the top of the first showed. The card ran 169 points past the screen with nothing to say so.
+
+**Fixed.** On short screens every card over the map is tighter, and its banner picture is a strip instead of a third of the card. The lord meeting now shows Speak and Attack in full and the top of Ride on, 28 points past the screen instead of 169, and every such card fades at its lower edge when there is more below. I looked at the picture.
+
+**Doubts.**
+- The banner as a strip loses most of the art worker's picture on a sideways phone. The answers matter more than the picture, but it is their work I have cut down, and I have said so in the handoff.
+- I measured scenes with a random person standing in; a scene with unusually long names could still run over.
+- Not measured: the gate entry card, the tower card, the death card, a duel's reason card.
+
+**Not done.** The second half hour (prisoners, promotion, wages), which this cycle was also meant to look at.
+
 ## Cycle 80, 30 December 2026: the looking I owed, and the opening scene
 
 All automatic runs for the last version (710297b) were green.

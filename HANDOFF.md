@@ -352,3 +352,7 @@ Measured battle length at 100 against 45 to 58: 35 to 66 s. `BT.pace` (`btOpen`,
 
 The scene card (`ui.js`, `p.scene` branch) has class `card scn`. `index.html` ends its style block with a `@media(max-height:430px)` rule that shrinks the portrait to 44 px and tightens padding and answers, and a sticky fade (`.card.scn::after`) at the bottom edge when the card scrolls. At 800x360 the first scene's three answers are all in sight.
 
+### Cards over the map on a short screen (cycle 81)
+
+`index.html`, end of the style block: under `@media(max-height:430px)` every `.modal .card` gets tighter padding, heading and answers, and `.modal .card>.scene` (the banner from `sceneArt`) is 52 px high instead of 118. `.modal .card::after` is a sticky fade at the lower edge. **Dot:** on a landscape phone a meeting's banner now shows as a strip (the middle band of the picture); upright it is unchanged. If a banner's subject sits high or low in the frame it will be cropped out there; `background-position` per key would fix that if needed.
+
