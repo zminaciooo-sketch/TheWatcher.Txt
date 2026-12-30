@@ -1,0 +1,33 @@
+{
+  "fixture": {
+    "mage": "h1",
+    "bow": "h2",
+    "actors": 201,
+    "arc": 80,
+    "mag": 80
+  },
+  "initial": {
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    }
+  },
+  "active": {
+    "cutpurses": 22,
+    "knives": 6,
+    "unchanged": true,
+    "stats": {
+      "illustrated": 201,
+      "fallback": 0,
+      "culled": 0
+    },
+    "daggerAttack": 28
+  },
+  "assetRequests": [
+    "melee-dagger-front-blue.png",
+    "melee-dagger-rear-red.png"
+  ],
+  "errors": []
+}

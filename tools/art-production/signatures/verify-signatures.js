@@ -33,5 +33,5 @@ const server=http.createServer((q,r)=>{
   }
   return seen.size
  });assert.equal(data,54);assert.equal(errors.length,0,errors.join('\n'));if(out)await page.locator('#sigqa').screenshot({path:out,type:'jpeg',quality:92});
- console.log(JSON.stringify({registered:data,successfulLoads:data,uniqueAt64px:data,all256:true,pageErrors:errors,display:'size-equivalent QA grid (signature UI is text-only in this version)'}));
+ console.log(JSON.stringify({registered:data,successfulLoads:data,uniqueAt64px:data,all256:true,pageErrors:errors,display:'size-equivalent QA grid; actual character-page icon validation in verify-signature-pages.js'}));
  }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});

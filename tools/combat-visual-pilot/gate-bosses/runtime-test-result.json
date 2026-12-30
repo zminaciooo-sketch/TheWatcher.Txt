@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "name": "Gate Warden",
+      "id": "portcullis",
+      "started": {
+        "realName": "Gate Lord: Gate Warden",
+        "signature": "portcullis",
+        "radius": 44,
+        "signatureUsed": 1,
+        "telegraphs": 0,
+        "scheduled": 0,
+        "projectiles": 11
+      },
+      "proof": {
+        "unchanged": true,
+        "draws": 121,
+        "mismatched": true,
+        "deepFallback": true,
+        "duelFallback": true
+      }
+    },
+    {
+      "name": "Bonewood Stag",
+      "id": "antler",
+      "started": {
+        "realName": "Gate Lord: Bonewood Stag",
+        "signature": "antler",
+        "radius": 44,
+        "signatureUsed": 1,
+        "telegraphs": 0,
+        "scheduled": 3,
+        "projectiles": 0
+      },
+      "proof": {
+        "unchanged": true,
+        "draws": 121,
+        "mismatched": true,
+        "deepFallback": true,
+        "duelFallback": true
+      }
+    },
+    {
+      "name": "Glass Serpent",
+      "id": "shatter",
+      "started": {
+        "realName": "Gate Lord: Glass Serpent",
+        "signature": "shatter",
+        "radius": 44,
+        "signatureUsed": 1,
+        "telegraphs": 8,
+        "scheduled": 1,
+        "projectiles": 0
+      },
+      "proof": {
+        "unchanged": true,
+        "draws": 121,
+        "mismatched": true,
+        "deepFallback": true,
+        "duelFallback": true
+      }
+    }
+  ],
+  "errors": [],
+  "limitations": "Headless desktop; only three exact named gate lord models; unrelated bosses and duels retain current glyphs."
+}

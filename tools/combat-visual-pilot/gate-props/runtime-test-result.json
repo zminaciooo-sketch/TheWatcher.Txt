@@ -1,0 +1,28 @@
+{
+  "start": {
+    "chests": 2,
+    "secrets": 2,
+    "pickups": 4
+  },
+  "result": {
+    "unchanged": true,
+    "types": {
+      "chest": 130,
+      "opened": 130,
+      "rune": 130,
+      "altar": 130,
+      "xp": 130,
+      "xp-big": 130,
+      "heart": 130,
+      "coin": 130
+    },
+    "chestProgress": 0.8,
+    "runeProgress": 1.2
+  },
+  "interaction": {
+    "opened": true,
+    "lootAdded": true
+  },
+  "errors": [],
+  "limitations": "Headless desktop; opt-in visuals only."
+}

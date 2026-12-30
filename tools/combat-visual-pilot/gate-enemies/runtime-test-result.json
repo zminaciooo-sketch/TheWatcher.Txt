@@ -1,0 +1,51 @@
+{
+  "start": {
+    "types": [
+      "grunt",
+      "fast",
+      "brute",
+      "spit",
+      "dash",
+      "elite"
+    ],
+    "radii": [
+      11,
+      8,
+      19,
+      11,
+      13,
+      26
+    ]
+  },
+  "result": {
+    "unchanged": true,
+    "types": {
+      "grunt": 132,
+      "fast": 132,
+      "brute": 132,
+      "spit": 132,
+      "dash": 132,
+      "elite": 132
+    },
+    "dashState": 2,
+    "dashDt": 0.7,
+    "dashWarning": {
+      "width": 16,
+      "duration": 0.7
+    },
+    "spitShot": {
+      "radius": 6,
+      "speed": 165
+    },
+    "unchangedWarning": true,
+    "eliteBar": true
+  },
+  "stress": {
+    "actors": 230,
+    "simulationUnchanged": true,
+    "drawSubmissionP95": 3.8999999999068677,
+    "rafP95": 33.400000000000546
+  },
+  "errors": [],
+  "limitations": "Headless desktop draw-only; not Android FPS. Named bosses retain fallback."
+}

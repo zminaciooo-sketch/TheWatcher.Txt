@@ -32,7 +32,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
 
  console.log('Layered portrait pilot');
  const portrait=await page.evaluate(async()=>{
-   const base=clone(me()),mode=META.set.ill,wait=ms=>new Promise(r=>setTimeout(r,ms));
+   const base=clone(me()),mode=META.set.ill,wait=ms=>new Promise(r=>setTimeout(r,ms));const savedArt=ART.list;
    try{
     for(let i=0;i<80&&!ART.list;i++)await wait(50);
     if(!ART.list?.includes('part/face/oval.png'))return {skip:true};
@@ -45,9 +45,10 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
     }
     const before=await rendered();base.look.eyeL='#4fae6a';base.look.fitc='#9a7fc0';const after=await rendered();
     META.set.ill=0;const off=partFace(base)===null&&!face(base).includes('data:image/');
-    META.set.ill=1;base.look.hf='spiky';const exact=partFace(base)===null;
+    // The expanded v2 pack now draws spiky. Mask it explicitly instead of depending on an old missing asset.
+    META.set.ill=1;base.look.hf='spiky';ART.list=ART.list.filter(f=>!/^part(?:\/v2\/[mf])?\/hf\/spiky\.png$/.test(f));PART.cache.clear();const exact=partFace(base)===null;
     META.set.ill=2;const everyone=!!(await rendered());return{n,tint:!!before&&!!after&&before!==after,off,exact,everyone};
-   }finally{META.set.ill=mode}
+   }finally{META.set.ill=mode;if(savedArt)ART.list=savedArt;PART.cache.clear()}
  });
  if(!portrait.skip){check(portrait.n===24,'all 24 real-art portrait stacks render');check(portrait.tint,'iris and cloth colour changes update rendered portrait');check(portrait.off&&portrait.exact&&portrait.everyone,'off, exact match and everyone modes work')}
 

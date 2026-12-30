@@ -1,0 +1,71 @@
+{
+  "results": [
+    {
+      "weapon": "War Bow",
+      "kind": "shot",
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 560,
+          "boom": 0,
+          "pierce": 1,
+          "col": "#e8dcc0"
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Crossbow",
+      "kind": "shot",
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 560,
+          "boom": 0,
+          "pierce": 1,
+          "col": "#e8dcc0"
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Staff",
+      "kind": "bolt",
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 380,
+          "boom": 58,
+          "pierce": 0,
+          "col": "#b79cff"
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Wand",
+      "kind": "bolt",
+      "shots": [
+        {
+          "life": 1.3666666666666665,
+          "speed": 380,
+          "boom": 58,
+          "pierce": 0,
+          "col": "#b79cff"
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    }
+  ],
+  "assetRequests": [
+    "ranged-bow-rear-red.png",
+    "ranged-crossbow-rear-red.png",
+    "ranged-staff-rear-red.png",
+    "ranged-wand-rear-red.png"
+  ],
+  "errors": []
+}

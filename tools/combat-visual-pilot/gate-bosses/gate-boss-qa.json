@@ -1,0 +1,132 @@
+{
+  "types": {
+    "portcullis": {
+      "name": "Gate Warden",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "antler": {
+      "name": "Bonewood Stag",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "shatter": {
+      "name": "Glass Serpent",
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 8
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 12
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    }
+  },
+  "anchor": [
+    80,
+    116
+  ],
+  "cell": 160,
+  "cols": 4,
+  "offset": {
+    "idle": 0,
+    "walk": 8,
+    "attack": 20
+  },
+  "limits": "test-only; no actual gate renderer integration; mirrored opposite diagonals",
+  "frames": 192,
+  "globallyDistinct": 144,
+  "borderClear": true,
+  "exactDimensions": [
+    640,
+    1280
+  ],
+  "decodedFrames": 192,
+  "borderMaxAlpha": 0,
+  "visibleAlphaRange": [
+    3405,
+    5482
+  ],
+  "visualReview": "front/rear motion and floor art contrast checked",
+  "video": {
+    "duration": 4.8,
+    "resolution": [
+      960,
+      560
+    ],
+    "audio": false,
+    "drawOnly": true
+  }
+}

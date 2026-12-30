@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "weapon": "Rapier",
+      "kind": "line",
+      "lines": [
+        {
+          "t": 0.12666666666666668,
+          "R": 122,
+          "a": -0.7853981633974483
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Halberd",
+      "kind": "line",
+      "lines": [
+        {
+          "t": 0.12666666666666668,
+          "R": 165,
+          "a": -0.7853981633974483
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    },
+    {
+      "weapon": "Glaive",
+      "kind": "line",
+      "lines": [
+        {
+          "t": 0.12666666666666668,
+          "R": 150,
+          "a": -0.7853981633974483
+        }
+      ],
+      "unchanged": true,
+      "heroDraws": 12
+    }
+  ],
+  "assetRequests": [
+    "line-rapier-rear-red.png",
+    "line-halberd-rear-red.png",
+    "line-glaive-rear-red.png"
+  ],
+  "errors": []
+}

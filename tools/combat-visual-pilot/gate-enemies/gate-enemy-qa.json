@@ -1,0 +1,194 @@
+{
+  "types": {
+    "fast": {
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "brute": {
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "spit": {
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    },
+    "dash": {
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        },
+        "windup": {
+          "frames": 8,
+          "distinct": 8
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        },
+        "windup": {
+          "frames": 8,
+          "distinct": 8
+        }
+      }
+    },
+    "elite": {
+      "front": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      },
+      "rear": {
+        "idle": {
+          "frames": 8,
+          "distinct": 5
+        },
+        "walk": {
+          "frames": 12,
+          "distinct": 7
+        },
+        "attack": {
+          "frames": 12,
+          "distinct": 11
+        }
+      }
+    }
+  },
+  "anchor": [
+    80,
+    116
+  ],
+  "cell": 96,
+  "cols": 4,
+  "limits": "test-only; no actual gate renderer integration; mirrored opposite diagonals",
+  "frames": 336,
+  "globallyDistinct": 234,
+  "borderClear": true,
+  "offset": {
+    "idle": 0,
+    "walk": 8,
+    "attack": 20,
+    "dashWindup": 32
+  },
+  "compactFramesDecoded": 336,
+  "compactBorderMaxAlpha": 2,
+  "compactVisibleAlphaRange": [
+    1080,
+    2193
+  ],
+  "visualReview": "front/rear motion, scale and floor comparison checked",
+  "video": {
+    "duration": 4.8,
+    "resolution": [
+      960,
+      480
+    ],
+    "audio": false,
+    "drawOnly": true
+  }
+}
