@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 66, 30 December 2026: three checks, nothing changed
+
+No game code changed. The automatic runs for the last version (8c5ffe5, with the art worker's 362 sounds merged) were green, play test and Android.
+
+**The synergy meter.** Fresh screenshot with a message banner up: the banner ends 5 pixels above the meter. They do not overlap. What I reported in cycle 64 came from an old picture.
+
+**How steep battles are.** For three lords I raised the player's company a few soldiers at a time, eight battles a step:
+
+| Lord | Rated .8 | .9 | 1.0 | 1.1 | 1.2 | 1.3 |
+|---|---|---|---|---|---|---|
+| Tank, bold, mixed host | 0 of 8 | 7 | 8 | 8 | 8 | 8 |
+| Caster, slippery, spears and mages | 3 | 7 | 8 | 8 | 8 | 8 |
+| Healer, careful, 20 spears and 12 mages | 0 | 0 | 0 | 1 | 3 | 4 |
+
+For the first, four more soldiers in a company of 54 turned never into nearly always. So a given fight is close to decided before it starts, and the place where it turns differs from lord to lord by 15% or more (the third lord by 30%).
+
+I am leaving this alone, for a reason that I think is sound but is a judgement: the plan moves the result far more than the numbers do. In an equal fight against a bold captain, the opening plan wins one in five and a shield wall three in four. If battles were made noisier, that choice would count for less. The cost is that "an even fight" on the card is a statement about lords in general; against one lord it is usually a win or a loss.
+
+**The bold captain, 24 battles a plan** (equal mixed armies): opening plan 5, shield wall 18, captains leading 18. That is the shape I wanted (the wall as the clear answer at about three in four), and it came from last cycle's change to spears, not from anything I did to him. Left alone.
+
+**The hardest lord.** The healer with spears and mages is underrated by about 30%. In another world the same man with a host of bows was beaten 7 of 8 at a rating of 1.1, so it is that host, not the healer. One case; not chased.
+
+**Doubts.** The steepness table is three lords. The judgement to leave battles steep is mine; a player may feel that close fights never happen. If the owner wants battles that can go either way, the lever is morale: how fast a losing side breaks.
+
 ## Cycle 65, 30 December 2026: the odds card, lord by lord
 
 The automatic runs for the last version (2e90c84) were green, play test and Android. Only the rating changed this cycle; no fight did.

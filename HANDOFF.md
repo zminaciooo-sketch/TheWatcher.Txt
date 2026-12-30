@@ -260,5 +260,11 @@ Director: new sound event requests can still be placed here for Dot; keep curren
 - Four test runs after the role weights (random worlds, real lords, opening plan): even 148 of 244 (61%), edge 228 of 244 (93%), no match 144 of 144. Run to run "even" swung from 50% to 73%, so do not refit on one run of 60 battles.
 - Test harness: scratch `card65.js '[lord indices]'` prints per lord: rating, wins, name, temper, host by kind, role, power.
 - A lord rated even is usually won 4 of 4 or 0 of 4: battles are steep, and the rating is good to about 15%.
-- Not checked: the synergy meter against the banner (the screenshot I had was from before the meter moved).
+- Checked in cycle 66: the synergy meter (`#btsyn`, 104 to 127 px) is clear of the banner (`#btmsg`, 66 to 99 px).
+
+### Measured, nothing changed (cycle 66)
+
+- Battles are steep: for a given lord the win rate goes from near 0 to near 8 of 8 within about .1 of rating, and the turning point differs by lord by 15% or more. Left so on purpose: the plan (wall v advance) moves results more than numbers. The lever, if wanted, is `btMorale`.
+- Bold captain in a mirror, 24 each: opening plan 5, wall 18, captains 18.
+- Scratch harnesses: `steep66.js '[i]'` (one lord across ratings), `heal66.js` (one lord taken apart by variant).
 
