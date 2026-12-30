@@ -46,7 +46,7 @@ const payIn=()=>WEEK-(Math.floor(S.camp.d)%WEEK),payAdvice=()=>{const p=S.p,m=me
 function coInit(){const p=S.p;if(!p)return;p.tr=p.tr||[];p.pris=p.pris||[];p.food=p.food??8;p.mor=p.mor??60;p.fh=p.fh||{};p.won=p.won||0}
 const troopN=()=>S.p?stN(S.p.tr)+S.p.party.length:0,
  partyCap=()=>{const p=S.p,m=me();return 12+p.tier*12+rankI(power(m))*3+Math.min(40,Math.floor(m.fame/12))+(hasCls('warlord')?10*clsK():0)+(p.boons.party?10:0)+(isLeader(m)?10:0)+(typeof treeCap==='function'?treeCap():0)},
- weekWage=()=>{const p=S.p;return Math.round(p.tr.reduce((s,x)=>s+x.n*trWage(x.id),0)*(hasCls('sovereign')?.75:1))},
+ weekWage=()=>{const p=S.p;return Math.round(p.tr.reduce((s,x)=>s+x.n*trWage(x.id),0)*(hasCls('sovereign')?.75:1)*(1-Math.min(.4,wayK('wage'))))},
  foodUse=()=>.25+troopN()/12,foodDays=()=>S.p.food/foodUse(),
  leadMul=()=>1+.12*(S.p.tier-1)+(hasCls('warlord')?.2*clsK():0),
  myStr=()=>{const p=S.p,m=me();return stStr(p.tr)*leadMul()+power(m)*3*m.hp/m.mhp+p.party.map(C).filter(c=>c?.alive).reduce((s,c)=>s+power(c)*2.4,0)+Math.min(p.shades,2000)},

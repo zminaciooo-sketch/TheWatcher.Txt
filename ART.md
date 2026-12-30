@@ -271,7 +271,50 @@ The owner: "The skill tree looks good, but there should be unique icons made by 
 | `tree/chaos.s1.png` | Chaos | Wild | Critical hits +8% |
 | `tree/chaos.s2.png` | Chaos | Thick blood | Health +8% |
 
-Five more branches for other ways of playing (command, trade, shadow, crown, fellowship) are planned under D-31. Their slots will be added here when the steps have names; do not draw them yet.
+**Ways of life (D-31): 40 more, same size and rules.** Colours: Command amber, Trade pale gold, Shadow dusk violet, Crown muted red, Fellowship sea green. These are not battle skills, so draw objects and gestures (a ledger, a banner, a clasped hand), not attacks.
+
+| File | Way | Name | What it gives |
+| --- | --- | --- | --- |
+| `tree/command.t1.png` | Command | Sergeant | Room for 4 more in the company |
+| `tree/command.t2.png` | Command | Drillmaster | Your soldiers hit 6% harder |
+| `tree/command.t3.png` | Command | Paymaster | Wages cost 10% less |
+| `tree/command.t4.png` | Command | Standard-bearer | Your side starts every battle with better morale |
+| `tree/command.t5.png` | Command | Captain of hundreds | Room for 10 more in the company |
+| `tree/command.s1.png` | Command | Field surgeon | Your soldiers have 8% more health |
+| `tree/command.s2.png` | Command | Iron discipline | Your soldiers hit 6% harder and have 6% more health |
+| `tree/command.u.png` | Command | Grand Marshal | Room for 20 more in the company. Your soldiers hit 15% harder and have 15% more health |
+| `tree/trade.t1.png` | Trade | Sharp eye | Everything you buy costs 6% less |
+| `tree/trade.t2.png` | Trade | Haggler | Everything you sell fetches 15% more |
+| `tree/trade.t3.png` | Trade | Ledger | Wages cost 8% less |
+| `tree/trade.t4.png` | Trade | Caravan friend | Everything you buy costs 10% less |
+| `tree/trade.t5.png` | Trade | Factor | Everything you sell fetches 25% more |
+| `tree/trade.s1.png` | Trade | Trusted customer | Everything you buy costs 5% less |
+| `tree/trade.s2.png` | Trade | Silver tongue | Talking your way out is 8 points likelier |
+| `tree/trade.u.png` | Trade | Merchant Prince | You buy 15% cheaper, sell 40% dearer, and wages cost 15% less |
+| `tree/shadow.t1.png` | Shadow | Soft step | Slipping away is 8 points likelier |
+| `tree/shadow.t2.png` | Shadow | Knife work | Critical hits +6% |
+| `tree/shadow.t3.png` | Shadow | Liar | Talking your way out is 8 points likelier |
+| `tree/shadow.t4.png` | Shadow | Night eyes | Slipping away and robbing by night are 12 points likelier |
+| `tree/shadow.t5.png` | Shadow | Throat-cutter | Critical hits +10% |
+| `tree/shadow.s1.png` | Shadow | Quick hands | Attack speed +5% |
+| `tree/shadow.s2.png` | Shadow | Light feet | Speed +6% |
+| `tree/shadow.u.png` | Shadow | Unseen | Slipping away is 25 points likelier, talking 10, and critical hits +12% |
+| `tree/crown.t1.png` | Crown | Steward's ear | Your land pays 10% more |
+| `tree/crown.t2.png` | Crown | Banner | Your side starts every battle with better morale |
+| `tree/crown.t3.png` | Crown | Tax rolls | Your land pays 15% more |
+| `tree/crown.t4.png` | Crown | Levy | Room for 8 more in the company |
+| `tree/crown.t5.png` | Crown | Granaries | Your land pays 25% more |
+| `tree/crown.s1.png` | Crown | Presence | Talking your way out is 6 points likelier |
+| `tree/crown.s2.png` | Crown | Household guard | Your soldiers have 8% more health |
+| `tree/crown.u.png` | Crown | Sovereign | Your land pays 60% more. Room for 12 more in the company, and better morale |
+| `tree/fellow.t1.png` | Fellowship | Open hand | A fourth companion can travel with you |
+| `tree/fellow.t2.png` | Fellowship | Shared fire | Your side starts every battle with better morale |
+| `tree/fellow.t3.png` | Fellowship | Shield-mate | Blows hurt you 5% less |
+| `tree/fellow.t4.png` | Fellowship | Second wind | Health +8% |
+| `tree/fellow.t5.png` | Fellowship | Band of five | A fifth companion can travel with you |
+| `tree/fellow.s1.png` | Fellowship | Good word | Talking your way out is 6 points likelier |
+| `tree/fellow.s2.png` | Fellowship | Watchful friends | Slipping away is 8 points likelier |
+| `tree/fellow.u.png` | Fellowship | Sworn Company | A sixth companion can travel with you. Health +10% and attack +10% |
 
 ## The world map (owner direction D-32, for Dot)
 

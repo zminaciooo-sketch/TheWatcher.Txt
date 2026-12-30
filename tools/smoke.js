@@ -504,6 +504,19 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
   console.log('Run down by bandits')
   const bd=await page.evaluate(()=>{const cp=S.camp,p=S.p,keep={enc:cp.enc,tr:p.tr,party:p.party},o={};try{const id=Object.keys(cp.parties).find(i=>cp.parties[i].k==='bandit');if(!id)return{skip:1};p.tr=[];p.party=[];cp.enc={k:'party',id,caught:true};const h=encV();o.slip=/data-x="oslip"/.test(h)&&/Agility: \d+%/.test(h);o.noRear=!/data-x="rear"/.test(h);o.talk=/data-x="otalk"/.test(h)&&outBand(cp.parties[id])<=50;o.pay=/data-x="pay"/.test(h)}catch(e){o.err=String(e)}finally{cp.enc=keep.enc;p.tr=keep.tr;p.party=keep.party}return o})
   if(bd.skip)console.log('  (no bandit party in this world; skipped)');else check(!bd.err&&bd.slip&&bd.talk&&bd.noRear&&bd.pay,'a lone hero run down by bandits can pay, or talk or slip away on a stated chance, and is not offered a rearguard')
+  console.log('Ways of life');
+  const wy=await page.evaluate(()=>{const p=S.p,o={},keep={sh:UI.sheets,tree:JSON.stringify(p.tree),way:TV.way};try{const sum=f=>Object.values(TNODE).filter(f).reduce((s,n)=>s+n.cost,0),it={k:'eq',n:'Iron Longsword',v:100,slot:'wpn',r:0};
+    o.ways=Object.keys(WAY).length===5&&Object.values(TNODE).filter(n=>n.way).length===40&&Object.values(TNODE).filter(n=>n.way&&n.kind!=='md').length===0;
+    /* the owner's two rules: an even split reaches every branch's fourth step and one side step but no ultimate; four ultimates leave room for the first two steps everywhere else and more */
+    const even=sum(n=>/^(t1|t2|t3|t4|s1)$/.test(n.slot)),four=4*sum(n=>n.el==='fire'&&/^(t\d|u)$/.test(n.slot)),rest=9*sum(n=>n.el==='fire'&&/^(t1|t2)$/.test(n.slot));o.fig=[even,four,rest];o.rules=even<=84&&even+13*8>84&&four+rest<=84-10;
+    const t=treeSt();t.got=[];t.pick={};t.add={};t.syn=[];const p0=price(it);t.got.push('trade.t1');o.price=price(it)<p0;t.got.push('fellow.t1');o.pcap=wayK('pcap')===1;t.got.push('command.u','trade.u','crown.u','fellow.u');t.got.push('shadow.t1','shadow.t2','shadow.t3','shadow.t4','shadow.t5');o.seal=treeSealed()&&/Sealed/.test(treeWhy(TNODE['shadow.u']));o.why=[p0,price(it),wayK('pcap'),treeSealed(),treeWhy(TNODE['shadow.u'])];
+    t.got=[];TV.way=1;UI.sheets=[{k:'tree'}];draw();const sh=[...document.querySelectorAll('.sheet')].pop();o.drawn=sh.querySelectorAll('svg [data-a=tnode]').length===41&&/Command/.test(sh.querySelector('svg').textContent)&&!/Fire/.test(sh.querySelector('svg').textContent);
+    TV.way=0;draw();o.elems=/Fire/.test([...document.querySelectorAll('.sheet')].pop().querySelector('svg').textContent);
+   }catch(e){o.err=String(e)}p.tree=JSON.parse(keep.tree);TV.way=keep.way;UI.sheets=keep.sh;draw();return o});
+  console.log('  way figures (even split, four ultimates, first two steps elsewhere): '+JSON.stringify(wy.fig));if(wy.err)console.log(wy.err);if(!(wy.price&&wy.pcap&&wy.seal))console.log(JSON.stringify(wy.why));
+  check(wy.ways&&wy.rules,'five ways of life of eight lasting gifts each, priced so an even split holds no ultimate and four ultimates leave points over');
+  check(wy.price&&wy.pcap&&wy.seal,'a way\'s gifts are felt outside battle, and its tip counts toward the four ultimates');
+  check(wy.drawn&&wy.elems,'the tree page shows the ways on a wheel of their own and the elements on theirs');
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

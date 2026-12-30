@@ -168,10 +168,10 @@ siteRule(function siteNewHere(sh,r){const s=site(sh.id),p=S.p;if(!s||s.kind!=='t
  const i=r[1].indexOf('<p>');if(i<0)return r;r[1]=r[1].slice(0,i)+'<p class="newhere"><strong>New here?</strong> The job board pays, and its first posting suits you. The tavern hires swords. The market feeds them.</p>'+r[1].slice(i);return r});
 
 const outStat=(c,k)=>Math.sqrt(Math.max(1,(c&&c.stats&&c.stats[k])||1)),outPct=x=>Math.round(clamp(x,5,90)),
- outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10))},
- outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
- outNight=q=>{const m=me(),S6=['str','agi','mag','wit','cha'].reduce((s,k)=>s+outStat(m,k),0)/5;return outPct(42*outStat(m,'agi')/S6-stN(q.tr)*.8+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0))},
- /* D-29: talking down a band with no lord. Charm against how sure of themselves they are, which grows with their numbers; hard for a new life (about one in four against seven looters at charm 15) */outBand=q=>{const a=outStat(me(),'cha');return outPct(100*a/(a+Math.sqrt(60+stN(q.tr)*15)))},
+ outCharm=q=>{const c=C(q.lead),m=me();return outPct(100*outStat(m,'cha')/(outStat(m,'cha')+outStat(c,'wit'))+clamp(rel(m,c).v/4,-10,10)+wayK('talk'))},
+ outSlip=q=>{const c=q.lead&&C(q.lead),m=me(),a=outStat(m,'agi');return outPct(100*a/(a+(c?outStat(c,'agi'):a))-Math.max(0,troopN()-10)*.4+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0)+wayK('slip'))},
+ outNight=q=>{const m=me(),S6=['str','agi','mag','wit','cha'].reduce((s,k)=>s+outStat(m,k),0)/5;return outPct(42*outStat(m,'agi')/S6-stN(q.tr)*.8+(S.p.thief?15:0)+(S.p.cls==='shadow'?10:0)+wayK('slip'))},
+ /* D-29: talking down a band with no lord. Charm against how sure of themselves they are, which grows with their numbers; hard for a new life (about one in four against seven looters at charm 15) */outBand=q=>{const a=outStat(me(),'cha');return outPct(100*a/(a+Math.sqrt(60+stN(q.tr)*15))+wayK('talk'))},
  outFine=()=>Math.round(me().gold*.25),outCrush=q=>fightRate(q)<=.5;
 {const v0=encV;encV=function(){let h=v0();const cp=S.camp,e=cp.enc,q=e&&e.k==='party'&&cp.parties[e.id];if(!q||!h)return h;const lead=q.k==='lord'&&C(q.lead),ch=(t,s,a,c='')=>b(`${t}<small>${s}</small>`,'enc',a,'choice '+c);let add='';
   /* cycle 110: bandits and other leaderless hunters can be slipped too; talking needs someone to talk to */if(hostile(q)&&e.caught&&!lead)add+=ch('Talk your way out',`Charm against ${stN(q.tr)} of them: ${outBand(q)}% they let you walk. If not, it is a fight`,'otalk')+ch('Slip away in the dark',`Agility: ${outSlip(q)}% ${troopN()?'all of you get':'you get'} clear. If not, they are on you`,'oslip');

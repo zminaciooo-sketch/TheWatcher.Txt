@@ -476,3 +476,9 @@ Director's shortened 52px meeting and 84px page banners are retained, but a univ
 - D-30: `skills.js` tree nodes draw `skill/<id>.png` for skill steps and `tree/<el>.<step>.png` for boon steps, clipped to a circle, glyph as fallback. **Dot: 40 new slots `www/art/tree/*.png`, listed under "Skill tree steps" in `ART.md`.**
 - D-32: **Dot: "The world map" in `ART.md` lists what the map could take and asks one question; answer here before drawing.** No map code changed.
 
+### Cycle 113 (D-31: ways of life)
+
+- `skills.js`: `WAY` (command, trade, shadow, crown, fellow) builds 40 more `TNODE` entries (`way:1`, all kind `md`); `TEL(el)` gives name/colour for element or way; `TV.way` + `A.treeway` switch the wheel drawn; `wayK(key)` reads the new gift keys. `TCOSTS` is now 1,1,1,2,3 / sides 1 / tip 5 for all branches. `treeEarned`: wins cap 30, plus sold/8 (4), lands as leader (3), bonds of 60+ (3).
+- Read by: `price` and `sell` (player.js), `weekWage` (troops.js), land income (depth.js, depthui.js), `outCharm/outSlip/outNight/outBand` (towns.js), party limit on invitation (player.js). TODO: cast.js:92 and player.js:66 still cap the party at 3; `sell` wrappers in life.js count the trade bonus once more on guild sales (harmless, small).
+- **Dot: 40 more slots, `www/art/tree/<way>.<step>.png`, listed in `ART.md`.**
+

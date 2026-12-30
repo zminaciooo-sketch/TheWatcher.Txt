@@ -1,7 +1,7 @@
 'use strict';
 SH.court=function(){const f=myFac(),m=me(),p=S.p;if(!f)return['Court','<p>You lead no faction.</p>'];f.army|=0;f.edicts=f.edicts||[];f.off=f.off||{};
  const mem=adults().filter(c=>c.fac===f.id&&c!==m).sort((a,z)=>power(z)-power(a)),e=F(f.war),base=lands(f)*(12+p.tier*6),st=officer(f,'steward'),E=k=>f.edicts.includes(k),
- mult=1+(E('markets')?.5:0)-(E('mercy')?.2:0)+(hasCls('sovereign')?clsK():0)+(st?clamp(st.stats.wit/400,0,.5):0),cost=Math.round(100*GM[p.tier-1]**.5);
+ mult=1+(E('markets')?.5:0)-(E('mercy')?.2:0)+(hasCls('sovereign')?clsK():0)+(st?clamp(st.stats.wit/400,0,.5):0)+wayK('inc'),cost=Math.round(100*GM[p.tier-1]**.5);
  return['Court of the '+f.name,`<p>${lands(f)} land${lands(f)===1?'':'s'}, ${mem.length} sworn members. Income about <strong>${Math.round(base*mult)} gold</strong> a season, less ${Math.round(f.army*.5)} for the army.</p>
  <h3>Army <small>${f.army} soldiers, strength ${num(armyPw(f))}</small></h3><p class="dim">Soldiers fight your wars whether or not you are there. A strong marshal can double their worth.</p>
  <div class="row">${b(`Recruit ten<small>${cost} gold</small>`,'court','recruit','',m.gold<cost?'disabled':'')}${b(e?`Send the army at the ${esc(e.name)}<small>One action. Their strength: ${num(fpow(e)*.3)}</small>`:'Send the army<small>You are at peace</small>','court','send','bad',e&&p.acts>0&&f.army>=10&&!busy()?'':'disabled')}</div>

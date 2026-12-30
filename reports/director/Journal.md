@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 113, 30 December 2026: five ways of life on the skill tree
+
+All automatic runs for the last version (f5a38fd) were green. The owner had not answered whether the five branches are right, so I built the five I proposed; they are data and can be renamed or swapped.
+
+**D-31, the owner:** "Different playstyles mean that a commander, or a merchant need their own paths. This way the commander branches for example, can rival the power of a player that focuses on becoming a one man army. (no need for synergies)… 4 ultimates are still the limit, but not all skills in these branches are for battle, some are for trading for example. If a player divides all their skill points equally through all the branches, by the time they reach the calamity they have all the mid tier skill options, but no ultimates… A player that does the original plan of unlocking 4 ultimates, should still be able to get most minor skills or some mid tier".
+
+**What a player sees.** The skills page has two buttons at the top: "Elements" (the wheel as before) and "Ways of life", a second wheel of five branches. Each has eight steps, all lasting gifts, none a battle skill, none with a synergy. The star at each tip counts toward the four ultimates.
+
+| Way | What its steps give | The tip |
+|---|---|---|
+| Command | bigger company, stronger soldiers, cheaper wages, morale | Grand Marshal: 20 more in the company, soldiers 15% stronger and tougher |
+| Trade | buy cheaper, sell dearer, cheaper wages, a better talking chance | Merchant Prince: buy 15% cheaper, sell 40% dearer, wages 15% less |
+| Shadow | likelier to slip away and to talk out, critical hits, speed | Unseen: slipping 25 points likelier, talking 10, critical hits +12% |
+| Crown | land pays more, morale, bigger company, tougher soldiers | Sovereign: land pays 60% more, 12 more in the company |
+| Fellowship | a fourth, fifth and sixth companion, morale, health | Sworn Company: a sixth companion, health and attack +10% |
+
+**Costs, for every branch old and new.** Steps along the spine cost 1, 1, 1, 2, 3; the two side steps 1 each; the tip 5. (Before: 1, 1, 2, 2, 3; sides 2; tip 5.)
+- An even split: the first four spine steps and one side step in all thirteen branches cost 78 of about 84 points. No ultimate is reachable.
+- Four ultimates: 52 points. The first two steps of the other nine branches: 18. Fourteen are left.
+- The play test now checks both sums, so a later change of costs cannot quietly break the owner's rules.
+
+**Where points come from.** Fighting used to give up to 40; now 30, and up to 10 come from goods sold (4), land held as a ruler (3) and close bonds (3). The total is unchanged.
+
+**Checked.** By picture: both wheels at phone-landscape and tall sizes, and the card for a tip. In the running game: taking "Sharp eye" dropped a 100-gold sword to 94; "Open hand" raises the party limit; four way-tips seal a fifth. Full play test passes.
+
+**Not checked.** I did not play a life as a merchant or commander; the numbers are a first guess. Whether a Grand Marshal's company "rivals" a one-man army is untested. Wages, land income and the slip and talk chances are wired but only price and party size were exercised.
+
+**Doubts.**
+- Two places still assume three companions (kin joining on day one, and one event); a fourth companion comes only by invitation.
+- An existing life keeps its steps and gets points back from the cheaper costs.
+- 104 steps is a lot to read on a phone. The two wheels keep each page to 64 and 40.
+- The 40 new steps have no pictures; slots are listed for the art worker.
+
 ## Cycle 112, 30 December 2026: pictures on the skill tree, and what the map needs
 
 All automatic runs for the last version (5f29794) were green.
