@@ -88,9 +88,11 @@ A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=t
   else if(k==='baths'){let n=0;for(const x of p.tr){const h=Math.min(x.w||0,4-n);if(h>0){x.w-=h;n+=h}}days=.5;say(n?`${n} of your wounded come down from the springs on their own feet.`:'Nobody in your company needed the springs. They went anyway.','up')}
   else if(k==='races'){const bet=G(30);if(!pay(bet))return;if(rnd()<.5){m.gold+=bet*2;say(`Your dog wins by a nose. ${bet} gold up.`,'up')}else say(`Your dog stops to look at something. ${bet} gold down.`,'')}
   st.twnV=cp.d;st.twnLast={bell:'rang the bell',garden:'walked the terraces',school:'took a lesson at the fencing school',library:'read in the Chained Library',names:'had your name cut in the wall',baths:'sent your wounded to the springs',races:'bet on a dog'}[k];passNow(days);return keepSheet()}};
+/* Shared, paint-only scene override; missing or loading art leaves the native banner intact. */
+function twnPaint(r,key){const u=artUrl('scene/'+key);if(u&&r[1].startsWith('<div class="scene"'))r[1]=`<div class="scene" style="background-image:url(${u})"></div>`+r[1].slice(r[1].indexOf('</div>')+6)}
 /* the page */
 siteRule(function siteTown(sh,r){const s=site(sh.id),t=townOf(s);if(!t||!r||typeof r[1]!=='string')return r;const d=TWN_TRADE[t.trade],tt=sh.t||'',st=sst(s.id),T=S.p.tier-1,G=n=>Math.round(n*GM[T]),bt=(a,b2,x,c='',dis='')=>b(`${a}<small>${b2}</small>`,'twn',x,'choice '+c,dis);
- const pic=(key,old)=>{const u=artUrl('scene/'+key);if(u&&r[1].startsWith('<div class="scene"'))r[1]=`<div class="scene" style="background-image:url(${u})"></div>`+r[1].slice(r[1].indexOf('</div>')+6)};
+ const pic=key=>twnPaint(r,key);
  if(tt===''&&r[0]===s.n&&r[1].includes("data-a=\"sgo\"")){pic('town-'+t.trade);twnSeen(s);const n=twnVisits(s),mk=esc(t.maker)+', '+TWN_MAKER[t.trade],know=n<=1?'Nobody here knows your face.':n===2?`The gate guard half remembers you. ${mk}, gives you a second look.`:`You are known here now. ${mk}, nods as you pass, and ${esc(t.host)} will have your corner free at ${esc(t.tav)}.`,last=st.twnLast&&n>1?` Last time you ${esc(st.twnLast)}.`:'';const sg=TWN_SIGHT[t.sight],done=t.sight==='names'?st.twnN:!twnWeek(st,'twnV');
   r[1]=r[1].replace('</p>',`</p><p class="twn">${esc(s.n)} is known for ${d[0]}. ${d[1]}</p><p class="dim twn">${know}${last}</p>`).replace('>Visit the tavern<small>','>'+esc(t.tav)+'<small>The tavern. ').replace('>Walk the market<small>','>Walk the market<small>'+esc(cap(d[0].replace(/^its /,'')))+'. ');
   {const g=TWN_GOOD[t.trade],why=twnGoodWhy(s);r[1]=r[1].replace(`${know}${last}</p>`,`${know}${last}</p><p class="twn">Come here for ${g[0]}.</p>`);r[1]+=`<h3>${esc(t.maker)}, ${TWN_MAKER[t.trade]}</h3>${bt(g[1],`${twnGoodCost(s)} gold. ${g[3]}${why?'. '+why:''}`,'good','',why?'disabled':'')}`}
@@ -123,6 +125,7 @@ const vilKind=s=>{const n=s.n||'',k=/apple|orchard|cider/i.test(n)?'orchard':/wo
 const vilCost=k=>Math.round(({mor:10,food:7,wound:14,hide:0,heal:8,speed:12})[VIL_KIND[k][4]]*GM[S.p.tier-1]);
 function vilWhy(s){const k=vilKind(s),e=VIL_KIND[k][4],st=sst(s.id),p=S.p,m=me();if(st.raid>0)return'Nobody will sell to you here';if(!twnWeek(st,'vilD'))return'Once a week';if(m.gold<vilCost(k))return'You cannot pay';if(e==='wound'&&!twnWounded())return'Nobody is wounded';if(e==='heal'&&m.hp>=m.mhp)return'You are not hurt';return''}
 siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village'||!r||typeof r[1]!=='string')return r;const k=vilKind(s),d=VIL_KIND[k],st=sst(s.id),why=vilWhy(s),c=vilCost(k);
+ if(!sh.t&&st.raid<=0&&r[0]===s.n)twnPaint(r,'village-'+k);
  r[1]=r[1].replace('Chickens, a well, and people who stop talking when armed strangers ride in.',d[1]);
  const card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[2]}<small>${c?c+' ':''}${c?d[3]:d[3]}${why?'. '+why:''}</small>`,'vil','go','choice',why?'disabled':'')}`,i=r[1].indexOf('<h3>Supplies');r[1]=i>=0?r[1].slice(0,i)+card+r[1].slice(i):r[1]+card;return r});
 A.vil=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='village'||busy()||vilWhy(s))return;const k=vilKind(s),d=VIL_KIND[k],e=d[4],st=sst(s.id),c=vilCost(k);m.gold-=c;st.vilD=cp.d;let t='';
@@ -132,7 +135,7 @@ A.vil=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='
  else if(e==='heal'){m.hp=Math.min(m.mhp,m.hp+m.mhp*.2);t='You leave the stone feeling lighter than you came.'}
  else if(e==='hide'){p.vilHide=cp.d+7;if(typeof passNow==='function')passNow(.5);t='They draw you a map in the ash. For a week nobody will pick up your trail.'}
  else if(e==='speed'){p.vilFast=cp.d+3;t='Every hoof seen to. The company will ride faster for a few days.'}
- sfx('coin');note(t,'up');UI.toast(t);keepSheet()};
+ sfx('town.village.'+k,'coin');note(t,'up');UI.toast(t);keepSheet()};
 
 /* ---------- castles: each has a character and one thing to do there (cycle 70) ----------
    [the sentence, the offer, what it says, kind]. Chosen by the castle's id and the world's seed. Closed to anyone the holding faction hunts or has reason to hate (p.fh <= -20). */
@@ -147,6 +150,7 @@ const casKind=s=>Object.keys(CAS_KIND)[twnHash('cas|'+s.id+'|'+S.seed)%6],casCos
 const casPct=(s,k)=>{const m=me(),g=sst(s.id).gar||30;return k==='champ'?outPct(18+outStat(m,'str')*9-g*.35):outPct(22+outStat(m,'cha')*9+(S.p.fh[(siteFac(s)||{}).id]||0)*.5-g*.2)};
 function casWhy(s){const k=casKind(s),e=CAS_KIND[k][3],st=sst(s.id),p=S.p,m=me(),f=siteFac(s);if(f&&(p.fh[f.id]||0)<=-20)return'The gate guard knows your face';if(st.siege)return'Not during a siege';if(!twnWeek(st,'casD'))return'Once a week';if(m.gold<casCost(k))return'You cannot pay';if(e==='heal'&&m.hp>=m.mhp)return'You are not hurt';return''}
 siteRule(function siteCastle(sh,r){const s=site(sh.id);if(!s||s.kind!=='castle'||(sh.t&&sh.t!=='')||!r||typeof r[1]!=='string')return r;const k=casKind(s),d=CAS_KIND[k],e=d[3],why=casWhy(s),c=casCost(k),f=siteFac(s),base=f&&CULT[cultOf(f)]?.[1],pc=e==='champ'||e==='table'?casPct(s,e):0;
+ if(r[0]===s.n&&r[1].includes('data-a="sgo"'))twnPaint(r,'castle-'+k);
  const line=`<p>${d[0]}${base&&TR[base]?` The garrison is drawn from the ${esc(CULT[cultOf(f)][0])} levies.`:''}</p>`,card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[1]}<small>${c?c+' ':''}${d[2]}${pc?`. Your chance: ${pc}%`:''}${why?'. '+why:''}</small>`,'cas','go','choice',why?'disabled':'')}`;
  const i=r[1].indexOf('</p>');if(i<0)return r;const j=r[1].indexOf('<h3>Here now</h3>');r[1]=r[1].slice(0,i+4)+line+(j>i?r[1].slice(i+4,j)+card+r[1].slice(j):r[1].slice(i+4)+card);return r});
 A.cas=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='castle'||busy()||casWhy(s))return;const k=casKind(s),e=CAS_KIND[k][3],st=sst(s.id),c=casCost(k);m.gold-=c;st.casD=cp.d;let t='',kind='up';
@@ -157,7 +161,7 @@ A.cas=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='
  else if(e==='speed'){p.vilFast=cp.d+3;t='Every mount groomed and shod. The company will ride faster for a few days.'}
  else if(e==='watch'){const L=parties().filter(q=>(q.k==='bandit'||q.k==='mon')&&Math.hypot(q.x-s.x,q.y-s.y)<70).sort((a,b2)=>Math.hypot(a.x-s.x,a.y-s.y)-Math.hypot(b2.x-s.x,b2.y-s.y)).slice(0,3),dir=q=>{const dx=q.x-s.x,dy=q.y-s.y;return Math.abs(dx)>Math.abs(dy)?(dx>0?'east':'west'):(dy>0?'south':'north')};
   t=L.length?'The watch has seen: '+L.map(q=>`${q.name||'a band'}, about ${stN(q.tr)}, to the ${dir(q)}`).join('; ')+'.':'The watch has seen nothing on the roads worth the telling.'}
- sfx(kind==='up'?'coin':'bad');note(t,kind);UI.toast(t);keepSheet()};
+ if(kind==='up')sfx('town.castle.'+k,'coin');else sfx('bad');note(t,kind);UI.toast(t);keepSheet()};
 
 /* ---------- a word at the town gate for a new life (cycle 72) ---------- */
 siteRule(function siteNewHere(sh,r){const s=site(sh.id),p=S.p;if(!s||s.kind!=='town'||(sh.t&&sh.t!=='')||!r||typeof r[1]!=='string'||META.set.tips===false||p.tier>1||p.tr.length||p.n.quests||p.jobSeen)return r;

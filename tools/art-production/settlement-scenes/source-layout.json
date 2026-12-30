@@ -1,0 +1,142 @@
+[
+  {
+    "source": "village1.webp",
+    "box": [
+      0,
+      0,
+      1254,
+      415
+    ],
+    "key": "village-orchard"
+  },
+  {
+    "source": "village1.webp",
+    "box": [
+      0,
+      420,
+      1254,
+      833
+    ],
+    "key": "village-sheep"
+  },
+  {
+    "source": "village1.webp",
+    "box": [
+      0,
+      838,
+      1254,
+      1254
+    ],
+    "key": "village-bees"
+  },
+  {
+    "source": "village2.webp",
+    "box": [
+      0,
+      0,
+      1254,
+      415
+    ],
+    "key": "village-river"
+  },
+  {
+    "source": "village2.webp",
+    "box": [
+      0,
+      420,
+      1254,
+      833
+    ],
+    "key": "village-charcoal"
+  },
+  {
+    "source": "village2.webp",
+    "box": [
+      0,
+      838,
+      1254,
+      1254
+    ],
+    "key": "village-shrine"
+  },
+  {
+    "source": "village3.webp",
+    "box": [
+      0,
+      0,
+      1448,
+      539
+    ],
+    "key": "village-horses"
+  },
+  {
+    "source": "village3.webp",
+    "box": [
+      0,
+      543,
+      1448,
+      1086
+    ],
+    "key": "village-hops"
+  },
+  {
+    "source": "castle1.webp",
+    "box": [
+      0,
+      0,
+      1254,
+      415
+    ],
+    "key": "castle-yard"
+  },
+  {
+    "source": "castle1.webp",
+    "box": [
+      0,
+      420,
+      1254,
+      833
+    ],
+    "key": "castle-armoury"
+  },
+  {
+    "source": "castle1.webp",
+    "box": [
+      0,
+      838,
+      1254,
+      1254
+    ],
+    "key": "castle-table"
+  },
+  {
+    "source": "castle2.webp",
+    "box": [
+      0,
+      0,
+      1254,
+      414
+    ],
+    "key": "castle-chapel"
+  },
+  {
+    "source": "castle2.webp",
+    "box": [
+      0,
+      419,
+      1254,
+      833
+    ],
+    "key": "castle-stables"
+  },
+  {
+    "source": "castle2.webp",
+    "box": [
+      0,
+      838,
+      1254,
+      1254
+    ],
+    "key": "castle-watch"
+  }
+]

@@ -1,6 +1,6 @@
 # Sound effect slots (D-24)
 
-Current SFX-2: **362 files**, 3,070,821 runtime bytes, 195 distinct CC0 inputs. 289 new distinct recipes, preserving 73 existing clips. See SOUND.md and www/snd/provenance.json. Tables below retain family fallbacks; exact skill/signature/weapon slot files now take precedence.
+Current SFX-3: **376 files**, 3,192,185 runtime bytes, 200 distinct CC0 inputs. SFX-3 adds 14 settlement-service one-shots, preserving all 362 existing clips. See SOUND.md and www/snd/provenance.json. Tables below retain family fallbacks; exact skill/signature/weapon slot files now take precedence.
 
 ## Actual arena weapon routing
 
@@ -157,6 +157,8 @@ Current SFX-2: **362 files**, 3,070,821 runtime bytes, 195 distinct CC0 inputs. 
 | `sig.<family>.<id>` | 54/54 signatures incl. 15 gate lords |
 | `syn.<sorted pair>` | 28/28 automatic bursts |
 | `town.<trade>` | 7/7 service actions; two takes each |
+| `town.village.<kind>` | 8/8 native livelihood services |
+| `town.castle.<kind>` | 6/6 native castle services; failed chance retains bad |
 | `beast.gate.<kind>` | six native base enemies; two takes each |
 | `wpn.<type>.<family>` | ten formation-specific takes |
 | `voice.<sex>.<action>` | 4 families × eight takes |

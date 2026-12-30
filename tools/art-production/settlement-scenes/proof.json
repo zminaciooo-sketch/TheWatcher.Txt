@@ -1,0 +1,763 @@
+{
+  "fixture": {
+    "cases": [
+      {
+        "kind": "village",
+        "id": "orchard",
+        "site": "v0a",
+        "name": "Oldton",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "sheep",
+        "site": "v3a",
+        "name": "Ravenwick",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "bees",
+        "site": "v4b",
+        "name": "Redham",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "river",
+        "site": "v0b",
+        "name": "Ironford",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "charcoal",
+        "site": "v4a",
+        "name": "Amberfell",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "shrine",
+        "site": "v11a",
+        "name": "Crowwell",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "horses",
+        "site": "v7a",
+        "name": "Wyrmwell",
+        "fixture": false
+      },
+      {
+        "kind": "village",
+        "id": "hops",
+        "site": "v14a",
+        "name": "Bramdale",
+        "fixture": false
+      },
+      {
+        "kind": "castle",
+        "id": "yard",
+        "site": "m1",
+        "name": "Dawn Chapel",
+        "fixture": false
+      },
+      {
+        "kind": "castle",
+        "id": "armoury",
+        "site": "m8",
+        "name": "Lantern Pass",
+        "fixture": false
+      },
+      {
+        "kind": "castle",
+        "id": "table",
+        "site": "m5",
+        "name": "Drowned Abbey",
+        "fixture": false
+      },
+      {
+        "kind": "castle",
+        "id": "chapel",
+        "site": "m4",
+        "name": "Ashen Spire",
+        "fixture": false
+      },
+      {
+        "kind": "castle",
+        "id": "stables",
+        "site": "m3",
+        "name": "Starfall Moor",
+        "fixture": false
+      },
+      {
+        "kind": "castle",
+        "id": "watch",
+        "site": "m6",
+        "name": "Mistfall",
+        "fixture": false
+      }
+    ],
+    "groups": {
+      "village": [
+        "orchard",
+        "sheep",
+        "bees",
+        "river",
+        "charcoal",
+        "shrine",
+        "horses",
+        "hops"
+      ],
+      "castle": [
+        "yard",
+        "armoury",
+        "table",
+        "chapel",
+        "stables",
+        "watch"
+      ]
+    }
+  },
+  "proof": [
+    {
+      "kind": "village",
+      "id": "orchard",
+      "site": "v0a",
+      "name": "Oldton",
+      "fixture": false,
+      "initial": {
+        "key": "orchard",
+        "initial": "",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-orchard.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-orchard.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.orchard",
+        "why": "",
+        "route": [
+          "town.village.orchard.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "sheep",
+      "site": "v3a",
+      "name": "Ravenwick",
+      "fixture": false,
+      "initial": {
+        "key": "sheep",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-sheep.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-sheep.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.sheep",
+        "why": "",
+        "route": [
+          "town.village.sheep.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "bees",
+      "site": "v4b",
+      "name": "Redham",
+      "fixture": false,
+      "initial": {
+        "key": "bees",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-bees.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-bees.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.bees",
+        "why": "",
+        "route": [
+          "town.village.bees.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "river",
+      "site": "v0b",
+      "name": "Ironford",
+      "fixture": false,
+      "initial": {
+        "key": "river",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-river.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-river.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.river",
+        "why": "",
+        "route": [
+          "town.village.river.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "charcoal",
+      "site": "v4a",
+      "name": "Amberfell",
+      "fixture": false,
+      "initial": {
+        "key": "charcoal",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-charcoal.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-charcoal.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.charcoal",
+        "why": "",
+        "route": [
+          "town.village.charcoal.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "shrine",
+      "site": "v11a",
+      "name": "Crowwell",
+      "fixture": false,
+      "initial": {
+        "key": "shrine",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-shrine.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-shrine.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.shrine",
+        "why": "",
+        "route": [
+          "town.village.shrine.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "horses",
+      "site": "v7a",
+      "name": "Wyrmwell",
+      "fixture": false,
+      "initial": {
+        "key": "horses",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-horses.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-horses.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.horses",
+        "why": "",
+        "route": [
+          "town.village.horses.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "village",
+      "id": "hops",
+      "site": "v14a",
+      "name": "Bramdale",
+      "fixture": false,
+      "initial": {
+        "key": "hops",
+        "initial": "url(\"art/scene/village.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/village-hops.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/village.jpg\")",
+        "restored": "url(\"art/scene/village-hops.jpg\")"
+      },
+      "service": {
+        "slot": "town.village.hops",
+        "why": "",
+        "route": [
+          "town.village.hops.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "castle",
+      "id": "yard",
+      "site": "m1",
+      "name": "Dawn Chapel",
+      "fixture": false,
+      "initial": {
+        "key": "yard",
+        "initial": "",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/castle-yard.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/castle.jpg\")",
+        "restored": "url(\"art/scene/castle-yard.jpg\")"
+      },
+      "service": {
+        "slot": "town.castle.yard",
+        "why": "",
+        "route": [
+          "town.castle.yard.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "castle",
+      "id": "armoury",
+      "site": "m8",
+      "name": "Lantern Pass",
+      "fixture": false,
+      "initial": {
+        "key": "armoury",
+        "initial": "url(\"art/scene/castle.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/castle-armoury.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/castle.jpg\")",
+        "restored": "url(\"art/scene/castle-armoury.jpg\")"
+      },
+      "service": {
+        "slot": "town.castle.armoury",
+        "why": "",
+        "route": [
+          "town.castle.armoury.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "castle",
+      "id": "table",
+      "site": "m5",
+      "name": "Drowned Abbey",
+      "fixture": false,
+      "initial": {
+        "key": "table",
+        "initial": "url(\"art/scene/castle.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/castle-table.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/castle.jpg\")",
+        "restored": "url(\"art/scene/castle-table.jpg\")"
+      },
+      "service": {
+        "slot": "town.castle.table",
+        "why": "",
+        "route": [
+          "town.castle.table.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "castle",
+      "id": "chapel",
+      "site": "m4",
+      "name": "Ashen Spire",
+      "fixture": false,
+      "initial": {
+        "key": "chapel",
+        "initial": "url(\"art/scene/castle.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/castle-chapel.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/castle.jpg\")",
+        "restored": "url(\"art/scene/castle-chapel.jpg\")"
+      },
+      "service": {
+        "slot": "town.castle.chapel",
+        "why": "",
+        "route": [
+          "town.castle.chapel.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "castle",
+      "id": "stables",
+      "site": "m3",
+      "name": "Starfall Moor",
+      "fixture": false,
+      "initial": {
+        "key": "stables",
+        "initial": "url(\"art/scene/castle.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/castle-stables.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/castle.jpg\")",
+        "restored": "url(\"art/scene/castle-stables.jpg\")"
+      },
+      "service": {
+        "slot": "town.castle.stables",
+        "why": "",
+        "route": [
+          "town.castle.stables.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    },
+    {
+      "kind": "castle",
+      "id": "watch",
+      "site": "m6",
+      "name": "Mistfall",
+      "fixture": false,
+      "initial": {
+        "key": "watch",
+        "initial": "url(\"art/scene/castle.jpg\")",
+        "status": 1
+      },
+      "loaded": {
+        "url": "url(\"art/scene/castle-watch.jpg\")",
+        "dims": [
+          1200,
+          450
+        ],
+        "view": [
+          328,
+          118
+        ],
+        "scroll": 360,
+        "client": 360,
+        "card": true
+      },
+      "stable": {
+        "state": true,
+        "art": true
+      },
+      "fallback": {
+        "missing": "url(\"art/scene/castle.jpg\")",
+        "restored": "url(\"art/scene/castle-watch.jpg\")"
+      },
+      "service": {
+        "slot": "town.castle.watch",
+        "why": "",
+        "route": [
+          "town.castle.watch.ogg"
+        ],
+        "played": true,
+        "attempts": 2,
+        "cooldownQuiet": true
+      }
+    }
+  ],
+  "restricted": {
+    "raided": true,
+    "hostile": true
+  },
+  "requests": [
+    "scene/village-orchard.jpg",
+    "scene/village-sheep.jpg",
+    "scene/village-bees.jpg",
+    "scene/village-river.jpg",
+    "scene/village-charcoal.jpg",
+    "scene/village-shrine.jpg",
+    "scene/village-horses.jpg",
+    "scene/village-hops.jpg",
+    "scene/castle-yard.jpg",
+    "scene/castle-armoury.jpg",
+    "scene/castle-table.jpg",
+    "scene/castle-chapel.jpg",
+    "scene/castle-stables.jpg",
+    "scene/castle-watch.jpg"
+  ],
+  "errors": []
+}

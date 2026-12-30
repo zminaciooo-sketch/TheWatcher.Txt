@@ -1,0 +1,59 @@
+{
+  "base": "8683a7c54b551d0b351c5d43bdb3cae0f6bebcef",
+  "results": [
+    {
+      "mode": "base",
+      "at1200": {
+        "three": true,
+        "side": true,
+        "all": false,
+        "maxX": 1.6822266406012736,
+        "maxY": 1.284494228295047,
+        "zoom": 0.6338782500001605,
+        "viewport": [
+          528,
+          319
+        ]
+      },
+      "at4000": {
+        "three": true,
+        "side": true,
+        "all": true,
+        "maxX": 0.9134815372962672,
+        "maxY": 0.8360755200511281,
+        "zoom": 0.8930598835465332,
+        "viewport": [
+          528,
+          319
+        ]
+      }
+    },
+    {
+      "mode": "new",
+      "at1200": {
+        "three": true,
+        "side": true,
+        "all": false,
+        "maxX": 1.458474425706044,
+        "maxY": 1.1510045035186418,
+        "zoom": 0.6894688875000907,
+        "viewport": [
+          528,
+          319
+        ]
+      },
+      "at4000": {
+        "three": true,
+        "side": true,
+        "all": true,
+        "maxX": 0.7364708480901719,
+        "maxY": 0.74147116656281,
+        "zoom": 0.98966755418324,
+        "viewport": [
+          528,
+          319
+        ]
+      }
+    }
+  ]
+}

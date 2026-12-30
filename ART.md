@@ -199,3 +199,20 @@ Exact weapon layer milestone: all eight actual weapon relics plus five base item
 Seven trade scenes (`scene/town-{smith,loom,charm,grain,herb,salt,book}.jpg`) and five mood scenes (`scene/tavern-{rough,merry,quiet,sharp,old}.jpg`) are now active optional picture slots via actual TWN_TRADE and TWN_MOOD tables. 1200×450 JPEG landscape banners, same illustrated treatment as original town/tavern. Original scene images remain fallback until each variation loads. No pictures yet assigned for sights or house customs. The generated Art slots and Artwork production backlog reports track these separately from legacy skill/item/arena slots.
 
 The 12 town/tavern variants are now all present (seven trades/five moods), reviewed and tested in the actual 360px game UI including original fallback. See tools/art-production/town-scenes, tavern-moods and location-scenes; original source sheets, prompts and reproducible conversions included. Updated manifest holds 974 pictures.
+
+### Settlement identity scenes (cycles 69–70)
+
+Use the canonical `scene/village-<kind>.jpg` and `scene/castle-<kind>.jpg` paths (1200 × 450) instead of a separate site folder. The same house style and center-third composition apply. Native keys come from `VIL_KIND` and `CAS_KIND`; only ordinary village/castle main pages receive the variation. Raided villages, hostile castle gates, siege/subpages and absent artwork retain their appropriate original banners.
+
+| Village key | Subject | Castle key | Subject |
+| --- | --- | --- | --- |
+| orchard | cider press, apple orchards | yard | training and sparring |
+| sheep | dry-stone wool pastures | armoury | armour-work and weapons |
+| bees | straw skeps and honey | table | lord's high table |
+| river | eel traps, flat boats, smokehouse | chapel | stone vigil chapel |
+| charcoal | smoking charcoal stacks | stables | grooms and mounts |
+| shrine | ancient stone and flowers | watch | parapet and roads |
+| horses | farrier and paddocks | | |
+| hops | brewhouse and hop vines | | |
+
+Source sheets and extraction layout: `tools/art-production/settlement-scenes/`.

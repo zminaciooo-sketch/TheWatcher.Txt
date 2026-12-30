@@ -1,0 +1,230 @@
+{
+  "artifacts": [
+    {
+      "source": "village1.webp",
+      "box": [
+        0,
+        0,
+        1254,
+        415
+      ],
+      "key": "village-orchard",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 201176,
+      "sha256": "ad36e21e14fba8b92ab74f43a76943e2cf87b30af134164bcb933146d43daac5"
+    },
+    {
+      "source": "village1.webp",
+      "box": [
+        0,
+        420,
+        1254,
+        833
+      ],
+      "key": "village-sheep",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 167283,
+      "sha256": "f07a2f8529d0adbf5523d0c80c702621a456ee5c40417a87b1d1e6998b83852b"
+    },
+    {
+      "source": "village1.webp",
+      "box": [
+        0,
+        838,
+        1254,
+        1254
+      ],
+      "key": "village-bees",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 201383,
+      "sha256": "ff2286a034880ffb848509b78b1ee22a2198cb03db305e6f397f755c5ed25c55"
+    },
+    {
+      "source": "village2.webp",
+      "box": [
+        0,
+        0,
+        1254,
+        415
+      ],
+      "key": "village-river",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 168436,
+      "sha256": "2b0beec1c42b4b4bfecab3adef198619711627898d3b474bdcc6876a16e595f3"
+    },
+    {
+      "source": "village2.webp",
+      "box": [
+        0,
+        420,
+        1254,
+        833
+      ],
+      "key": "village-charcoal",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 166017,
+      "sha256": "865bdd577cd9327e371b49e9604fab209b7943d44bb3a866bdc6a4cce88db3e6"
+    },
+    {
+      "source": "village2.webp",
+      "box": [
+        0,
+        838,
+        1254,
+        1254
+      ],
+      "key": "village-shrine",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 182484,
+      "sha256": "abd32bf808793ffda697fda5ac44f01606188a70b34d40556c33bd1c34dd7857"
+    },
+    {
+      "source": "village3.webp",
+      "box": [
+        0,
+        0,
+        1448,
+        539
+      ],
+      "key": "village-horses",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 209169,
+      "sha256": "041fa35695b431502591024345520bba77209b59d5460b7525d27519106d04ea"
+    },
+    {
+      "source": "village3.webp",
+      "box": [
+        0,
+        543,
+        1448,
+        1086
+      ],
+      "key": "village-hops",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 215949,
+      "sha256": "c790e5fb577b8f7f872d40c279cbdc2e97511f247b3083243dfe8cb5364b0a60"
+    },
+    {
+      "source": "castle1.webp",
+      "box": [
+        0,
+        0,
+        1254,
+        415
+      ],
+      "key": "castle-yard",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 175182,
+      "sha256": "1b6f0b04b19b7da5957972930a79d64af32d069e64f0e8d74b864d679a1aaa66"
+    },
+    {
+      "source": "castle1.webp",
+      "box": [
+        0,
+        420,
+        1254,
+        833
+      ],
+      "key": "castle-armoury",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 159924,
+      "sha256": "3f8d52de26d86574b4c405f41dab99f131d2f434b9768163fc0ac21c28040d1a"
+    },
+    {
+      "source": "castle1.webp",
+      "box": [
+        0,
+        838,
+        1254,
+        1254
+      ],
+      "key": "castle-table",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 166512,
+      "sha256": "7499f7ad9dc67aad9233ab6bd0e74abb5a9822fe660f925ebe20959c3e8082bb"
+    },
+    {
+      "source": "castle2.webp",
+      "box": [
+        0,
+        0,
+        1254,
+        414
+      ],
+      "key": "castle-chapel",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 145271,
+      "sha256": "88388399526b5af845e3de68fe03a9568b14be2364992ab6631a54098b105451"
+    },
+    {
+      "source": "castle2.webp",
+      "box": [
+        0,
+        419,
+        1254,
+        833
+      ],
+      "key": "castle-stables",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 162445,
+      "sha256": "6856fb0821d6d9636f1cf40b067138e70bffb92b24c8d75ec97165e525fbf830"
+    },
+    {
+      "source": "castle2.webp",
+      "box": [
+        0,
+        838,
+        1254,
+        1254
+      ],
+      "key": "castle-watch",
+      "dimensions": [
+        1200,
+        450
+      ],
+      "bytes": 146177,
+      "sha256": "95624936b0da4f03b11ce6af0ab212977eadf511b886b1b00173b86515af2e09"
+    }
+  ],
+  "distinct": 14,
+  "runtimeBytes": 2467408
+}

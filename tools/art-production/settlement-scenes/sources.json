@@ -1,0 +1,52 @@
+[
+  {
+    "source": "village2.webp",
+    "original_png_sha256": "e53fbfdadd3ce3c1e6137211bfa3589d8118d81af83021bb5d6dd58b5170588d",
+    "lossless_webp_sha256": "8f814e418d965a9c503a74fa6295b12cd246f86f8acc78feb038833c2731e697",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2567958
+  },
+  {
+    "source": "castle2.webp",
+    "original_png_sha256": "b914eeb2cba2c0ea20c770bf3417513500a703158cbc814c1c6caeda3f1d92b8",
+    "lossless_webp_sha256": "90f0a039d37c7d1a9640d6ad14c8786587246677b713a13e7f389e18e280650a",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2268716
+  },
+  {
+    "source": "village3.webp",
+    "original_png_sha256": "2ded0432bd4efa84c580cee88a5c23f2abe0dd829fc7fd1656988658afab93f2",
+    "lossless_webp_sha256": "3a0ef73c6f04a1a1d8b61d74720735da93b2ce27bb7b6d451d29710def354f1b",
+    "size": [
+      1448,
+      1086
+    ],
+    "bytes": 2691178
+  },
+  {
+    "source": "castle1.webp",
+    "original_png_sha256": "594497e22cb41ea65025dd00c49fe7cb9a2e11a0e85083256dffdc6592cb041b",
+    "lossless_webp_sha256": "48b9defc8a387006927dc8794a7bbccff30bfd90286bda495a0ff828ecef35e4",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2376156
+  },
+  {
+    "source": "village1.webp",
+    "original_png_sha256": "9cceab58258cd4ca88cec626b0e2d5eb1885b0a1fd3ae3a7d81ff3d7dbfc8f9a",
+    "lossless_webp_sha256": "8cbe8edd7e73a1df0ac73f5b4bf433c027dfe6db8aee84385a1803d6034c7082",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2716170
+  }
+]

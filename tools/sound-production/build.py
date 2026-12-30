@@ -4,7 +4,7 @@ Kenney mirror files; no music is used. Requires numpy, ffmpeg and ffprobe."""
 import argparse,hashlib,json,math,subprocess
 from pathlib import Path
 import numpy as np
-P=argparse.ArgumentParser();P.add_argument('--source-dir',type=Path,required=True);P.add_argument('--expand-only',action='store_true');a=P.parse_args()
+P=argparse.ArgumentParser();P.add_argument('--source-dir',type=Path,required=True);P.add_argument('--expand-only',action='store_true');P.add_argument('--settlements-only',action='store_true');a=P.parse_args()
 root=a.source_dir; out=Path(__file__).resolve().parents[2]/'www/snd'
 out.mkdir(parents=True,exist_ok=True)
 sr=32000
@@ -130,9 +130,13 @@ add('female-effort-2',L(F('RPG Voice Starter Pack/Type 3/attack2.wav'),1))
 from expansion import expand
 old_names=set(D)
 expand(D,L,R,B,K,M,F)
-previous=json.loads((out/'provenance.json').read_text()) if a.expand_only else {'sources':{},'clips':{}}
+from settlements import settlements
+prior_names=set(D)
+settlements(D,L,R,B,K)
+previous=json.loads((out/'provenance.json').read_text()) if a.expand_only or a.settlements_only else {'sources':{},'clips':{}}
 manifest=dict(previous['clips'])
 for name,layers in D.items():
+ if a.settlements_only and name in prior_names:continue
  if a.expand_only and name in old_names:continue
  samples=[]
  for key,g,t,p,rev in layers:

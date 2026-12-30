@@ -126,7 +126,7 @@ Named here so files and code agree when they arrive. Ask the director to add the
 
 | File | Source | Licence |
 | --- | --- | --- |
-| All 362 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
+| All 376 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
 
 ## Dot production implementation (SFX-1)
 
@@ -165,3 +165,7 @@ CC0 1.0 allows redistribution and adaptation; credits retained voluntarily and a
 - Two service cues for each of the seven town trades, and separate gate entry, closing, lord arrival and duel opening one-shots. No background loops or music changes.
 - Runtime preserves the shared fallback and existing mute; prioritises semantic slots, rotates by successful playback separately per slot. Four concurrent decodes including demand loads, sample cache stays within 40 MiB, uses original 32 kHz mono via OfflineAudioContext when supported instead of storing samples at device output rate. Hard 12 effect voices, category caps unchanged; synergy and signatures share the signature bus, beasts use the creature bus. Exact-clip cold fallback can use loaded family while loading.
 - See `tools/sound-production/expansion.py` for the event-specific recipes, `www/snd/provenance.json` for every raw source and output hash, and `reports/Sound effect slots.md` for coverage. The archive originals are not shipped.
+
+## SFX-3 settlement service cues (cycles 69–70)
+
+Eight village and six castle identities now have a short, distinct physical service cue in `town.village.<kind>` and `town.castle.<kind>`. The new exact files play on a successful `A.vil` or `A.cas` action; unsuccessful chance offers still fire the existing bad cue, cooldown/blocked actions stay silent. Fallback remains coin. Sources are the existing verified CC0 packs (five additional exact raw takes); all 362 previous runtime audio files are preserved byte-for-byte. The 376-file manifest totals 3,192,185 bytes. No loops or music changes. Recipes: `tools/sound-production/settlements.py`; rebuild only this batch via `build.py --source-dir <sources> --settlements-only`.
