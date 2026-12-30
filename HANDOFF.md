@@ -431,6 +431,18 @@ Final eleven illustrated 256×256 transparent relic icons installed at `www/art/
 
 265/343 registered files present, 78 remain. Portraits 172/172, skills 54/54, inventory icons 39/39 complete. Next all worn gear layers: 16 weapon designs × 2, 12 trinket designs × 2, 11 armour designs × 2. Prefer using complete item source sprites to keep inventory/worn designs visually consistent; test actual renderer, compare with no gear, and use body-template registration for armour. Ring/bracer/seal can be represented as attached display accessories on the collar/shoulder since hands are off-canvas. Record any such design caveats. 
 
+## Worn gear batch 7A: all weapons (30 December 2026)
+
+Thirty-two 512×512 transparent portrait layers added in `www/art/part/v2/{m,f}/wpn/` for all 16 ordinary and relic weapons: saber, spear, longsword, daggers, bow, staff, glaive, fan, oathkeeper, windreaver, heartstring, stairbrand, gatefang, worldsedge, skysplitter, prayerspear. `tools/art-production/register-worn-weapons.py` reuses the exact high-resolution original inventory atlases, rotates or scales behind the right shoulder and adjusts the feminine template offset. Sword grips, spear tips, bow limbs and other recognizable shapes peek beyond the shoulder; original back-layer ordering obscures most of each weapon. No added image-generation usage for these overlays. Twin daggers were repositioned to meet the shoulder rather than float; fan is carried open on the back. A slim bow is naturally less prominent.
+
+`verify-worn-gear.js` starts a real new game and equips actual items, checks gearLook/partFace exact keys on both body sets and two hair/skin palettes, and compares pre-encoding pixels against no gear. All 72 controlled renders (64 equipped + 8 unequipped baselines) passed; final galleries `batch7-weapon-base-rendered.jpg` and `batch7-weapon-relic-rendered.jpg` visually reviewed after position refinements. Cache ww-38. 297/343 registered files present, 46 remain (24 trinkets + 22 fitted armour). No game renderer changes.
+
+## Worn gear batch 7B: all trinkets (30 December 2026)
+
+Twenty-four 512×512 transparent portrait trinket layers installed in `www/art/part/v2/{m,f}/trk/`: ring, amulet, talisman, bracer, earring, seal, kingsseal, wardeneye, lanternheart, laststair, calamityheart, emptythrone. `register-worn-trinkets.py` reuses original high-resolution item atlases and paints a small neck cord where needed. Amulets preserve original chain, earrings sit on the ear, bone/parchment talismans hang at the throat, seals and signet ring are looped onto cords, bracer is displayed on the shoulder strap (hands and belts are off-canvas). These are purposeful portrait abstractions, not literal changes to equipment mechanics. The game retains original gear slots.
+
+`verify-worn-gear.js trk` validates actual equipped item IDs, pre-encoding pixel differences and exact v2 renders for both body sets and two palettes; all 56 controlled portraits (48 with trinket + 8 unequipped) passed. Base/relic galleries `batch7-trinket-base-rendered.jpg` and `batch7-trinket-relic-rendered.jpg` visually reviewed; earrings remain naturally small and may be partially obscured by hair. Cache ww-39. 321/343 registered files present, only 22 fitted armour layers remain. No renderer/gameplay changes.
+
 ## The director's branch (`claude/director-vision`, D-17)
 
 A separate agent with its own branch. Its research, its reasons and its plan are in `reports/director/`: start with `Vision.md` and `Journal.md`. It merges `claude/amazing-wozniak-0h0mwd` at the start of each cycle and never pushes there; the owner decides what comes back.

@@ -12,7 +12,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 4. Remaining listed portrait layers | 111/111 | 0 |
 | 5. Skill icons | 54/54 | 0 |
 | 6. Items and relics | 39/39 | 0 |
-| 7. Worn gear | 0/78 | 78 |
+| 7. Worn gear | 56/78 | 22 |
 
 ## Exact registered filenames
 
@@ -305,34 +305,34 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/f/fit/scale.png`
 - [ ] `part/v2/f/fit/wardenplate.png`
 - [ ] `part/v2/f/fit/wrap.png`
-- [ ] `part/v2/f/trk/amulet.png`
-- [ ] `part/v2/f/trk/bracer.png`
-- [ ] `part/v2/f/trk/calamityheart.png`
-- [ ] `part/v2/f/trk/earring.png`
-- [ ] `part/v2/f/trk/emptythrone.png`
-- [ ] `part/v2/f/trk/kingsseal.png`
-- [ ] `part/v2/f/trk/lanternheart.png`
-- [ ] `part/v2/f/trk/laststair.png`
-- [ ] `part/v2/f/trk/ring.png`
-- [ ] `part/v2/f/trk/seal.png`
-- [ ] `part/v2/f/trk/talisman.png`
-- [ ] `part/v2/f/trk/wardeneye.png`
-- [ ] `part/v2/f/wpn/bow.png`
-- [ ] `part/v2/f/wpn/daggers.png`
-- [ ] `part/v2/f/wpn/fan.png`
-- [ ] `part/v2/f/wpn/gatefang.png`
-- [ ] `part/v2/f/wpn/glaive.png`
-- [ ] `part/v2/f/wpn/heartstring.png`
-- [ ] `part/v2/f/wpn/longsword.png`
-- [ ] `part/v2/f/wpn/oathkeeper.png`
-- [ ] `part/v2/f/wpn/prayerspear.png`
-- [ ] `part/v2/f/wpn/saber.png`
-- [ ] `part/v2/f/wpn/skysplitter.png`
-- [ ] `part/v2/f/wpn/spear.png`
-- [ ] `part/v2/f/wpn/staff.png`
-- [ ] `part/v2/f/wpn/stairbrand.png`
-- [ ] `part/v2/f/wpn/windreaver.png`
-- [ ] `part/v2/f/wpn/worldsedge.png`
+- [x] `part/v2/f/trk/amulet.png`
+- [x] `part/v2/f/trk/bracer.png`
+- [x] `part/v2/f/trk/calamityheart.png`
+- [x] `part/v2/f/trk/earring.png`
+- [x] `part/v2/f/trk/emptythrone.png`
+- [x] `part/v2/f/trk/kingsseal.png`
+- [x] `part/v2/f/trk/lanternheart.png`
+- [x] `part/v2/f/trk/laststair.png`
+- [x] `part/v2/f/trk/ring.png`
+- [x] `part/v2/f/trk/seal.png`
+- [x] `part/v2/f/trk/talisman.png`
+- [x] `part/v2/f/trk/wardeneye.png`
+- [x] `part/v2/f/wpn/bow.png`
+- [x] `part/v2/f/wpn/daggers.png`
+- [x] `part/v2/f/wpn/fan.png`
+- [x] `part/v2/f/wpn/gatefang.png`
+- [x] `part/v2/f/wpn/glaive.png`
+- [x] `part/v2/f/wpn/heartstring.png`
+- [x] `part/v2/f/wpn/longsword.png`
+- [x] `part/v2/f/wpn/oathkeeper.png`
+- [x] `part/v2/f/wpn/prayerspear.png`
+- [x] `part/v2/f/wpn/saber.png`
+- [x] `part/v2/f/wpn/skysplitter.png`
+- [x] `part/v2/f/wpn/spear.png`
+- [x] `part/v2/f/wpn/staff.png`
+- [x] `part/v2/f/wpn/stairbrand.png`
+- [x] `part/v2/f/wpn/windreaver.png`
+- [x] `part/v2/f/wpn/worldsedge.png`
 - [ ] `part/v2/m/fit/ashenmantle.png`
 - [ ] `part/v2/m/fit/battlerobe.png`
 - [ ] `part/v2/m/fit/chainmail.png`
@@ -344,34 +344,34 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [ ] `part/v2/m/fit/scale.png`
 - [ ] `part/v2/m/fit/wardenplate.png`
 - [ ] `part/v2/m/fit/wrap.png`
-- [ ] `part/v2/m/trk/amulet.png`
-- [ ] `part/v2/m/trk/bracer.png`
-- [ ] `part/v2/m/trk/calamityheart.png`
-- [ ] `part/v2/m/trk/earring.png`
-- [ ] `part/v2/m/trk/emptythrone.png`
-- [ ] `part/v2/m/trk/kingsseal.png`
-- [ ] `part/v2/m/trk/lanternheart.png`
-- [ ] `part/v2/m/trk/laststair.png`
-- [ ] `part/v2/m/trk/ring.png`
-- [ ] `part/v2/m/trk/seal.png`
-- [ ] `part/v2/m/trk/talisman.png`
-- [ ] `part/v2/m/trk/wardeneye.png`
-- [ ] `part/v2/m/wpn/bow.png`
-- [ ] `part/v2/m/wpn/daggers.png`
-- [ ] `part/v2/m/wpn/fan.png`
-- [ ] `part/v2/m/wpn/gatefang.png`
-- [ ] `part/v2/m/wpn/glaive.png`
-- [ ] `part/v2/m/wpn/heartstring.png`
-- [ ] `part/v2/m/wpn/longsword.png`
-- [ ] `part/v2/m/wpn/oathkeeper.png`
-- [ ] `part/v2/m/wpn/prayerspear.png`
-- [ ] `part/v2/m/wpn/saber.png`
-- [ ] `part/v2/m/wpn/skysplitter.png`
-- [ ] `part/v2/m/wpn/spear.png`
-- [ ] `part/v2/m/wpn/staff.png`
-- [ ] `part/v2/m/wpn/stairbrand.png`
-- [ ] `part/v2/m/wpn/windreaver.png`
-- [ ] `part/v2/m/wpn/worldsedge.png`
+- [x] `part/v2/m/trk/amulet.png`
+- [x] `part/v2/m/trk/bracer.png`
+- [x] `part/v2/m/trk/calamityheart.png`
+- [x] `part/v2/m/trk/earring.png`
+- [x] `part/v2/m/trk/emptythrone.png`
+- [x] `part/v2/m/trk/kingsseal.png`
+- [x] `part/v2/m/trk/lanternheart.png`
+- [x] `part/v2/m/trk/laststair.png`
+- [x] `part/v2/m/trk/ring.png`
+- [x] `part/v2/m/trk/seal.png`
+- [x] `part/v2/m/trk/talisman.png`
+- [x] `part/v2/m/trk/wardeneye.png`
+- [x] `part/v2/m/wpn/bow.png`
+- [x] `part/v2/m/wpn/daggers.png`
+- [x] `part/v2/m/wpn/fan.png`
+- [x] `part/v2/m/wpn/gatefang.png`
+- [x] `part/v2/m/wpn/glaive.png`
+- [x] `part/v2/m/wpn/heartstring.png`
+- [x] `part/v2/m/wpn/longsword.png`
+- [x] `part/v2/m/wpn/oathkeeper.png`
+- [x] `part/v2/m/wpn/prayerspear.png`
+- [x] `part/v2/m/wpn/saber.png`
+- [x] `part/v2/m/wpn/skysplitter.png`
+- [x] `part/v2/m/wpn/spear.png`
+- [x] `part/v2/m/wpn/staff.png`
+- [x] `part/v2/m/wpn/stairbrand.png`
+- [x] `part/v2/m/wpn/windreaver.png`
+- [x] `part/v2/m/wpn/worldsedge.png`
 
 ## Deferred or unregistered work
 - Existing title, active scenes, map icons, troop cards and battle ground: already shipped per ART.md.
