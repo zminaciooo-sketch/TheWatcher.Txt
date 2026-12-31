@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 193, 31 December 2026: a correction (it is talks, not two hundred days), and pointers to what a hero has learned
+
+No new word from the owner. Automatic runs for the last version were green. Nothing changes pace; the conditions for a person's quest opening are untouched.
+
+**Correction to cycle 192.** I wrote that reaching a feeling of 45 with one person takes "about two hundred days" from errands, and flagged that I had not measured talking. Measured now, with the game's own talk scenes, always choosing the answer that lands best for that person and asking about their past as soon as they will tell it:
+
+| Person | Talks needed to reach 45 and "told their past" |
+|---|---|
+| Nari Seo | 3 |
+| Liora Yoon | 3 |
+| Petra Morrow | 4 |
+| Garrick Hale | 6 |
+| Grandmother Ottilie | 6 |
+
+A hero has three actions at a time, and a talk costs one. So the door is **an afternoon or two of deliberate talking**, not most of a year. My alarm last cycle was wrong by a wide margin. What stays true: a player has no reason to know that talking to this person, now, is worth it; and the quest still opens only at a season's turn, with the hero standing there.
+
+**So the fix is words, and it is built.**
+1. **On the result card.** When an errand's scene teaches the hero something another living person's quest uses, the card now ends by naming them: "Nari Seo would want to hear this."
+2. **On the person's page**, first line, while it is unsaid. Looked at in a picture, for Petra Morrow: "You have something to tell her. She does not know you well enough to hear it yet. Talk; ask about her past." Further on it reads "She does not trust you enough to hear it yet (feels 20; 45 is enough)", then "She will hear it when the season turns, if you are here."
+3. **In the quest itself**, the answer that uses what the hero knows is now the first answer, not the last below the fold.
+
+Checked in the play test (each state of the page line; the name on the card; the answer first).
+
+**Doubts.**
+- The measurement plays talks back to back and picks the best answer every time. A player guessing will need more. I did not check whether the game limits how often one person can be talked to in a day beyond the three actions.
+- "If you are here" on a season's turn is still a narrow door: a hero who talks to Nari Seo and rides away misses it. Whether to widen that is yours; it is the question I added last cycle, now much smaller than I made it sound.
+- In the picture a "Skill point gained" toast covered part of the page for a moment. Not mine, and brief.
+- Two cycles running I have had to correct a figure of my own in the next entry. Both times I had said the figure was unmeasured; I should measure before I alarm.
+
 ## Cycle 192, 31 December 2026: the consequences work, and almost nobody would reach them
 
 No new word from the owner. All automatic runs for the last version were green. No code changed this cycle.

@@ -859,3 +859,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Finding: a person's own quest (`castAsk`, cast.js) opens only at a season's turn with bond >= 45, `know` >= 1, hero at their site, once per person, one per two seasons. All errand-scene consequences live there.
 
+### Cycle 193
+
+- `cast.js` (end of file): `QUEST_READS` (cast id -> flags its quest reads; add a row when `GEN.castq` gains a reader), `tellWho` (appended to an errand scene's result), `tellLine` + an `SH.char` wrap (first line of a person's page). Knowledge answers in `GEN.castq` are now `unshift`ed: they are `choices[0]`.
+
