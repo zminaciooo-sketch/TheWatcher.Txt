@@ -795,3 +795,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `ERRANDS` rows are now `[cast id, full text, short repeat line]`; `errandOf` returns `[c,text,short,key]`; `p.errTold[key]` set in `serve`. Job result cards carry the job's name. Grant card shortened.
 
+### Cycle 175
+
+- `life.js`: village page work line while gold < 200. `tidings.js`: `res` wrapped so a bad note followed at once by a result card is not counted unread.
+- Journal cycle 175 holds a proposal table (refuges for fallen banners), not built.
+

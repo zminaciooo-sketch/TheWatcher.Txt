@@ -32,6 +32,42 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 175, 31 December 2026: where a fallen banner would go (a report); two small repairs
+
+No new word from the owner. All automatic runs for the last version were green.
+
+### For you to read: the smallest honest version of "a broken banner lives on"
+
+Today, when a banner loses its last land, a coin is tossed for each of its people (join the victor, or belong to nobody), and most go on living in the captured keep (cycle 170). Below is what the writing already supports instead. **Nothing here is built.**
+
+| Banner | Refuge (already on the map and in the writing) | Why there | Who would not go, and why |
+|---|---|---|---|
+| **Crown of Halvern** | The Drowned Abbey | Queen Maren Vael's faith; her entry already places her near it; the Abbey's barred doors are the Choir's secret, so the Crown hiding there has a sting | **Odile Sterling** (goal: wealth; in debt to the Hollow Court): she goes to Cinder Row and her creditors. **Ysolde Vael** (goal: the throne): she stays in the field with whatever company is left |
+| **Red Banner** | Redwater Ford's own villages, with Petra Morrow | She keeps the widows' fund and feeds people nobody counts; soldiers go where the soup is | **Brannagh Crowe** (wants land, already talking to the Court): turns to whoever took the Ford. **Jaeho Kwon** (wealth): follows the money |
+| **Choir of Dawn** | Greywater's harbour shrine | Liora Yoon "has not turned anyone away yet" | **Seol Jin** (goal: the throne, writes the sermons): offers the victor a pulpit. **Dorian Graves**: wherever there is still someone to question |
+| **Ashen Circle** | Thornholt, a village, with the sealed shelf | Thessaly Cheon's whole purpose is that the books not be taken; she would move them before the walls fell | **Kael Dokgo** (throne; "soldiers ask not to fight beside him again"): sells his fire to the victor. **Hyerin Baek** (power): the same, more cheerfully |
+| **Hollow Court** | It does not flee. Grandmother Ottilie's Row goes on under any banner | A court of thieves and bankers has no seat to lose; the victor finds it owes them money | **Cassian Voss** (the heir who would use it): presents himself as the new owner's friend |
+
+**What the player could then do.** Three steps, each small:
+1. **Find them.** The "No banner" card already says who is left and where; it would say the refuge.
+2. **Carry word.** One written scene per banner at the refuge: the people there ask one thing of you, from who they are.
+3. **Take the seat back for them.** If the hero's company takes the old seat while refugees live, the banner rises again under its own name, with the hero as the one who did it.
+
+**The smallest build.** Five rows of data (refuge, who turns, who leaves for elsewhere); the coin toss in the two breaking rules replaced by a lookup; the people moved to the refuge; one scene each; one rule in capture for the restoring. **No change to how fast wars go.** About four cycles: one for the data and the moving, two for five scenes, one for the restoring and its checks.
+
+**My recommendation** stays as in cycle 168: first stop seats falling in the first two years (option A, one rule), then this. Without A, this would run in most lives before the player has a company.
+
+### Built this cycle
+
+**The village page** opened on two recruit buttons. A hero with under 200 gold now sees, above them: "You have 60 gold. Work here: [The fields · 8 food, two days] No gold in it: a village pays in what it has." Pictured.
+
+**The bad-news list was noisy.** I played thirty days and opened the chip by tap. It held four things: two failed jobs, a lost gate, and "a rival now". Three of the four had already been shown to the player on a card of their own. Now a bad note that is followed at once by a card does not count as unread. What waits is only what passed by on the map's bottom line: missed wages, desertion, a banner broken, a holding lost.
+
+**Doubts.**
+- The refuges are my reading of other people's writing (the cast was written over many cycles, some by the other worker). Each choice should be checked against the full entries before anything is built; I read roles, goals and homes, and the secrets I already knew.
+- "Thornholt" for the Circle is the weakest: I chose a village near the Spire; nothing written names it.
+- After the narrowing, I did not replay thirty days to see what the list holds now.
+
 ## Cycle 174, 31 December 2026: an errand is told once; a job taken in play at last
 
 No new word from the owner. All automatic runs for the last version were green. Nothing here changes the pace: gold, days and standing are as they were.

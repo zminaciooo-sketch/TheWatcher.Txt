@@ -113,5 +113,7 @@ function lifeAct(x){const p=S.p,m=me(),s=site(S.camp.pp.in);if(busy()||!s)return
  if(x==='harvest'){const st=sst(s.id);if(st.raid>0)return UI.toast('There is no harvest left to bring in');const f=harvestFood();p.food=(p.food||0)+f;UI.sheets=[];sfx('coin');res('Two days in the fields','Blisters, sunburn, and a farmer who pays in what he has.',`Food +${f}`);passNow(2);prog();return draw()}}
 /* the village offers harvest work; the town offers the guild halls */
 siteRule(function siteLife(sh,r){const s=site(sh.id);if(!r||!s||!S.p)return r;
+  /* cycle 175: a village page opened on two buttons that spend; a hero short of gold is shown the work first */
+  if(s.kind==='village'&&!sh.t&&me().gold<200&&r[1].includes('<h3>Volunteers'))r[1]=r[1].replace('<h3>Volunteers',`<p class="work"><small>You have ${Math.floor(me().gold)} gold. Work here:</small> <button class="chip" data-a="life" data-x="harvest"${sst(s.id).raid>0?' disabled':''}>The fields · ${harvestFood()} food, two days</button> <small>No gold in it: a village pays in what it has.</small></p><h3>Volunteers`);
   if(s.kind==='village'&&!sh.t&&r[1].includes('<h3>Other business</h3>'))r[1]=r[1].replace('<h3>Other business</h3>',`<h3>Other business</h3>${b(`Work the fields<small>Two days. They pay ${harvestFood()} food</small>`,'life','harvest','choice',sst(s.id).raid>0?'disabled':'')}`);
   return r})
