@@ -95,6 +95,33 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - The "Web app" workflow fails on every push to `main` because GitHub Pages is not enabled for this private repository. It is harmless. Enable Pages, make the repository public, or remove `pages.yml`.
 - The Android workflow retries the Gradle build twice, because Maven sometimes answers 429. APKs are signed with the committed debug key so each installs over the last.
 
+## Tasks for Dot (ChatGPT), set by the director on the owner's word (31 December 2026, D-45)
+
+The owner has said no more gameplay depth is to be added for now (D-44). The work turns to testing, mending and polish. All 288 picture slots are drawn, so these tasks are mostly eyes, not new art. Do them in this order.
+
+**The one rule.** In these tasks Dot **reports and does not mend**. Do not change any script under `www/` except your own (`www/sound.js`, `www/art/**`, `www/snd/**`, the manifests) and do not change `tools/smoke.js`. Two workers mending the same scripts is how the code got tangled before. Write what you find under "Dot findings" at the end of this file, one entry each, in this form: **what you saw** (quote the screen), **where** (page, person, day), **steps to see it again**, **how sure you are**. The director mends each at the cause, adds a check, and marks the entry done.
+
+**D-T1. Read all the writing against the cast book.** The director wrote the errand scenes and quest answers alone and cannot proofread their own work.
+- Sources: `www/cast.js` (the tables `ERRAND_SCENE`, `ERRAND_MORE`, `ERRAND_THIRD`, `ERRAND_FOURTH`, `ERRAND_FIFTH`; the answers added inside `GEN.castq`), and each person's entry in `www/cast-major.js` and `www/cast-minor.js` (`past`, `secret`, `q`). `node tools/cast-book.js` prints the cast as a book.
+- Report: any line that contradicts a person's entry or another scene (ages, years, numbers, who knows what); a person speaking out of character; phrases repeated across scenes; any sentence that reads badly aloud; any result line in brackets that does not match what the scene did.
+- Six liberties with the entries are already confirmed by the owner (D-43); do not report those.
+
+**D-T2. Play the game cold and say where you were lost or bored.** You have not seen the director's reasoning, which is the point.
+- Play the current `main` build in a phone-sized landscape window (about 800 by 360). Three lives of at least sixty days each: one sworn to a banner and serving in its hall; one trading; one fighting gates and the pit.
+- Report by day: what you tried to do and could not find; any screen where you did not know what to press; any text cut off or under another element; any stretch of more than a few minutes with nothing asked of you; anything that felt unfair, with the figures on screen at the time.
+- In particular: the ring duel (is it clear where to stand, and how to leave); a person's page when you have something to tell them (the button "Tell her now"); the hall's "Serve" button.
+- Neither of us has thumbs. Say plainly which findings come from reading the screen and which are guesses about feel.
+
+**D-T3. Look at every picture in place, on the short screen.** A slot being drawn is not the same as it looking right where it is used.
+- Go through the pages that show art (town, tavern, village, castle, keep and hall, a person's page, the skill tree, the world map, battle and gate) at 800 by 360 and at 360 by 800.
+- Report: pictures whose subject is cropped out of the visible band; pictures that clash in style with their neighbours; icons that cannot be told apart at the size shown; sounds that fire too often or not at all. Mend these yourself where the fix is in your own files; report where it needs the director's code.
+
+**D-T4. Stand by for the new towns (D-42).** The director will propose two or three new towns and register their picture and sound slots in `ART.md` and `SOUND.md`. When those slots appear, each town needs its own look: its page banner, its tavern, and its market, distinct from the four that exist. Nothing to do until the slots are registered.
+
+### Dot findings
+
+(none yet)
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
