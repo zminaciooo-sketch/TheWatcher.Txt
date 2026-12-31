@@ -669,3 +669,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `ui.js`: the hero's page ("Your path") no longer offers "Edit appearance and more" (it only ever answered that the Watcher can).
 - `opening.js` (end): `goSite` / `goPoint` wrapped: marking a route sets `META.tips.map` and hides the first map hint.
 
+### Cycle 146 (a talk that ends; skill-points chip)
+
+- `town.js` `encV` / `A.enc('talk')`: the meeting keeps `spoke` and `v0` (regard before); after a talk the card shows a line and puts "Ride on" first.
+- `guide.js` `mvHud` wrap: chip `.chip.pts` ("N skill points to spend", opens the tree) when `treePts()>0`, after the opening's first stage.
+- `life.js` `mkFamily`: foster and unnamed families draw from `LNC` (missed in cycle 145).
+

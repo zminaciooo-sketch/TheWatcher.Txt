@@ -61,7 +61,9 @@ function guideTick(){if(!S||UI.view!=='game'||!me()||!S.camp||BT.on||document.qu
  if(!top){tip('map');if(META.tips?.map&&!ambState().cur)tip('amb')}else if(top.k==='site'){const s=site(top.id);if(s)tip(s.kind==='village'?'village':s.kind==='castle'?'castle':'town')}else if(top.k==='company')tip('company')}
 {const d0=draw;draw=function(){d0();try{if(S&&me()&&S.p&&!S.over)ambCheck();const t=$('tip');if(t&&!t.hidden&&t.dataset.ctx!==tipCtx())t.hidden=true;guideTick()}catch(e){console.warn(e)}};
  const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!S||!me()||!S.p)return;const a=ambState(),x=a.cur&&ambOf(a.cur);let t='Choose an ambition';if(x){const[h,n]=x[3](a);t=`${esc(x[1])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`}
-  e.insertAdjacentHTML('beforeend',`<button class="chip amb ${x?'':'warn'}" data-a="sheet" data-x="amb">${t}</button>`)};
+  e.insertAdjacentHTML('beforeend',`<button class="chip amb ${x?'':'warn'}" data-a="sheet" data-x="amb">${t}</button>`);
+  /* cycle 146: unspent skill points were said only by a dot on the portrait and a line on the hero's page */
+  const pts=typeof treePts==='function'?treePts():0;if(pts>0&&!(S.p.flags&&S.p.flags.intro)&&(typeof openStage!=='function'||openStage()>0))e.insertAdjacentHTML('beforeend',`<button class="chip warn pts" data-a="sheet" data-x="tree">${pts} skill point${pts===1?'':'s'} to spend</button>`)};
  const b0=btOpen;btOpen=function(spec){b0(spec);const t=$('tip');if(t)t.hidden=true;if(!spec.watch&&!BT.duel)tip(BT.phase==='plan'?'deploy':'fight')};
  const g0=btBegin;btBegin=function(q){g0(q);const t=$('tip');if(t)t.hidden=true;if(!BT.spec.watch&&!BT.duel&&!BT.auto)tip('fight')};
  const c0=btClose;btClose=function(){const t=$('tip');if(t)t.hidden=true;c0()};

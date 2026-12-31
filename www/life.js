@@ -88,7 +88,7 @@ const HOUSE={
  healer:{n:"A healer's cottage",d:'One parent, alone, who mends the village. Gentle. Magic and wit, and a closer bond',cls:['priest'],par:1,tr:[['Gentle','Pious']],bond:10,lean:{mag:2,wit:1},kin:'f',
   day:'has had someone at the door since dawn with a child\'s fever',yard:'ties her hair back. "People come here hurt and I have two hands. Today I get four. Choose what you would rather learn by doing."',spar:'"Yard. I mend what fighting breaks, so I learned how it breaks. I will not hurt you. Stand close, and watch my feet, not my hands."',pw:.4}},
  HOUSE_OK=o=>['native','summoned','regressor'].includes(o),houseOf=()=>HOUSE[S.p&&S.p.house]||HOUSE.farm;
-function mkFamily(c,origin){const p=S.p,H0=HOUSE_OK(origin)&&typeof UI!=='undefined'&&UI.setup&&HOUSE[UI.setup.house]?UI.setup.house:'',H=H0?HOUSE[H0]:null,F0=H?{...(FAMILY[origin]||FAMILY.native),par:H.par||2}:FAMILY[origin]||FAMILY.native,parts=c.name.trim().split(/\s+/),own=parts.length>1?parts.at(-1):'',ln=F0.foster?pick(LN):own||pick(LN),fam=[];
+function mkFamily(c,origin){const p=S.p,H0=HOUSE_OK(origin)&&typeof UI!=='undefined'&&UI.setup&&HOUSE[UI.setup.house]?UI.setup.house:'',H=H0?HOUSE[H0]:null,F0=H?{...(FAMILY[origin]||FAMILY.native),par:H.par||2}:FAMILY[origin]||FAMILY.native,parts=c.name.trim().split(/\s+/),own=parts.length>1?parts.at(-1):'',ln=F0.foster?pick(LNC):own||pick(LNC),fam=[];
  if(!own&&!F0.foster)c.name=(c.name+' '+ln).slice(0,40);
  const put=x=>{x.loc=c.loc;x.fac=null;fam.push(x);return x},par=[];
  for(let i=0;i<F0.par;i++){const hc=H&&H.cls[i],x=put(mk({sex:F0.par===1?'f':['f','m'][i],age:ri(34,47),ln,cls:hc&&CLS[hc]?hc:CLS[F0.cls]?F0.cls:'farmer'}));if(H&&H.tr[i])x.traits=H.tr[i].slice();par.push(x);

@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 146, 31 December 2026: what to do next, said by the game
+
+Owner (D-38): "the best tutorials are show not tell."
+
+Android and the branch play test for the last version were green; the play test on main was still running when I began.
+
+**A fault in my own fix from cycle 145, found and closed.** Foster parents still took house names from the cast's list: this cycle's first test showed "Dara Seo" and "Merrick Seo" (Seo is a written house). The family maker had its own draw, which I had missed. It now uses the new list. A parent's name seen after: "Edith", with a hero called Junho Shin.
+
+**Built.**
+- **A talk on the road now ends.** After speaking with a lord you met, the meeting card says so and what it changed: "You have spoken with Aldric. He thinks better of you than before (13, it was 0)." "Ride on" is first and gold; "Speak again" and "Attack them" remain. Pictured, looked at, and Ride on pressed: the map returned.
+- **Unspent skill points are a chip on the map:** "3 skill points to spend", opening the tree. Shown after the first gate, not during the introduction. Seen in the page's content; **not seen in a picture** (a gate page was covering the map when I took it).
+
+**Not built: the ambition card.** I read the code first, as planned, and found the game already has a hint for it ("Choose an ambition from the chip at the top of the map..."). It never showed in cycle 145's play because only one hint shows at a time and the first map hint was stuck on screen for seventeen days. Cycle 145's fix to that hint should let this one through. I did not confirm that by playing: it is the first thing to check next time a life is played by taps.
+
+**Pictures looked at: 3** (the plan said 6): the meeting card after a talk, the hero's page without the edit button, and the gate page that was in the way.
+
+**Doubts.**
+- The ambition hint is the game's only statement of purpose after the introduction and I am relying on reasoning, not a picture, that it now appears.
+- The meeting card's line gives a number ("13, it was 0") with no scale. A new player does not know if 13 is much.
+
 ## Cycle 145, 31 December 2026: a first life to day 20 by taps; three fixes
 
 Owner (D-38): "the best tutorials are show not tell". Owner (D-39): "if the characters have their stories, the world is connected, it feels alive." Owner, earlier: "edit everything should only available in the god mode".
