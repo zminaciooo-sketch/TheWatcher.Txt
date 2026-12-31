@@ -148,7 +148,7 @@ A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=t
   else if(k==='tales'){if(!reg){if(m.gold<G(15))return UI.toast('Not enough gold');m.gold-=G(15)}p.mor=Math.min(99,p.mor+8);m.fame+=1;say(`An evening of old wars at ${t.tav}. Your company walks out taller.`,'up')}
   else{const sk=TWN_HOUSE[k][2],need=10+T*14+ri(0,10+T*8),ok=m.stats[sk]+ri(0,12)>=need;
    if(k==='song'){if(ok){m.fame+=3;p.mor=Math.min(99,p.mor+3);say(`You sing at ${t.tav} and they shout for another.`,'up')}else say(`You sing at ${t.tav}. Somebody claps, slowly.`,'')}
-   else if(ok){m.gold+=G(35);say(k==='arm'?`You put the champion of ${t.tav} down. ${G(35)} gold, and a nod from the landlord.`:`Three in the ring at ${t.tav}. ${G(35)} gold off the board.`,'up')}
+   else if(ok){m.gold+=G(15);say(k==='arm'?`You put the champion of ${t.tav} down. ${G(15)} gold, and a nod from the landlord.`:`Three in the ring at ${t.tav}. ${G(15)} gold off the board.`,'up')}
    else if(reg){say(k==='arm'?`The champion of ${t.tav} puts you down again. ${t.host.split(' ')[0]} waves your coin away.`:`You miss the board at ${t.tav}. ${t.host.split(' ')[0]} waves your coin away.`,'')}
    else{m.gold=Math.max(0,m.gold-G(10));if(k==='arm')m.hp=Math.max(1,m.hp-m.mhp*.05);say(k==='arm'?`The champion of ${t.tav} has not lost in nine years, and does not start tonight. ${G(10)} gold.`:`The board at ${t.tav} is not where you thought it was. ${G(10)} gold.`,'')}}
   st.twnH=cp.d;st.twnLast='spent an evening at '+t.tav;passNow(.25);return keepSheet()}
@@ -197,7 +197,7 @@ const VIL_KIND={
 const vilKind=s=>{const n=s.n||'',k=/apple|orchard|cider/i.test(n)?'orchard':/wool|sheep|ewe|wether|down\b/i.test(n)?'sheep':/bee|honey|mead/i.test(n)?'bees':/brook|ford|water|river|mere|bridge/i.test(n)?'river':/ash|wood|oak|coal|cinder/i.test(n)?'charcoal':/stone|holy|saint|stead|cross/i.test(n)?'shrine':/horse|colt|mare|stall/i.test(n)?'horses':/hop|ale|brew/i.test(n)?'hops':null;return k||Object.keys(VIL_KIND)[twnHash(s.id+'|'+n+'|'+S.seed)%8]};
 const vilCost=k=>Math.round(({mor:10,food:7,wound:14,hide:0,heal:8,speed:12})[VIL_KIND[k][4]]*GM[S.p.tier-1]);
 function vilWhy(s){const k=vilKind(s),e=VIL_KIND[k][4],st=sst(s.id),p=S.p,m=me();if(st.raid>0)return'Nobody will sell to you here';if(!twnWeek(st,'vilD'))return'Once a week';if(m.gold<vilCost(k))return'You cannot pay';if(e==='wound'&&!twnWounded())return'Nobody is wounded';if(e==='heal'&&m.hp>=m.mhp)return'You are not hurt';return''}
-siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village'||(s.mkt&&sst(s.id).raid<=0)||!r||typeof r[1]!=='string')return r;const k=vilKind(s),d=VIL_KIND[k],st=sst(s.id),why=vilWhy(s),c=vilCost(k);
+siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village'||s.mkt||!r||typeof r[1]!=='string')return r;const k=vilKind(s),d=VIL_KIND[k],st=sst(s.id),why=vilWhy(s),c=vilCost(k);
  if(!sh.t&&st.raid<=0&&r[0]===s.n)twnPaint(r,'village-'+k);
  r[1]=r[1].replace('Chickens, a well, and people who stop talking when armed strangers ride in.',d[1]);
  const card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[2]}<small>${c?c+' ':''}${c?d[3]:d[3]}${why?'. '+why:''}</small>`,'vil','go','choice',why?'disabled':'')}`,i=r[1].indexOf('<h3>Supplies');r[1]=i>=0?r[1].slice(0,i)+card+r[1].slice(i):r[1]+card;return r});

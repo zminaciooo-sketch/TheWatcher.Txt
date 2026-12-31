@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 223, 31 December 2026: the towns, played; the tavern purse made small
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**A trader sent through the towns.** A simple model trader (buy what the town makes, fill orders, ride to whoever pays best) ran sixty days in eight worlds on the game before the new towns and after. It meets no bandits and pays no wages, so its gold is high in both; the comparison is what counts.
+
+| | Four towns | Seven towns |
+|---|---|---|
+| Gold and cargo at day 60, from 200 | 1546 | 1891 |
+| Orders filled | 6.6 | 6.8 |
+| Towns visited | 4 of 4 | 7 of 7 |
+| Days on the road per stop | 2.4 | 3.0 |
+| Distance from a town to its nearest neighbour | 88 | 63 |
+
+So a trader is about a fifth richer, visits every town, and rides a little longer between stops because the best buyer is now sometimes farther off. Orders filled barely moved: there are more kinds of order, but a carrier still fills about one every nine days. I left prices alone.
+
+**The tavern purse.** The owner approved making it small. Winning the arm-wrestle or the darts paid 35 gold; it pays 15. It was already limited to once a week in each tavern, and that stays. Read on screen: gold 125 to 140.
+
+**Raiding a market town now reads as one.** Before: "The village burns ... from barn to barn", and afterwards the page called it a village and offered smoked eel. Now: "The market is sacked. The watch breaks. Your people go from stall to stall while Millbrook bars its doors." And afterwards: "It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days."
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, with the town check extended (purse size, the sacked page).
+
+**Doubts.**
+- The model trader is not a player. It never gets robbed, never waits for a season, never gets bored. 1900 gold in sixty days with no danger is a ceiling, not an expectation.
+- Orders filled did not rise. If trading still feels thin, the answer is in how orders are paid and timed, not in more towns, and D-44 says no new depth for now.
+- I said "once a visit" to the owner and have kept "once a week in each tavern" because it was already there and is the stricter of the two for a traveller who comes and goes.
+
 ## Cycle 222, 31 December 2026: seven towns built
 
 No new word from the owner. All automatic runs for the last version were green. Usage 24% on this model, 47% on all.

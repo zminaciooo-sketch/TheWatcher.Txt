@@ -69,3 +69,15 @@ Approved by the owner in D-40 ("more towns on paper first") and D-42 ("once you'
 - Difference from the paper: the old towns' trades were kept wherever they did not repeat, so in most old saves only Greywater changes.
 - Still owed from the test list: the sixty-day trading life before and after, and the distances.
 
+## Played (cycle 223)
+
+A model trader, sixty days, eight worlds, no road dangers, starting with 200 gold:
+
+| | Four towns | Seven towns |
+|---|---|---|
+| Gold and cargo at day 60 | 1546 | 1891 |
+| Orders filled | 6.6 | 6.8 |
+| Towns visited | 4 of 4 | 7 of 7 |
+| Days on the road per stop | 2.4 | 3.0 |
+| Distance from a town to its nearest neighbour | 88 | 63 |
+

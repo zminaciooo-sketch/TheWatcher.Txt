@@ -1097,3 +1097,10 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - NOT built: (6) tavern board small and once a visit. Not measured: a sixty-day trading life before and after; distances between towns.
 - Smoke check `mt`. Cache `ww-233`. Names 996.
 
+### Cycle 223
+
+- Towns tested with a model trader (scratch `trade223.js`: buys local sacks, fills orders, rides to the best buyer; 60 days, 8 worlds, no road dangers, start 200 gold). Before (4 towns): 1546 gold and cargo, 6.6 orders, 2.4 days on the road per stop, nearest other town 88 map units away. After (7 towns): 1891 gold, 6.8 orders, all 7 towns visited, 3.0 days per stop, nearest town 63 away. About a fifth richer. Left as is.
+- (6) DONE: the tavern's house game (arm-wrestling, darts) pays 15 gold at rank E, was 35 (`www/towns.js` a==='house'). It was already once a week per tavern; that limit stays.
+- `www/town.js`: raiding a market town reads as a market ("The market is sacked ... from stall to stall"); a sacked market town has its own page until it recovers (14 days). Smoke check `mt` extended. Cache `ww-234`.
+- BUILD ORDER LEFT: (4) a failed errand check returns once, a year later; (5) battle mends; home seats/refuges to measure and close.
+
