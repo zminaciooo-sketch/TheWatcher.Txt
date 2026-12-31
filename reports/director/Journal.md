@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 181, 31 December 2026: two errands written from secrets nobody had used
+
+No new word from the owner. Automatic runs green. Direction applied, D-39: "if the characters have their stories, the world is connected, it feels alive".
+
+Of the ten errand-givers without an errand that ends on a choice, two appeared in only one place in the whole game outside the cast files: **Oswin Thornbury** (Choir) and **Nari Seo** (Circle). Both have rich written secrets. Each now has a scene, told once, on the first time their errand comes up. Nothing changes pace.
+
+**Oswin Thornbury: "The side that is not asked".** His written secret: at the Ford he saw six of his own slip away with sacks, and never told the captain. On screen:
+> "On the second side is an old man with a Red Banner buckle filed smooth, who flinches when the sergeant passes and is given the bed nearest the stove all the same. Oswin has written his name, crossed it out, and written it again."
+
+Answers: "Ask Oswin who the man is" (Charm 67%) or "Leave the name where he put it and say nothing". Asked well: "One of six who left the Ford on the third night with sacks. I saw them go and was too tired to stop it. It is why the contract was torn, and Rurik Drake has blamed a princess for nine years. I keep him warm."
+
+**Used the same cycle:** a hero who knows gets a different line when Oswin's errand returns: "The name you know is still on the side that must not be asked. This week there is a second blanket on that bed, and Oswin does not look at you while you notice."
+
+**Nari Seo: "One more season".** Her written secret: she knows the first gate was opened, not found, and a prince has asked her to wait. On screen:
+> "a man comes up the stair in a plain cloak and good boots and asks, politely, to be let in. Your orders are that nobody passes. He has ink on his fingers and the Vael jaw"
+
+Answers: "Let the prince in"; "Ask him what she is waiting to do" (Wit 48%); "Nobody passes. Those were her words". Each ends differently with Nari Seo and Emeric Vael. Pictured.
+
+**Debt, to pay next cycle:** "You know who asks her to wait" and "You know what Nari Seo means to say" are read by nothing yet.
+
+**Under the hood:** a banner can now hold a second such scene; the first five are untouched and still fire (checked).
+
+**Doubts.**
+- Both people already have a larger written quest about the same secret. These scenes come earlier and smaller; I have not checked that the quest's text still reads right for a hero who already knows.
+- The use of the Ford knowledge is one line. It is a consequence, but a small one; the real one would be with Rurik Drake.
+- Three play-test failures on the way were faults in my check, not the game (a queued scene took the slot I was reading).
+
 ## Cycle 180, 31 December 2026: the state of the game, fourth note
 
 For the owner. You have not typed here since before cycle 140. Nothing was built this cycle. All automatic runs for the last version were green.

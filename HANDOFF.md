@@ -808,3 +808,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `guide.js` `ambPay`: morale shown with its number. `depth.js`: the rival note is not counted as unread bad news.
 
+### Cycle 181
+
+- `cast.js`: `ERRAND_MORE={choir:[0,fn],circle:[1,fn]}` second errand scenes; `errandScene` tries `ERRAND_SCENE` then `ERRAND_MORE` (flags `err`+key, then `err`+key+row); scene object carries `more`. Flags set: `fordSix`, `nariWait`, `nariKnown` (the last two unread).
+- `player.js` serve: Oswin's repeat line changes when `flags.fordSix`.
+
