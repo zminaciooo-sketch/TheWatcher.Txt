@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 203, 31 December 2026: Rurik Drake's two unseen things, seen
+
+No new word from the owner. No code changed. Both automatic runs for the last version were green, so the two gate checks that failed once did not fail again. I did not read them this cycle as I had planned; the time went on the two things below.
+
+**Does his quest open for a hero of another banner? Yes.** A Crown hero holding what was found behind the ford, standing beside his company, his past told and his feeling at 60, at a season's turn. (The hearing was set by my script and the season turned by my script; cycle 202 showed the talks earn it by taps. The card and the result below are from the screen.)
+
+> "Rurik Drake unfolds the banner across the table, lining up. Names, in tiny red stitches, hundreds of them. 'My quartermaster wants me to take the ford and keep it. My lieutenant wants me to wait. I want one thing, and it is not either. You have the ear of people I cannot stand to look at.'"
+
+The first answer is the one the errand scene earned: "Her scouts found your coin-mark cut on the doors behind the ford. That is why she tore it". Pressed:
+
+> "He does not shout. He looks at the lining for a long time. 'Nine years I have read these names and called her a thief.' 'Marks on doors. Then somebody of mine put them there, and I will find out who.' (Rurik Drake: +20. The Crown and the Red Banner are less at odds.)"
+
+So the whole story can be played: serve the Crown, walk Ysolde Vael's tally, look closer at the door-post, see the hall name the other side's captain, ride to him, talk on the road, stay beside him, and tell him. It lowers the hostility between the two banners.
+
+**The wartime card, seen twice** (war declared by the game's own function; the hero placed two steps from his company):
+
+> "You close with them. Rurik Drake of the Red Banner, power 629, with ... They would crush you. And Rurik alone is beyond you too, for now." Buttons: "Attack · Fight them alone", "**Speak first · Words before steel**", "Ride away · They have not committed yet".
+
+"Speak first" opens his page, the same page as in peace. So the sentence now on his page ("If you meet on the road, speak first, before steel") is true to the screen, and the sentence I wrote in cycle 199 was false. Settled.
+
+**Following him by taps to the season's turn: tried four times, not achieved.** Once bandits ran the hero down before he arrived; twice my script stuck on a chance scene it could not answer; once a duel with Ysolde Vael began "before dawn" on day 29 with the hero at power 85 against her 578. I do not know what offered that duel or whether my script pressed into it. It is the second time in a week a script of mine has walked a fifteen-year-old into a fight far above him (the Archive Warden, cycle 198). Worth knowing whether a careless player can do the same in one tap.
+
+**Doubts.**
+- The road is busy. In about 25 days of trailing one company the hero met bandits twice, two chance scenes and a duel. For a new hero alone, "stay beside a marching company for a season" may be harder than my cycle-196 figure of 23 days suggests. That bears on question 1 of the sixth note (open the quest at once).
+- The quest's own opening line reads "unfolds the banner across the table, lining up". I think it means the lining facing up. It is from the owner's entry; not mine to change.
+
 ## Cycle 202, 31 December 2026: every success line seen on a screen; no content
 
 No new word from the owner. No code changed. Nothing new was written this cycle; I only looked.

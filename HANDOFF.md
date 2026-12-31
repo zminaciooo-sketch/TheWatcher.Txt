@@ -899,3 +899,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Ten errand scenes' success cards read on screen (all whole). Branch Smoke failed once for c0b0bf1 in two gate checks while main passed on the same code; cause not found.
 
+### Cycle 203
+
+- No code. Seen on screen: Rurik Drake's quest opens for a Crown hero with the `fordMarks` answer first; a hostile lord's company card offers "Speak first", which opens his page.
+
