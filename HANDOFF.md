@@ -716,3 +716,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `player.js`: `busyS()` = `busy()` without `p.result`. The written-scene `nextScene` wraps in `cast.js` and `towns.js` use it: a scene due at a season turn now queues behind a result card instead of being dropped. New wraps should use `busyS()`.
 - `ui.js`/`index.html`: `#toast.low` (foot of the screen) while a scene or result card is up.
 
+### Cycle 155 (a holder can build; the fund's house)
+
+- `cast.js` (end): `SH.region` wrapped: for land with `lord===hero` not owned by the hero's own faction, a Build block (same `RB` rows, `A.rbuild`) and `fundBlock`; `grantDoor()` (button to `A.region(i)`, shown in `town.js` under "Your oath"); `FUND_COST`, `fundCan(g)`, `A.rfund(i)` (flags `fund`, `fundAt`); `GEN.sergroll` offers the fund as its first answer when `flags.fund`.
+

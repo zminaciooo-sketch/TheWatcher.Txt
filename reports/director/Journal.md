@@ -32,6 +32,43 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 155, 31 December 2026: the holding over two years (simulated); something to spend gold on (D-36, D-39)
+
+Owner (D-39): "who is the merchant? why should we free this prisoner from the keep? What do we gain? Who is he?"
+
+All automatic runs for the last version were green.
+
+**The grant over time. A simulation, not play: three lives, two years each.**
+
+| | Life 1 | Life 2 | Life 3 |
+|---|---|---|---|
+| Holding taken on day | 138 | 166 | taken (life cut short before its closing figures) |
+| Rents received | 146 gold (2 seasons) | 186 gold (3 seasons) | 1 season |
+| Court matters ruled | 1 | 0 | n/a |
+| Levy called | once | never | n/a |
+| Sergeant met | yes | yes | n/a |
+| Land at the end | **lost** | held | n/a |
+| Soldiers at the end | 45 | 44 | n/a |
+
+- Every life that reached standing 8 was offered the holding at the next turn of the season and took it. Last cycle's "due and never asked" did not recur; I did not find what caused it then.
+- **Life 1 lost its land.** Its banner went to war (two wars at once), the levy came, and by the end it stood at 1 with a second oath sworn and no land. I did not trace how: the land may have been taken in the war, or the banner broken. Unexplained.
+- Rents are small beside what these lives earn elsewhere (about 2,000 gold from gates over the same time). The holding matters for what it brings before you, not for its coin. That fits your word for small land.
+
+**Built: a holder can build.** Only the leader of a banner could build on land. Someone holding land of a lord could not even open its page. Now the keep's oath block has a gold button, "Your holding: Plum Ridge. Wealth 61 of 100, about 81 gold a season, build here", and the page offers the same four buildings at the same prices (walls 300, market 250, barracks 250, shrine 200).
+
+**Built: a house for the fund.** Petra Morrow's entry: she keeps the Red Banner's widows' fund, and "the fund ran dry four years ago. She has been filling it from her own forge." On land you hold: "A soldier's widow on your own land tells you otherwise ... A house here, with a field and a roof, would take forty families off her hands for good." 800 gold, once.
+- The land grows richer by 10. Petra Morrow +30, Rurik Drake +12.
+- From then on, when your sergeant reads the roll of your own dead, the first answer is "Send word to the house: the fund will see to the families", at no cost (it was 8 gold a family).
+- "Petra Morrow comes last, looks at the roof for a long time, and then at you. 'You are no trouble,' she says. 'You would be amazed how few people are no trouble.' She leaves a buckle on your table. It was once part of a sword."
+
+**Seen.** By taps: the grant, the gold button at the keep, the land's page with Build and the fund, the house built (gold 1,500 to 700, wealth 61 to 71), and the roll's new first answer. Four pictures looked at. The notice at the foot of the screen while a card is up: pictured; it clears the text but sits across the top of the first answer for its two seconds.
+
+**Doubts.**
+- 800 gold is a number of mine. It is about a third of what a simulated life holds by year two.
+- The player learns Petra's secret from "a soldier's widow on your own land", not from Petra. It is told, not found.
+- The fund can be housed by a hero who has never met the Red Banner. The page says "you have not met", and that is all.
+- Life 1's lost land: a player who loses a holding in a war they did not choose, with no scene saying so, would be right to be annoyed. To be traced next.
+
 ## Cycle 154, 31 December 2026: a holding for service; and why written scenes were being skipped (D-36, D-34, D-39, Crown)
 
 Owner (D-36): "small amount/importance of [land] should be enough to never have to worry about food and start gathering a small amount of low tier troops".
