@@ -69,7 +69,11 @@ function fx(o,w){const m=me(),p=S.p,n=[],T=p.tier-1;if(!o)return'';if(o.spawn){w
  if(o.hp){m.hp=clamp(m.hp+Math.round(o.hp*m.mhp/100),0,m.mhp);n.push(`Health ${o.hp>0?'+':''}${o.hp}%`);if(m.hp<=0){if(S.diff===0)m.hp=5;else{die('wounds that would not close');return''}}}
  if(o.fight&&w&&w.alive&&S.me)startB(w,{scale:1});else if(o.fightM&&S.me)startB(null,{name:o.fightM.n,pw:power(m)*(o.fightM.x||1),kind:'beast',art:o.fightM.art||'beast'});
  prog();return n.join(' · ')}
-function choose(i,sure){const p=S.p,q=p.scene,e=sceneEv(q);if(!e){p.scene=null;return}const c=e.choices[i],w=C(q.who);p.scene=null;const win=!c.check||sure||rnd()*100<odds(c.check),o=win?c.ok:c.bad,x={place:place(),me:me().name},text=fillRaw(o.text,w,x);
+/* cycle 148: a choice that spends gold the hero does not have. "Give generously" with an empty purse reported "Gold -80", took nothing, and paid the karma and the bond in full.
+   Such a choice is closed, with what it needs, unless every choice on the card is beyond the purse (then the card stays answerable). */
+function choiceCost(c){const g=c&&c.ok&&c.ok.fx&&c.ok.fx.gold;return g<0?-Math.round(g*GM[S.p.tier-1]):0}
+function choiceShut(e,i){const m=me(),k=x=>choiceCost(x)>m.gold;return k(e.choices[i])&&e.choices.some(x=>!k(x))}
+function choose(i,sure){const p=S.p,q=p.scene,e=sceneEv(q);if(!e){p.scene=null;return}if(e.choices[i]&&choiceShut(e,i))return;const c=e.choices[i],w=C(q.who);p.scene=null;const win=!c.check||sure||rnd()*100<odds(c.check),o=win?c.ok:c.bad,x={place:place(),me:me().name},text=fillRaw(o.text,w,x);
  if(sure)use();let n=fx(o.fx||{},w);if(!S.p)return;if(o.run){const r=o.run(w,q);if(r)n=n?n+' · '+r:r}if(!S.p)return;note(fillRaw(e.title,w,x)+'. '+text,win?'':'bad');sfx(win?'sys':'bad');
  if(S.p.battle){S.p.battle.msg=text}else if(!S.p.result)res(c.check?(win?'Success':'It goes wrong'):fillRaw(e.title,w,x),text,n);else S.p.result.text=text+' '+S.p.result.text}
 /* battle */

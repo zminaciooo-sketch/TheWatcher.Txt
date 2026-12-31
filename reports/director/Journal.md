@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 148, 31 December 2026: a second life by taps, to day 30; three fixes
+
+Owner (D-38): "the best tutorials are show not tell."
+
+All automatic runs for the last version were green.
+
+**First, the correction promised.** The accused-companion matter covered 41 of the 106 written people. It now takes a tendency of 9 (five people), or 8 (seventeen) when the hero's karma is below zero or company morale is under 40.
+
+**The play.** One life from the title screen to day 30 (Summer, day 2), 210 taps. The driver was careful (never Attack, Raid, Rob or Challenge), pressed each hint, and lost half its duels and gates by script, since it cannot drag a finger. Hints arrived in this order and each was apt: the map; villages; castles; ambition; towns. It ended day 30 with 7 soldiers and no gold.
+
+**Fixed, the three worst.**
+1. **A gift with an empty purse paid in full.** At day 28, with 0 gold, "Give generously" answered "Gold -80 · Karma +12 · Bond +15". Nothing was taken and everything was given. This was true of every card choice that costs gold. Now a choice that costs more than the hero holds is closed and says "Needs 80 gold. You have 0", unless every choice on the card is beyond the purse. The play test stages it and reads the button.
+2. **An oath could be renounced with one tap** and no word of what is lost. The driver swore to the Crown on day 5, served five days, and renounced on day 10 by pressing the next button. It now asks first and states the loss: standing, and any land held of them.
+3. **An ambition already met was offered as a goal.** "Gather a following 5/5" stood first in the list; choosing it paid at once and the chip went back to "Choose an ambition". It now reads "You have already done this: choose it to take the reward".
+
+**Seen, not fixed (ranked).**
+4. After being carried out of the first gate, the card says the foster mother "has not mentioned the gate since", and the map chip beside it says "Gate at Halvern Keep · Sera asked", with a new plea from her when pressed.
+5. Thirty days held about ten cards. Between day 15 and day 28 the careful driver met nothing but a tavern table, twice. A cautious player may find the island quiet. This is the pacing question from cycle 126 seen from the other side.
+6. Numbers without a scale: "Wealth 65, walls 0, garrison 45" on a castle; "Feels 40 toward you"; "Standing 1".
+7. A rank E fifteen-year-old can ride up to the king on day 4 and be heard, and swear to the Crown on day 5 by one button. Nothing about it is wrong in the rules; it is thin as a moment.
+8. No warning before the purse ran dry on wages.
+
+**Pictures looked at: 0 this cycle** (the plan said 8). Everything above is from the written log and the page's content. That is a real gap: cut-off text and overlaps cannot be seen in a log.
+
+**Doubts.**
+- The closed-choice rule reads only the gold in a choice's stated effects. A choice that takes gold inside its own code (as my court matters do) is not covered.
+- The three fixes were checked by the play test, not pictured.
+
 ## Cycle 147, 31 December 2026: the ambition hint confirmed; three rulings that follow from the stories
 
 Owner (D-38): "the best tutorials are show not tell." Owner (D-39): "if the characters have their stories, the world is connected, it feels alive."

@@ -80,7 +80,7 @@ function modalV(){const m=me(),p=S.p;let h='';
  else if(p.run)h=runV();
  else if(p.scene){const q=p.scene,e=sceneEv(q);if(!e){p.scene=null;return''}const w=C(q.who),x={place:'',me:m.name},tr=m.sss.kind==='truth'&&p.charge>0;
   h=`<div class="card scn">${w?`<div class="hero"><div class="av" style="width:84px">${face(w)}</div><div><strong>${esc(w.name)}</strong><br><small>${CLS[w.cls]?.n||''}, rank ${rank(power(w))}. Feels ${rel(w,m).v} toward you.</small></div></div>`:''}<h2>${fill(e.title,w,x)}</h2><p>${fill(e.text,w,x)}</p>
-  ${e.choices.map((c,i)=>b(fill(c.t,w,x)+(c.check?` <b>${STATS[c.check.stat]} ${odds(c.check)}%</b>`:''),'choose',i,'choice')+(c.check&&tr?b(`Speak it true with ${esc(m.sss.name)}`,'truth',i,'choice','style="margin-left:20px;width:calc(100% - 20px)"'):'')).join('')}</div>`}
+  ${e.choices.map((c,i)=>b(fill(c.t,w,x)+(c.check?` <b>${STATS[c.check.stat]} ${odds(c.check)}%</b>`:'')+(choiceShut(e,i)?`<small>Needs ${num(choiceCost(c))} gold. You have ${num(Math.floor(m.gold))}</small>`:''),'choose',i,'choice',choiceShut(e,i)?'disabled':'')+(c.check&&tr?b(`Speak it true with ${esc(m.sss.name)}`,'truth',i,'choice','style="margin-left:20px;width:calc(100% - 20px)"'):'')).join('')}</div>`}
  return h?`<div class="modal" role="dialog" aria-modal="true">${h}</div>`:''}
 /* ---------- look editor (shared by creation and god editing) ---------- */
 function lookEd(c){const L=c.look,chips=k=>`<label>${LOOKN[k]}</label><div class="scroll">${LOOK[k].map(v=>b(cap(v),'look',k+':'+v,L[k]===v?'on':'')).join('')}</div>`,

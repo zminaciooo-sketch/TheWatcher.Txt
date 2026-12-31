@@ -53,7 +53,7 @@ function ambCheck(){const m=me();if(!m||!S.p||S.over)return;const a=ambState(),x
  say(`Ambition fulfilled: ${x[1]}. ${cap(ambPay(r))} gained.`,2,[m.id],'up');sfx('up');buzz(30);UI.toast(`Ambition fulfilled: ${x[1]}`)}
 SH.amb=function(){const a=ambState(),cur=a.cur&&ambOf(a.cur),line=x=>{const[h,n]=x[3](a);return`${esc(x[2])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`};
  return['Ambition',`${cur?`<p class="where here"><strong>${esc(cur[1])}</strong><br>${line(cur)}<br><small>Reward: ${ambPay(cur[4])}</small></p><p class="dim">You may set it aside and choose another. Nothing is lost.</p>`:'<p>What will you set your company to? Choose one. Reaching it pays a reward, and then you choose again.</p>'}
- ${ambOpen().filter(x=>x!==cur).map(x=>`<button class="choice" data-a="amb" data-x="${x[0]}">${esc(x[1])}<small>${AMB_WAYN[ambWay(x)]} · ${line(x)} · ${ambPay(x[4])}</small></button>`).join('')||'<p class="dim">You have done everything this list can ask. The island is yours to shape.</p>'}
+ ${ambOpen().filter(x=>x!==cur).map(x=>`<button class="choice" data-a="amb" data-x="${x[0]}">${esc(x[1])}<small>${(v=>v[0]>=v[1]?'You have already done this: choose it to take the reward · ':'')(x[3](ambState()))}${AMB_WAYN[ambWay(x)]} · ${line(x)} · ${ambPay(x[4])}</small></button>`).join('')||'<p class="dim">You have done everything this list can ask. The island is yours to shape.</p>'}
  ${a.done.length?`<h3>Fulfilled</h3><p class="dim">${a.done.map(i=>esc(ambOf(i)?.[1]||i)).join(' · ')}</p>`:''}`]};
 A.amb=function(id){const a=ambState();if(!ambOf(id)||a.done.includes(id))return;a.cur=id;a.rk0=S.p.rk;UI.sheets.pop();UI.toast('Ambition set: '+ambOf(id)[1]);ambCheck();draw()};
 /* ---------- hooks ---------- */

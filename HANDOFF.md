@@ -680,3 +680,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js`: `ruleRepay()` (0 if `flags.crownDebt`; 1 if last Silas ruling was `wave` or Ottilie's regard >= 25; else .5), used by `depthSeason` to settle `S.p.crownLoan`; `ruleRoad(d)` / `ruleRoadSay()` with `S.p.roads` (-1, 0, 1) and counters `S.p.n.roadNo` / `roadYes`; `RULES.accused` (a written companion in the party with greed or grudge >= 7, in a town the hero holds; petitioner = the town's `host` or `maker`).
 - `depth.js` and `depthui.js`: land income multiplier includes `S.p.roads` (+.05 / -.1); the Court page shows `ruleRoadSay()`.
 
+### Cycle 148 (unaffordable choices; oath; ambitions met)
+
+- `player.js`: `choiceCost(c)` (gold a choice's `ok.fx` spends, scaled as `fx` scales it), `choiceShut(e,i)` (true when choice i costs more than the purse and some other choice does not); `choose` returns without acting on a shut choice; `ui.js` draws it disabled with "Needs N gold. You have M". Costs taken inside a choice's `run()` are NOT covered: put gold costs in `fx` where possible.
+- `town.js`: `renounce` asks with `confirm` and states standing and land lost. `guide.js`: an offered ambition already met says so.
+- `cast.js`: `ruleProne(c)` narrows the accused-companion matter.
+
