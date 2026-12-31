@@ -1285,4 +1285,5 @@ Merged Dot's six report commits (HANDOFF only). Findings and what was done:
 - D-T9 confirms the upright camera mend and the edge arrows.
 - Smoke check `dw` for the wording; `pk` updated to the new terms wording. Cache `ww-244`.
 - Dot's D-T8 single fights: following the advice lost against bold and careful, won against slippery. Consistent with the director's 10-a-cell sample only for careful; against bold my sample had the player win 27 of 30. Dot's fight had an enemy hero of equal power; mine had none. The owner's open question on captains stands, now with this evidence that an enemy hero changes it.
+- Merged Dot's b37141a while closing this cycle: a recomposed title picture in the same slot (DT3-01, closed by Dot), and two notes: DT3-03 (the nine people with `sex:'n'` have no exact drawn stack; Dot asks for a director-side decision on a neutral v2 pack) and DT3-04 (tree icons are a UI scale matter, not art). Both added to the director's list for cycle 234. Cache `ww-245`.
 
