@@ -776,3 +776,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `town.js`: `bout` keeps a pit fighter's whole name; dice button states stake and chance. `troops.js` `coDay`: a missed payday says how many left and what was owed.
 
+### Cycle 170
+
+- `camp.js`: `oathMine(old)`, `oathBroken(old,f,at)` shared by `capture` and `sim.js` `worldTick`.
+- `town.js`: person page says a marching lord may move; renounce button states standing lost.
+- Known, open: the map's bottom line shows only the newest note, so "cannot make the wages" is replaced within the day.
+

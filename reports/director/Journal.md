@@ -32,6 +32,37 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 170, 31 December 2026: small repairs, and where a fallen court goes
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Looked at (owed from last cycle).**
+- The pit: the ring now opens "The Laughing Twin. Stand where the ring is bright and your blows land in full." Pictured.
+- A missed payday: the picture showed a fault. One of five soldiers left, the new line was written, and **by the time I looked it had been replaced** by "Eunbi sends a parcel from home". The map's bottom line shows only the latest note. A player who was not watching that line at that moment never learns why the company shrank. Not fixed: it needs a card or a chip, and I want to do that properly. It is the first job next cycle.
+
+**Two buttons that now say what they mean.** Read from the screen; the first pictured.
+- A person who is out with a company: "Riding with 49 soldiers. At their company near Halvern Keep. You must ride there to deal with them. A company on the march does not wait: he may have moved on before you arrive." The button reads "Ride to where they are now".
+- "Renounce your oath: You will be a free sword again. You lose your standing (5)", and the land too if you hold any.
+
+**The older war path.** There are two places in the code where a banner can be broken. Only one told the player (cycle 167). The other runs if a season is ever turned outside the map's own clock. I could not prove it never runs, so both now call one shared rule. The third place, where the player's own armies break a banner, can only break an enemy.
+
+**Where a fallen court goes (for option B; nothing built).** I staged the Crown losing its last land to the Red Banner and asked the game where its thirteen named people were.
+
+| | The day after | Thirty days after |
+|---|---|---|
+| King Aldric Vael | **kneels to the Red Banner**, in Halvern Keep | kneels to nobody, at Redwater Ford (a Red Banner town) |
+| Ysolde Vael, the marshal | kneels to the Red Banner, in Halvern Keep | nobody, at Redwater Ford |
+| Odile Sterling, the chancellor | nobody, in Halvern Keep | nobody, at the Drowned Abbey |
+| Tamsin Oake and eight others | half Red Banner, half nobody, all in Halvern Keep | all nobody, all still in Halvern Keep |
+
+- **On the day his kingdom falls, a coin is tossed for whether the king joins his conquerors.** It is the same toss for everyone under the banner. Here it came up yes for the king and the marshal.
+- **A month later nobody kneels to anybody**, and nine of thirteen are still living in the keep the Red Banner took, as if nothing happened.
+- Nobody is captured, exiled, ransomed or killed. Your direction D-39 gives the example of a lord who "would have high value prisoners". A conquered court is the clearest case of that, and today it produces none.
+
+**Doubts.**
+- The missed-payday line is still easy to miss. I found it and left it for one cycle.
+- I do not know why everyone's banner was empty after thirty days; something clears it. I did not trace it.
+
 ## Cycle 169, 31 December 2026: days 40 to 80, played by taps
 
 No new word from the owner. All automatic runs for the last version were green.
