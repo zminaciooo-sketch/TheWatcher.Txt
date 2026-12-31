@@ -907,3 +907,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Measured: `GEN.ask` revenge ("Go with them", `depth.js` 60) starts `startB(T,{scale:1})` at the target's full power with nothing on the button (82 against 633 on day 1); creature fights from `fightM` are sized to the hero. Proposal to show the powers on such answers awaits the owner.
 
+### Cycle 205
+
+- No code. Measured: "Run" from a duel started by a scene worked 10 of 10 in one press (Fame -4, Health -10%), so cycle 204's proposal is low priority. The two gate checks on `tools/smoke.js` line 124 depend on chance inside the gate with fixed step counts (30, 90), not on a clock.
+

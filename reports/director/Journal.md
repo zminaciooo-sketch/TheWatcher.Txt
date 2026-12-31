@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 205, 31 December 2026: "Run" is a real exit; last cycle's worry was too large
+
+No new word from the owner. No code changed. Both automatic runs for the last version were green.
+
+**Is "Run" a real exit? Yes: ten of ten.** Ten fresh worlds, a day-1 hero (power 77 to 91) pressed "Go with her" and stood facing Ysolde Vael (power 566 to 610), then pressed "Run". Every time, one press, and the card:
+
+> "You run. It is not a story you will tell. Ysolde Vael does not follow. Fame -4 · Health -10%"
+
+Nobody died. So the picture from cycle 204 changes. The answer "Go with her" still carries no warning, but the very next screen shows both powers ("You, power 82 · Ysolde Vael, power 633") and offers a certain way out at a small price. A player is told before any blow lands. I called it "not fair" and proposed it as the second thing for you to decide. On this measure it is a small matter of polish, and I withdraw it from second place; it can sit last on the list. I had said the escape was unmeasured and that it "decides how serious this is". It did.
+
+The third answer of that kind, "Stand under it", I searched for and could not read in the time; still unread.
+
+**The two gate checks that failed once.** Both are judged from one long passage in the test that walks a hero through a gate: it lets the fight run a fixed number of steps (loops of 30 and of 90) and then asks whether kills, levels, chests and the gate's lord all happened. Nothing in it waits on a real clock. What varies is chance inside the gate: which creatures, how the blows fall. On an unlucky gate the fixed number of steps is not enough and both checks fail together, which is what happened. That fits one failure among many green runs. I did not change it: giving it more steps is a guess until I see it fail again with the gate's state printed, and the test already prints that state when it fails. Next failure, I read that line.
+
+**Who still has one scene.** Two each: Tamsin Oake, Thessaly Cheon, Corvin Ashdown, Oswin Thornbury, Lucan Moyong. One each: Ysolde Vael, Garrick Hale, Brannagh Crowe, Petra Morrow, Liora Yoon, Dorian Graves, Nari Seo, Kael Dokgo, Cassian Voss, Grandmother Ottilie.
+
+**Two sketches for next cycle** (not in the game; from the entries only):
+
+*Brannagh Crowe*, after "The third barn" (the Hollow Court's man counting beside you). Entry: "has started to think about who would" give the order the captain never will.
+- The barns again. This time she asks you one thing while you count: which of the lieutenants the recruits follow when the captain is not looking.
+- Answers: tell her truthfully (she writes a name down); say you count barns, not men; ask her what she would do with the name (Wit, odds).
+- Asked well, she says it aloud for the first time. A flag; read in her quest and in Corvin Ashdown's (he is the name).
+
+*Dorian Graves*, after "One question" (the net-mender who said the lower doors were barred from outside). Entry: he ordered the doors barred; his sister was inside; "he hunts her so that he will never have to ask".
+- A sixth hearing that does not happen: the net-mender has gone in the night, and Dorian Graves does not send after her. He asks you to burn the record of the fifth.
+- Answers: burn it; keep it and say so; ask him who barred the doors (Charm, odds, hard).
+- Asked well, he does not answer, and that is the answer. A flag; read in his quest and in Liora Yoon's.
+
+**Doubts.**
+- Ten of ten is for a new hero against one opponent. Whether running is always certain, or only when the other is so much stronger that "she does not follow", I did not test.
+- Two cycles on one question, half of it my own alarm. The useful residue: the fight screen is where the game warns, and it does.
+
 ## Cycle 204, 31 December 2026: can one tap put a new hero in a fight far above them?
 
 No new word from the owner. No code changed. Both automatic runs for the last version were green.
