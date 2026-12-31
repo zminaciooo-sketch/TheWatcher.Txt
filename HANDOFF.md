@@ -871,3 +871,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `TELL_ANS` (people whose quest gains an answer; the pointers use only these), `tellHall(here)`; `town.js` hall calls it after the list of who is in residence.
 
+### Cycle 196
+
+- `cast.js` `tellLine`: the "will hear it" line tells a player to stay beside a company. Walked by taps: errand scene to quest consequence works if the hero follows the person to the season's turn (`castAsk` unchanged).
+

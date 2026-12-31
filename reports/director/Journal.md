@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 196, 31 December 2026: the chain walked to its end; waiting loses her, following works
+
+No new word from the owner. All automatic runs for the last version were green. Nothing changes pace; the conditions for a quest opening are untouched.
+
+**The last two legs, by taps.**
+
+| Leg | What happened | Days |
+|---|---|---|
+| Talks | Four: "Encourage her" (+16), "Ask about her life" (she told her past: "Her village was a day's walk from a gate that turned red. The Circle arrived two days late and wrote a report"), then two more encouragements. Her page's first line changed each time: "does not know you well enough" → "does not trust you enough (feels 28; 45 is enough)" → "(feels 44; 45 is enough)" → "She will hear it when the season turns" | none: talking passes no time |
+| Waiting beside her | **Fails.** Pressed Wait on the road next to her company. She rode off within days. Four seasons passed (to day 112); she was never near at a season's turn; the quest never opened | 107 and counting |
+| Following her | **Works.** Kept to her company. At the next season's turn (day 28) her quest opened | 23 |
+| The quest | Looked at in a picture. The answer from "Nine stakes" is first: "Kael Dokgo is doing it again. Nine stakes in a ring, in a field that is not there any more". Tapped. "It is not history I am going to read out. It is a warning, and it has his name at the bottom." | |
+
+**So the chain can be finished by a player**, from an errand to its consequence, in about 23 days and some 30 taps, if they follow her. It is the first time any of the fifteen consequences has been reached without my setting anything after the oath.
+
+**And it can be missed by doing the natural thing.** The page said "if you are here". A player who reads that and waits where they stand loses her and never learns why. Fixed in words: for someone who leads a company the line now reads "She will hear it when the season turns, if you are with her then. She leads a company and will not wait: stay beside it."
+
+**For the owner, one paragraph.** The talks take no time and four of them are enough; then the game makes the player trail a marching company for up to a season before the person will speak. That wait is the cost of every one of these fifteen payoffs. It could instead open the moment the hero has earned it (told their past, feels 45, standing with them), with no wait for the season. I have not changed it: it is the same kind of question as how fast a life rises. My recommendation is to drop the wait when the hero has something to tell.
+
+**Doubts.**
+- "Following" in my walk re-tapped her company whenever she drew ahead. I did not check whether one tap on a company keeps chasing it or stops when it moves.
+- After each talk her page closed and my script reopened it by code. Where a player lands after a talk on the road (back at the company's card, I think) I did not read.
+- One world for each way. The 23 days depends on when in a season the hero starts.
+- In this cycle's worlds the Wit answer failed six times running before one success. Measured middle odds are 48% (cycle 194); six in a row is unlucky but it is what a player would feel.
+
 ## Cycle 195, 31 December 2026: the chain walked by taps, as far as the first talk; one gap found and closed
 
 No new word from the owner. Automatic runs for the last version were green. Nothing changes pace.
