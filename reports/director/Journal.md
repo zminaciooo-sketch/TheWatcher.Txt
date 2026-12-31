@@ -32,6 +32,29 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 224, 31 December 2026: a second chance after a failed errand check
+
+No new word from the owner.
+
+**An automatic run was red, and why.** The play test failed on `main` for last cycle's version and passed on my branch for the very same version. The failing check walks into "a village" and looks for field work. It took the first village in the world, and in some worlds that village is now one of the new market towns, which has no fields. So the test was wrong, not the game; the test now picks a plain village. This is a fault in my testing I should have foreseen when I turned villages into towns.
+
+**Built: a failed check comes round again, once, a year later.** Before, any answer closed an errand scene for good, so one failed roll lost that piece of a person's story for the whole life. Now a first failure leaves the scene waiting. It does not block the scenes after it. Four seasons later it is offered again, and says so:
+
+> A year has gone round, and the same errand comes to you again. Last time you said the wrong thing. The third barn holds twice what the Crown's tally says...
+
+A success, a plain answer, or a second failure closes it. Staged with Brannagh's barn: failed ("You counted barns. Count barns."), still open, not offered at three seasons, offered at four with the added line, then closed after a success. Picture looked at.
+
+**A choice I made and unmade.** I first added a rule that the scene would not return once the same person's next scene had been played, to avoid the story stepping backwards. Then I worked out that a hall's errands come round to the same person about once a season, so that rule would have meant the second chance almost never happened. I removed it. The cost: a returned scene can come after its sequel. For an errand that is tolerable (barns are counted every year); for others it may read oddly.
+
+**Closed without building: safe home seats and refuges.** These were proposed when banners died fast (22 of 45 standing after three years). Since wars end in terms, 44 to 45 of 45 stand. There is nothing left for them to protect. I would reopen them if that figure fell below about 40.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, twice (once before I removed the extra rule, once after), with a new check for the second chance.
+
+**Doubts.**
+- One general sentence is used for every returned scene. A line written for each of the 24 scenes would be better; I did not write them.
+- A returned scene after its sequel is not staged for any pair; I do not know which pairs read badly.
+- The red run shows my new play-test checks are only as good as the world they happen to get. Other checks may also depend on a lucky world.
+
 ## Cycle 223, 31 December 2026: the towns, played; the tavern purse made small
 
 No new word from the owner. All automatic runs for the last version were green.

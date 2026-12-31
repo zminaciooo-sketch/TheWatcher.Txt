@@ -1104,3 +1104,10 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `www/town.js`: raiding a market town reads as a market ("The market is sacked ... from stall to stall"); a sacked market town has its own page until it recovers (14 days). Smoke check `mt` extended. Cache `ww-234`.
 - BUILD ORDER LEFT: (4) a failed errand check returns once, a year later; (5) battle mends; home seats/refuges to measure and close.
 
+### Cycle 224
+
+- (4) DONE, D-40: a failed errand check returns once, a year later. `www/cast.js`: `GEN.errand` sets `flags[fl+'_f']=S.tick+1` on a FIRST failed check and leaves the scene open; any other outcome, or a second failure, sets `flags[fl]` as before. `errandScene` skips a waiting scene until four seasons have passed (later scenes are not blocked), then offers it again with one added opening sentence. Smoke check `ef`.
+- CI: Smoke failed on main for 1c90054 ("simple postings and harvest work pay in food") and passed on the branch for the same commit. Cause: the check took the first village of the world, which in some worlds is now a market town with no fields. The play test now picks plain villages (`!s.mkt`) in the six places it picks one. No game fault.
+- CLOSED, not built: home seats safe for two years, and refuges (cycle 175 plan). Reason: since wars end in terms (cycle 216) 44 to 45 of 45 banners stand after three years; a banner falls only on a third defeat at its last hold. The protection has nothing left to protect. Reopen if a later change brings banners standing after three years below about 40 of 45.
+- Cache `ww-235`. LEFT from the approved list: (5) battle mends (cycle 180 note).
+
