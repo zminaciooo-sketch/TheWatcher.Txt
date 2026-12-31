@@ -1120,3 +1120,12 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Play test in three fresh worlds: two checks failed in one world because they took a village that was a market town; both now pick plain villages. The market-town page now says "You have N" on a recruit button the purse cannot cover. Cache `ww-236`.
 - THE APPROVED LIST (D-40, D-41) IS FINISHED: built or closed. Per D-44 no further gameplay depth until the owner says.
 
+### Cycle 226: drawn combat is the default (D-47, the owner's yes)
+
+- `www/core.js`: `META.set.combat2d` defaults to 1; new marker `META.set.c2d`. `loadMeta` switches drawn combat on ONCE for a save written before this change (no `c2d` in it); after that the menu switch is the player's. Menu label is now "Drawn combat: on/off" (was "Illustrated combat (experimental)").
+- One switch covers all three: gates (floor, monsters, lords, hero), ring duels, and field battles (Dot's 2D troops replace the 3D field). There is no separate switch for field battles.
+- Seen at 800x360 and 360x800: gate, duel, field battle plan and running. No error, no fallback to the old drawing.
+- Smoke: "a new game has drawn combat switched on" (at the start, because the random-press part of the play test can flip menu switches) and "an older save has drawn combat switched on once...". The whole play test now runs with drawn combat on.
+- For Dot: DT3-06 (figures small on an upright phone) matters more now that this is what every player sees; it is yours if it is a matter of art scale, mine if it is the camera. Say which.
+- Cache `ww-237`.
+

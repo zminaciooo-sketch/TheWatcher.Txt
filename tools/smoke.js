@@ -30,6 +30,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
 
  console.log('New life');await act('sheet','new');await act('born');await page.fill('input[data-s=name]','Smoke').catch(()=>{});await act('begin');await page.waitForTimeout(400);await modals();
  check(await page.evaluate(()=>UI.view==='game'&&!!S.me&&!!S.camp),'a life begins on the campaign map');
+ check(await page.evaluate(()=>META.set.combat2d===1&&typeof COMBAT2D==='object'),'a new game has drawn combat switched on');
  const fam=await page.evaluate(()=>{const m=me(),p=S.p,F=(p.fam||[]).map(C);return{age:m.age,n:F.length,par:(m.par||[]).length,kin:F.every(x=>rel(m,x).t==='kin'),name:m.name,ln:F.length&&F[0].name.split(' ').at(-1)}});
  check(fam.age===15&&fam.n>=1&&fam.par>=1&&fam.kin,`a life begins at fifteen with a family (${fam.n} relatives)`);
 
@@ -794,6 +795,8 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
     oddsRaw=function(){return 0};let a=pick();o.first=a&&a.e.title;p.scene=a.q;choose(a.i);p.result=null;o.open=!p.flags[fl]&&!!p.flags[fl+'_f'];const b=pick();o.waits=!b||b.e.title!==o.first;S.tick+=4;const c2=pick();o.back=!!c2&&c2.e.title===o.first&&/A year has gone round/.test(c2.e.text);p.scene=c2.q;choose(c2.i);p.result=null;o.shut=!!p.flags[fl];S.tick+=8;const d=pick();o.gone=!d||d.e.title!==o.first}catch(e){o.err=String(e)}finally{oddsRaw=o0;const z=JSON.parse(snap);for(const x in S)delete S[x];Object.assign(S,z);UI.sheets=[];draw()}return o});
   check(ef.open&&ef.waits&&ef.back&&ef.shut&&ef.gone&&!ef.err,'a failed errand check is not closed; it waits a year, returns once saying so, and a second failure closes it '+JSON.stringify(ef));
   check(await page.evaluate(()=>/shield wall and wait/.test(TEMPER.cautious[1])&&!/keep your horse for the moment/.test(TEMPER.cautious[1])),'the advice against a careful captain names the plan that wins');
+  const dc=await page.evaluate(()=>{const o={},raw=localStorage.getItem(MKEY),keep=JSON.stringify(META.set);try{o.now=META.set.combat2d===1;const old=JSON.parse(raw||JSON.stringify(META));old.v=2;old.set={...old.set,combat2d:0};delete old.set.c2d;localStorage.setItem(MKEY,JSON.stringify(old));loadMeta();o.oldOn=META.set.combat2d===1&&META.set.c2d===1;old.set={...old.set,combat2d:0,c2d:1};localStorage.setItem(MKEY,JSON.stringify(old));loadMeta();o.staysOff=META.set.combat2d===0;o.name=typeof COMBAT2D==='object'}catch(e){o.err=String(e)}finally{if(raw===null)localStorage.removeItem(MKEY);else localStorage.setItem(MKEY,raw);Object.assign(META.set,JSON.parse(keep))}return o});
+  check(dc.oldOn&&dc.staysOff&&!dc.err,'an older save has drawn combat switched on once, and a player who turns it off keeps it off '+JSON.stringify(dc));
   console.log('What beats what')
   const rp=await page.evaluate(()=>{const mk=(type,tier,hero)=>({type,tier,hero});const o={};o.tri=btEdge(mk('inf',3),mk('spr',3))>1.2&&btEdge(mk('spr',3),mk('cav',3))>1.5&&btEdge(mk('cav',3),mk('inf',3))>1&&btEdge(mk('cav',3),mk('arc',3))>1.3&&btEdge(mk('spr',3),mk('inf',3))<1;
    o.rank=btEdge(mk('inf',1),mk('spr',4))===1&&btEdge(mk('inf',2),mk('spr',3))<btEdge(mk('inf',3),mk('spr',3))&&btEdge(mk('spr',4),mk('inf',1))===1;o.hero=btEdge(mk('inf',3,1),mk('spr',3))===1&&btEdge(mk('spr',3),mk('cav',3,1))===1;o.told=Object.keys(BT_EDGE).every(k=>BT_BEATS[k]);return o})

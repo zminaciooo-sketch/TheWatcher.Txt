@@ -15,8 +15,8 @@ function hueName(h){const[r,g,b]=hex2(h).map(v=>v/255),mx=Math.max(r,g,b),mn=Mat
  return u<15?'red':u<42?(l<.42?'brown':'copper'):u<66?(l<.4?'brown':'gold'):u<165?'green':u<200?'teal':u<255?'blue':u<292?'violet':u<340?'pink':'red'}
 /* ---------- persistent data ---------- */
 const MKEY='ww2-meta',SKEY=i=>'ww2-slot-'+i;
-let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1,hap:1,shake:1,slow:1,ts:1,confirm:1,tips:1,ill:1,flash:1,pace:0,combat2d:0}};
-function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v===2)Object.assign(META,m,{set:Object.assign(META.set,m.set)})}catch{}
+let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1,hap:1,shake:1,slow:1,ts:1,confirm:1,tips:1,ill:1,flash:1,pace:0,combat2d:1,c2d:1}};
+function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v===2){Object.assign(META,m,{set:Object.assign(META.set,m.set)});/* D-47: drawn combat became the default; a save from before that is switched on once, and the menu switch is the player's after that */if(!(m.set&&m.set.c2d)){META.set.combat2d=1;META.set.c2d=1}}}catch{}
  if(!META.mig){META.mig=1;try{const p=JSON.parse(localStorage.getItem('watched-world-packs'));if(Array.isArray(p))for(const x of p)if(!META.packs.some(y=>y.name===x.name))META.packs.push(x)}catch{}}}
 const TSCALE=[.9,1,1.15,1.3],TSNAME=['small','normal','large','largest'];
 function applySet(){document.documentElement.style.setProperty('--ts',TSCALE[META.set.ts]??1)}

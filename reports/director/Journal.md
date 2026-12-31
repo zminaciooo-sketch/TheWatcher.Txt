@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 226, 31 December 2026: drawn combat becomes the default
+
+**The owner:** "Yes, make the drawn gate art the default. And I think chat also already drew the new 2d animation for the battles too!" Recorded as D-47.
+
+**The owner is right about the battles.** The drawn field battle exists and sits behind the same switch as the gate art. One switch, three kinds of fight: gates, ring duels, field battles. So turning on the default turns on all three. I did not split them: the owner named both in one breath, and the switch stays in the menu for anyone who wants the old look.
+
+**Built.** New games start with drawn combat on. A save from before today is switched on once when it loads; if the player then turns it off, it stays off. The menu line now reads "Drawn combat" and no longer says "experimental".
+
+**Seen, both ways up.** A gate: drawn stone floor, drawn hero and monsters. A duel: both fighters drawn inside the ring. A field battle: drawn soldiers on a painted field, plan screen and fighting. No error and no falling back to the old drawing in any of them.
+
+**Checks.** The full play test passed with drawn combat on from the start, which it had never done before. My first version of the new check failed: partway through, the play test presses buttons at random and had flipped the switch. I moved the "on by default" check to the beginning.
+
+**Doubts.**
+- On an upright phone the figures are small: the duel shows two fighters about a twentieth of the screen high. Dot reported this (DT3-06) while it was an experiment; now every player sees it.
+- The drawn field battle replaces the 3D field. I looked at stills, not at it moving, and not on a real phone; I cannot say how smooth it is with 200 soldiers.
+- Anyone who had deliberately left the switch off is switched on once. I could not tell "never touched" from "left off".
+
 ## Cycle 225, 31 December 2026: battle mends; the approved list is finished
 
 No new word from the owner. All automatic runs for the last version were green.
