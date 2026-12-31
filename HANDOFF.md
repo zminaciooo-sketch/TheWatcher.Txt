@@ -847,3 +847,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_THIRD.choir` (row 1, Liora; sets `lioraDoubt` 1 or 2); `GEN.castq` reads it for Liora (answer) and Dorian (sentence).
 
+### Cycle 190
+
+- No code. Journal cycle 190 is the fifth state-of-the-game note (open owner questions restated; six of thirteen errand scenes met in play, none of their consequences).
+

@@ -32,6 +32,72 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 190, 31 December 2026: the state of the game, fifth note
+
+For the owner. You have not typed here since before cycle 140. Nothing was built this cycle. All automatic runs for the last version were green.
+
+**A correction first.** Last cycle I wrote that seven of the thirteen errand scenes had been met in play. Counting them by name, it is **six**; one ("One more season") was met in two lives and I counted it twice.
+
+### (a) What changed since the fourth note (cycle 180)
+
+| | Then | Now |
+|---|---|---|
+| Errands that end on a choice | 5 of 15 | 13 of 15 |
+| ...whose outcome something later reads | 3 | all 13 |
+| Lost scenes | not known | found and fixed: a season turning during a five-day errand overwrote the waiting scene |
+| A poor hero at a castle | no hint; one spent 20 days in the pit and never entered the hall | "Work here: The keep · 50 gold an errand, once sworn" |
+| The Swear button | named nobody | names whoever the first errand will come from |
+
+People joined to each other through what a hero learns (your D-39, "the world is connected"):
+- **The Ford, from four sides:** Oswin Thornbury's six who slipped away, Ysolde Vael's coin-marks on doors, Rurik Drake who can be told, and a truce between Crown and Banner that pays for it.
+- **Garrick Hale and Corvin Ashdown:** the farrier's boy who carried a ring to an inn, and the lieutenant with the ring in his boot.
+- **Kael Dokgo and Nari Seo:** nine stakes in a field, and the nine names she means to read aloud.
+- **Liora Yoon and Dorian Graves:** an arm that "simply stopped being broken", and an inquisitor asking what you saw.
+- **Cassian Voss and Brannagh Crowe:** his page with her name on it, and the warning she can be given.
+
+### (b) What play has shown
+
+- **Four lives sworn** (Circle twice, Crown, Choir), each to about day 40 or 50. **Six of the thirteen scenes met.**
+- In the last, a hero met three scenes in three services, by day 39. After that a hall has only repeat lines.
+- A stat-checked answer was pressed in a free life once (Wit 95%, success).
+- **Not played at all:** the Red Banner; the Hollow Court; anything past day 52; and, most important, **any of the consequences**. Every consequence lives in a person's own quest, and no played life has opened one. Everything in the list above is proven by staging, not by play.
+
+### (c) Open questions, in blocking order
+
+| | Question | What play has added since |
+|---|---|---|
+| 1 | How fast should a life rise? | A sworn hero now also uses up a hall's scenes in three services. Standing 6 by day 51 |
+| 2 | How fast should banners die; the refuges | Rurik Drake dead by day 36 in one life, before the hero could tell him what he would want to hear |
+| 3 | Battles | Nothing new |
+| 4 | More towns? | Nothing new |
+| 5 | The tavern's free board | Nothing new |
+
+My recommendations stand as in the fourth note. None built.
+
+### (d) Rating
+
+**6.5 out of 10**, up from 6.
+
+Up:
+1. Serving a banner is no longer one button with a paragraph. Thirteen times it asks something, in the voice of the person asking.
+2. The people are tied to each other by things the hero finds out. That is the thing you asked for by name.
+3. A real fault that silently ate scenes is gone, found only because a life was played.
+
+Down:
+1. The best of it sits behind an oath and three services, and is over by day 40. The middle of a life is still thin after that.
+2. The consequences are unproven in play. I do not know how often a player ever opens the quest where the payoff is.
+3. Questions 1 and 2 are unanswered, and both decide whether a player has time to meet these people at all.
+
+### (e) If you say nothing, next
+
+1. The last two errand scenes (Petra Morrow, Ottilie Winterhall).
+2. Play a life that opens people's own quests, to see a consequence happen; and mend the driver that cannot reach the Red Banner.
+3. Then a second scene for the thinnest halls, so a hall lasts longer than three services. Writing only; nothing about pace.
+
+### (f) Budget
+
+21% on this model, 42% on all models, unchanged since 07:07 UTC. Stop line 75%.
+
 ## Cycle 189, 31 December 2026: Liora Yoon's scene; three scenes in three services, in play
 
 No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
