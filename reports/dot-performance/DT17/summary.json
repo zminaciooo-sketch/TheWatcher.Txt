@@ -1,0 +1,2929 @@
+[
+  {
+    "label": "current-fixed",
+    "n": 774,
+    "median": 33.39999999999782,
+    "p95": 83.40000000000146,
+    "max": 166.6999999999989,
+    "over100": 19,
+    "over34": 311,
+    "over50": 187,
+    "game_seconds": 26.330700000000125,
+    "first_contact": 4.132999999999991,
+    "art": {
+      "illustrated": 202,
+      "fallback": 0,
+      "culled": 0
+    },
+    "events": [
+      {
+        "n": 1,
+        "mark": "DT15_STALL_1_t1.600",
+        "before": {
+          "ts": 12181.7,
+          "now": 12292.599999999627,
+          "wall": 1845,
+          "t": 1.5497999999999996,
+          "dt": 33.30000000000109,
+          "contact": 0,
+          "lastHit": 0,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 4,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 12298.4,
+          "now": 12323.099999999627,
+          "wall": 1875.5,
+          "t": 1.5997999999999997,
+          "dt": 116.69999999999891,
+          "contact": 0,
+          "lastHit": 0,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 4,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 2,
+        "mark": "DT15_STALL_2_t3.950",
+        "before": {
+          "ts": 14648.3,
+          "now": 14750.700000000186,
+          "wall": 4303.100000000559,
+          "t": 3.8995999999999924,
+          "dt": 33.399999999999636,
+          "contact": 0,
+          "lastHit": 0,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 24,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 8,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 14781.6,
+          "now": 14798.700000000186,
+          "wall": 4351.100000000559,
+          "t": 3.9495999999999922,
+          "dt": 133.3000000000011,
+          "contact": 0,
+          "lastHit": 0,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 22,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 8,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 3,
+        "mark": "DT15_STALL_3_t4.233",
+        "before": {
+          "ts": 15098.2,
+          "now": 15130.099999999627,
+          "wall": 4682.5,
+          "t": 4.182999999999991,
+          "dt": 99.90000000000146,
+          "contact": 4.132999999999991,
+          "lastHit": 4.182999999999991,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 5,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 9,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 15198.3,
+          "now": 15228.399999999441,
+          "wall": 4780.799999999814,
+          "t": 4.232999999999991,
+          "dt": 100.09999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 4.232999999999991,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 4,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 10,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 4,
+        "mark": "DT15_STALL_4_t4.283",
+        "before": {
+          "ts": 15198.3,
+          "now": 15228.399999999441,
+          "wall": 4780.799999999814,
+          "t": 4.232999999999991,
+          "dt": 100.09999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 4.232999999999991,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 4,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 10,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 15314.9,
+          "now": 15331.599999999627,
+          "wall": 4884,
+          "t": 4.282999999999991,
+          "dt": 116.60000000000036,
+          "contact": 4.132999999999991,
+          "lastHit": 4.282999999999991,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 4,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 12,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 5,
+        "mark": "DT15_STALL_5_t4.333",
+        "before": {
+          "ts": 15314.9,
+          "now": 15331.599999999627,
+          "wall": 4884,
+          "t": 4.282999999999991,
+          "dt": 116.60000000000036,
+          "contact": 4.132999999999991,
+          "lastHit": 4.282999999999991,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 4,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 12,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 15431.6,
+          "now": 15463.599999999627,
+          "wall": 5016,
+          "t": 4.33299999999999,
+          "dt": 116.70000000000073,
+          "contact": 4.132999999999991,
+          "lastHit": 4.33299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 2,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 13,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 5
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 6,
+        "mark": "DT15_STALL_6_t4.383",
+        "before": {
+          "ts": 15431.6,
+          "now": 15463.599999999627,
+          "wall": 5016,
+          "t": 4.33299999999999,
+          "dt": 116.70000000000073,
+          "contact": 4.132999999999991,
+          "lastHit": 4.33299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 2,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 13,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 5
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 15564.9,
+          "now": 15595.5,
+          "wall": 5147.9000000003725,
+          "t": 4.38299999999999,
+          "dt": 133.29999999999927,
+          "contact": 4.132999999999991,
+          "lastHit": 4.38299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 14,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 7,
+        "mark": "DT15_STALL_7_t4.433",
+        "before": {
+          "ts": 15564.9,
+          "now": 15595.5,
+          "wall": 5147.9000000003725,
+          "t": 4.38299999999999,
+          "dt": 133.29999999999927,
+          "contact": 4.132999999999991,
+          "lastHit": 4.38299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 14,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 15698.2,
+          "now": 15733.5,
+          "wall": 5285.9000000003725,
+          "t": 4.43299999999999,
+          "dt": 133.3000000000011,
+          "contact": 4.132999999999991,
+          "lastHit": 4.43299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 14,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 8,
+        "mark": "DT15_STALL_8_t4.483",
+        "before": {
+          "ts": 15698.2,
+          "now": 15733.5,
+          "wall": 5285.9000000003725,
+          "t": 4.43299999999999,
+          "dt": 133.3000000000011,
+          "contact": 4.132999999999991,
+          "lastHit": 4.43299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 14,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 15864.9,
+          "now": 15892.200000000186,
+          "wall": 5444.600000000559,
+          "t": 4.48299999999999,
+          "dt": 166.6999999999989,
+          "contact": 4.132999999999991,
+          "lastHit": 4.48299999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 14,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 9,
+        "mark": "DT15_STALL_9_t4.750",
+        "before": {
+          "ts": 16148.3,
+          "now": 16170.799999999814,
+          "wall": 5723.200000000186,
+          "t": 4.69969999999999,
+          "dt": 33.399999999999636,
+          "contact": 4.132999999999991,
+          "lastHit": 4.69969999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 15,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 16264.9,
+          "now": 16294.599999999627,
+          "wall": 5847,
+          "t": 4.74969999999999,
+          "dt": 116.60000000000036,
+          "contact": 4.132999999999991,
+          "lastHit": 4.74969999999999,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997214,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 16,
+            "dropped": 1,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 10,
+        "mark": "DT15_STALL_10_t8.616",
+        "before": {
+          "ts": 21281.3,
+          "now": 21306.799999999814,
+          "wall": 10859.200000000186,
+          "t": 8.566100000000002,
+          "dt": 66.59999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 8.566100000000002,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              153
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 17,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The lines have met. Your horse goes in.",
+          "msgT": -0.03300000000000625,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 55,
+            "dropped": 7,
+            "ready": 378,
+            "pending": 0,
+            "voices": 6
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 21398,
+          "now": 21411.099999999627,
+          "wall": 10963.5,
+          "t": 8.616100000000003,
+          "dt": 116.70000000000073,
+          "contact": 4.132999999999991,
+          "lastHit": 8.616100000000003,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              153
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 4,
+          "newSkills": [],
+          "projectiles": 14,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The lines have met. Your horse goes in.",
+          "msgT": -0.03300000000000625,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 56,
+            "dropped": 7,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 11,
+        "mark": "DT15_STALL_11_t18.598",
+        "before": {
+          "ts": 32114.2,
+          "now": 32177.099999999627,
+          "wall": 21729.5,
+          "t": 18.548300000000012,
+          "dt": 66.60000000000218,
+          "contact": 4.132999999999991,
+          "lastHit": 18.548300000000012,
+          "count": [
+            95,
+            0,
+            6,
+            0,
+            97,
+            0,
+            4,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              148
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": -0.016399999999995238,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 123,
+            "dropped": 18,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 32230.9,
+          "now": 32259.599999999627,
+          "wall": 21812,
+          "t": 18.598300000000012,
+          "dt": 116.70000000000073,
+          "contact": 4.132999999999991,
+          "lastHit": 18.598300000000012,
+          "count": [
+            95,
+            0,
+            6,
+            0,
+            97,
+            0,
+            4,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              148
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": -0.016399999999995238,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 124,
+            "dropped": 18,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 12,
+        "mark": "DT15_STALL_12_t23.231",
+        "before": {
+          "ts": 37814,
+          "now": 37836.89999999944,
+          "wall": 27389.299999999814,
+          "t": 23.18100000000008,
+          "dt": 66.69999999999709,
+          "contact": 4.132999999999991,
+          "lastHit": 23.18100000000008,
+          "count": [
+            90,
+            0,
+            11,
+            0,
+            94,
+            0,
+            7,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 24,
+          "newSkills": [
+            {
+              "skill": "Earth Step",
+              "t": 23.18100000000008
+            }
+          ],
+          "projectiles": 1,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 2.95,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 161,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 37914.1,
+          "now": 37922.09999999963,
+          "wall": 27474.5,
+          "t": 23.23100000000008,
+          "dt": 100.09999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 23.23100000000008,
+          "count": [
+            90,
+            0,
+            11,
+            0,
+            94,
+            0,
+            7,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 24,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 2.9000000000000004,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 163,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 13,
+        "mark": "DT15_STALL_13_t23.731",
+        "before": {
+          "ts": 38514,
+          "now": 38538.39999999944,
+          "wall": 28090.799999999814,
+          "t": 23.680900000000086,
+          "dt": 83.40000000000146,
+          "contact": 4.132999999999991,
+          "lastHit": 23.680900000000086,
+          "count": [
+            89,
+            0,
+            12,
+            0,
+            94,
+            0,
+            7,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 24,
+          "newSkills": [],
+          "projectiles": 1,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 2.4501000000000004,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 168,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 5
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 38630.6,
+          "now": 38650.799999999814,
+          "wall": 28203.200000000186,
+          "t": 23.730900000000087,
+          "dt": 116.59999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 23.730900000000087,
+          "count": [
+            89,
+            0,
+            12,
+            0,
+            94,
+            0,
+            7,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 24,
+          "newSkills": [],
+          "projectiles": 2,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 2.4001000000000006,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 169,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 14,
+        "mark": "DT15_STALL_14_t25.731",
+        "before": {
+          "ts": 41380.6,
+          "now": 41392.700000000186,
+          "wall": 30945.10000000056,
+          "t": 25.680700000000115,
+          "dt": 66.69999999999709,
+          "contact": 4.132999999999991,
+          "lastHit": 25.680700000000115,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.450299999999998,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 190,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 41497.2,
+          "now": 41511.700000000186,
+          "wall": 31064.10000000056,
+          "t": 25.730700000000116,
+          "dt": 116.59999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 25.730700000000116,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.400299999999998,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 191,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 15,
+        "mark": "DT15_STALL_15_t25.781",
+        "before": {
+          "ts": 41497.2,
+          "now": 41511.700000000186,
+          "wall": 31064.10000000056,
+          "t": 25.730700000000116,
+          "dt": 116.59999999999854,
+          "contact": 4.132999999999991,
+          "lastHit": 25.730700000000116,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.400299999999998,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 191,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 41613.9,
+          "now": 41635.89999999944,
+          "wall": 31188.299999999814,
+          "t": 25.780700000000117,
+          "dt": 116.70000000000437,
+          "contact": 4.132999999999991,
+          "lastHit": 25.780700000000117,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.350299999999998,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 192,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 16,
+        "mark": "DT15_STALL_16_t25.831",
+        "before": {
+          "ts": 41613.9,
+          "now": 41635.89999999944,
+          "wall": 31188.299999999814,
+          "t": 25.780700000000117,
+          "dt": 116.70000000000437,
+          "contact": 4.132999999999991,
+          "lastHit": 25.780700000000117,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.350299999999998,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 192,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 41747.2,
+          "now": 41766.89999999944,
+          "wall": 31319.299999999814,
+          "t": 25.830700000000117,
+          "dt": 133.29999999999563,
+          "contact": 4.132999999999991,
+          "lastHit": 25.830700000000117,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.300299999999998,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 193,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 17,
+        "mark": "DT15_STALL_17_t25.981",
+        "before": {
+          "ts": 41913.8,
+          "now": 41928.700000000186,
+          "wall": 31481.10000000056,
+          "t": 25.93070000000012,
+          "dt": 66.60000000000582,
+          "contact": 4.132999999999991,
+          "lastHit": 25.93070000000012,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 2,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.20029999999999804,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 193,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 42030.5,
+          "now": 42045.59999999963,
+          "wall": 31598,
+          "t": 25.98070000000012,
+          "dt": 116.69999999999709,
+          "contact": 4.132999999999991,
+          "lastHit": 25.98070000000012,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            92,
+            0,
+            9,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 2,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.15029999999999805,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 194,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 18,
+        "mark": "DT15_STALL_18_t26.281",
+        "before": {
+          "ts": 42413.8,
+          "now": 42434.59999999963,
+          "wall": 31987,
+          "t": 26.230700000000123,
+          "dt": 83.30000000000291,
+          "contact": 4.132999999999991,
+          "lastHit": 26.230700000000123,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            91,
+            0,
+            10,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 11,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": -0.049700000000001965,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 196,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 42580.5,
+          "now": 42598,
+          "wall": 32150.400000000373,
+          "t": 26.280700000000124,
+          "dt": 166.6999999999971,
+          "contact": 4.132999999999991,
+          "lastHit": 26.280700000000124,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            91,
+            0,
+            10,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 11,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": -0.049700000000001965,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 199,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 19,
+        "mark": "DT15_STALL_19_t26.331",
+        "before": {
+          "ts": 42580.5,
+          "now": 42598,
+          "wall": 32150.400000000373,
+          "t": 26.280700000000124,
+          "dt": 166.6999999999971,
+          "contact": 4.132999999999991,
+          "lastHit": 26.280700000000124,
+          "count": [
+            87,
+            0,
+            14,
+            0,
+            91,
+            0,
+            10,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 11,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": -0.049700000000001965,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 199,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 42697.2,
+          "now": 42712,
+          "wall": 32264.400000000373,
+          "t": 26.330700000000125,
+          "dt": 116.69999999999709,
+          "contact": 4.132999999999991,
+          "lastHit": 26.330700000000125,
+          "count": [
+            86,
+            0,
+            15,
+            0,
+            91,
+            0,
+            10,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 12,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": -0.049700000000001965,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 201,
+            "dropped": 22,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      }
+    ],
+    "error_count": 0
+  },
+  {
+    "label": "dt17-fixed-1",
+    "n": 1612,
+    "median": 16.700000000000728,
+    "p95": 33.400000000001455,
+    "max": 133.29999999999927,
+    "over100": 2,
+    "over34": 46,
+    "over50": 16,
+    "game_seconds": 30.814599999999682,
+    "first_contact": 3.866499999999998,
+    "art": {
+      "illustrated": 202,
+      "fallback": 0,
+      "culled": 0,
+      "flash": 33
+    },
+    "events": [
+      {
+        "n": 1,
+        "mark": "DT15_STALL_1_t0.183",
+        "before": {
+          "ts": 10045.7,
+          "now": 10165.099999999627,
+          "wall": 398,
+          "t": 0.13340000000000146,
+          "dt": 33.400000000001455,
+          "contact": 0,
+          "lastHit": 0,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997492,
+          "ai": "attack",
+          "art": [
+            "combat/levy-spear-front-red"
+          ],
+          "audio": {
+            "played": 4,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 10179,
+          "now": 10193.099999999627,
+          "wall": 426,
+          "t": 0.18340000000000145,
+          "dt": 133.29999999999927,
+          "contact": 0,
+          "lastHit": 0,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 0,
+          "newSkills": [],
+          "projectiles": 0,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.",
+          "msgT": -0.016599999999997492,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 4,
+            "dropped": 0,
+            "ready": 378,
+            "pending": 0,
+            "voices": 1
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 2,
+        "mark": "DT15_STALL_2_t25.482",
+        "before": {
+          "ts": 36594.6,
+          "now": 36691.59999999963,
+          "wall": 26924.5,
+          "t": 25.431599999999808,
+          "dt": 100,
+          "contact": 3.866499999999998,
+          "lastHit": 25.431599999999808,
+          "count": [
+            90,
+            0,
+            11,
+            0,
+            93,
+            0,
+            8,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 4,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.06680000000000688,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 188,
+            "dropped": 5,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0,
+            "flash": 34
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 36711.3,
+          "now": 36731,
+          "wall": 26963.900000000373,
+          "t": 25.48159999999981,
+          "dt": 116.70000000000437,
+          "contact": 3.866499999999998,
+          "lastHit": 25.48159999999981,
+          "count": [
+            90,
+            0,
+            11,
+            0,
+            93,
+            0,
+            8,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 4,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 0.01680000000000688,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 188,
+            "dropped": 5,
+            "ready": 378,
+            "pending": 0,
+            "voices": 3
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0,
+            "flash": 30
+          },
+          "w": 800,
+          "h": 360
+        }
+      }
+    ],
+    "error_count": 0
+  },
+  {
+    "label": "dt17-fixed-2",
+    "n": 1720,
+    "median": 16.69999999999709,
+    "p95": 33.30000000000291,
+    "max": 116.70000000000073,
+    "over100": 2,
+    "over34": 36,
+    "over50": 17,
+    "game_seconds": 30.748299999999492,
+    "first_contact": 3.882899999999998,
+    "art": {
+      "illustrated": 202,
+      "fallback": 0,
+      "culled": 0,
+      "flash": 39
+    },
+    "events": [
+      {
+        "n": 1,
+        "mark": "DT15_STALL_1_t6.049",
+        "before": {
+          "ts": 18889.6,
+          "now": 18925.900000000373,
+          "wall": 6272,
+          "t": 5.999400000000015,
+          "dt": 66.69999999999709,
+          "contact": 3.882899999999998,
+          "lastHit": 5.999400000000015,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 23,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The lines have met. Your horse goes in.",
+          "msgT": 2.6166999999999976,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 20,
+            "dropped": 2,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0,
+            "flash": 15
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 19006.3,
+          "now": 19034.099999999627,
+          "wall": 6380.199999999255,
+          "t": 6.0494000000000145,
+          "dt": 116.70000000000073,
+          "contact": 3.882899999999998,
+          "lastHit": 6.0494000000000145,
+          "count": [
+            101,
+            0,
+            0,
+            0,
+            101,
+            0,
+            0,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              158
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 2,
+          "newSkills": [],
+          "projectiles": 17,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "The lines have met. Your horse goes in.",
+          "msgT": 2.5666999999999978,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 21,
+            "dropped": 3,
+            "ready": 378,
+            "pending": 0,
+            "voices": 2
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0,
+            "flash": 18
+          },
+          "w": 800,
+          "h": 360
+        }
+      },
+      {
+        "n": 2,
+        "mark": "DT15_STALL_2_t22.782",
+        "before": {
+          "ts": 36788.9,
+          "now": 36872.40000000037,
+          "wall": 24218.5,
+          "t": 22.73199999999975,
+          "dt": 16.599999999998545,
+          "contact": 3.882899999999998,
+          "lastHit": 22.73199999999975,
+          "count": [
+            90,
+            0,
+            11,
+            0,
+            94,
+            0,
+            7,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 23,
+          "newSkills": [],
+          "projectiles": 8,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 2.8832999999999958,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 145,
+            "dropped": 28,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0,
+            "flash": 47
+          },
+          "w": 800,
+          "h": 360
+        },
+        "after": {
+          "ts": 36905.6,
+          "now": 36959.40000000037,
+          "wall": 24305.5,
+          "t": 22.78199999999975,
+          "dt": 116.69999999999709,
+          "contact": 3.882899999999998,
+          "lastHit": 22.73199999999975,
+          "count": [
+            90,
+            0,
+            11,
+            0,
+            94,
+            0,
+            7,
+            0
+          ],
+          "heroes": [
+            [
+              "Wilda",
+              0,
+              142
+            ],
+            [
+              "Chaewon",
+              0,
+              164
+            ]
+          ],
+          "fxCount": 23,
+          "newSkills": [],
+          "projectiles": 7,
+          "reserves": [
+            0,
+            0
+          ],
+          "kept": [
+            [],
+            []
+          ],
+          "msg": "Chaewon: Earth Step.",
+          "msgT": 2.833299999999996,
+          "ai": "attack",
+          "art": [],
+          "audio": {
+            "played": 145,
+            "dropped": 28,
+            "ready": 378,
+            "pending": 0,
+            "voices": 4
+          },
+          "draw": {
+            "illustrated": 202,
+            "fallback": 0,
+            "culled": 0,
+            "flash": 30
+          },
+          "w": 800,
+          "h": 360
+        }
+      }
+    ],
+    "error_count": 0
+  }
+]
