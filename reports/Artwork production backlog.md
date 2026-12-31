@@ -13,7 +13,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 5. Skill icons | 108/108 | 0 |
 | 6. Items and relics | 60/60 | 0 |
 | 7. Worn gear | 120/120 | 0 |
-| 8. Town and tavern scene variations | 12/12 | 0 |
+| 8. Town and tavern scene variations | 13/13 | 0 |
 | 9. Village and castle scene variations | 14/14 | 0 |
 | 10. Elemental boons | 40/40 | 0 |
 | 11. Ways of life boons | 40/40 | 0 |
@@ -507,6 +507,7 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `scene/town-grain.jpg`
 - [x] `scene/town-herb.jpg`
 - [x] `scene/town-loom.jpg`
+- [x] `scene/town-sacked.jpg`
 - [x] `scene/town-salt.jpg`
 - [x] `scene/town-smith.jpg`
 

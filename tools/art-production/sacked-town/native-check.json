@@ -1,0 +1,136 @@
+[
+  {
+    "viewport": [
+      800,
+      360
+    ],
+    "actualSavedRaid": true,
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 760,
+    "h": 84,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nMillbrook\n\nMillbrook, a market town of the Crown of Halvern. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      800,
+      360
+    ],
+    "staged": true,
+    "town": "Millbrook",
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 760,
+    "h": 84,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nMillbrook\n\nMillbrook, a market town of the Crown of Halvern. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      800,
+      360
+    ],
+    "staged": true,
+    "town": "Tanner's Bridge",
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 760,
+    "h": 84,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nTanner's Bridge\n\nTanner's Bridge, a market town of the Ashen Circle. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      800,
+      360
+    ],
+    "staged": true,
+    "town": "Beadgate",
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 760,
+    "h": 84,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nBeadgate\n\nBeadgate, a market town of the Choir of Dawn. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "actualSavedRaid": true,
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 328,
+    "h": 118,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nMillbrook\n\nMillbrook, a market town of the Crown of Halvern. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "staged": true,
+    "town": "Millbrook",
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 328,
+    "h": 118,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nMillbrook\n\nMillbrook, a market town of the Crown of Halvern. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "staged": true,
+    "town": "Tanner's Bridge",
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 328,
+    "h": 118,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nTanner's Bridge\n\nTanner's Bridge, a market town of the Ashen Circle. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  },
+  {
+    "viewport": [
+      360,
+      800
+    ],
+    "staged": true,
+    "town": "Beadgate",
+    "banner": "http://127.0.0.1:40771/art/scene/town-sacked.jpg",
+    "w": 328,
+    "h": 118,
+    "source": [
+      1200,
+      450
+    ],
+    "text": "Close\nBeadgate\n\nBeadgate, a market town of the Choir of Dawn. It has been sacked. The stalls are shuttered, the tavern door is barred, and nobody will meet your eye. The market opens again in 14 days.\n\nMake camp outside\nRest a day. Wounds mend",
+    "err": []
+  }
+]

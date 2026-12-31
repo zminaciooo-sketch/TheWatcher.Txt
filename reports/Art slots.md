@@ -317,7 +317,7 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 
 ## Location scenes (towns, taverns, villages, castles)
 
-1200 × 450 JPG, consistent with the existing scene/town and scene/tavern illustrations. Cycles 69–70 exposed eight village livelihoods and six castle identities. Each route uses its native stable key, with generic fallback if missing or the location is raided/hostile. These newly assigned slots are counted separately from 288 skill/item/worn slots.
+1200 × 450 JPG, consistent with the existing scene/town and scene/tavern illustrations. Cycles 69–70 exposed eight village livelihoods and six castle identities. Each route uses its native stable key, with generic fallback if missing; the sacked-market variant is a shared mapped scene. These newly assigned slots are counted separately from 288 skill/item/worn slots.
 
 | File | Scene brief | Drawn |
 |---|---|---|
@@ -328,6 +328,7 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 | `scene/town-herb.jpg` | its apothecaries. Drying racks on every roof, and a smell that is half kitchen and half sickroom. | yes |
 | `scene/town-salt.jpg` | its salt pans and fish sheds. Gulls, nets, and white pans to the horizon. Everything is a little damp and a little salted. | yes |
 | `scene/town-book.jpg` | its copyists. Quiet streets, ink-stained thumbs, and more people who can read than anywhere else you have been. | yes |
+| `scene/town-sacked.jpg` | Small unwalled market town after a raid: shuttered stalls, barred inn door, emptied street and overturned cart. | yes |
 | `scene/tavern-rough.jpg` | Sawdust, a cracked mirror, and a landlord who keeps a cudgel where you can see it. | yes |
 | `scene/tavern-merry.jpg` | A fiddle that never stops, a fire too big for the room, and somebody always halfway through a song. | yes |
 | `scene/tavern-quiet.jpg` | Low voices, high-backed settles, and a pot of something that has been on the fire since last winter. | yes |
@@ -348,7 +349,7 @@ The optional illustrated combat mode uses packed animated art, not duplicate one
 | `scene/castle-stables.jpg` | The stables are finer than the hall, and the grooms know it. | yes |
 | `scene/castle-watch.jpg` | From the watchtower you can see two days' ride in every direction, and the watch misses nothing. | yes |
 
-**26/26 location scene variations drawn.**
+**27/27 location scene variations drawn.**
 
 ## Elemental boon icons (D-30)
 
