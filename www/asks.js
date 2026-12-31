@@ -39,7 +39,7 @@ const ASK={
 const first=c=>c.name.split(' ')[0],askKin=c=>{try{return(typeof kinName==='function'&&kinName(me(),c)||'your kin').toLowerCase().replace(/^/,'your ')}catch(_){return'your kin'}};
 function askHash(g){let h=7;for(const ch of `${g.rank}:${g.reg}:${Math.round(g.x||0)}:${Math.round(g.y||0)}:${S.tick}`)h=(h*31+ch.charCodeAt(0))>>>0;return h}
 /* who this gate belongs to, chosen once and kept on the gate */
-function gateAsk(g){if(!g||!S||!S.p||!me())return null;if(g.ask!==undefined)return g.ask&&C(g.ask.who)?.alive?g.ask:null;const m=me(),p=S.p,h=askHash(g),here=c=>c&&c.alive&&c!==m&&(c.loc===g.reg||c.home===g.reg);
+function gateAsk(g){if(!g||!S||!S.p||!me())return null;if(g.ask!==undefined)return g.ask&&C(g.ask.who)?.alive?g.ask:null;const m=me(),p=S.p,h=askHash(g),here=c=>c&&c.alive&&c!==m&&(c.loc===g.reg||c.home===g.reg)&&!(c.gm&&c.gm.fellT===S.tick);
  const fam=(p.fam||[]).map(C).filter(here),pals=p.party.map(C).filter(c=>c&&c.alive),known=Object.keys(m.rel).map(C).filter(c=>here(c)&&c.age>=16&&m.rel[c.id].v>=10&&!fam.includes(c)&&!pals.includes(c)),
   local=(S.cast?Object.values(S.cast.ids).map(C):[]).filter(c=>here(c)&&c.age>=16&&!(m.rel[c.id]&&m.rel[c.id].v<0)&&!fam.includes(c)&&!pals.includes(c));
  const L=fam.length?fam:pals.length&&h%3?pals:known.length?known:local.length?local:pals;if(!L.length)return g.ask=null;const c=L[h%L.length];
@@ -54,7 +54,7 @@ function askCard(a,reg){const c=a&&C(a.who);if(!c)return'';const A=ASK[a.k],met=
 function askDone(r,won){const a=r&&r.ask,c=a&&C(a.who),m=me(),p=S.p;if(!c||!c.alive||!m||r.askDone)return'';r.askDone=1;const A=ASK[a.k],T=p.tier-1,reg=r.reg??m.loc,b0=(m.rel[c.id]||{v:0}).v,gm=c.gm||(c.gm={n:0,fell:0});
  if(typeof castMet==='function'&&c.cid)castMet(c);let extra=[];
  if(won){bond(m,c,A.bond+r.rank*2);gm.n++;gm.at=S.regions[reg]?.n||'';gm.y=year();if(A.gold){const g=Math.round(45*GM[T]*(1+r.rank*.25));m.gold+=g;extra.push(`${g} gold from ${first(c)}`)}if(A.food){p.food+=A.food+r.rank*2;extra.push(`Food +${A.food+r.rank*2}`)}if(A.fame){const f=3+r.rank*2;m.fame+=f;extra.push(`Fame +${f}`)}}
- else{bond(m,c,Math.round(A.bond/3));gm.fell++}
+ else{bond(m,c,Math.round(A.bond/3));gm.fell++;/* cycle 150: the card says they have not mentioned the gate since; yet the next gate's chip had the same person asking again within the hour. Whoever saw the hero carried out asks for no gate for the rest of that season */gm.fellT=S.tick;for(const g of p.gates||[])if(g&&g.ask&&g.ask.who===a.who)g.ask=undefined}
  const d=(m.rel[c.id]||{v:0}).v-b0,line=askFill(pick(won?A.win:A.fall),c,reg);say(`${m.name} ${won?'closes':'falls in'} the gate at ${S.regions[reg]?.n||'the edge of the map'}${won?` for ${c.name}`:`; ${c.name} is there when ${sub(m)[0]} wake${sub(m)[0]==='they'?'':'s'}`}.`,1,[m.id,c.id],won?'up':'');
  return{line,foot:[`${first(c)} ${d>=0?'+':''}${d}`,...extra].join(' · ')}}
 /* ---------- hooks ---------- */

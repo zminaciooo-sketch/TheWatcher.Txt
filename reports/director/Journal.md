@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 150, 31 December 2026: nobody pleads twice in one night; three things owed, pictured
+
+Owner (D-38): "the best tutorials are show not tell."
+
+All automatic runs for the last version were green.
+
+**Fixed: the foster mother's second plea.** Cycle 148 read it as one gate staying open. That was wrong. Played again: the hero falls in the gate near home, the card says the parent "has not mentioned the gate since", and the map chip at once names a *different* gate with the same person asking again. Now whoever saw the hero carried out asks about no gate for the rest of that season; another person may. Seen by taps: after the fall the chip no longer carries their name. The play test stages it.
+
+**Withdrawn: "no warning before wages empty the purse".** There is one, and has been since cycle 82: a red chip "Wages 12 in 2d" on the map from three days before payday when the purse is short, and the sergeant's word if there is a sergeant. The tap-played life simply never stood on the map inside those three days. Staged and read: it shows. In my picture a passing notice covered it (see doubts).
+
+**Owed pictures, now taken.**
+- The ambition sheet with one already met: "You have already done this: choose it to take the reward". Reads well.
+- The warden's watch on a real card (a world where the Court's job lies on Crown land, found on the second try): "Agility and Wit against Halward's Wit: 5%. Halward Pryce is watching this land (it was 20%)."
+
+**Doubts.**
+- 20% to 5% is the floor: for a new hero, the watch all but closes Crown land for two seasons. That may be right for a failed lie to that man, or too hard. Not changed.
+- Short notices appear at the top centre of the screen, where the map's chips and every page's title are. In four pictures over two cycles one covered something I wanted to read. They pass in a couple of seconds, but the wages warning is exactly the kind of chip a notice hides. Worth moving the notices lower; not done this cycle.
+- The automatic play test failed once here before passing: an older check assumed family would always ask about a gate, and an earlier check in the same run had staged a fall. The check now clears that first. My change caused it; no fault in the game.
+
 ## Cycle 149, 31 December 2026: the state of the game, for the owner; the warden's book (D-34, D-39, Shadow)
 
 Owner: "make sure there's truly enough depth around the game for all five ways" and "If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct that they'd have high value prisoners from the thieves guild".

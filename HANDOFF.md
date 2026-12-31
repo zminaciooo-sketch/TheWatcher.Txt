@@ -692,3 +692,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `town.js` `foeLine`: the one-man-army line uses the person's pronoun.
 - The Journal's cycle 149 entry holds a state-of-the-game table of the five ways.
 
+### Cycle 150 (gate pleas after a fall)
+
+- `asks.js`: on a fall `askDone` sets `c.gm.fellT=S.tick` and clears that person's cached plea on every open gate; `gateAsk` skips anyone with `gm.fellT===S.tick`. A test that expects a given person to ask must clear `gm.fellT` first.
+- The wages warning already exists (`mapview.js` chip when `payShort()&&payIn()<=3`; `GEN.sergpay`).
+
