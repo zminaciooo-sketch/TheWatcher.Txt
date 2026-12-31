@@ -996,3 +996,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Smoke: every serving loop now clears `battle/boon/evolve/run/cpick` as well as `serveT` before `doAct('serve')`: a chance interruption on the road made the "told in full once" check fail on main for `10a6f51`.
 - D-41 (wars end in terms) not started; next.
 
+### Cycle 216
+
+- D-41 built. `www/sim.js`: `TRUCE=4` seasons, `truceOn(a,b)`, `lastStand(l)` (one land left and `l.sued<2`), `terms(w,l,land)` (ends the war, sets `f.truce[id]`, hostility 25; with no `land` the loser pays half its gold and `l.sued++`); `war()` refuses during a truce; `take()` calls `terms`. `www/camp.js` `capture()` returns `false` and calls `terms` at a last stand, and calls `terms` after a holding falls in a war. `www/town.js`: the hero's storm of a last hold ends in a "asks for terms" card. Smoke check `wt`; check `bk` sets `old.sued=2`. Cache `ww-227`.
+- Measured (nine worlds, three years): banners standing 22 of 45 before, 44 after.
+- Owed: stage the hero's last-hold card by taps; a card when the hero's own banner yields or pays.
+

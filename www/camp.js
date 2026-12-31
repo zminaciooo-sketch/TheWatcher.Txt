@@ -100,9 +100,10 @@ function clash(a,b){const A=pStr(a),B=pStr(b),w=rnd()<A**1.5/(A**1.5+B**1.5)?a:b
  else{if(w.k==='lord'&&C(w.lead))C(w.lead).fame+=1;if(l.k==='caravan'&&l.fac&&F(l.fac))F(l.fac).gold=Math.max(0,F(l.fac).gold-30);delParty(l)}}
 function lordDown(p,days){const cp=S.camp;if(p.lead)cp.down[p.lead]=cp.d+days;if(p.sg){p.sg=null}delParty(p)}
 /* ---------- sieges ---------- */
-function capture(s,f,by){const g=S.regions[s.reg],old=F(g.o),st=sst(s.id);g.o=f.id;g.w=clamp((g.w||50)-10,5,100);g.lord=null;st.siege=null;st.gar=Math.round(garAim(s)*.4);
+function capture(s,f,by){const g=S.regions[s.reg],old=F(g.o),st=sst(s.id);/* D-41: a banner's last land is bought off, not taken, the first two times */if(old&&old!==f&&lastStand(old)){st.siege=null;for(const p of parties())if(p.sg===s.id){p.sg=null;p.goal=null;p.rest=2}terms(f,old,null);return false}g.o=f.id;g.w=clamp((g.w||50)-10,5,100);g.lord=null;st.siege=null;st.gar=Math.round(garAim(s)*.4);
  for(const p of parties()){if(p.sg===s.id){p.sg=null;p.goal=null;p.rest=2}if(p.in&&site(p.in).reg===s.reg&&old&&p.fac===old.id){p.in=null;p.rest=0;flee(p,s)}}
  say(`The ${f.name} takes ${g.n}${old?` from the ${old.name}`:''}.`,3,[by||f.leader],'war');
+ if(old&&old!==f&&lands(old)&&old.war===f.id)terms(f,old,g.n);
  if(old&&!lands(old)){const e=F(old.war);if(e)e.war=null;old.war=null;say(`The ${old.name} is broken. Its banners are burned in ${g.n}.`,3,[f.leader],'war');const mine=oathMine(old);for(const c of alive())if(c.fac===old.id)c.fac=rnd()<.5&&c.id!==S.me?f.id:null;if(mine)oathBroken(old,f,g.n);old.leader=null;ensureLords()}}
 /* the hero's sworn banner has lost its last land: say so, and standing does not carry to the next (cycles 167, 170). Called from capture and from sim.js worldTick */
 function oathMine(old){return!!(S.p&&S.me&&C(S.me)&&C(S.me).fac===old.id)}

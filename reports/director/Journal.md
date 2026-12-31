@@ -32,6 +32,40 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 216, 31 December 2026: a lost war now ends in terms
+
+No new word from the owner. Built on their direction D-41: "factions, should also last longer in general. If someone loses a war, they can be sued for territory or money, one war shouldn't mean destruction."
+
+**The design, as built.**
+1. **A war ends when one holding changes hands.** The loser yields it, and the two swear a truce of a year (four seasons) in which neither can declare on the other. Tidings: "The Red Banner yields Bramford to the Crown of Halvern. A year's truce."
+2. **A banner down to its last hold pays instead.** The hold is not taken; half its treasury (at least 60 gold, if it has it) goes to the victor, and the same truce follows. Tidings: "The Crown of Halvern buys a year's peace from the Ashen Circle: 139 gold."
+3. **Only the third such defeat can end a banner.** It can buy peace at its last hold twice. The third time, the hold falls and the banner is broken as before.
+4. **The hero is treated the same.** Storming a banner's last hold now ends with a card: "With your ladders on the wall of ..., the ... sends out a chest. It is their last hold, and they would sooner pay than lose it."
+
+**Measured: nine worlds, three years each, before and after.**
+
+| | Before | After |
+|---|---|---|
+| Banners still standing after three years (of 45) | 22 | 44 |
+| Worlds where the Crown was destroyed | 4 of 9 | 1 of 9 (its third defeat, day 286) |
+| Wars declared, per world | 2 to 5 | 3 to 6 |
+| Wars that ended with a holding yielded | 0 | 27 |
+| Last holds bought off with gold | 0 | 8 |
+| Banners holding nothing at the end | 23 | 1 |
+
+Before, a typical world was two banners by year three. After, it is five, most of them smaller: a typical end is one strong banner with four or five holdings and four with one to three.
+
+**Seen on screen.** The gold line on the map's news strip, whole, after I shortened it: my first wording ran off the end ("...for 137 gold. A t"). Picture looked at.
+
+**Checks.** Structure in order; the full play test passed after the last change, with a new check (a holding yielded and a truce; no new war during it; a last hold bought off; the third defeat ends the banner). One older check assumed a last hold always falls; it now sets up the third defeat.
+
+**Doubts.**
+- 44 of 45 may be too safe. A world where almost nothing falls in three years could feel as dead as one where everything does. The dials are the truce's length (a year) and how many times a last hold can be bought off (twice); both are single numbers.
+- This also slows a conquering player: one holding per war, then a year's truce with that banner. With five banners there is always someone else to fight, but the late game ("a whole kingdom") will take longer. I have not measured a player's conquest.
+- When it is the hero's own banner that yields or pays, the player gets only the news line. A card of its own is owed.
+- I did not stage the hero's new card at a last hold by taps; it is covered only by reading the code. That breaks my own rule and is first next cycle.
+- "Home seats safe for two years", the next item, may now be unnecessary: nothing was destroyed before day 286 in nine worlds. I will measure before building it.
+
 ## Cycle 215, 31 December 2026: the other worker's first findings, mended
 
 No new word from the owner. I did not start on wars this cycle; this came first.

@@ -101,9 +101,18 @@ function act(c){const A=adults().filter(x=>x!==c),o=pick(A);if(!o)return;const f
  else if(g==='peace'){bond(c,o,8);fl('peace');const f=F(c.fac);if(f)for(const k in f.host){f.host[k]=clamp(f.host[k]-2,0,100);if(F(k))F(k).host[f.id]=f.host[k]}}
  else{c.fame+=1;S.threat-=.6;fl('faith')}
  if(rnd()<.025&&c.goal!=='revenge')c.goal=pick(Object.keys(GOALS));if(rnd()<.35)bond(c,o,c.traits.includes('Cruel')?ri(-14,4):c.traits.includes('Kind')?ri(-2,12):ri(-8,8))}
-function war(a,b){if(!a||!b||a===b||a.war||b.war)return false;a.war=b.id;b.war=a.id;say(`War. The ${a.name} marches on the ${b.name}.`,3,[a.leader,b.leader],'war');return true}
+/* D-41 (owner, 31 Dec 2026): "If someone loses a war, they can be sued for territory or money, one war shouldn't mean destruction."
+   A war ends when one holding changes hands: the loser sues, and a truce holds between the two for TRUCE seasons.
+   A banner down to its last land buys peace with gold instead of losing it, twice; only the third such defeat can end it. */
+const TRUCE=4;
+function truceOn(a,b){return!!(a&&b&&a.truce&&a.truce[b.id]>S.tick)}
+function lastStand(l){return!!l&&lands(l)===1&&(l.sued||0)<2}
+function terms(w,l,land){if(!w||!l||w===l)return;if(l.war===w.id||w.war===l.id){w.war=null;l.war=null}const u=S.tick+TRUCE;(w.truce=w.truce||{})[l.id]=u;(l.truce=l.truce||{})[w.id]=u;w.host[l.id]=l.host[w.id]=25;
+ if(land)say(`The ${l.name} yields ${land} to the ${w.name}. A year's truce.`,3,[w.leader,l.leader],'war');
+ else{const g=Math.min(l.gold,Math.max(60,Math.round(l.gold*.5)));l.gold-=g;w.gold+=g;l.sued=(l.sued||0)+1;say(`The ${l.name} buys a year's peace from the ${w.name}${g?`: ${g} gold`:''}.`,3,[w.leader,l.leader],'war')}}
+function war(a,b){if(!a||!b||a===b||a.war||b.war)return false;if(truceOn(a,b))return false;a.war=b.id;b.war=a.id;say(`War. The ${a.name} marches on the ${b.name}.`,3,[a.leader,b.leader],'war');return true}
 const fpow=f=>adults().filter(c=>c.fac===f.id).reduce((s,c)=>s+power(c),0)+lands(f)*60+f.gold*.2+(f.army||0)*4*(1+(C(f.off?.marshal)?.alive?Math.min(1,power(C(f.off.marshal))/600):0));
-function take(w,l){const R=S.regions,mine=R.map((r,i)=>r.o===l.id?i:-1).filter(i=>i>=0),adj=mine.filter(i=>R[i].adj.some(j=>R[j].o===w.id)),g=pick(adj.length?adj:mine);if(g===undefined)return;R[g].o=w.id;say(`The ${w.name} takes ${R[g].n} from the ${l.name}.`,1,[],'war')}
+function take(w,l){if(lastStand(l))return terms(w,l,null);const R=S.regions,mine=R.map((r,i)=>r.o===l.id?i:-1).filter(i=>i>=0),adj=mine.filter(i=>R[i].adj.some(j=>R[j].o===w.id)),g=pick(adj.length?adj:mine);if(g===undefined)return;R[g].o=w.id;say(`The ${w.name} takes ${R[g].n} from the ${l.name}.`,1,[],'war');if(lands(l)&&l.war===w.id)terms(w,l,R[g].n)}
 function worldTick(){S.tick++;const sn=S.tick%4,R=S.regions;
  if(!sn)for(const c of alive()){c.age++;if(c.age===18&&!c.cal&&c.id!==S.me){for(const k in STATS)c.stats[k]+=ri(5,20);c.cls=pick(Object.keys(CLS).slice(0,11));for(const k in CLS[c.cls].s)c.stats[k]+=CLS[c.cls].s[k];c.look.fit=CLS[c.cls].fit;c.goal=pick(Object.keys(GOALS));say(`${c.name} comes of age and leaves home to ${GOALS[c.goal].toLowerCase()}.`,1,[c.id])}
   if(c.id!==S.me&&!c.cal&&c.age>62+c.stats.mag/8+rankI(power(c))*6&&rnd()<.13)kill(c,'old age, in the end',null,true)}
