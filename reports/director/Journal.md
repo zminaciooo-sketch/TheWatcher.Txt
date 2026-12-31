@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 241, 31 December 2026: the writing over a crowded fight
+
+No new word from the owner; nothing new from ChatGPT. Both automatic runs of the last commit passed.
+
+ChatGPT had reported that in a big drawn battle "hero names, bars, skill names and damage numbers" pile over the melee. I staged a hundred a side with four heroes against three and ordered a charge. At the worst moment 45 damage numbers were on screen at once, and two heroes standing together read as "AldrYsolde".
+
+Changed, all in the battle's own drawing:
+- A hero's name is not written across another's. The player's hero comes first; a name with no room is left out, and the health bar still marks the hero.
+- At most twelve damage numbers at once, the newest.
+- A skill's name floats a little higher, clear of the name of whoever cast it.
+
+I looked at the melee both ways up afterwards: the names can be read and the numbers no longer form a block.
+
+**Checks.** Structure in order; full play test passed last. The new check fails on the old code.
+
+**Doubts.**
+- Twelve is a number I chose by eye.
+- In a melee of two hundred the small squad banners and hero bars still crowd. I left them: they carry information the player uses.
+- An enemy hero's name can be the one left out when it stands by one of ours.
+
 ## Cycle 240, 31 December 2026: why the automatic test went red by chance
 
 No new word from the owner; nothing new from ChatGPT. Nothing in the game changed this cycle; only the play test did.

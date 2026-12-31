@@ -103,7 +103,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
 - The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
-- DT9-02: in a crowded fight the heroes' names, bars, skill names and damage numbers stack over the melee. (233)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
 - The field-names rule and the label tap area on the map have no exact check. (228, 231)
@@ -1422,4 +1421,13 @@ No new commits from Dot. Only `tools/smoke.js` changed. **Dot: a red Smoke run o
 - **Map-name check** (mine, cycle 228; failed in this cycle's first full run): "no name at 40 px above the castle" is false in worlds where another place's name sits there. Now tests a point off the map.
 - **Stair down** (5eb472f): not explained; the check now prints its figures on failure.
 - Not done: DT9-02 labels, DT11-06, Tower warden glyph.
+
+### Cycle 241: labels in a crowded fight (DT9-02)
+
+No new commits from Dot. All of this text is drawn in `battle.js` (`btDraw`), none in `combat2d.js`. Staged 100 a side with four heroes against three, all-out charge, both ways up: up to 45 floating numbers alive at once, and heroes' names written across one another ("AldrYsolde").
+- Hero names: the player's own is placed first; a name that would cross one already written is left out (the health bar still shows).
+- Floating numbers: at most twelve drawn at once, the newest.
+- A skill's floating name is drawn 12 px higher, clear of its caster's name.
+- Seen before and after, both ways up. Smoke check `hnm`. Cache `ww-252`.
+- Not changed: the squad banners and the hero bars themselves, which still crowd in a melee of 200.
 
