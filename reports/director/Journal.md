@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 189, 31 December 2026: Liora Yoon's scene; three scenes in three services, in play
+
+No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
+
+**Liora Yoon: "The carter's arm"** (Choir). Her written secret: every person she has cured is well, and "she has begun to wonder whether they are healed or only convinced". On screen:
+> "On the fourth day a carter comes back to the line. Liora Yoon set his arm in spring. It is straight. He says it has begun to ache at night the way it did before she touched it, and only on the nights he doubts."
+
+Answers: look at the arm yourself first (Wit check); send him in to her; "'It is the weather.' Send him home." Looked well: "There is no knot in the bone where a break should have knit. It was never mended; it simply stopped being broken." The third answer: "He goes home relieved, and it stops aching. You find that harder to forget than if it had not."
+
+**Used the same cycle.** Her own quest (her hands an inch above a grey man, "Tell me to do it, or tell me not to") gains a fourth answer for a hero who was there: "Healed or convinced, he will breathe. Ask the carter which he would rather have." She says: "Then it is a lie that sets bones, and I will stop asking it for its papers." Dorian Graves, who is written as waiting for her to slip, adds in his own quest: "You have carried water for the healer at Greywater. If you saw anything there that I should account for, now would be the time."
+
+Thirteen of fifteen errands end on a choice. Petra Morrow and Ottilie Winterhall remain.
+
+**The cut answer (cycle 188's doubt): not a fault.** Measured at phone size: Kael Dokgo's card is 348 high in a 330 window and scrolls. Liora Yoon's, written shorter on purpose, fits whole with all three answers.
+
+**A played life: three scenes in three services.** Sworn to the Ashen Circle on day 24 (the driver again did not reach the Red Banner; see doubts). From the log:
+- Day 29, first service: Nari Seo's door, then **"One more season"**. Let the prince in. "You hear her laugh once, which you had not known she did."
+- Day 34: Kael Dokgo's field, then **"Nine stakes"**, written yesterday. Pressed "Ask what opens when the ninth stake goes in · Wit 95%". Success: "'A gate,' he says, as another man would say 'a well'."
+- Day 39: Thessaly Cheon's crate, then **"The other bidder"**, the scene that went missing in cycle 184. Wrote the name down. "Thank you. That is very clear."
+
+So: the fix for lost scenes holds in play; a stat-checked answer has been pressed in a free life; and seven of the thirteen scenes have now been met in play.
+
+**Every banner holds a keep** on day one (I counted: each has at least one castle). So the driver's failure to reach the Red Banner is the driver's, not the game's.
+
+**Doubts.**
+- Three scenes in three services is rich, and then it is over: a sworn hero in the Circle has seen all three by day 39 and gets repeat lines after. That is the open question about how fast a life rises, from another side.
+- The life ended at day 39, not 50; the run's time was up.
+- Twice now I have told the driver to swear to the Red Banner and it has sworn elsewhere. I have not found why.
+- Wit 95% for a new hero against a difficulty I set at 19: this hero's wits are high, or my checks are easy. Liora's showed 37% for a different hero. Not examined.
+
 ## Cycle 188, 31 December 2026: the real cause of the lost scenes; Kael Dokgo's nine stakes; two scenes that are now read
 
 No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.

@@ -843,3 +843,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: the `nextScene` wrap returns at once if a playable scene is already waiting (the season's turn is its only caller and used to overwrite it). `ERRAND_THIRD.circle` (row 2, Kael; sets `kaelBait`). Flags `dorianDoor`, `thessalyList` (1 named, 2 left off, 3 book slipped) set by the cycle-164 scenes. `GEN.castq` reads all four.
 
+### Cycle 189
+
+- `cast.js`: `ERRAND_THIRD.choir` (row 1, Liora; sets `lioraDoubt` 1 or 2); `GEN.castq` reads it for Liora (answer) and Dorian (sentence).
+
