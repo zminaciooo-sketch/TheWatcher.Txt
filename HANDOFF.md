@@ -336,6 +336,9 @@ Fresh, actual 800×360 browser life, Taemin Thatcher of Cinder Row sworn to the 
   **DT11-08 follow-up:** same day 58, also sold a single Healing Draught via bag, then reopened Guild. Standing still 3/8. This rules out visible immediate standing progress from that ordinary gear/item sale as well as sack sales and order, although undisplayed threshold tracking remains possible.
 - **DT11-09 — Item sell preview differs from actual payout.** **Saw:** day 58 Cinder Row bag showed “Sell 23” for a Healing Draught with 207 gold in purse; actual native tap sold it and purse became 232 (+25, not advertised +23). **Where:** Godric Gil, Merchants' League member, Trade progression, ordinary upright life. **Repeat:** in this character state open bag in Cinder Row, note draught's displayed sell amount and purse, tap Sell and check purse difference. **Confidence:** High for the screen numbers and single actual tap; cause not investigated (could be stacking passive/guild bonuses not reflected in the label). This happens in the player's favor but makes budgeting previews less reliable. No script change by Dot.
 
+
+**DT11-08/09 later confirmation:** day 69 Godric advanced the Merchants' League via three successful factor book jobs to Member, standing 9. Native sale of a Plain Rapier then raised standing 9→10/24 (gear sale does count), whereas the consumable draught and actual cargo salt/herb transactions did not visibly advance it. The wording “Everything you sell counts” should therefore distinguish qualifying gear from consumable/cargo or the latter should be made to count if intended. On this same sale, displayed “Sell 14”, purse 232→249 (+17): payout preview mismatch reproduced with different item and guild tier. High confidence concrete UI observation in both sales; no cause investigation.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
