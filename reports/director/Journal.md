@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 145, 31 December 2026: a first life to day 20 by taps; three fixes
+
+Owner (D-38): "the best tutorials are show not tell". Owner (D-39): "if the characters have their stories, the world is connected, it feels alive." Owner, earlier: "edit everything should only available in the god mode".
+
+All automatic runs for the last version were green.
+
+**The play.** One life from the title screen, 400 taps, to about day 20 (the plan said day 56: the driver spends many taps opening people's pages). Duels and gates were ended as wins by script, because the driver cannot drag a finger. **That taints everything about strength:** by day 20 this hero had "beaten" a rank B smith six times, which no new player would.
+
+**Fixed, the three worst.**
+1. **People made by chance shared names with the written cast.** Across the worlds I played: a foster mother called Petra **Vael** (the royal house), another called Seol Baek, another Kestrel **Rook** (the Hollow Queen's name); a hero called Dahlia **Winterhall**; and a cast member, Petra Morrow, met by a hero whose foster mother was also Petra. The chance-made lists were the same lists the cast was written from. People nobody wrote now draw from their own lists of first names and house names (24 house names, none used by the cast). The play test makes sixty people and checks none shares a first name or house with the cast.
+2. **"Edit appearance and more" on the hero's own page** answered "Only the Watcher can rewrite a person" when pressed. It was offered to every living hero and never worked. Removed from the hero's page; the Watcher's own pages are untouched.
+3. **The first map hint stayed on screen for seventeen days,** over the bottom of the map, because only its "Got it" button closed it. It now closes for good the first time the player marks a route, which is the thing it teaches.
+
+**Seen, not fixed (ranked).**
+4. After speaking to a lord met on the road, the meeting card comes back and nothing says the talk is done. My driver went round this 80 times; a person would go round it twice.
+5. "Choose an ambition" sat as a chip from day 7 on. It never insists. A new player may never press it, and ambitions are the game's only statement of what to do next.
+6. "8 skill points to spend" was only on the hero's page. Nothing on the map says points are waiting.
+7. From cycle 144, still true: the awakening card's jump to "town"; "Too far" before the player moves; villagers listed without a word on who they are.
+
+**Pictures looked at: 2** this cycle (the map at day 17; the hero's page). The plan said 12.
+
+**Doubts.**
+- Old saves keep their old names; only new people are named from the new lists.
+- Kin born to cast families still take the family name, as they should; I did not check a birth.
+- I have still not seen days 21 to 56.
+- The three fixes were not pictured after being made; the play test checks them.
+
 ## Cycle 144, 31 December 2026: a new player's first days, by taps (one fix; the play fell short of the plan)
 
 Owner (D-38): "the best tutorials are show not tell, in our game it'll be the introduction: family life, small quests like training, trading for food and sparing with our dad."

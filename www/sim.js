@@ -29,7 +29,7 @@ function mk(o={}){const sex=['f','m','n'].includes(o.sex)?o.sex:pick(['f','f','f
  const em={};for(const k in EMO)em[k]=clamp(+o.emo?.[k]||ri(5,40),0,100);
  let skill,sid=null;if(Array.isArray(o.skill))skill=[String(o.skill[0]).slice(0,40),RANKB[o.skill[1]]?o.skill[1]:'C'];else{sid=SK[o.sid]?o.sid:pick(skPool(pick(['E','D','D','C','C','C','B','B','A'])));skill=[SK[sid].n,SK[sid].r]}
  const age=clamp(Math.round(+o.age)||(o.child?0:ri(18,52)),0,9999);
- const c={id,name:String(o.name||pick(FN[sex])+' '+(o.ln||pick(LN))).slice(0,40),sex,age,born:year()-age,alive:true,cls,stats:st,emo:em,look:normLook(o.look,sex,cls),
+ const c={id,name:String(o.name||pick(FNC[sex])+' '+(o.ln||pick(LNC))).slice(0,40),sex,age,born:year()-age,alive:true,cls,stats:st,emo:em,look:normLook(o.look,sex,cls),
  traits:(Array.isArray(o.traits)?o.traits:[pick(TRAITS),pick(TRAITS)]).filter((t,i,a)=>TRAITS.includes(t)&&a.indexOf(t)===i),goal:GOALS[o.goal]?o.goal:pick(Object.keys(GOALS)),
  skill,sid,fac:o.fac||null,loc:0,gold:ri(10,120),fame:0,karma:0,hp:100,mhp:100,rel:{},bio:[],titles:[],safe:false,fav:false,par:o.par||null,fate:null,cal:false};
  const own=S.regions.map((r,i)=>r.o===c.fac?i:-1).filter(i=>i>=0);c.loc=own.length&&c.fac?pick(own):ri(0,S.regions.length-1);S.chars[id]=c;return c}

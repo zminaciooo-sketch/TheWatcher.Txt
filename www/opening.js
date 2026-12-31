@@ -79,4 +79,8 @@ function threadGate(){const p=S.p,m=me();if(!p||!m||p.flags.intro)return-1;const
 siteRule(function siteErrand(sh,r){const p=S.p;if(!r||sh.t||!p||!p.flags.ifood||typeof r[1]!=='string')return r;const s=site(sh.id);if(!s||s.kind!=='village')return r;
  let h=r[1].replace(/<h3>Volunteers[\s\S]*?(?=<h3)/,'').replace(/<button(?:(?!<\/button>)[\s\S])*?Raid the village(?:(?!<\/button>)[\s\S])*?<\/button>/,'');
  const i=h.indexOf('<h3');r[1]=(i<0?h:h.slice(0,i))+`<p class="twn"><b>The errand.</b> You came for a sack of food and you are holding the coins for it. "Buy grain and salt pork", below, is what they are waiting for at home.</p>`+(i<0?'':h.slice(i));return r});
+/* cycle 145: the first map hint ("Tap a place to mark a route") stayed over the bottom of the map for seventeen days of riding, because only its own button closed it.
+   Marking a route is the thing it teaches: doing that once closes it for good. */
+{const learned=()=>{if(typeof META==='undefined'||!META.set)return;const T=META.tips||(META.tips={});if(T.map)return;T.map=1;if(typeof saveMeta==='function')saveMeta();const e=document.getElementById('tip'),x=e&&e.querySelector('[data-tip="map"]');if(x)e.hidden=true};
+ const g0=goSite;goSite=function(id){const r=g0(id);if(S.camp&&S.camp.pp.dest)learned();return r};const p0=goPoint;goPoint=function(x,y){const r=p0(x,y);if(S.camp&&S.camp.pp.dest)learned();return r}}
 

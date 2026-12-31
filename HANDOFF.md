@@ -663,3 +663,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `opening.js` (end): site rule `siteErrand`: while `S.p.flags.ifood` is set, a village's root page drops the Volunteers block and the raid button and shows an errand note above the first heading.
 - Scratch driver `life.js` plays from the title by taps; it cannot fence (ends duels with `dlFinish('win')`, gates with `svEnd('win')`) and stalls after day 5: needs a real chooser before it is useful.
 
+### Cycle 145 (names; edit button; map hint)
+
+- `data.js`: `FNC` / `LNC`: first names and house names for people made by chance. `FN` / `LN` are the written cast's names and are no longer used by `mk` (`sim.js`). New written cast must not take a name from `FNC`/`LNC` houses.
+- `ui.js`: the hero's page ("Your path") no longer offers "Edit appearance and more" (it only ever answered that the Watcher can).
+- `opening.js` (end): `goSite` / `goPoint` wrapped: marking a route sets `META.tips.map` and hides the first map hint.
+
