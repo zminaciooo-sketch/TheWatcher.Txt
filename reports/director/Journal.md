@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 207, 31 December 2026: both automatic runs failed; one cause mended, one not found
+
+No new word from the owner. No change to the game. The play test itself changed in two places.
+
+**Both automatic play tests failed for the last version** (the phone build passed). Two different causes, neither in the two new scenes.
+
+| Run | What failed | What I found | What I did |
+|---|---|---|---|
+| Branch | The two old gate checks again: "kills give levels and gifts, and chests can be opened" and "the lord comes at its hour..." | The test printed "level 6, gifts 3, chests open 0 of 2". The stand-in hero had levelled five times but taken three gifts, and the walk had stopped early. The walk's loop runs only while the gate is in its "run" state; a gift choice puts it in another state and the loop simply ends. A later walk in the same test already answers gift choices, with a note from cycle 123 naming this same fault. The first walk never got the fix. | Gave the first walk the same handling, and made the failure line also print how the walk ended. Full play test passes here. Second time this failed (cycles 202, 207); I said last time I would act on the next one. |
+| Main | No check failed. During "Random play" (134 random button presses) the game threw 18 script errors: "Cannot read properties of null (reading 'tier')" twice, "(reading 'battle')" sixteen times. The play test fails on any script error. | Those messages mean some button was pressed when there was no living hero, and the code behind it did not expect that. Which button, I could not find from the log. I saw the same state myself this cycle: when a hero dies the game goes to the Watcher's view and there is no hero. | Not fixed. The play test now prints where a script error came from (the first three steps of its trail), so the next time it happens the log names the place. **This is likely a real fault in the game**, old or new I cannot say: a button that stays pressable after the hero is dead. |
+
+Rows added to the failure table's lesson (cycle 123): a fix made for one loop should be looked for in its twins; and a test that fails on an error should say where the error was.
+
+**"Run" against an equal: ten of ten.** Ten new heroes went into the archive with Tamsin Oake and pressed "Run": "You run. It is not a story you will tell. Archive Warden does not follow. Fame -4 · Health -10%". So running is certain against an equal as well as against someone far stronger.
+
+**Can a new hero win the Archive Warden by following the screen's hints? Not shown.** I wrote a small fighter that reads the line about the opponent ("raises a careful guard", "draws back for a crushing blow", "gathers power, briefly open", "is gathering something terrible. Guard, or stop it cold with a stun") and presses what the buttons' own hints name. Ten fights: none won; three heroes dead within five turns; seven fights still going when my forty presses ran out. My fighter is at fault at least in part: when the screen shows a "Momentum" line it reads that instead of the opponent's line and guesses. So this says nothing sure about the fight. But three deaths in five turns at equal power, on a hero's first day, is a figure I will not let go of until the fighter reads the screen properly.
+
+**Not done:** the unread answer "Stand under it"; the two sketches (Ysolde Vael, Nari Seo).
+
+**Doubts.**
+- The gate fix is a reasoned guess from one printed line. If it fails again, the new print will say how the walk ended.
+- I changed the play test's error line after the last full local run of it; only a syntax check since.
+- A hero dying aged fifteen on day 1 from one "Go together" and a few wrong presses, with "Run" on the screen the whole time: fair, or harsh for a first fight? I do not know yet, and that is the honest state.
+
 ## Cycle 206, 31 December 2026: second scenes for Brannagh Crowe and Dorian Graves, every line seen
 
 No new word from the owner. Both automatic runs for the last version were green. Nothing changes pace.

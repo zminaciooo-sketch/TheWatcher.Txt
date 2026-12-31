@@ -915,3 +915,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_FIFTH` (flag suffix `c`) appended to `ERRAND_TABLES`: banner row 0 (Brannagh, `brannaghName`), choir row 2 (Dorian, `dorianSilence`), with quest answers. Smoke check `s2` now takes any table.
 
+### Cycle 207
+
+- `tools/smoke.js` only: the first gate walk answers a gift pick (it used to stop there, failing two gate checks in CI); script errors now print the top of their stack. OPEN FAULT: in "Random play" CI saw `Cannot read properties of null (reading 'tier')` / `(reading 'battle')`: some button acts when `S.p` is null (after a death). Not located.
+
