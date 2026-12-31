@@ -32,6 +32,54 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 186, 31 December 2026: the fifteen errand-givers, counted
+
+No new word from the owner. Automatic runs for the last version green (one still running on main when read; the same code passed on the branch). Direction applied, D-39. Nothing changes pace.
+
+### The count
+
+From the code, not from memory. "Choice" is an errand that ends on a choice. "Used" means something later reads what the hero learned there. "Met" is in one of the two sworn lives played to day 50.
+
+| Banner | Person | Their written secret | Choice | Used | Own quest | Met in play |
+|---|---|---|---|---|---|---|
+| Crown | Ysolde Vael | Tore the contract over coin-marks on doors | yes | yes (Oswin, Rurik) | yes | yes |
+| Crown | Tamsin Oake | The king lives on gate-moss | yes | yes (the king's loan) | yes | yes |
+| Crown | **Garrick Hale** | The king once sent him to a village with a ring | **no** | no | yes | errand only |
+| Banner | Brannagh Crowe | Talking to the Court about keeping the ford | yes | yes (the levy; Cassian) | yes | not played |
+| Banner | Corvin Ashdown | A Vael signet in his boot | yes | yes (his quest) | yes | not played |
+| Banner | **Petra Morrow** | The widows' fund ran dry four years ago | **no** | the fund's house (cycle 155) | yes | not played |
+| Choir | Oswin Thornbury | Saw six leave the Ford with sacks | yes | yes (line, quest, Rurik) | yes | not played |
+| Choir | **Liora Yoon** | Knows the name of the god that answers | **no** | no | yes | not played |
+| Choir | Dorian Graves | Barred the Abbey's lower doors | yes | **no** | yes | not played |
+| Circle | Thessaly Cheon | She is the one who does the silencing | yes | **no** | yes | errand only (scene did not play) |
+| Circle | Nari Seo | The first gate was opened, not found | yes | yes (her quest) | yes | yes |
+| Circle | **Kael Dokgo** | Has learned to make a gate open where he wants | **no** | no | yes | errand only |
+| Court | Cassian Voss | Copying the Ledger a line at a time | yes | yes (Brannagh) | yes | not played |
+| Court | **Ottilie Winterhall** | Holds the Crown's whole private debt | **no** | the loan (elsewhere) | yes | not played |
+| Court | Lucan Moyong | Plants a plum tree for each one | yes | yes (the invitation) | yes | not played |
+
+Ten of fifteen have an errand with a choice. Eight of those ten are used later. Three of the ten have been met in play. Three banners have never been played sworn.
+
+### The three thinnest, and what each needs (a plan; not built)
+
+1. **Garrick Hale and Corvin Ashdown are the same story from two ends.** Garrick's secret is that the king sent him to a village with a signet ring thirty-eight years ago; Corvin has a Vael signet from a mother who kept an inn. Nothing in the game joins them. Garrick's errand is a duel he would rather not win. It needs: a scene at that duel where the other man's second is from the Red Banner and Garrick asks one question about an innkeeper's son; and one line in Corvin's quest for a hero who was there.
+2. **Kael Dokgo.** He can make a gate open where he wants; his errand has the hero stake a field, and the repeat line already says the last field "is not there any more". It needs: a scene on the second field where the hero finds what the stakes are for, with Nari Seo's "the first gate was opened" as the other half, the way the Ford has two halves.
+3. **Dorian Graves and Thessaly Cheon** have scenes that nothing reads. Each needs one consequence, not a new scene.
+
+### Built this cycle (small)
+
+**The Swear button named the wrong person.** It named the first person on the hall's list; the first service goes to the second. It now names whoever the first service will really go to, and all fifteen have a line. Staged by taps under three banners, button against first errand:
+- "Tamsin Oake has a packet that must not stop at inns." Then: "An errand for Tamsin Oake".
+- "Liora Yoon needs water and names carried at the harbour shrine." Then: "An errand for Liora Yoon".
+- "Corvin Ashdown has recruits who need a week on the picket line." Then: "An errand for Corvin Ashdown".
+
+**For the driver, next time:** answer buttons are tagged `choose`, and a stat-checked one carries its odds in bold inside the button. My rule looked for the right thing; an earlier general rule pressed first. Order, not matching.
+
+**Doubts.**
+- "Used" counts any reader, however small. Oswin's is three places; Tamsin's is one answer in one loan scene.
+- The secrets are cut to eight words by me. The entries say more.
+- I did not look at a picture this cycle; the staging was read as text only.
+
 ## Cycle 185, 31 December 2026: both Crown scenes met in play; a hero who never found the hall; Brannagh Crowe warned
 
 No new word from the owner. Direction applied, D-39. Nothing changes pace.

@@ -830,3 +830,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `town.js`: `keepStrip(s)` on a castle's page while gold < 200. `cast.js` `GEN.castq`: Brannagh answer when `cassianPages` (sets `brannaghWarned`), Cassian sentence.
 
+### Cycle 186
+
+- `cast.js`: `SWEAR_HOOK` is now keyed by cast id (all fifteen errand-givers); `swearHook(f)` names whoever `errandOf` gives at standing 1.
+- Journal cycle 186 has a table of the fifteen errand-givers: scene, consequence, quest, met in play.
+
