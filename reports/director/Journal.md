@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 142, 31 December 2026: a correction, a steadier battle test, and a Rally button
+
+Owner: "This way the player has more control over the battle."
+
+Both automatic runs for the last version were green.
+
+**A correction to cycle 141.** I wrote that nobody breaks in a battle. That was one battle, and wrong as a general statement. Soldiers do break and run (9 to 41% of a side in this cycle's battles), and those who run were already alive afterwards. What I planned to build for that already existed. I also wrote that the two sudden morale drops were leaders falling: I inferred that and did not check it.
+
+**The test is steadier, not steady.** Hero and enemy leader now have set numbers. Two launches still differ (at 53 enemy soldiers, 4 wins in 8 in one world and 1 in 8 in another), partly because eight battles is few, partly because the leader's power still came out 950 to 995. Findings below are only those that held in both worlds.
+
+**What held in both worlds: the shield wall is far better than everything else.** 60 soldiers against 48, fourteen battles each:
+| Plan | Won (world 1 / world 2) | My dead |
+|---|---|---|
+| No plan | 6 of 14 / 6 of 14 | 60% / 47% |
+| Shield wall | 14 of 14 / 14 of 14 | 14% / 23% |
+With the wall, ten battles each as the enemy grows: 53 soldiers 8 in 10; 59 soldiers 2 in 10; 64 and 70 none. So the wall moves the even point from about 48 enemy soldiers to about 56, and cuts the dead by two thirds. Battles with it last 90 to 125 seconds; without, 55 to 85.
+This is a real choice for the player, which is what the owner asked for. It is also only one choice: nothing measured so far makes any other plan the right answer.
+
+**Built: Rally.** A button during the battle, once per battle, while the hero stands: everyone running turns back, and the side takes heart (+8 morale, up to +20 with Charisma). The button says what it will do: "7 running will turn back". Pressed by tap and looked at: seven turned back, the button reads "Used".
+**What it is worth: not shown.** Pressed by script at the first break: +28 points in one world, -14 in the other, fourteen battles each. That is noise. I cannot say it helps.
+
+**Not built from this cycle's plan:** rallying by standing near the broken, the enemy rallying, a warning before a leader falls (the fall itself was already announced).
+
+**Doubts.**
+- Two cycles on battles and the steepness is unchanged. The one firm finding is that one plan dominates.
+- I added a button whose worth I could not measure.
+- My test fights with one kind of company (foot with some bows). Horse or mages may change everything above.
+
 ## Cycle 141, 31 December 2026: why battles tip so hard (measured; nothing changed)
 
 Owner: "position your troops in a strategy phase and then use some simplified rts buttons ... This way the player has more control over the battle", "battles should be slightly longer", and D-21 "They should be slightly scaled down, so the battles have weight to them".

@@ -635,3 +635,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - Scratch test `curve.js <sizes> <runs> <plans>` needs a fixed hero and a fixed enemy leader before it can steer a balance change (each run is a new world).
 - `tools/smoke.js`: the save-and-reload check prints what it read back when it fails.
 
+### Cycle 142 (Rally; battle findings corrected)
+
+- `battle.js`: `btRally(team)` (once per battle, `BT.rallied`; running soldiers `st===1` return to `st=0`; `BT.heart[team] += btRallyPts()`), `btRallyPts()` (8 to 20 with Charisma); button `data-bt=rally` in the run-phase controls.
+- Correction to cycle 141: soldiers do break and run, and fled soldiers are not counted dead (`btEnd` tallies only `st===2`).
+- Measured in two worlds: shield wall won 14 of 14 where no plan won 6 of 14 (60 vs 48 soldiers), with a third of the dead. No other plan has a measured use.
+
