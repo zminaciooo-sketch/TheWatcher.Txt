@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 217, 31 December 2026: the other worker played two lives; one real fault found
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The other worker played a sworn life and a trading life cold, sixty days each, and filed eleven findings.** One of them uncovered a fault I had missed for a long time.
+
+**The fault: most of the chips on the map could not be tapped.** It reported that tapping "5 skill points to spend" sent the hero riding. I tapped it with a real tap: the tap went straight through to the map, every time, at any height. The cause is one line of styling: only the ambition chip accepted taps. "Skill points to spend", the gate chip and "News of ..." all let the tap fall through. My own test scripts never saw it because they press buttons directly, not by a tap at a place on the screen. Mended; I then tapped each chip for real: "5 skill points to spend" opens the skill tree, the gate chip opens the gate, and the hero stays where they are.
+
+**Also mended, each read on screen:**
+
+| Finding | Now |
+|---|---|
+| The Serve button sat below the bottom of the screen in the hall | It sits directly under the oath line; its title is visible without scrolling (picture looked at) |
+| The hall kept paying for services while a siege waited outside, and the days did not pass | "Nobody in the hall is thinking of errands. Something outside will not wait: close this page and see to it." No Serve button until it is dealt with |
+| A failed job said "The notice goes back on the board" and it did not | "Someone else will take the notice down." |
+| An investment offer showed no price; the player lost 100 gold blind | "Buy in · stake 100 gold" and "Buy in, and audit the books yourself · stake 60 gold" |
+| "the third person she thoughts of first" | "the third person to be thought of first" |
+
+**Answered but not mended** (each has a line in the handoff): the siege-defence card shows headcounts and no powers; after a talk the game returns to the hall instead of the person's page; a trade order can ask for goods no town the player has seen makes; map labels are not tap targets; a second band can join a fight unannounced; stock refills a few days after the season turns.
+
+**Its sworn life agrees with my own finding of cycle 211:** "repeated hall service after the first scene cycle felt grindy". That was before one errand a week.
+
+**Not done, and I say so plainly.** The card for a hero storming a banner's last hold is still not staged by taps. My script's taps on "Lay siege" did nothing and I ran out of time finding out why. That may itself be a fault in the game or only in my script; I do not know yet.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed after the last change, with a new check (every chip takes taps; no errand while something waits outside; stakes shown).
+
+**Doubts.**
+- The chip fault means every player so far could reach the skill tree, the gate and the news only by other routes. Some of what I took for players ignoring those chips in earlier notes may have been this.
+- I rely on scripts that press buttons directly. Any other control that looks tappable and is not would be invisible to me in the same way. A sweep that taps every visible button by position is worth one cycle.
+
 ## Cycle 216, 31 December 2026: a lost war now ends in terms
 
 No new word from the owner. Built on their direction D-41: "factions, should also last longer in general. If someone loses a war, they can be sued for territory or money, one war shouldn't mean destruction."
