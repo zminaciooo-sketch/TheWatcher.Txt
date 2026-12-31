@@ -32,6 +32,44 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 173, 31 December 2026: the sensible player holds land on day 58 by pressing one button
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The life.** The same tap-driver as before, with different habits: take paid work when short, never gamble, hire nobody it cannot pay, swear at the first friendly keep, and serve when sworn. Played to day 83.
+
+| | Careless hero (cycles 161, 169) | Sensible hero (this cycle) |
+|---|---|---|
+| Gold, day 40 | 0 | 291 |
+| Gold, day 80 | 40 | 728 |
+| Standing, day 80 | 1 | 12 |
+| Land | none | **the Ninth Gate, given on day 58** |
+| Company | 4 or 5, unpaid | nobody |
+
+**How.** It swore to the Crown on day 18 and then pressed "Serve the Crown of Halvern" thirteen times in a row without leaving the keep. Each press: five days, 50 gold, standing +1. Eight presses is land.
+
+**This is the answer to "how fast does a life rise", and I think it is a fault.**
+- The fastest road to land in the game is one button, pressed eight times, in one room. No fight, no journey, no risk, no company.
+- **The three errands came round and round.** Tamsin Oake's packet five times, word for word. Garrick Hale's duel four times. Ysolde Vael's road tally four times.
+- The king says, giving the land: "I have given land to men for winning. Forty-four years of that. I should like, once, to give it to someone for staying." Written for a patient servant. It reads oddly after forty days.
+- Earning: 650 gold from errands, 37 from the first rent. Spending: 22.
+
+**What I would do, not built, because it is your question (how fast a life rises):** a banner has one errand a week to give, not one every five days for ever; and each named person's errand is told once, after which that person has nothing more for you until you have done something elsewhere (a job, a gate, a fight under the banner's colours). Standing 8 would then take about two seasons and some travelling, not forty days in a hall.
+
+**What from cycles 154 to 172 was met in play.**
+- **The errand with a choice: met, and it read well.** First errand: Tamsin's packet. The next card, under her portrait: "Not thyme ... you are carrying it to the king's physician, who told you not to stop at inns." with "Charm 57%" on the middle answer. Pictured. The driver sewed it shut; "'Thank you,' she says, to all three."
+- **Errand titles: met.** "An errand for Tamsin Oake", "An errand for Garrick Hale". Ysolde's read "Five days of errands" because her text does not begin with her name. **Fixed**: the title now takes the person from the reward line.
+- **The bad-news chip: met.** "3 things went wrong: read" on the map on day 16, pictured. The driver never opened it.
+- **The grant: met**, day 58, pictured. The card is long: the second answer is cut by the bottom of the screen until scrolled.
+- **Not met:** the work strip (gold never fell under 200 inside a town), the job board, sergeant, levy, shop, warden.
+
+**Other things the pictures showed.** Health 12 of 100 on day 19 after one pit loss and two gates lost; the hero rode on like that. Twelve pictures looked at.
+
+**Doubts.**
+- I built the "sensible" driver, and it found the degenerate road in one life. A person might get bored of the button sooner than the script did. Bored is not better.
+- One life only.
+- The job board and the work strip, the subject of the last two cycles, were not met by either kind of hero. I have still not seen a played hero take a job.
+
 ## Cycle 172, 31 December 2026: where the work is; titles that say what happened
 
 No new word from the owner. All automatic runs for the last version were green.

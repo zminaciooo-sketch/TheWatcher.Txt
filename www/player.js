@@ -185,9 +185,9 @@ function doAct(a,x){const p=S.p,m=me(),T=p.tier-1;if(busy())return;const cost=![
  else if(a==='box'){p.acts++;if(p.charge<1)return;use();sfx('sys');t='[Reward box opened.]';n='You receive '+sysReward(1)}
  else if(a==='kidtrain'){const k=C(x);if(!k){p.acts++;return}bond(m,k,10);for(const s of['str','agi','mag','wit'])k.stats[s]+=ri(2,4+p.tier*2)+Math.round(tg()*.3);t=`You spend the season with ${k.name}. ${cap(sub(k)[0])} ${k.sex==='n'?'are':'is'} quicker than you were.`;n='Bond +10 · Their stats rise'}
  else{p.acts++;return}
- note(t+(n?' ('+n+')':''));res(actTitle(a,t),t,n);sfx('tap');prog()}
+ note(t+(n?' ('+n+')':''));res(actTitle(a,t,n),t,n);sfx('tap');prog()}
 /* cycle 172: each day action carries its own title; it used to be 'Time well spent' for all of them, the dice included */
-function actTitle(a,t){if(STATS[a])return({str:'At the yard',agi:'On the rooftops',mag:'By candlelight',wit:'Among the books',cha:'Practising words',luck:'A game of dice with a saint'})[a]||'Training';if(a==='serve'){const m=/^([A-Z][a-z]+ [A-Z][a-z]+)[, ]/.exec(t||'');return m?'An errand for '+m[1]:'Five days of errands'}return({rest:'A day of rest',tavern:'A round bought',feast:'Your feast',temple:'At the temple',gamble:'The dice',pick:'A purse',contract:'A contract',tax:'The tax',envoy:'An envoy sent',kidtrain:'A lesson'})[a]||'Time well spent'}
+function actTitle(a,t,n){if(STATS[a])return({str:'At the yard',agi:'On the rooftops',mag:'By candlelight',wit:'Among the books',cha:'Practising words',luck:'A game of dice with a saint'})[a]||'Training';if(a==='serve'){const m=/· ([^·+]+?) \+3$/.exec(n||'')||/^([A-Z][a-z]+ [A-Z][a-z]+)[, ]/.exec(t||'');return m?'An errand for '+m[1]:'Five days of errands'}return({rest:'A day of rest',tavern:'A round bought',feast:'Your feast',temple:'At the temple',gamble:'The dice',pick:'A purse',contract:'A contract',tax:'The tax',envoy:'An envoy sent',kidtrain:'A lesson'})[a]||'Time well spent'}
 function buyHome(){const p=S.p,m=me(),h=HOMES[p.home+1];if(!h||m.gold<h[1])return UI.toast(h?`You need ${h[1]} gold`:'There is nothing grander to buy');m.gold-=h[1];p.home++;m.fame+=p.home*6;sfx('coin');note(`You move into ${h[0].toLowerCase()}.`,'up');prog()}
 /* dealing with people */
 function soc(a,id){const p=S.p,m=me(),c=C(id);if(!c||busy()||p.acts<1)return;p.acts--;let t,n='';
