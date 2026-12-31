@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 206, 31 December 2026: second scenes for Brannagh Crowe and Dorian Graves, every line seen
+
+No new word from the owner. Both automatic runs for the last version were green. Nothing changes pace.
+
+Built from the two sketches of cycle 205 and from your entries only. This time each scene was staged twice, once with the roll forced to succeed and once to fail, and each person's quest was opened with the new answer, so every line below was read from the screen before it went in.
+
+**Brannagh Crowe, "Not barns"** (Red Banner), after the third barn:
+> "The barns again, and Brannagh Crowe counts beside you this time. Halfway down the second she asks, as if it were a sack tally: 'When the captain is not looking, which of the lieutenants do the recruits follow?' She has her pencil ready. It is not a question about barns."
+
+- "Ask what she would do with the name · Wit 45%". Success: "'Give him the order the captain will not,' she says, and then stands very still, pencil up. 'That is the first time I have said it where it could be heard.' She puts the pencil away without writing anything." Failure: "'Feed them,' she says. 'What else does a quartermaster do with a name.'"
+- "Tell her what you have seen": "'Ashdown,' you say. She writes it, and underlines it, and does not look pleased to have been right."
+- "'I count barns, not men'": "'So do I,' says Brannagh Crowe. 'That is rather the trouble.'"
+
+Used in her quest at the ford, as a first answer: "You said it aloud once, at the barns. Say it to the captain, not behind him". Result: "'He will say no.' 'Then you will have asked.' She looks at the toll-house a while longer, and goes to ask." Corvin Ashdown's quest gains a sentence: "You know the quartermaster has been asking who the recruits follow."
+
+**Dorian Graves, "No sixth hearing"** (Choir), after the net-mender:
+> "There is no sixth hearing. The net-mender left in the night with her children, and Dorian Graves, who has sent riders after less, has sent nobody. He hands you the record of the fifth and nods at the brazier. 'It was badly taken,' he says. It is in his own hand, and it is perfect."
+
+- "Ask him who barred the doors · Charm 46 to 64%". Success: "He does not answer. He does not reach for the grey sword, or say heresy, or send you out. He stands with his back to the brazier until the record has gone cold in your hand, and then he takes it from you and burns it himself." Failure: "'The sea,' says Dorian Graves. 'Burn it.'"
+- "Burn it": "It takes a long time to catch. Good vellum does."
+- "Keep it, and tell him you are keeping it": "'Then keep it well,' he says, after a moment. It is not a threat. You are almost sure it is not a threat."
+
+The scene never says he gave the order. Your entry keeps that as his secret and so does the scene. Used in his quest about the warrant, as a first answer: "You did not send after the net-mender. You need not ride after your sister either". Result: "'That was one woman and a record,' he says. 'Yes,' you say. He folds the warrant small, and puts it inside his coat instead of on the table, where it has lain for a year." Liora Yoon's quest gains a sentence: "You have seen the Inquisitor let a witness go."
+
+**Picture looked at:** Dorian's success card. Five lines of serif in a centred card, the Continue button under it, nothing cut; behind it the hall already shows "You have something to tell: Dorian Graves".
+
+**Under the hood.** The fourth table of scenes held one per banner and two were taken, so there is a fifth. The check for second scenes now works for any table. Twenty-two errand scenes; seven people have two.
+
+**Doubts.**
+- "He will not ride" in the result of Dorian's quest answer is a strong outcome from one sentence. Your own first answer for that quest ends with him silent, not decided. Mine may close too much.
+- I changed one sentence of my own ("You need not ride after your sister either") after the last full play test; only the lighter checks ran after that.
+- Brannagh's "Tell her" answer hands her Corvin Ashdown's name and nothing follows from it yet.
+
 ## Cycle 205, 31 December 2026: "Run" is a real exit; last cycle's worry was too large
 
 No new word from the owner. No code changed. Both automatic runs for the last version were green.

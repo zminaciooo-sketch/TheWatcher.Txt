@@ -911,3 +911,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Measured: "Run" from a duel started by a scene worked 10 of 10 in one press (Fame -4, Health -10%), so cycle 204's proposal is low priority. The two gate checks on `tools/smoke.js` line 124 depend on chance inside the gate with fixed step counts (30, 90), not on a clock.
 
+### Cycle 206
+
+- `cast.js`: `ERRAND_FIFTH` (flag suffix `c`) appended to `ERRAND_TABLES`: banner row 0 (Brannagh, `brannaghName`), choir row 2 (Dorian, `dorianSilence`), with quest answers. Smoke check `s2` now takes any table.
+
