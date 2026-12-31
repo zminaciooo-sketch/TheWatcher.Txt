@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 225, 31 December 2026: battle mends; the approved list is finished
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The play test in three fresh worlds.** Two of three passed. The third failed two checks, both for the reason found last cycle: they walked into "a village" that in that world was a market town. Mended the same way. On the way I found the market town's recruit button did not say what the player has when the purse is short; it does now.
+
+**Battles measured.** Even sides (the player has a hero, the enemy none), middle and large companies, three fights each. Player's wins out of six:
+
+| Enemy captain | Advance in line | Shield wall | Horse sent by hand | All-out charge |
+|---|---|---|---|---|
+| Bold | 6 | 6 | 6 | 3 |
+| Careful | 3 | 5 | **0** | **0** |
+| Slippery | 4 | 6 | 4 | 5 |
+
+**The advice was wrong, and is corrected.** Against a careful captain the screen said: "Go forward in line, and keep your horse for the moment the lines meet." Keeping the horse and sending it as the lines meet lost six of six. The shield wall won five of six. The screen now says: "They will wait, and they keep men back. A charge spends itself on them. Form a shield wall and wait: they lose patience first."
+
+**The reserve rule is now on the plan screen**: "Horse on Hold rides in as the lines meet. Only a reserve stays back." My first wording of both lines was longer and pushed two of the four plan buttons under the Begin button on a 360-high screen; I saw it in the picture, shortened both, and looked again.
+
+**The bold captain: not strengthened, and I say why.** The old figure was that a bold captain never won (0 of 36). Today it won 3 of 24. I tried one mend, holding its horse until its foot closes so they land together: 4 of 24. With three fights a cell that is no difference, so I took the change out sooner than leave an unproven rule in the game. The owner approved "strengthen the bold mode"; that is not done.
+
+**The approved list is finished.** Built: telling at the next meeting, Yield and powers on the ring, one errand a week, wars ending in terms, seven towns, the small tavern purse, the second chance after a failed check, the advice and reserve lines. Closed unbuilt: safe home seats and refuges. Not done: a stronger bold captain. By the owner's word (D-44) I add no further depth until told.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step.
+
+**Doubts.**
+- Three fights a cell is thin. "Careful beats a charge" (0 of 12) is solid; "wall beats careful" (5 of 6) is likely; the middle cells are not settled.
+- The shield wall wins or ties in every row. One plan that is never wrong is a weak choice for the player.
+- The test gives the player a hero and the enemy none. A lord's own company would do better than these figures.
+
 ## Cycle 224, 31 December 2026: a second chance after a failed errand check
 
 No new word from the owner.

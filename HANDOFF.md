@@ -1111,3 +1111,12 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - CLOSED, not built: home seats safe for two years, and refuges (cycle 175 plan). Reason: since wars end in terms (cycle 216) 44 to 45 of 45 banners stand after three years; a banner falls only on a third defeat at its last hold. The protection has nothing left to protect. Reopen if a later change brings banners standing after three years below about 40 of 45.
 - Cache `ww-235`. LEFT from the approved list: (5) battle mends (cycle 180 note).
 
+### Cycle 225: battle mends (the last item of the approved list)
+
+- Measured (scratch `b225.js`; even sides, the player has a hero and the enemy has none; middle and large; 3 fights each; wins of 6 per cell): bold captain: line 6, wall 6, by hand 6, charge 3. Careful: line 3, wall 5, by hand 0, charge 0. Slippery: line 4, wall 6, by hand 4, charge 5.
+- `www/battle.js` `TEMPER.cautious`: the advice said to go forward and keep the horse for the moment the lines meet; that is "by hand", which lost 6 of 6. It now says to form a shield wall and wait (5 of 6).
+- Plan screen states the reserve rule: "Horse on Hold rides in as the lines meet. Only a reserve stays back."
+- The bold captain: no longer loses every fight (3 of 24 won by it now; cycle 180 had 0 of 36). I tried having its horse go in with the foot, not ahead; 20 of 24 against 21 of 24 is no difference at this sample, so I took the change back. NOT strengthened.
+- Play test in three fresh worlds: two checks failed in one world because they took a village that was a market town; both now pick plain villages. The market-town page now says "You have N" on a recruit button the purse cannot cover. Cache `ww-236`.
+- THE APPROVED LIST (D-40, D-41) IS FINISHED: built or closed. Per D-44 no further gameplay depth until the owner says.
+
