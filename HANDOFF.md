@@ -426,6 +426,9 @@ Our hero down all six, enemy hero down four (survived both line battles). Actual
 
 **DT13-04 confirmed actual duplicate payout on earlier pinned build, not a current regression:** Winter814 day3 Kingsgrave west, same Red Banner nine-guard caravan (1 Arbalist/1 Sellsword/7 Red Recruits), 90% displayed. First success +112g, purse1399, Nobody Saw 4/5. Immediately retapped exact map icon without time/day advance, same roster and prompt, second actual success +54g; Nobody Saw completed with +400g/+60 renown, purse1853. High confidence old-build exploit extended to two payments and double ambition count. Director already fixed this in cycle243 and D-T14 ordinary current-main replay confirmed empty-box/no-night-action; this later old-build proof is useful corroboration, NOT an additional current failure or request to reopen fixed item.
 
+
+**DT13-10 clarification, ordinary progression:** subsequently reached power253/fame101 via actual Dread debts; native scene explicitly says “Sera Mercer is no longer a survivor... Rising name” while rank remains C. Confirmed independent life-tier progression is intentional and the threshold was correct. No rank or progression defect; retain only the optional presentation note about explicitly naming the tier, no mend requested. Do not treat this as new bug.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
