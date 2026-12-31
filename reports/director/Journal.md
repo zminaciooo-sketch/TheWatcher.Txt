@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 201, 31 December 2026: I was wrong about war; a second scene for the Court
+
+No new word from the owner. Automatic runs for the last version were green. Nothing changes pace.
+
+**Correction to cycle 199.** I wrote that a company at war with the hero's banner offers no way to speak, and made the person's page say he "will not parley on the road". That was read from part of the code and it was wrong. Read further, and staged: a hostile company led by a named person offers **"Speak first · Words before steel"** beside Attack. So a Crown hero can carry the truth to the Red Banner's captain even in wartime. The false sentence is gone. The page now says: "He rides under a banner at war with yours. If you meet on the road, speak first, before steel." The hall's tag "at war with your banner" stays; it is true and worth knowing before a ride.
+
+This is the second time in three cycles I have changed the game's words on a reading I had not staged. The rule I keep writing down, measure before alarm, I broke again.
+
+**Staged by taps, at peace** (a Crown hero holding what was found behind the ford):
+- Hall: "You have something to tell: Rurik Drake · their company near the Ninth Gate".
+- His page: "You have something to tell him. He does not know you well enough to hear it yet. Talk; ask about his past." and "Ride to where they are now".
+- Day 2, his company's card: "Rurik Drake rides under the banner of the Red Banner with ... He waits to hear what you want." with **"Speak with Rurik"**.
+- One talk went through. My script then lost the Talk button, so **whether his quest opens for a hero of another banner is still not shown**. Nothing in the rule for opening a quest looks at the hero's banner.
+
+**Staged, at war** (set by writing the two banners' war fields directly; I found no single function that declares war): the hall button and page read as above. By the time the hero reached him on day 13 the card was the peaceful one, so the war had ended or my setting did not hold. The wartime card's "Speak first" is read from code, not seen.
+
+**Picture looked at:** his page with the war line. It sits at the top in the game's serif, two lines, above the ride box; nothing is pushed off the screen. The portrait is cut by the Talk bar at this phone size, as on every person's page.
+
+**Lucan Moyong, "Under the stone"** (Hollow Court), after the row of trees. Built only from what your entry and his quest already say (the heir sent him a name, not through the Queen):
+> "Thinning seedlings on Plum Ridge, you see a folded paper on the bench under a stone. It has been rained on and dried. Lucan Moyong works round it, as a man works round a wasp. The seal is from Cinder Row. It is not the Queen's seal: every order he has ever had came under hers."
+
+Answers: say whose seal you think it is (Wit 46%; failed on the roll in my staging: "'A seed merchant,' he says. It is the first lie you have heard him tell, and he is not good at it."); ask if he wants it brought in out of the rain; thin the seedlings. Named well, his own quest gains a first answer: "You left it under a stone for three days. You had refused before you dug." He says: "Then the digging was habit. Only habit. Twenty-three years of it."
+
+Twenty errand scenes; every banner now has a person with two.
+
+**Doubts.**
+- The first scene on Plum Ridge says "It makes thirty-two"; your entry and his quest say thirty-one trees. That scene is older than this stretch and I have not touched it; it may be counting the one the hero plants. Yours to rule.
+- Four of the last six stat answers I staged failed on the roll. That is chance at 34 to 70 percent, but it means most success lines have never been seen on a screen by me.
+
 ## Cycle 200, 31 December 2026: the state of the game, sixth note
 
 For the owner. You have not typed here since before cycle 140. Nothing was built this cycle. All automatic runs for the last version were green.

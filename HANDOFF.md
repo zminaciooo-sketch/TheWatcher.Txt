@@ -891,3 +891,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Journal cycle 200 is the sixth state-of-the-game note: seven open owner questions in order, and four liberties taken with the written cast for the owner to confirm or strike.
 
+### Cycle 201
+
+- `cast.js`: `ERRAND_FOURTH` court row 2 (Lucan, `lucanNote`) with its quest answer. The war line on a person's page corrected: a hostile lord's card does offer "Speak first" (`town.js` 126), so the page no longer says he will not parley.
+
