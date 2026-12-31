@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 185, 31 December 2026: both Crown scenes met in play; a hero who never found the hall; Brannagh Crowe warned
+
+No new word from the owner. Direction applied, D-39. Nothing changes pace.
+
+**An automatic run failed** on the branch for the last version (it passed on main, same code). Added to the failure table's lesson: my cycle-184 check read the last result card for its pay line, and in that run another card had replaced it. The game was right; the check was loose. It now checks the gold and standing it counted itself.
+
+**A life sent to the Crown, first try: twenty days in the pit.** The hero reached Halvern Keep on day 27 with 9 gold. The castle's page lists the training yard before the keep. The driver took the first door, fought in the pit, lost, healed, fought again, to day 48, and **never entered the hall**. A town tells a poor hero where the work is (cycle 172); a castle did not.
+
+**Fixed:** a castle's page now carries the same line, keep first: "You have 9 gold. Work here: [The keep · 50 gold an errand, once sworn] [The pit · 40 gold]". Checked in the play test.
+
+**Second try, with that line: both Crown scenes met.** From the log:
+- Day 21: pressed "The keep · 50 gold an errand, once sworn", then "Swear to the Crown of Halvern".
+- Day 26, first service: Tamsin Oake's packet, then **"Not thyme"** with its three answers ("Deliver it, and tell her you know what it is · Charm 36%"). Answered: sew it shut. "'Thank you,' she says, to all three."
+- Day 36, third service: Ysolde Vael's tally, then **"Behind the ford"** ("Look closer at the cut before you write anything · Wit 95%"). Answered: wrote it in the margin. "My scouts found forty doors like that. It is why I tore the contract."
+- Days 41 to 51: all three repeat lines, as written: "Garrick Hale has found another duel he would rather not win. You hold the coat. It is getting to know you."
+
+Three of the ten scenes have now been met in play, across two lives.
+
+**Debt paid: Cassian Voss's pages.** In Brannagh Crowe's own quest (she walks you along the ford, pointing at the toll-house), a hero who read Cassian's sealed note now reads one more sentence, "The man from the Hollow Court she has been talking to is Cassian Voss. You have seen her name in his margin", and has one more answer (Charm check): "Your friend from the Court keeps a page with your name on it. You are not his partner. You are next." Success: "I priced everything on this ford except myself." Brannagh Crowe +25, Cassian Voss -20, and he has no hold on her. Cassian's own quest gains a sentence for a hero who knows.
+
+**Thessaly Cheon's scene.** In three fresh worlds it could play on day one. So the cause in cycle 184's life was later: either Hyerin Baek had died by day 35, or another scene took the slot. Not traced further.
+
+**Doubts.**
+- I predicted "Behind the ford" on the first service. It came on the third: the first service goes to the second person in the hall. My prediction was wrong; the Swear button names Ysolde Vael and the hero meets Tamsin Oake first.
+- In that life Ysolde's line left out Rurik Drake's name, which it does only if he is dead. By day 36. Banners and their captains die fast (the open question from cycle 168).
+- The driver still did not press a stat-checked answer; my rule for it did not fire.
+- The second life needed me to teach the driver the new line. A player who ignores the line still meets the yard first.
+
 ## Cycle 184, 31 December 2026: a scene met in play at last; a fault it showed; the way in; Rurik Drake
 
 No new word from the owner. All automatic runs for the last version were green. Directions applied: D-39 (a connected world), D-38 ("the best tutorials are show not tell"). Nothing changes pace.

@@ -826,3 +826,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js`: `SWEAR_HOOK`, `swearHook(f)` (used in `town.js` Swear button small text); `GEN.castq` Rurik answer when `fordSix`/`fordMarks` (sets `truthford`).
 - `player.js` serve: the short repeat line is held back only by an errand scene that can actually play (`es2`).
 
+### Cycle 185
+
+- `town.js`: `keepStrip(s)` on a castle's page while gold < 200. `cast.js` `GEN.castq`: Brannagh answer when `cassianPages` (sets `brannaghWarned`), Cassian sentence.
+
