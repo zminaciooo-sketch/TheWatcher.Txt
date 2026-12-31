@@ -883,3 +883,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. A free Crown life met three errand scenes in three services and the hall's "something to tell" pointer; the scratch driver dropped the ride and died in a ring fight on day 28.
 
+### Cycle 199
+
+- `cast.js`: `ERRAND_FOURTH` gained banner row 1 (Corvin, `corvinLevy`) and choir row 0 (Oswin, `fordNames`); `tellWar(c)` makes the pointers say when a person rides under a banner at war with the hero's (a hostile company's card has no "Speak").
+

@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 199, 31 December 2026: a pointer that led to a fight, corrected; second scenes for Corvin Ashdown and Oswin Thornbury
+
+No new word from the owner. Automatic runs for the last version were green. Nothing changes pace.
+
+**Can a Crown hero carry a truth to the Red Banner's captain?** Read from the code that draws a company's card (not staged this cycle). A company of another banner **at peace** offers "Speak with ...", the same as anyone's, so yes. A company of a banner **at war with the hero's** shows a different card: ride away, outrun them, or surrender. There is no "Speak". So last cycle's pointer, "You have something to tell: Rurik Drake", would have sent a Crown hero at war with the Banner into a fight.
+
+**Corrected in words; who may talk to whom is untouched.** The hall's button now reads "Rurik Drake · their company near Redwater Ford · at war with your banner", and his page says first: "You have something to tell him. He rides under a banner at war with yours, and will not parley on the road." He can still be told if he is met inside a keep or once there is peace.
+
+**Second scenes.** Both read from the screen.
+
+*Corvin Ashdown, "A ledger with pikes"* (Red Banner), after the ring:
+> "On the fifth night the recruit who was least afraid shows you why: a paper from the quartermaster. His family's toll-debt at the Ford, struck out, against five years' service. All four have one. Corvin Ashdown, coming down the line, sees the paper in your hand and stops. He did not know. You can see him not knowing."
+
+Pressed "Tell him how many more there are likely to be · Wit 34%". It succeeded: "'Then it is not a company,' he says. 'It is a ledger with pikes.' He folds the paper into his glove, on the side away from the boot. 'The captain hears this from me. And Brannagh hears that he has.'" Used: in his quest about the ring, a first answer, "Keep it. A man who would not sell four recruits is the one who should hold it." He says: "The levy goes back into the captain's hand tonight. The ring can wait for a king who asks."
+
+*Oswin Thornbury, "What was in the sacks"* (Choir), after the list:
+> "The old man with the filed buckle is dying, and wants to say it to someone who is not a priest. It was not silver in the sacks. It was the villages' seed corn; the company had not been fed in six days. Oswin Thornbury stands in the doorway with flour to the elbows and does not come in."
+
+Answers: ask for the other five names (Charm 70%; failed on the roll in my staging: "'They are owed that much,' he says, and keeps them"); let him say only what he came to say; step out and fetch Oswin in. With the names, Oswin's own quest gains a first answer: "Tell him. And give him the six names before he asks." The captain: "'Seed corn. Six days unfed, and I was the one not feeding them.' He sends for the princess's herald himself."
+
+Nineteen errand scenes; four people have two.
+
+**Two older checks** assumed one scene per person and had to be told otherwise. Both were mine and both were right about the game.
+
+**Doubts.**
+- "Seed corn, six days unfed" changes the Ford: the six were not looters but starving men, and the captain's fault is not feeding them. The entries say only "sacks". It is the largest liberty I have taken with the written story, and it touches the island's central grievance. If it is wrong, it is three sentences.
+- The war case was read from code, not staged.
+- No picture looked at this cycle.
+
 ## Cycle 198, 31 December 2026: a free life that followed the pointers, as far as it lived
 
 No new word from the owner. All automatic runs for the last version were green (the steadied check held). No code changed.
