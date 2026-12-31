@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 232, 31 December 2026: one list of what is open
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**One list.** The handoff had "still open" lines scattered over thirty cycle sections, some long since settled. Near its top there is now a single list, "Open as of cycle 232", in three groups: the owner's to decide (four lines), mine to do (six), ChatGPT's (three), and a record of what closed.
+
+**The smallest of mine, done: arrows on the hint line.** In a gate, an arrow at the screen's edge points to a chest you cannot see. At the top it was held 70 pixels down. Upright, the status line wraps to two lines and the hint sits right there, so the word "chest" was written across the hint. The arrows now stay below wherever those lines end. Seen both ways up with two chests placed above the screen.
+
+**The pale notice on the keep page, explained.** "Company: who marches with you" is the game telling a new player that the Company button has just appeared, the first time they enter a place. Intended; I had simply never read it.
+
+**Checks.** Structure in order (the thousandth name); cast list without mistakes; full play test passed last. The new check failed at first because I ran the gate in the play test's hidden mode, where nothing is laid out; it now opens the gate on screen.
+
+**Pace.** The approved list is finished and two questions wait on the owner. From here I run a cycle every thirty minutes, not every three.
+
+**Doubt.** The open list is written from the handoff and my memory of today. Something from before cycle 200 may be open and not on it.
+
 ## Cycle 231, 31 December 2026: the played stretch upright; names on the field
 
 No new word from the owner. All automatic runs for the last version were green.

@@ -87,7 +87,30 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - **Not tested on a real phone.** Performance of the 3D field, touch feel, and pinch zoom are unverified.
 - Old saves load (missing fields are created lazily) but this was only checked for saves made by the new code.
 
-## Open items
+## Open as of cycle 232 (director; this list replaces the scattered "still open" lines below)
+
+**The owner's to decide**
+- Mend the bold and careful captains? Bold wins 3 of 30 even fights at large size, careful 25 of 30. Proposed: bold charges only from close; careful waits less long. (228)
+- The drawn plan screen on a wide phone is a narrow upright strip: turn the field on its side for wide screens, or show only the near half while placing? (229)
+- The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
+- Further gameplay depth of any kind waits for the owner's word (D-44).
+
+**Mine to do, no decision needed**
+- A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
+- The upright plan screen's field is small because the order panel is long. (230)
+- The field-names rule and the label tap area on the map have no exact check. (228, 231)
+- Other parties' odds now count a joining band; not measured whether bands chase more. (227)
+- Never done: a whole life played by a person, or a trading life by a person. Every figure is from a script. (all)
+- A scripted hall errand at both orientations with real taps (the hero must be sworn first). (231)
+
+**Dot's**
+- Tasks D-T5 to D-T9 (below): market town cold, failed errand a year on, terms cards, battle advice, drawn combat moving.
+- DT3-01 title crop, DT3-04 small skill-tree icons, DT3-07 dense battle sound: pictures, icons and ears.
+- DT3-03 nine procedural faces in exact mode.
+
+**Closed since cycle 200, for the record:** telling at the next meeting, Yield and powers, one errand a week, wars end in terms, seven towns, small tavern purse, second chance, battle advice and reserve line, drawn combat default (D-47), joining band named, name taps on the map, squashed upright battlefield, squad names, upright gate size, edge arrows under the hint line; home seats and refuges closed unbuilt.
+
+## Open items (older, general)
 
 - Balance is a first pass: starting gold, troop costs and wages, loot, bandit strength by tier, garrison sizes, how often wars start (`stirWar`).
 - Artwork: the dark-fantasy pack (99 pictures) is merged. Portrait layers are in progress; see the last sections.
@@ -1180,4 +1203,11 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Played stretch with real taps at 360x800 (scratch `p231.js`): map tap, keep (an unsworn hero is offered the oath, not errands: as designed), buy herbs 32 and sell 44, gate 30 s by dragging, encounter to plan to shield wall to spoils. No error, no covered or cut-off button.
 - `www/battle.js` field names: the order is written only on the chosen squad and on a reserve ("Horse · Hold"); the others show the short name ("Foot 2"). Names no longer pile up either way up. No smoke check (a drawing rule); seen at both orientations, with nothing chosen and with the horse chosen.
 - Cache `ww-242`.
+
+### Cycle 232
+
+- "Open as of cycle 232" list written near the top of this file; use it, not the older "still open" lines.
+- `www/surv.js`: new `svTopEdge()`; the gate's edge arrows (chest, boss, elite) are clamped below the status and hint lines, which wrap to more lines on an upright phone (was a fixed 70 px, which put "chest" on the hint line). Smoke check `te`.
+- The pale notice on the keep page ("Company: who marches with you") is the opening's menu-unlock notice (`OPEN_SAY` in `opening.js`), shown once on the first place entered: intended.
+- Cache `ww-243`. Pace: with the approved list finished, cycles now run every 30 minutes.
 
