@@ -462,6 +462,9 @@ Reconstructed the D-T9 same-size mixed fixture on a new native world because the
 
 **DT16-01 further ordinary evidence:** took 800 loan owing992, used it for three real trading legs and two seasonal orders (total six), repaid exact 992 at Cinder Row day46 (1380→388), next offer 1000 at21%. Full observed sequence 400→600→800→1000, each +200 despite “half as large again” wording (not 900 after600 or 1200 after800). This is a repeated precise wording mismatch, not just one suspected cap; actual interest and purse math all correct. Native far-out map in ordinary Colm life also retained major castle/town names as root visual fixture observed.
 
+
+- **DT16-03 — Dahlia's recurring order still says the shop lease is unsigned after actual successful opening.** **Saw:** Colm Shin bought Salt Market lease share for300 as factor (actual exact deduction), day49 60% chance / seven days left. On d56 travel event shop opened, offered take600 or return300; chose600, purse643→1243, fame+8 and Dahlia+25, correct. Autumn day1 market says “There is a shop with a south window on the street side, and two names on it in paint.” Then the same market's fresh recurring order narrative says “Dahlia Han has a lease, unsigned, on a shop with a south-facing window. If she is ever allowed to sign it...”. Both same screen after successful lease. **Where:** ordinary Colm Trade life, Salt Market first Autumn day1 after actual lease settlement. **Repeat:** become factor, purchase Dahlia's 300g lease, play to next season, succeed at actual lease result and enter Salt Market again; compare market property status with Dahlia's recurring order text. **Confidence:** High for same-state contradiction and actual paid investment; no payout issue, narrative only. Director may update recurring introduction for opened-shop state. No code cause inference or changes by Dot.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
