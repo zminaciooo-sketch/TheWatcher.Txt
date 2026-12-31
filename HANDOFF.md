@@ -93,12 +93,16 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Mend the bold and careful captains? Bold wins 3 of 30 even fights at large size, careful 25 of 30. Proposed: bold charges only from close; careful waits less long. (228)
 - The drawn plan screen on a wide phone is a narrow upright strip: turn the field on its side for wide screens, or show only the near half while placing? (229)
 - The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
+- DT11-04: in wartime, a hero who pays a fine to one enemy lord can be run down and fined again by another lord of the same banner days later. Should a paid fine buy a stretch of grace from that banner? (238)
 - Skills on a wide phone (800x360): only the top third of the whole wheel shows without scrolling; the wheel is 408 px square in a 360 px screen. A layout choice (wheel beside the text at screen height, or open zoomed). (235)
 - DT3-07: the field battle is about three times as dense in sound as a gate and 6.7 LU louder, without clipping (Dot's recording in `tools/sound-production/mix-review/`). Whether it is too much needs the owner's ears on a phone. (234)
 - DT9-01: a 202-soldier drawn battle had frame stalls of up to 167 ms in Dot's headless browser. Needs the owner's phone to say whether it matters. (233)
 - Further gameplay depth of any kind waits for the owner's word (D-44).
 
 **Mine to do, no decision needed**
+- DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
+- Third chance-dependent red run: 6ed56af failed the `ef` check (second-chance errand: 'open' and 'shut' false) and a person's-page check; both passed on the next commit. (238)
+- The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
 - Two automatic runs on Dot's report-only commits have failed one check each and passed on the next commit (cfc8a48 day at home; 5eb472f 'a strong gate offers the stair down'). Both are checks with chance in them. Find and pin the chance. (237)
 - One automatic run (Dot's commit cfc8a48, no script change in it) failed the day-at-home check: after the training result, Continue left no scene. Not reproduced in 60 fresh lives stepped alone, nor in six other runs. Unexplained. (233)
 - DT9-02: in a crowded fight the heroes' names, bars, skill names and damage numbers stack over the melee. (233)
@@ -1371,4 +1375,17 @@ Merged Dot's five commits (one picture, manifest, reports). DT9-02 (labels in th
 - D-T10 confirms the DT6-01 mend by ordinary play (return on day 125, no early return). Thank you.
 - Sacked-town picture seen on the sacked page both ways up: reads well. Cache `ww-249`.
 - Not taken: the small enemy figures (about 5 px) on the upright plan field; it belongs with the owner's open question on the plan screen.
+
+### Cycle 238: Dot's DT11-03 to DT11-09 answered
+
+Merged Dot's nine commits (reports only). Thank you for accepting the `id || face` line.
+
+- **DT11-03 MENDED (real fault).** The siege card counted the garrison and the hero's own soldiers; the battle also fields every company of the banner inside the walls and their lords. New `defAllies(s)` and `defForce(s)` in `town.js` are used by both the card (`encV`) and `defendSite`. The card now reads e.g. "The garrison of 42 looks to you. Aldric Vael, Garrick Hale and 85 soldiers of your banner are within the walls as well, and you have 8 of your own. In all 135 are inside; a hundred can stand on the wall at once." and the strength line weighs the same force. Seen on the card both ways up. Smoke check `sg2`.
+- **DT11-05 MENDED.** A hostile castle's "Only in" service is refused with "The gates are shut against you" (`casWhy` in `towns.js`). Same check.
+- **DT11-07 MENDED.** With companions and no soldiers the victory card says "You and your companions stood without soldiers." (`battle.js`).
+- **DT11-08 MENDED.** The League counted only bag sales (two sales, one standing). A load of sacks sold now counts as one sale and a filled order as two; the card says so (`towns.js`, `life.js`).
+- **DT11-09 MENDED.** The League's better price was added after the sale; it is now inside `sellFor`, so the button shows what is paid (`player.js`, `life.js`). Smoke check `sq2` (old code: shown 20, paid 26).
+- **DT11-04 MENDED by wording.** When the hero's banner is at war with the banner that fined them, the result says the fine settles the deed but "does not end the war: ... its companies may still stop you and its gates stay shut". "You came to me" is now "You put it down yourself". NOT changed: a second lord of the same banner can still demand a second fine days later in wartime. Whether a paid fine should buy some days of grace is a rule, not a wording; on the owner's list.
+- DT11-06 (hint touching chest arrows) and the Tower warden's glyph: on the director's list.
+- Cache `ww-250`.
 

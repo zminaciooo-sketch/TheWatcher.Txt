@@ -12,7 +12,7 @@ const TRAIN_FOOD=[6,9,13,18,25],trainFood=()=>TRAIN_FOOD[S.p.tier-1],harvestFood
   const g0=m.gold;d0(a,x);if(a==='pick'&&S.p===p&&m.gold>g0)p.n.picks=(p.n.picks||0)+1}}
 {const c0=coDay;coDay=function(){const out=c0(),p=S.p,m=me();if(!p||!m)return out;
   if(p.food<=0){m.hp=Math.max(1,m.hp-Math.ceil(m.mhp*.06));if(!p.starv){p.starv=1;out.push('You have nothing to eat. You will weaken every day until you find food.')}}else p.starv=0;return out}}
-{const s0=sell;sell=function(i){const p=S.p,m=me(),it=p.inv[i],g0=m.gold;s0(i);const got=m.gold-g0;if(got>0){p.n.sold=(p.n.sold||0)+1;const k=guildK('sell');if(k>1&&it)m.gold+=Math.round(got*(k-1))}}}
+{const s0=sell;sell=function(i){const p=S.p,m=me(),it=p.inv[i],g0=m.gold;s0(i);const got=m.gold-g0;if(got>0){p.n.sold=(p.n.sold||0)+1;/* DT11-09: the League's better price is now inside sellFor, so the button shows what is paid */}}}
 
 /* ---------- guilds ----------
    Five of them, with a hall in every town. A person can belong to two. Standing comes from guild work and from the
@@ -31,7 +31,7 @@ GUILD={
  blade:{n:'Brotherhood of the Blade',stat:'str',col:'#d97a6a',d:'Sellswords with a charter, a pension fund, and opinions about your footwork.',work:'Drill the recruits',deed:'Every fight you win counts.',
   deeds:p=>p.n.wins||0,mods:{atk:.03,tatk:.02},perk:r=>`Attack +${r*3}%. Your soldiers hit ${r*2}% harder`,
   gear:[[1,'t','Bracer','Sworn Bracer',1,{atk:.04}],[2,'w','Spear','Brotherhood Pike',2,{atk:.06}],[3,'a','Plate','Hall Plate',3,{def:.05,hp:.06}],[4,'w','Glaive',"Marshal's Glaive",3,{atk:.12,tatk:.06}]]},
- merch:{n:"Merchants' League",stat:'cha',col:'#7fc8a0',d:'Ledgers, caravans, and a quiet certainty that everything has a price.',work:'Keep a factor\'s books',deed:'Everything you sell counts.',
+ merch:{n:"Merchants' League",stat:'cha',col:'#7fc8a0',d:'Ledgers, caravans, and a quiet certainty that everything has a price.',work:'Keep a factor\'s books',deed:'Everything you sell counts: gear, a load of sacks, an order filled. Two sales, one standing; an order counts twice.',
   deeds:p=>Math.floor((p.n.sold||0)/2),mods:{mor:1},perk:r=>`Food costs ${r*8}% less. Goods sell for ${r*10}% more. Company morale +${r}`,
   gear:[[1,'t','Ring','League Signet',1,{mor:2}],[2,'a','Chainmail','Caravan Mail',2,{hp:.06}],[3,'t','Jade Seal',"Factor's Seal",3,{mor:4,thp:.05}],[4,'t','Jade Seal','The Golden Scale',3,{mor:6,tatk:.06,thp:.06}]]}};
 const gl=()=>{const p=S.p;if(!p.gl)p.gl={};return p.gl},gIn=id=>S&&S.p?gl()[id]:null,gRank=id=>gIn(id)?gIn(id).rk+1:0,   // 0 not a member, 1 Initiate ... 5 Grandmaster

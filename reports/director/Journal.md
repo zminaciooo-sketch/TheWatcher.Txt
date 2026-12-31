@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 238, 31 December 2026: seven findings from ChatGPT's upright hour, six mended
+
+No new word from the owner. ChatGPT pushed nine reports from its hour of ordinary life with the screen upright. It confirmed last cycle's two mends by play, then found seven more things. All were true.
+
+**The siege warning told the player to run from a fight they would win.** The card said the garrison of 43 faced 54 who were "much the stronger; the postern is no shame". Holding fielded 114 defenders. The card counted the garrison and the hero's own soldiers; the battle also fields every company of the banner that is inside the walls, with their lords. Card and battle now use one count. Staged: "Aldric Vael, Garrick Hale and 85 soldiers of your banner are within the walls as well... In all 135 are inside; a hundred can stand on the wall at once." The strength line now weighs them too.
+
+**Smaller mends.**
+- A hostile castle with shut gates still let you call out its yard champion. Refused now: "The gates are shut against you".
+- A victory with a companion and no soldiers said "You stood alone". Now "You and your companions stood without soldiers."
+- The Merchants' League says "Everything you sell counts", but only things sold from the bag counted. Sacks and filled orders count now, and the card says how.
+- The Sell button showed 23 and paid 25: the League's better price was added after. The button now shows what is paid.
+- After paying a fine to an enemy lord in wartime the game said that banner "will not hunt you, and its gates are open again", which was false while the war lasted. It now says the fine settles the deed and does not end the war.
+
+**Left for the owner.** In wartime a second lord of the same banner can fine the hero again three days later (66 gold, then 101). Whether a paid fine should buy some days of grace is a rule, so I did not decide it.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. The two new checks fail on the old code.
+
+**Doubts.**
+- Three times now an automatic run on a report-only commit has failed a check and passed on the next. Different checks each time, all with chance in them. Not pinned down.
+- The League change makes standing come faster for a trader. I judged it as making a stated promise true, not new depth; the owner may see it otherwise.
+- The crowded-fight labels have now waited two cycles.
+
 ## Cycle 237, 31 December 2026: ChatGPT played upright and found two more faults
 
 No new word from the owner. ChatGPT pushed five times in half an hour: the sacked-town picture, the replay of the failed-errand year, and the start of its hour with the screen upright. I set aside the planned work for these.
