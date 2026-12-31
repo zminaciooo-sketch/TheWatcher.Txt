@@ -15,7 +15,7 @@ SH.tidings=function(){const from=UI.tidFrom||0,L=tidList(false);
  return['Tidings',L.length?`<p class="dim">What has happened to people you know, newest first. Tap a line to open them.</p>${L.map(([e,c])=>`<button class="choice" data-a="open" data-x="${c.id}">${esc(e.t)}<small>${e.n>from?'<b class="gold">New</b> · ':''}${esc(tidTie(c))} · ${SEASON[e.s]} ${e.y}${c.alive?'':' · dead now'}</small></button>`).join('')}`:'<p class="dim" style="margin-top:14px">No word of anyone you know. The more people you are tied to, the more of the island reaches you.</p>']};
 {const a0=A.sheet;A.sheet=function(k){if(k==='tidings'&&S&&S.p){UI.tidFrom=S.p.tidN||0;S.p.tidN=S.logN||0}return a0(k)};
  const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!me()||!S.p||(typeof openStage==='function'&&openStage()===0))return;const L=tidList(true);if(!L.length)return;
-  const names=[...new Set(L.sort((a,z)=>tidKnown(z[1])-tidKnown(a[1])).map(x=>x[1].name.split(' ')[0]))];e.insertAdjacentHTML('beforeend',`<button class="chip tid" data-a="sheet" data-x="tidings">Word of ${esc(names[0])}${names.length>1?' +'+(names.length-1):''}</button>`)};
+  const names=[...new Set(L.sort((a,z)=>tidKnown(z[1])-tidKnown(a[1])).map(x=>x[1].name.split(' ')[0]))];e.insertAdjacentHTML('beforeend',`<button class="chip tid" data-a="sheet" data-x="tidings">News of ${esc(names[0])}${names.length>1?' and '+(names.length-1)+' more':''}</button>`)};
  const l0=SH.log;SH.log=function(sh){const r=l0(sh);if(r&&me()&&S.p)r[1]=`<div class="row" style="margin-bottom:8px">${b(`Tidings of people you know${tidList(true).length?' ('+tidList(true).length+' new)':''}`,'sheet','tidings')}</div>`+r[1];return r}}
 
 /* ---------- news you can answer (second list, item 1) ----------

@@ -32,6 +32,44 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 161, 31 December 2026: a life played by taps to day 40 (D-38)
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**How it was played.** A script that presses only what is on top and takes the first sensible answer. It is a poor player: it buys soldiers and food whenever a button offers them. It played the introduction through, not skipped. 231 presses, 40 days, 45 pictures taken, three looked at.
+
+**The life in figures.**
+
+| Day | Gold | Soldiers | Food (days) | Standing | What happened |
+|---|---|---|---|---|---|
+| 0 | 100 | 0 | n/a | n/a | the yard, the larder, sparring with Hyun, supper |
+| 1 | 100 | 0 | 99+ | n/a | the first gate, lost; awakened; the clerk charmed |
+| 4 | 40 | 5 | 63 | n/a | recruited in the home village |
+| 7 | 0 | 5 | 52 | n/a | hired swords and bought a round at the Salt Market |
+| 11 | 40 | 6 | 42 | 0 | swore to the Crown; lost in the pit |
+| 16 | 76 | 6 | 37 | 1 | five days of the Crown's errands |
+| 22 | 0 | 6 | 31 | n/a | food and trade goods at Greywater |
+| 31 | 0 | 6 | n/a | **0** | lost in the pit again |
+| 36 | 41 | 6 | n/a | 1 | errands again |
+| 40 | 5 | 7 | 45 | 1 | health 24 of 100 |
+
+**What I found.**
+1. **Standing fell from 1 to 0 and nothing said so.** Between days 16 and 31. The likeliest cause in the code: a caught pickpocket costs 2 standing, and its message was only "your face is known here now." Not proven: the message did not reach my log. **Fixed** so that it now adds "Word reaches the Crown of Halvern: standing 1 to 0."
+2. **Buttons the purse cannot cover looked ready.** With 5 gold, "Recruit 2 Halvern Levies, 12 gold each" was the bright gold button, and pressing it only raised "That costs 15 gold". **Fixed:** recruiting and both food buttons are now shut when you cannot pay, and say "You have 5".
+3. **"Word of Hyun +6"** on the map. A number with no meaning. **Fixed:** "News of Hyun and 6 more".
+4. **Broke for 15 of 40 days** (gold 0 on days 7, 22 to 31). Partly my driver's greed. But nothing on the map says how to earn: the only steady money it found was the Crown's errands (50 gold for five days).
+5. **Two pit fights, two losses, health 24 at the end.** The pit is offered to a rank E hero with no word on the odds.
+6. **"Choose an ambition" stayed up all 40 days.** The driver chose once (an ambition already met, reward taken) and the chip asked again at once. A player who ignores it is nagged for good.
+7. **Days with nothing to decide.** Days 12 to 15 and 32 to 35 pass inside the errand (five days in one press). Days 26 and 33 to 35 are missing from the log altogether. Fewer quiet days than cycle 148's 15 to 28, but the errand is a five-day blank.
+
+**Against cycle 148's list.** Fixed since: the closed choice that looked open in scenes; the notice over the chips. Remaining from then: numbers without scale on the hero's panel ("Power 94 next D" is better than it was; "renown 10" still has no scale).
+
+**Seen.** Three pictures: the map on day 40, a village page with the cost notice, the ambition list. No overlap or cut text in those three. The other 42 were not looked at.
+
+**Doubts.**
+- Finding 1's cause is a reading of the code, not something I watched happen.
+- The driver's play is not a person's. Being broke for 15 days may say more about it than about the game.
+
 ## Cycle 160, 31 December 2026: a confirmation before breaking your own oath; the remaining scenes measured
 
 No new word from the owner. All automatic runs for the last version were green.

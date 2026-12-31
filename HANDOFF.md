@@ -741,3 +741,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `town.js`: `A.enc('fight'|'rob')` and site action `raid` call `confirm(oathCost(...))` first when the target is the hero's own banner.
 
+### Cycle 161
+
+- `town.js`: recruit and food buttons are drawn disabled when gold is short (with "You have N"). `skills.js`: a caught pickpocket's message states the standing lost. `tidings.js`: chip reads "News of X and N more".
+
