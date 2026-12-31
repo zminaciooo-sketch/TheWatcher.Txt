@@ -851,3 +851,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Journal cycle 190 is the fifth state-of-the-game note (open owner questions restated; six of thirteen errand scenes met in play, none of their consequences).
 
+### Cycle 191
+
+- `cast.js`: `ERRAND_THIRD.banner` (row 2, Petra; `petraShoes`) and `.court` (row 1, Ottilie; `ottilieDebt`); `GEN.castq` reads both. Every row of `ERRANDS` now has a scene in one of the three tables.
+

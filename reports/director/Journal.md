@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 191, 31 December 2026: the last two errand scenes; why the driver never reached the Red Banner
+
+No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
+
+**Petra Morrow: "Under the mending"** (Red Banner). Her written secret: the widows' fund ran dry four years ago, and she fills it by selling quietly to the Crown's marshal. Read from the screen:
+> "Under the mending in the cart is a crate that is not mending: forty horseshoes, new, with no maker's mark. The carter who takes it at the Ford pays in advance, in Crown silver, and asks no name. Petra Morrow's soup is waiting when you get back. So is she, watching what you do with your face."
+
+Pressed "Ask whose horses wear a shoe with no mark · Charm 82%". Success: "'The princess's. Her money feeds the children she orphaned, and she does not know it. I cannot decide if that is justice or a joke.' She fills your bowl. 'The fund ran dry four years ago. Now two of us know.'"
+
+Used: her own quest (a ledger with one thin column, sixty children, winter) gains an answer: "Raise the price of the horseshoes. She can afford it." She says: "Double. Through the same third party. Let the marshal feed sixty children and wonder why iron is dear this year."
+
+**Grandmother Ottilie: "What comes back"** (Hollow Court). Her secret: she holds the Crown's whole private debt, and wants only to be asked to tea by her cousin the queen. Read from the screen:
+> "The bag is heavier going than coming because what you carry out is coin, and what you carry back is paper. On the fifth morning the paper is one sheet under a crowned seal: Halvern's guards, paid another quarter. Grandmother Ottilie reads it, sighs, and drops it in the fire."
+
+Pressed "Ask what she wanted instead of a seal · Charm 82%". Success: "'Tea. A card with my name on it.' ... 'I hold her husband's kingdom in that bag, dear. Now you have carried it.'"
+
+Used: her own quest gains "Write the card yourself. I will put it in the queen's hand." She writes it on the back of a receipt for a quarter of Halvern's guards: "Thursday? Ottilie."
+
+**All fifteen errands now end on a choice, and all fifteen are read later.** Ottilie's fits a phone whole; Petra's scrolls by a few lines.
+
+**Why the driver swore to the wrong banner (cycles 187, 189).** The game did nothing wrong. My driver has a last rule, "press any button not yet pressed", and that pressed Swear at whatever keep it stood in. I barred it. Then the new run walked nowhere for 55 turns: it chose the Red Banner's keep as its goal and never moved. So the Red Banner is unplayed for a new reason, and I do not yet know if the keep cannot be reached on foot from where a life starts, or if my driver's walking fails. If the first, that is a fault in the game and matters; next cycle.
+
+**Doubts.**
+- I did not look at a picture this cycle; both scenes were read as text from the top card.
+- Ottilie's new answer does what her first answer already does (the queen sends for her, the debt is forgiven), with a warmer result. It is a better road to the same place, not a new place.
+- Charm 82% for this staged hero. Three different heroes have shown 37%, 82% and 95% on checks I set at the same difficulty. The spread is the heroes' stats; whether 19 is the right difficulty I have not tested.
+
 ## Cycle 190, 31 December 2026: the state of the game, fifth note
 
 For the owner. You have not typed here since before cycle 140. Nothing was built this cycle. All automatic runs for the last version were green.
