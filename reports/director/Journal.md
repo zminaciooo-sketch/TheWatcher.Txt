@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 244, 31 December 2026: one sound per squad; the frame stalls not found
+
+No new word from the owner. ChatGPT pushed eight commits of reports: it confirmed last cycle's six mends and the neutral portraits by play, fought six matched battles (its results agree with mine), and reported seven more small faults.
+
+**Sound** (the owner: "not every swing needs a sound effect (one for squad for example is enough)"). Each squad now makes at most one weapon sound in half a second, and all squads together at most six a second. Horns, deaths, skills and voices are untouched. In twenty seconds of a two-hundred-soldier melee the game asked for 25 sounds a second before and 7.5 now.
+
+**Frame stalls** (the owner: "Frame stalls matter"). I could not make them happen. Two hundred soldiers, drawn battle, twenty seconds of melee: the worst frame was 73 ms, three frames in nine hundred were over 50 ms, and the game's own work came to under 3 ms of each frame. Sound on or off made no difference. So I have changed nothing for frames, and asked ChatGPT to record exactly when its stalls fall and what had just happened on screen. This part of the owner's order is not done.
+
+**ChatGPT's findings, mended.**
+- A prisoner is no longer listed at the tavern's tables.
+- Taking a second marked-cart job while one is marked is refused with a plain line.
+- The road warden's warning now says where he will find you, or that he has already come this season.
+- A companion's old gate request no longer says "I do not know you".
+- The alley contract's fee cannot be taken again while the last name paid for still walks.
+- "You ride alone" is not shown beside a companion.
+- Your Path says the "next standing" is not your rank.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. The sound check fails on the old code (22.6 a second).
+
+**Doubts.**
+- Six sounds a second is my number, by count and not by ear. It may now sound thin; only a phone tells.
+- The six go to whichever squads swing first, so bows are heard less than foot.
+- I did not find why the warden never came for ChatGPT's thief; I made the words true instead.
+- The stalls may be image decoding or memory clean-up on a slower device, which this machine would not show.
+
 ## Cycle 243, 31 December 2026: the captains mended; ChatGPT's reports answered
 
 No new word from the owner. ChatGPT pushed five commits: the third portrait set (147 files), its check of my last two cycles' mends by ordinary play (all held), and four findings from an hour as a thief.

@@ -49,13 +49,13 @@ function askFill(t,c,reg){const P=sub(c),sib=(S.p.fam||[]).map(C).find(x=>x&&x.a
 /* a short tag for lists of gates: who wants this one closed */
 function askTag(g){const a=gateAsk(g),c=a&&C(a.who);return c?` ${esc(first(c))} asked.`:''}
 function askCard(a,reg){const c=a&&C(a.who);if(!c)return'';const A=ASK[a.k],met=!!(me().rel[c.id]);
- return`<div class="where here ask"><strong>${esc(A.src(c))}</strong>${met||a.k==='kin'||a.k==='pal'?'':' <small>· you have not met</small>'}<br>${esc(askFill(A.ask[a.i%A.ask.length],c,reg))}</div>`}
+ return`<div class="where here ask"><strong>${esc(A.src(c))}</strong>${met||a.k==='kin'||a.k==='pal'?'':' <small>· you have not met</small>'}<br>${esc(askFill(S.p.party.includes(c.id)?'"It is still open, the one I asked you about. I would go in with you."':a.k==='plain'&&rel(me(),c).v>=30?'"It opened on my road. I asked you before I knew you, and I am asking again."':A.ask[a.i%A.ask.length],c,reg))}</div>`}
 /* coming out: the person is different because of it, and it is shown where the result is */
 function askDone(r,won){const a=r&&r.ask,c=a&&C(a.who),m=me(),p=S.p;if(!c||!c.alive||!m||r.askDone)return'';r.askDone=1;const A=ASK[a.k],T=p.tier-1,reg=r.reg??m.loc,b0=(m.rel[c.id]||{v:0}).v,gm=c.gm||(c.gm={n:0,fell:0});
  if(typeof castMet==='function'&&c.cid)castMet(c);let extra=[];
  if(won){bond(m,c,A.bond+r.rank*2);gm.n++;gm.at=S.regions[reg]?.n||'';gm.y=year();if(A.gold){const g=Math.round(45*GM[T]*(1+r.rank*.25));m.gold+=g;extra.push(`${g} gold from ${first(c)}`)}if(A.food){p.food+=A.food+r.rank*2;extra.push(`Food +${A.food+r.rank*2}`)}if(A.fame){const f=3+r.rank*2;m.fame+=f;extra.push(`Fame +${f}`)}}
  else{bond(m,c,Math.round(A.bond/3));gm.fell++;/* cycle 150: the card says they have not mentioned the gate since; yet the next gate's chip had the same person asking again within the hour. Whoever saw the hero carried out asks for no gate for the rest of that season */gm.fellT=S.tick;for(const g of p.gates||[])if(g&&g.ask&&g.ask.who===a.who)g.ask=undefined}
- const d=(m.rel[c.id]||{v:0}).v-b0,line=askFill(pick(won?A.win:A.fall),c,reg);say(`${m.name} ${won?'closes':'falls in'} the gate at ${S.regions[reg]?.n||'the edge of the map'}${won?` for ${c.name}`:`; ${c.name} is there when ${sub(m)[0]} wake${sub(m)[0]==='they'?'':'s'}`}.`,1,[m.id,c.id],won?'up':'');
+ const d=(m.rel[c.id]||{v:0}).v-b0,line=askFill(!won&&a.k==='plain'&&(S.p.party.includes(c.id)||b0>=30)?'{N} was one of the four who carried you out.':pick(won?A.win:A.fall),c,reg);say(`${m.name} ${won?'closes':'falls in'} the gate at ${S.regions[reg]?.n||'the edge of the map'}${won?` for ${c.name}`:`; ${c.name} is there when ${sub(m)[0]} wake${sub(m)[0]==='they'?'':'s'}`}.`,1,[m.id,c.id],won?'up':'');
  return{line,foot:[`${first(c)} ${d>=0?'+':''}${d}`,...extra].join(' · ')}}
 /* ---------- hooks ---------- */
 {const g0=SH.gate;SH.gate=function(s){const r=g0(s),g=S.p.gates[s.i];if(!g)return r;const a=gateAsk(g);if(a){const i=r[1].indexOf('<p class="where">');r[1]=i>=0?r[1].slice(0,i)+askCard(a,g.reg)+r[1].slice(i):askCard(a,g.reg)+r[1]}return r};

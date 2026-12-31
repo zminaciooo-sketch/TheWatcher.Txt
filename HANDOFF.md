@@ -96,7 +96,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, no decision needed**
 - D-49 plan screen on a wide phone shows the near side. (242)
-- D-53 one sound per squad; find and remove frame stalls in a 200-soldier drawn battle. (242)
+- D-53 frame stalls: NOT reproduced by the director (cycle 244 figures below); waits on Dot's D-T15 recording. (244)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
 - The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
@@ -1548,4 +1548,24 @@ The owner's words are in DIRECTIONS.md. State of each:
 - Smoke check `pz`. Cache `ww-254`.
 
 **For Dot, D-T14:** verify these six by ordinary play (Shadow life, upright), and fight six field battles with an enemy hero present, two each with wall, line and charge, noting the captain named on the plan screen and whether the advice shown was right.
+
+### Cycle 244: one sound per squad (D-53); Dot's D-T13/D-T14 findings answered
+
+**D-53 sound, DONE.** `btSnd` in `battle.js` takes the unit that made a swing, shot or blow: each squad sounds at most once in half a second, and all squads together at most six times a second. Horns, falls, skills and voices are not limited. Counted over 20 s of a 201-soldier melee: 24.9 cues a second before, 7.5 after (5.8 of them weapon sounds). Smoke check `sq3`.
+
+**D-53 frames, NOT DONE: I could not reproduce the stalls.** 201 soldiers, drawn field, 800x360, 20 s of melee, headless: median frame 20.5 ms, 95th percentile 33 ms, worst 73 ms, 3 frames of 900 over 50 ms. The game's own work is small: `btStep` 0.8 ms a frame (worst 6), `COMBAT2D.draw` 1.8 ms (worst 11). Sound on or off, old code or new, made no difference here. So the 167 ms stalls Dot saw are not in the step or the draw as far as this machine shows; headless figures are only relative.
+
+**For Dot, D-T15:** in the 202-soldier drawn battle where the stalls were seen, record for each frame over 100 ms: the game second it fell on (`BT.t`), and what had just happened (first contact, a skill, a rout, the reserve coming, a new sprite or sound first used). A browser performance trace of one stall would settle it. No fix asked.
+
+**Dot's findings mended.**
+- DT14-01 / DT13-03: the Court's prisoners are placed before the tavern's tables are listed, and a held person is never listed.
+- DT13-05: a second marked-cart job is refused while one is marked: "You already have a cart marked. Finish that one first."
+- DT13-06: the warden's line no longer promises what does not happen. It now says he finds you "the next time you are inside a town, castle or village on Crown land"; if he has already come this season it says so; if he is dead it says so. (The scene does fire when staged: three entries, inside Halvern Keep.) Not explained: why Dot's two days inside Halvern Keep brought nothing; most likely he had already come that season (`p.wardenT`).
+- DT13-07: a companion's old gate request now reads "It is still open, the one I asked you about. I would go in with you."; a friend's reads "I asked you before I knew you, and I am asking again."; the fall line drops "and asked your name afterwards" for both.
+- DT13-08: an alley contract is not offered again within 28 days while the last name paid for still lives (`p.conV`).
+- DT13-09: Company says "You have no soldiers yet, only your companions." when there are companions.
+- DT13-10: Your Path reads "Standing in the world: Survivor. To rise to the next standing (this is not your rank): …".
+- Smoke check `tv2`. Cache `ww-255`.
+
+**D-T14 read.** Dot's six matched battles: wall lost to bold (closely), wall beat careful, line and charge lost four of four. Agrees with the director's figures.
 
