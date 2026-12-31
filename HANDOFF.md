@@ -93,6 +93,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Mend the bold and careful captains? Bold wins 3 of 30 even fights at large size, careful 25 of 30. Proposed: bold charges only from close; careful waits less long. (228)
 - The drawn plan screen on a wide phone is a narrow upright strip: turn the field on its side for wide screens, or show only the near half while placing? (229)
 - The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
+- Skills on a wide phone (800x360): only the top third of the whole wheel shows without scrolling; the wheel is 408 px square in a 360 px screen. A layout choice (wheel beside the text at screen height, or open zoomed). (235)
 - DT3-07: the field battle is about three times as dense in sound as a gate and 6.7 LU louder, without clipping (Dot's recording in `tools/sound-production/mix-review/`). Whether it is too much needs the owner's ears on a phone. (234)
 - DT9-01: a 202-soldier drawn battle had frame stalls of up to 167 ms in Dot's headless browser. Needs the owner's phone to say whether it matters. (233)
 - Further gameplay depth of any kind waits for the owner's word (D-44).
@@ -1304,4 +1305,8 @@ Merged Dot's 2abb4c8 (sound-mix recording, report only).
   - **D-T10.** Replay D-T6 on this build: fail one stat-checked errand, play on normally for a year, and report the day it returns and whether it reads right.
   - **D-T11.** An hour of ordinary life with the screen UPRIGHT (360x800): opening, a town, a gate, a duel, a field battle through the plan screen. All earlier cold play was on its side, and the one real fault of today (cycle 230) was upright only. The Android build is landscape-only today, so this is a browser check; report it as such.
 - Cache `ww-246`.
+
+### Cycle 235: tree icons (DT3-04)
+
+No new commits from Dot. Measured on the Skills wheel: in the whole-wheel view the pictures are 10 / 15 / 19 px on a wide phone and 8 / 12 / 15 px upright (boon, skill, ultimate); zoomed in they are 24 / 34 / 44 px either way. Dot is right that no repainting fixes the whole view: it is a map, and the zoomed view is where pictures are read. Locked steps were at 42% opacity, which made the zoomed pictures murky; now 60% (`skills.js` `treeSvg`). Looked at whole and zoomed, both ways up. Smoke check `ti`. The wide-phone layout (wheel cut off below the fold) is on the owner's list, not changed. Cache `ww-247`.
 

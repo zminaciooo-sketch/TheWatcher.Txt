@@ -32,6 +32,18 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 235, 31 December 2026: the skill wheel's small pictures
+
+No new word from the owner; nothing new from ChatGPT. All automatic runs for the last commit passed.
+
+ChatGPT had said the wheel's pictures cannot be told apart and that repainting would not help. I measured. With the whole wheel on screen the pictures are 8 to 19 pixels wide; zoomed in they are 24 to 44. So the whole wheel is a map, and the pictures are for the zoomed view. ChatGPT is right. The one thing I changed: steps not yet reachable were drawn at 42% strength, which made their pictures murky even zoomed in; they are now at 60%. I looked at whole and zoomed views both ways up: reachable steps still stand out, locked ones can now be read.
+
+**Found while looking, not changed:** on a phone held sideways the whole wheel is taller than the screen, so only its top third shows until you scroll. That is a layout choice and goes to the owner.
+
+**Checks.** Structure in order; full play test passed last (first run failed my own new check, which misread steps that carry no dimming at all).
+
+**Doubts.** 60% was chosen by eye on two pictures.
+
 ## Cycle 234, 31 December 2026: nine people get their faces; a real year watched
 
 No new word from the owner. ChatGPT recorded the sound of a battle and of a gate and asked for one picture slot; merged.
