@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 154, 31 December 2026: a holding for service; and why written scenes were being skipped (D-36, D-34, D-39, Crown)
+
+Owner (D-36): "small amount/importance of [land] should be enough to never have to worry about food and start gathering a small amount of low tier troops".
+
+All automatic runs for the last version were green.
+
+**Built: the grant.** A sworn sword who reaches standing 8 is given land by the leader of the banner, by name.
+- **Which land.** The banners hold only two or three lands each and seven lie unclaimed, so the usual grant is a march: unclaimed land beside their own, which now flies their banner with you holding it. If a banner has three or more lands and one to spare (never a town, never its seat), it gives that instead.
+- **In whose voice.** Aldric Vael, the dying king: "I have given land to men for winning. Forty-four years of that. I should like, once, to give it to someone for staying." Rurik Drake, the captain who was never paid: "Paid men leave. Landed men stay. I am buying you, and I am saying so. The Banner never tore a paper it signed." Veyra Namgung and Matthias Fairweather have their own; any other leader a plain form.
+- **What it pays.** Half the land's yield each season. Seen: 59 gold (a wood) and 84 gold (a ruin). Before this cycle a held fief paid about 36: it was missed when land was made to pay by size in cycle 127.
+- **The duty.** When that banner is at war, a rider calls the levy once a season: ride ten days with your company (standing +2), pay scutage (a season's full yield; standing +1), or send him away (standing -3; twice, and the land goes back).
+- **You may decline** for a purse, and are asked again four standing later.
+- The keep's page now says where you stand: "Standing 5. At standing 8, one who has served is given something to hold."
+- Holding it, the court matters of cycles 143 to 152 begin to arrive (checked: the land counts, and the carter's matter was due at once).
+
+**Found on the way, and fixed: due scenes were being thrown away.** Every written scene I have added since cycle 137 (the company's fireside talks, the sergeant, court matters, the warden, the recall of the oath, this grant) was skipped if the season turned while a result card was on screen. Every errand for a lord ends on a result card. So a player who serves, or closes a gate, as a season turns lost that season's scene. **This is why two simulated lives with 20 and 22 soldiers never met the sergeant last cycle.** Now the result is read first and the scene follows it.
+
+**Simulation again (not play), three lives after the fix.**
+- The sergeant was met in both two-year lives (soldiers 38 and 27). One of them also had the roll of the dead read (11 fallen).
+- A holding: one life of one year took it (Crown, by day 113). One two-year life had it due at the end and had not been asked; I did not find why (it swore to the Hollow Court late, and I suspect seasons turning inside gates). One had renounced its oath and stood at 1.
+- No ruling was met in any: the one life with land had held it under a season.
+
+**Seen.** Oath text at standing 5, the grant scene, and the levy pictured and read. The grant arrived by itself under all five banners in staged worlds, both when travelling and when serving. Notices were again lying across a card in two pictures; while a card is up they now go to the foot of the screen (not pictured after the change).
+
+**Doubts.**
+- Standing 8 is eight errands: about 40 days of nothing but serving. A year of mixed play is my guess; one simulated life did it in 113 days. It may be too quick.
+- A march adds a land to that banner. Five heroes' worth would redraw the map; one hero's will not. But rivals may now go to war over it, and I have not watched that.
+- Scutage at a full season's yield is twice what the land pays you. Deliberately a real cost; possibly too steep.
+- The skipped-scene fix makes all those scenes more frequent than anything I measured before. One per season at most still holds.
+
 ## Cycle 153, 31 December 2026: how far a life gets (a simulation, not play)
 
 Owner (D-34): "make sure there's truly enough depth around the game for all five ways."

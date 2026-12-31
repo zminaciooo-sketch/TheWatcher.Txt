@@ -1,7 +1,7 @@
 'use strict';
 /* ---------- interface ---------- */
 const UI={view:'title',sheets:[],skip:1,auto:null,filter:'',logf:'all',wtab:'people',btab:'gear',rtab:'feats',sel:-1,setup:null,wres:null,fresh:false,lastRk:0,newSlot:0,top:false,toastT:0,
- toast(t){let e=$('toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e)}e.textContent=t;e.hidden=false;clearTimeout(UI.toastT);UI.toastT=setTimeout(()=>e.hidden=true,2600)}};
+ toast(t){let e=$('toast');if(!e){e=document.createElement('div');e.id='toast';e.setAttribute('role','status');document.body.appendChild(e)}e.textContent=t;e.hidden=false;/* cycle 154: over a card the notice lay across the text; there it goes to the foot of the screen */e.classList.toggle('low',!!(S&&S.p&&(S.p.scene||S.p.result)));clearTimeout(UI.toastT);UI.toastT=setTimeout(()=>e.hidden=true,2600)}};
 const IC={path:'M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21.1l1.5-7L2 9.3l7-.8z',bag:'M7 8V6a5 5 0 0110 0v2h4l-1 13H4L3 8zm2 0h6V6a3 3 0 00-6 0z',bonds:'M12 21C5 15.5 2 12 2 8a5 5 0 0110-1.5A5 5 0 0122 8c0 4-3 7.5-10 13z',
  do:'M13 2L4 14h6l-1 8 9-12h-6z',people:'M8 11a4 4 0 100-8 4 4 0 000 8zM1 21c0-4 3-7 7-7s7 3 7 7zM17 12a3 3 0 100-6 3 3 0 000 6zM17 21h6c0-3-2-6-6-6l-1.7.2c1.1 1.5 1.7 3.5 1.7 5.8z',map:'M9 3L3 5.5V21l6-2.5 6 2.5 6-2.5V3l-6 2.5zM10 5.8l4 1.7v10.7l-4-1.7z',
  bolt:'M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z',book:'M5 3h12a3 3 0 013 3v15H7a3 3 0 01-3-3V4a1 1 0 011-1zm2 14a1 1 0 000 2h11v-2z',menu:'M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z',

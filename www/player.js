@@ -4,7 +4,7 @@ const TM=[1,2.2,4.5,8,15],DM=[1,3,9,25,70],UU=[4,9,20,38,70],QN=[18,60,190,520,1
 function note(t,k){const p=S.p;if(!p)return;p.life.push({y:year(),s:S.tick%4,t,k});if(p.life.length>400)p.life.splice(0,100)}
 function res(title,text,n){S.p.result={title,text,n:n||''}}
 const maxActs=()=>3+(S.p.boons.act||0),maxCharge=()=>{const m=me();return m.sss.lv+(S.p.boons.chg||0)+(META.perks.chg||0)+(m.sss.form==='mercy'?1:0)},
-dmul=()=>[1.4,1,.8][S.diff],tg=()=>UU[S.p.tier-1],busy=()=>{const p=S.p;return!!(p&&(p.scene||p.battle||p.result||p.boon||p.evolve||p.run||p.cpick))};
+dmul=()=>[1.4,1,.8][S.diff],tg=()=>UU[S.p.tier-1],busy=()=>{const p=S.p;return!!(p&&(p.scene||p.battle||p.result||p.boon||p.evolve||p.run||p.cpick))},/* cycle 154: a season that turned while a result card was up (every errand for a lord ends on one) skipped every written scene that was due. A result card is read first and the scene follows it, as the older scenes always did */busyS=()=>{const p=S.p;return!!(p&&(p.scene||p.battle||p.boon||p.evolve||p.run||p.cpick))};
 function gain(k,base,train){const m=me(),d=Math.max(1,Math.round(base*dmul()*(train?(1+.5*(S.p.boons.train||0))*trainMul(k):1)));m.stats[k]+=d;return d}
 function become(c,kind,name){S.me=c.id;S.over=null;c.mhp=c.mhp||100;c.hp=c.mhp;c.fav=false;if(!c.sss)c.sss={kind:SSS[kind]?kind:'debt',name:String(name||(SSS[kind]||SSS.debt).name).slice(0,40),lv:1,uses:0,form:''};
  S.p={tier:1,acts:3,charge:0,sk:[],inv:[],eq:{w:null,a:null,t:null},party:[],boons:{},boonq:0,n:{wins:0,kills:0,spared:0,gates:0,quests:0},tower:0,home:0,stand:0,seen:{},queue:[],flags:{},gods:0,slain:0,shades:0,

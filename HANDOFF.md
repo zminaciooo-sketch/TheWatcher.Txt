@@ -710,3 +710,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code change. A two-year simulated fighting life (scratchpad `life153.js`, not in the repo) never held land: land comes only from `capture` in a siege or an own banner; `p.stand` does nothing past 4. Party size is `3+wayK('pcap')`, so the five-companion scenes need the Fellowship branch (t1 and t5). See the Journal, cycle 153.
 
+### Cycle 154 (D-36: a holding for service; scenes no longer skipped)
+
+- `cast.js` (end): `GRANT_AT` (8), `fiefRent(g)` (half of `landYield`; used by `realm.js` season rents for `lord===hero` land held of a faction), `grantLand(f)` (a spare non-town land if the faction has 3+, else an unclaimed adjacent region), `grantSay()` (line on the keep's oath text), `grantDue()`, `GRANT_SAY` (per leader cast id), `GEN.grant` (accept sets `r.o=f.id`, `r.lord=hero`, `S.p.grant={reg,fac,t}`; decline sets `S.p.grantNo`), `levyDue()`, `GEN.levy` (`S.p.levyT`, `S.p.levyNo`; two refusals clear the land).
+- `player.js`: `busyS()` = `busy()` without `p.result`. The written-scene `nextScene` wraps in `cast.js` and `towns.js` use it: a scene due at a season turn now queues behind a result card instead of being dropped. New wraps should use `busyS()`.
+- `ui.js`/`index.html`: `#toast.low` (foot of the screen) while a scene or result card is up.
+
