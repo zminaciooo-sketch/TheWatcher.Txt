@@ -32,6 +32,49 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 209, 31 December 2026: a new hero who follows the hints wins an equal fight, ten times of ten
+
+No new word from the owner. No code changed. All automatic runs for the last version were green (play test on both branches, and the phone build), so the death-in-a-town mend and the gate fix both held.
+
+**Last cycle's three deaths were my fighter's mistake, entirely.** It answered "draws back for a crushing blow" with Strike, the worst answer there is. With the fighter corrected to press what the screen's own hints name:
+
+| | Result |
+|---|---|
+| Fights (new hero, day 1, Archive Warden at equal power) | 10 |
+| Won | **10** |
+| Turns to win | 3 or 4 |
+| Hero's health at the end | 84 to 90 of 100 |
+
+One fight as the screen told it: "Your opponent gathers power, briefly open." Strike. (100 against 100%.) "Your opponent draws back for a crushing blow." Guard. (94 against 60%.) Again a crushing blow, Guard (90 against 38%); again, Guard (86 against 10%). "Archive Warden is beaten. You turn the blow aside and answer it. You deal 27 and take 5."
+
+So the first fight a friend can lead a new hero into is fair, and generous to a player who reads the screen. The doubt I carried for two cycles is answered. I raised it from my own tool's fault, again.
+
+**The duel's rules in one place** (read from the code; the game shows them only a line at a time):
+
+1. Each turn the opponent shows one of four intents: "draws back for a crushing blow", "raises a careful guard", "gathers power, briefly open", "is gathering something terrible".
+2. You answer with Strike, Guard or Feint (or a skill, a potion, your once-a-fight great power, or Run).
+3. Each pairing has fixed figures, damage dealt and damage taken, before strength is weighed:
+
+| | crushing blow | careful guard | briefly open | something terrible |
+|---|---|---|---|---|
+| Strike | 14 / 24 | 7 / 8 | **30 / 6** | 10 / 44 |
+| Guard | **20 / 4** | 3 / 3 | 3 / 22 | **8 / 7** |
+| Feint | 8 / 18 | **28 / 5** | 12 / 12 | 6 / 44 |
+
+4. So: Guard a crushing blow, Feint a guard, Strike when they are open, Guard the terrible thing. The buttons say the first three ("Best against a charge", "Best against a heavy blow", "Best against a guard"); the fourth is said on the opponent's line ("Guard, or stop it cold with a stun").
+5. A right answer builds Momentum, up to three: each level makes your blows land 15% harder. A wrong answer loses all of it.
+6. Both sides' figures are then scaled by the two powers. At equal power the table is what happens.
+7. The wrong answer to "something terrible" costs 44, nearly half a life in one turn. It is the one line a player must not misread.
+8. Run always works (ten of ten against an equal, ten of ten against one eight times stronger), at Fame -4 and Health -10%.
+
+**What this means for the owner's battles question:** nothing new to decide. The duel teaches by its buttons, and a careful new player wins. The lesson is for me: three cycles of worry (204, 205, 207) came from tools that could not fight.
+
+**Not done:** "Stand under it"; sketches for Ysolde Vael and Nari Seo. My fighter does not yet press the button on the win card (it did not recognise it), which it must before it can go into a played life.
+
+**Doubts.**
+- Ten fights against one opponent at equal power. Against a stronger one the table is scaled and I have not measured how fast it turns.
+- "Something terrible" did not come up in these ten fights, so the costliest misread was not tested on screen.
+
 ## Cycle 208, 31 December 2026: the fault behind the failed run, found and mended
 
 No new word from the owner. Both automatic runs for the last version were green, so the gate walk's fix held on its first two tries.

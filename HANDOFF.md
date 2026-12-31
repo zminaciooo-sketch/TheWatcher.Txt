@@ -923,3 +923,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `player.js` `die()`: clears `UI.sheets` after `S.p=null` (an open site page drew for a dead hero and threw `reading 'tier'` at `town.js` 170; the cycle-207 open fault). Smoke check added.
 
+### Cycle 209
+
+- No code. The duel's pairing table (`depth.js` `hit()`, `D[action][intent]` = dealt/taken) is written out in Journal cycle 209. A hint-following day-1 hero beat an equal Archive Warden 10 of 10 in 3-4 turns.
+
