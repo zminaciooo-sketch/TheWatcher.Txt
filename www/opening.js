@@ -74,3 +74,9 @@ function threadGate(){const p=S.p,m=me();if(!p||!m||p.flags.intro)return-1;const
   if(S.p.flags.ifood){e.insertAdjacentHTML('beforeend',`<button class="chip warn thread" data-a="introfood">Buy food at the market · they are waiting</button>`);return}
   const i=threadGate();if(i>=0){const g=S.p.gates[i],a=g.ask,w=a&&C(a.who);e.insertAdjacentHTML('beforeend',`<button class="chip ${st?'':'warn'} thread" data-a="first" data-x="${i}">${g.first?'The gate near home':'Gate at '+esc(S.regions[g.reg].n)}${w?' · '+esc(w.name.split(' ')[0])+' asked':''}</button>`)}};
  const t0=tip;tip=function(id){if(S&&S.p&&S.p.flags&&S.p.flags.intro)return;if(S&&S.p&&me()&&id!=='map'&&id!=='gate'&&(openStage()===0||id==='amb'&&!openShow('amb')||id==='company'&&!openShow('co')))return;t0(id)}}
+/* cycle 144: on the larder errand the village page is about the errand. A new player was shown "Recruit 4 Red Recruits" in gold as the first thing on the page,
+   with the coins meant for flour, and a button to raid their own village. Recruiting and raiding are back the moment the sack is bought. */
+siteRule(function siteErrand(sh,r){const p=S.p;if(!r||sh.t||!p||!p.flags.ifood||typeof r[1]!=='string')return r;const s=site(sh.id);if(!s||s.kind!=='village')return r;
+ let h=r[1].replace(/<h3>Volunteers[\s\S]*?(?=<h3)/,'').replace(/<button(?:(?!<\/button>)[\s\S])*?Raid the village(?:(?!<\/button>)[\s\S])*?<\/button>/,'');
+ const i=h.indexOf('<h3');r[1]=(i<0?h:h.slice(0,i))+`<p class="twn"><b>The errand.</b> You came for a sack of food and you are holding the coins for it. "Buy grain and salt pork", below, is what they are waiting for at home.</p>`+(i<0?'':h.slice(i));return r});
+

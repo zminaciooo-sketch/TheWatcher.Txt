@@ -658,3 +658,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `depth.js` `depthSeason`: +40 gold with `S.p.slip`; settles `S.p.crownLoan` (even chance).
 - `towns.js` `trLimit`: +4 days after the ruling `edda: stop`. `guide.js`: ambition `rulings` (crown).
 
+### Cycle 144 (the errand page)
+
+- `opening.js` (end): site rule `siteErrand`: while `S.p.flags.ifood` is set, a village's root page drops the Volunteers block and the raid button and shows an errand note above the first heading.
+- Scratch driver `life.js` plays from the title by taps; it cannot fence (ends duels with `dlFinish('win')`, gates with `svEnd('win')`) and stalls after day 5: needs a real chooser before it is useful.
+

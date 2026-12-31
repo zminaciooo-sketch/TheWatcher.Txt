@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 144, 31 December 2026: a new player's first days, by taps (one fix; the play fell short of the plan)
+
+Owner (D-38): "the best tutorials are show not tell, in our game it'll be the introduction: family life, small quests like training, trading for food and sparing with our dad."
+
+All automatic runs for the last version were green.
+
+**What I set out to do:** play one life from the title screen for two seasons by taps, list every unclear moment, fix the three worst.
+**What I did:** the introduction and the first five days, three times, in three worlds. My tap-driver cannot fence (duels and gates need a dragged finger), so I ended those by script, and after day 5 it got stuck pressing one button. One fix made, not three. The two-season play is still owed.
+
+**The worst moment found, fixed.** The introduction's errand: the foster father hands over coins and says "come back with a sack". The village page then opened with **"Recruit 4 Red Recruits"** as its first and only gold button, said nothing about the errand, and offered to raid the hero's own village. My driver, choosing the first offered thing as a new player might, spent the flour money on four soldiers in all three worlds, and walked into the first gate on day 1 with a company of five.
+Now, while the errand is on, the village page says: "**The errand.** You came for a sack of food and you are holding the coins for it. 'Buy grain and salt pork', below, is what they are waiting for at home." Recruiting and raiding are not offered until the sack is bought. Pictured and looked at; buying the sack goes on to the sparring card as before.
+
+**Other moments, not fixed.**
+1. "Work the fields" also completes the errand (any food gained does), though the father asked for a bought sack. Minor.
+2. The village page lists five people by name, age and trade below the fold with no word on who they are to a child of this village.
+3. The first card after the gate, "[You have awakened]", sends the hero "to town to be tested" in one sentence; the hero never travels. It reads as a jump.
+4. The duel's hint "Stand where the ring is bright" is good, but the status line said "Too far" at once, before the player has moved.
+
+**A finding I withdrew.** I first logged that "Recruit" does nothing with an empty purse. It does answer ("Each Red Recruit wants 12 gold"), in a brief message my driver did not read.
+
+**Pictures looked at: 5** (the plan said 12): the village page before the fix, the map with its first hint, the sparring ring, the mother's card, the fixed village page.
+
+**Doubts.**
+- A driver that presses the first button is not a new player. It found one true thing; a person would find others.
+- I have not seen days 6 to 56 at all this cycle.
+
 ## Cycle 143, 31 December 2026: what ruling asks (D-34, D-39: the Crown way)
 
 Owner: "make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background" and "If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct..."
