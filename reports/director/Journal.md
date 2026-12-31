@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 218, 31 December 2026: every control tapped by position; the storm of a last hold staged
+
+No new word from the owner. All automatic runs for the last version were green. The other worker finished its third cold life (68 days, a fighting life) with four more findings.
+
+**The sweep.** After last cycle's fault I tested every control the way a finger does: take its centre on the screen and ask the browser what lies there. Twelve screens, both phone orientations. Result: no second fault of the chip kind. Every control in view on the top layer is what a tap lands on. One small thing found and mended: a passing notice ("toast") swallowed taps on whatever lay under it for the seconds it showed; taps now pass through it. The play test now repeats the sweep on the map and a town page on every run.
+
+**The storm of a last hold, staged by taps at last.** My staging last cycle failed because I had placed the hero beside the town instead of at its gate; the game was right. Done properly, it showed a real fault: a hero with no banner who stormed a banner's last hold was given a company banner of their own ("Im Company", title "Banner Lord") though the place was not taken. Now:
+
+> **The Hollow Court asks for terms.** With your ladders on the wall of Salt Market, the Hollow Court sends out a chest. It is their last hold, and they would sooner pay than lose it. You take the gold and draw off. Their chest +150 gold.
+
+A sworn hero gets the other wording ("The gold is taken and a truce is sworn for a year"). In both cases the siege is lifted, the hero stands outside, the banner keeps its land.
+
+**The third life's findings.**
+
+| Finding | Now |
+|---|---|
+| A map tip ("Choose an ambition from the chip...") lay across the ring during a fight, twice | No tip is raised during a fight; one already showing is put away. Picture looked at: clean ring |
+| Buying the talking sword gave chainmail | It gives a weapon named "The Pawnshop Sword" |
+| "None of your 0 went down" for a hero alone | "You stood alone." |
+| Yield and powers hard to find on the ring | Already answered by cycle 214; it played the version before. Seen again: "You 88 · Garrick 1104", Yield beside Pause |
+| First gate: 377 killed, 2 gold | Noted. I am not changing gate pay on one life played by a script |
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, with the new sweep check.
+
+**Doubts.**
+- The sweep did not reach the market, the company page, or the field battle's plan and running controls. Those are owed.
+- On an upright phone the tip banner lies over the Wait and speed buttons until "Got it" is pressed. That is by design, but it is in the way; I left it.
+- The sweep tests the centre of each control. A control half covered would pass.
+- No card yet tells a sworn hero when their OWN banner yields land or buys peace; only the news strip says it.
+
 ## Cycle 217, 31 December 2026: the other worker played two lives; one real fault found
 
 No new word from the owner. All automatic runs for the last version were green.

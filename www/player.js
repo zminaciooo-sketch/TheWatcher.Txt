@@ -55,7 +55,7 @@ function fx(o,w){const m=me(),p=S.p,n=[],T=p.tier-1;if(!o)return'';if(o.spawn){w
  if(o.karma){m.karma=clamp(m.karma+o.karma,-200,200);n.push(`Karma ${o.karma>0?'+':''}${o.karma}`)}
  if(o.threat)S.threat=clamp(S.threat+o.threat,0,99);if(o.emo)emo(m,o.emo);if(o.flag)p.flags[o.flag]=1;if(o.charge){p.charge+=o.charge;n.push('SSS charges +'+o.charge)}
  if(o.tower){p.tower+=o.tower;n.push(`Tower floor ${p.tower}`)}
- if(o.item!==undefined&&o.item!==null){const it=addItem(typeof o.item==='string'&&USE[o.item]?mkUse(o.item):mkItem(clamp(T+(+o.item||0),0,5)));n.push('Gained '+it.n)}
+ if(o.item!==undefined&&o.item!==null){const it=addItem(typeof o.item==='string'&&USE[o.item]?mkUse(o.item):Object.assign(mkItem(clamp(T+(+o.item||0),0,5),o.slot),o.iname?{n:o.iname,b:o.ibase}:{}));n.push('Gained '+it.n)}
  if(o.skill)n.push('Learned '+learn(SK[o.skill]?o.skill:randSkill()));
  if(o.war){const f=F(m.fac),e=pick(liveFacs().filter(x=>x!==f));if(f&&e)war(f,e)}
  if(o.exile&&m.fac){const f=F(m.fac);if(f.leader===m.id&&w){f.leader=w.id;w.fac=f.id}m.fac=null;p.stand=0;n.push('You are cast out')}
