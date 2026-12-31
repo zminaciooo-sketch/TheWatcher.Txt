@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 188, 31 December 2026: the real cause of the lost scenes; Kael Dokgo's nine stakes; two scenes that are now read
+
+No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
+
+**The lost scenes: the cause, found properly.** Last cycle I said a chance scene "took the place" of Dorian Graves's and made it come back afterwards. Reading further: there is exactly one place the game picks a chance scene, the turn of a season, and it never looked whether a scene was already waiting. Serving takes five days; when a season turned inside those five days, the errand's scene was overwritten before the player saw it. And my cycle-187 fix would have brought it back a whole season late, since that is the only moment it is asked.
+
+**Fixed at the cause.** The season's turn now leaves a waiting scene alone. This covers every scene set during a several-day action, not only errands (last cycle's doubt). Staged by taps under two banners with a season turning mid-errand: the errand's scene was still there both times. Checked in the play test.
+
+**Kael Dokgo: "Nine stakes"** (Circle), looked at on screen:
+> "The stakes Kael Dokgo has you drive are not a boundary. There are nine, in a ring, each capped in lead and scratched with a name you cannot read. The last field you staked for him is a mile back: a pit of glass now, and the birds go round it."
+
+Answers: ask what opens when the ninth goes in (Wit 58%); drive it and walk away fast; pocket it. Asked well: "'A gate,' he says, as another man would say 'a well'. 'They do not come where they like. They come where they are asked.'"
+
+**Used the same cycle.** Nari Seo's quest is to read "the nine names" aloud in the Salt Market. A hero who understood the stakes can tell her: "Kael Dokgo is doing it again. Nine stakes in a ring." She says: "It is not history I am going to read out. It is a warning, and it has his name at the bottom." Kael's own quest (the circle drawn in spilled wine) gains: "You have driven his stakes. You know the circle in the wine is not a figure of speech."
+
+**Two scenes nothing read, now read.**
+- Dorian Graves, "One question": a hero who made him hear that the net-mender told the truth gets a new answer in his quest (the warrant for his sister, a year unridden, "Tell me why"): "Because you want to know whether she knows who barred the doors." He says: "Then I will ride, and I will ask. It is the one question I have never put to anyone."
+- Thessaly Cheon, "The other bidder": her quest (four names on a list, "I would like someone to tell me not to") now remembers what the hero did with her last list. If the name was left off: "You left a name off a list of mine once. I noticed. I did nothing. I have wondered since what that was."
+
+**Stat-checked answers were pressed on screen at last:** "'She was not.' Make him hear it · Charm 61%" and "Ask what opens when the ninth stake goes in · Wit 58%". By my staging script, not in a free life.
+
+Twelve of fifteen errands end on a choice; all twelve are now used later.
+
+**Doubts.**
+- In the picture the third answer ("Pocket the ninth stake") is cut by the bottom of the screen; the card scrolls, but three answers under a long text do not fit at once.
+- My script read the page behind the card, so the results of the two pressed answers are from the code, not from the screen.
+- Still no life sworn to the Red Banner or the Hollow Court.
+- "Nine names" on the stakes ties Kael to the nine who opened the first gate. Nothing written says the nine are the same; I have implied it. If the owner's story says otherwise, this line changes.
+
 ## Cycle 187, 31 December 2026: the ring from both ends; and why scenes went missing in play
 
 No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39 ("the world is connected"). Nothing changes pace.

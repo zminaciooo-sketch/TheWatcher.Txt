@@ -839,3 +839,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_THIRD` (crown row 2, Garrick; sets `garrickRode`), `ERRAND_TABLES=[ERRAND_SCENE,ERRAND_MORE,ERRAND_THIRD]`; scene object's `more` is the table index (0, 1, 2); `errFlag(q)`; `p.errQ` holds an errand scene until answered and a `nextScene` wrap re-offers it if another scene displaced it. `GEN.castq`: Corvin answer when `garrickRode`; Garrick sentence when `corvinRing`.
 
+### Cycle 188
+
+- `cast.js`: the `nextScene` wrap returns at once if a playable scene is already waiting (the season's turn is its only caller and used to overwrite it). `ERRAND_THIRD.circle` (row 2, Kael; sets `kaelBait`). Flags `dorianDoor`, `thessalyList` (1 named, 2 left off, 3 book slipped) set by the cycle-164 scenes. `GEN.castq` reads all four.
+
