@@ -791,3 +791,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `town.js` `workStrip(s)`: shown on a town page while gold < 200. `player.js` `actTitle(a,t)`: result title per day action.
 
+### Cycle 174
+
+- `ERRANDS` rows are now `[cast id, full text, short repeat line]`; `errandOf` returns `[c,text,short,key]`; `p.errTold[key]` set in `serve`. Job result cards carry the job's name. Grant card shortened.
+

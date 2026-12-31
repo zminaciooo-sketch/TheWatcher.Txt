@@ -32,6 +32,40 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 174, 31 December 2026: an errand is told once; a job taken in play at last
+
+No new word from the owner. All automatic runs for the last version were green. Nothing here changes the pace: gold, days and standing are as they were.
+
+**An errand is told in full once.** After that the same person's errand comes as one short line that knows it is a repeat. Fifteen lines written, one for each named person. Read from the screen, serving five times under two banners:
+- First: "Tamsin Oake, the king's physician, wants a packet fetched from a herb-wife three valleys off..." Fourth: "Another packet for Tamsin Oake. You know the road now, and which inns not to stop at."
+- "Garrick Hale has found another duel he would rather not win. You hold the coat. It is getting to know you."
+- "The knitting bag again for Grandmother Ottilie, across the Row and back. You have learned not to guess its weight aloud."
+- "Kael Dokgo wants another field staked, further out than the last. The last one, you notice on the way, is not there any more."
+
+**A job, taken in play.** A third played life: jobs before oaths, to day 49. First time any played hero has used the job board.
+- The town page already says, to a newcomer: "New here? The job board pays, and its first posting suits you." I had not known that line existed. With the strip under it, the work is now hard to miss.
+- The board read well in context: "Argue a case before the magistrate · Wit 95% · Simple. Pays 55 gold and 10 food; fail and you are hurt". Pictured.
+- Six jobs taken, three done: 55, 55 and 94 gold. Three failed at 39% (health -10% to -18% each). 204 gold in 36 days.
+- **A board holds three jobs a season and then says "bare until next season".** The hero emptied two towns' boards.
+- **Fault, fixed:** the result cards said "Quest complete" and "Quest failed" and not which job. They now carry the job's name: "Argue a case before the magistrate", or "Failed: Hunt the thing that sings near Plum Ridge".
+
+**The comparison this gives, for your question on pace.**
+
+| Road | Gold a day | Risk | Limit |
+|---|---|---|---|
+| Serve a banner | 10 | none | none |
+| Job board | about 6 | hurt on a failure | three a season in each town |
+| Pit | up to 40 a fight | carried out on a loss | none |
+
+Serving pays most, risks nothing, never runs out, and also gives land. The job board, which has risk and a limit, pays less. That is upside down.
+
+**The grant card** was 425 characters and its second answer fell below the screen. Cut to 336, keeping "I should like, once, to give it to someone for staying." Pictured: both answers now show.
+
+**Doubts.**
+- The short errand lines are one per person. By the seventh service the same short line returns. Better than the same long one; still a repeat.
+- A short line never plays the first time an errand has its scene with a choice, by design; I checked that in the play test, not by taps.
+- The table's "gold a day" for jobs comes from one life with three failures at 39%. A hero who only takes the 95% job earns less but is never hurt.
+
 ## Cycle 173, 31 December 2026: the sensible player holds land on day 58 by pressing one button
 
 No new word from the owner. All automatic runs for the last version were green.
