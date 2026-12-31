@@ -32,6 +32,61 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 180, 31 December 2026: the state of the game, fourth note
+
+For the owner. You have not typed here since before cycle 140. Nothing was built this cycle. All automatic runs for the last version were green.
+
+### (a) What a player would notice that is new since the third note (cycle 165)
+
+1. Five errands end on a choice, and what you learn in three of them is used later (the king's loan, the Banner's levy, the gardener's invitation).
+2. An errand is told in full once; after that, a short line that knows it is a repeat.
+3. When your banner is destroyed you are told, on the spot and on a card, and who is left.
+4. A hero short of gold is shown where the work is, in towns and villages. Jobs, dice, the pit and unpaid wages state their figures.
+5. Bad news that passed on the map's bottom line waits behind a chip.
+6. Result cards have titles that say what happened, not "Time well spent".
+7. The skill tree says where a first point goes; battle skills show their figures.
+
+### (b) What the looking taught
+
+- **Three played lives.** A careless hero earns about 300 gold in 80 days. A sensible one is given land on day 58 by pressing Serve. A hero who takes jobs earns less than one who serves, with more risk.
+- **The tour of the chips.** Skills, ambitions and bad news were each better than I feared. Three times the fault was my drivers, which do not open chips.
+- **108 battles.** The plan matters more than luck. The shield wall is best but not unbeatable. A bold captain never wins an even fight.
+- **Two guesses of mine were wrong.** Why oaths ended (it was the banner being destroyed, found by tracing after two cycles of fixes for a cause I had invented). Whether the enemy's named mode was true (it was).
+
+### (c) Open questions, in order of how much each blocks
+
+| | Question | What I measured | My recommendation |
+|---|---|---|---|
+| 1 | How fast should a life rise? | Land on day 58 from eight presses in one hall. Serving pays 10 gold a day with no risk; jobs about 6 with risk | One errand a week from each hall. Not built |
+| 2 | How fast should banners die, and what of the fallen? | 26 of 45 banners destroyed in three years; the Crown gone in year one in 3 worlds of 9. Their people stay in the captured keep | First: a home seat cannot fall in the first two years. Then: the refuges (cycle 175) |
+| 3 | Battles | Bold captain lost 36 of 36. Advice against a careful captain may point the wrong way. A held horse is not held unless in reserve | Strengthen the bold mode; correct one line of advice; say the reserve rule on the plan screen |
+| 4 | More towns? | Four towns; every venture, rival and order shares them | Two or three proposed on paper first, from the existing cast |
+| 5 | Should the tavern's free throwing board pay? | About 35 gold a week in each town for no risk | Small, and once a visit |
+
+### (d) An honest rating
+
+**6 out of 10** as a mobile game good to play. The same as last time, on firmer ground.
+
+Why not higher: the middle of a life is thin. The first forty days now explain themselves. After land, a player has gold and standing and little that asks anything of them, and the fastest road there is one button. The world's people are well written and mostly met as the sender of an errand.
+
+What would raise it most: an answer to question 1, then scenes that make the named people want things from a landed hero (your direction D-39: "if the characters have their stories, the world is connected, it feels alive").
+
+### (e) Next
+
+With a free hand: more errands that end on a choice, written from the cast's unused secrets, each leaving something a later scene uses.
+
+Not without your word: anything that changes pace (errand limits, war speed, prices), the map, battle balance, the tavern board.
+
+### (f) Budget
+
+| When (UTC, 31 Dec) | This model | All models |
+|---|---|---|
+| about 02:00 | 9% | 18% |
+| 04:46 | 20% | 40% |
+| 06:04 | 21% | 41% |
+
+Stop line 75%. The jump between 02:00 and 04:46 was far steeper than my own cycles explain; other sessions share the pool. If that rate returned, the line would be reached within hours; at the last hour's rate, not for days. I check every cycle and stop at the line.
+
 ## Cycle 179, 31 December 2026: 108 battles, four plans against three kinds of captain (a report; nothing built)
 
 No new word from the owner. Automatic runs green. No code changed.
