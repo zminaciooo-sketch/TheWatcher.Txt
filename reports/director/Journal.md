@@ -32,6 +32,44 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 213, 31 December 2026: the owner answers; the first approved change is built
+
+**The owner wrote, twice.** First: "So how are we doing?" and then asked me to put the older questions again. Then:
+
+> "So I accept all your recommendations to these proposals and the ones in the message before. With a caviat that factions, should also last longer in general. If someone loses a war, they can be sued for territory or money, one war shouldn't mean destruction. I give the extra directive that o ne you've tested the towns and are happy with that, you should expand on that without asking for permission"
+
+Recorded as D-40 (the recommendations, approved), D-41 (factions last longer; a lost war ends in terms of land or money, not destruction) and D-42 (the towns: once tested and I am satisfied, expand without asking).
+
+**Built this cycle: the first one, a quest opening at the next meeting.** Until now a person heard what the hero had learned only at a season's turn, and only if the hero was beside them then. Now, once the hero is known and trusted enough, the person's page says "She will hear it now." with a button, "Tell her now · What you learned, said to her face". Pressing it opens their quest at once. From afar the page says "He will hear it the next time you meet."
+
+Staged by taps, three cases, each read on screen:
+
+| Case | What the page said | Pressed | What followed |
+|---|---|---|---|
+| In a hall (Liora Yoon) | "You have something to tell her. She will hear it now." | "Tell her now" | Her quest, with the earned first answer: "Healed or convinced, he will breathe. Ask the carter which he would rather have" and its result. |
+| On the road (Dorian Graves, from "Speak with Dorian") | "He will hear it now." | "Tell him now" | His quest, earned first answer: "Because you want to know whether she knows who barred the doors". |
+| From afar | "He will hear it the next time you meet." and the ride button | no button offered | nothing, as it should |
+
+One picture looked at (Liora Yoon's page: the line, the button under it, nothing cut off). The old season's-turn rule still runs beside this; I did not touch it.
+
+**The played life I had planned** ran to day 50 under the Crown before your answer arrived. The stand-in fighter won five pit fights out of five. The hero found the door-marks behind the ford on day 42 and was riding to Rurik Drake when time ran out. It no longer matters for the question it was meant to settle.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed after the last change, with a new check for this button (not before trust, not from afar, present beside them, opens the quest).
+
+**What I will build next, in this order:**
+1. "Yield" on the ring and the two powers under the bars.
+2. One errand a week from each hall.
+3. Wars that end in terms (D-41), then home seats safe for two years, then the refuges.
+4. A failed errand check returns once, a year later.
+5. The three battle mends.
+6. The tavern's free board, small and once a visit.
+7. Two or three towns on paper, then built, tested, and expanded (D-42).
+
+**Doubts.**
+- "The ones in the message before" I read as the two newer proposals (this one and "Yield" on the ring). That message also listed six liberties I took with your stories "to confirm or strike". I have not taken your answer as confirming those; they stay as written until you say.
+- The button costs no action for the day. Talking does. That felt right for something earned, but it is my choice.
+- D-41 is the largest of these by far: it changes how wars end across the whole world. I will measure how long banners last now, build terms, and measure again before saying it is done.
+
 ## Cycle 212, 31 December 2026: second scenes for Ysolde Vael and Nari Seo
 
 No new word from the owner. Both automatic runs for the last version were green.

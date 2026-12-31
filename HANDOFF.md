@@ -939,3 +939,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `www/cast.js`: `ERRAND_FIFTH` gains crown row 0 (Ysolde Vael, "The last night", flag `ysoldeCount`) and circle row 1 (Nari Seo, "Not a report", flag `nariReport`); each adds a first answer in that person's quest (`GEN.castq`, block "cycle 212"); `QUEST_READS` and `TELL_ANS` updated. Smoke check `s2` covers both. Cache `ww-223`.
 
+### Cycle 213
+
+- Owner's answers recorded: D-40 (all open recommendations approved), D-41 (a lost war ends in terms, not destruction), D-42 (towns may be expanded once tested).
+- `www/cast.js`: `tellLine(c)` now offers `Tell them now` (`data-a="soc" data-x="tell:<id>"`) when the person is known, trusts the hero (45) and is near; `tellNow(id)` opens `castq` at once. `castAsk()` unchanged. Smoke check `tn`. Cache `ww-224`.
+
