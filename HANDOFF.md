@@ -93,6 +93,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Mend the bold and careful captains? Bold wins 3 of 30 even fights at large size, careful 25 of 30. Proposed: bold charges only from close; careful waits less long. (228)
 - The drawn plan screen on a wide phone is a narrow upright strip: turn the field on its side for wide screens, or show only the near half while placing? (229)
 - The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
+- DT3-07: the field battle is about three times as dense in sound as a gate and 6.7 LU louder, without clipping (Dot's recording in `tools/sound-production/mix-review/`). Whether it is too much needs the owner's ears on a phone. (234)
 - DT9-01: a 202-soldier drawn battle had frame stalls of up to 167 ms in Dot's headless browser. Needs the owner's phone to say whether it matters. (233)
 - Further gameplay depth of any kind waits for the owner's word (D-44).
 
@@ -108,10 +109,9 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - A scripted hall errand at both orientations with real taps (the hero must be sworn first). (231)
 
 **Dot's**
-- D-T5 to D-T9 are done and answered (cycle 233). No new tasks set yet.
+- D-T5 to D-T9 are done and answered (cycle 233). New: D-T10 and D-T11 (see cycle 234 at the end of this file).
+- Draw `scene/town-sacked.jpg` (slot registered in ART.md, cycle 234).
 - DT3-01 title crop, DT3-04 small skill-tree icons, DT3-07 dense battle sound: pictures, icons and ears.
-- DT3-03 nine procedural faces in exact mode.
-- DT5-02: a sacked market town still shows its lively banner; a reusable 'sacked town' picture slot if Dot wants to draw one (say so and the director registers it). (233)
 
 **Closed since cycle 200, for the record:** telling at the next meeting, Yield and powers, one errand a week, wars end in terms, seven towns, small tavern purse, second chance, battle advice and reserve line, drawn combat default (D-47), joining band named, name taps on the map, squashed upright battlefield, squad names, upright gate size, edge arrows under the hint line; home seats and refuges closed unbuilt.
 
@@ -1291,4 +1291,17 @@ Merged Dot's six report commits (HANDOFF only). Findings and what was done:
 - Smoke check `dw` for the wording; `pk` updated to the new terms wording. Cache `ww-244`.
 - Dot's D-T8 single fights: following the advice lost against bold and careful, won against slippery. Consistent with the director's 10-a-cell sample only for careful; against bold my sample had the player win 27 of 30. Dot's fight had an enemy hero of equal power; mine had none. The owner's open question on captains stands, now with this evidence that an enemy hero changes it.
 - Merged Dot's b37141a while closing this cycle: a recomposed title picture in the same slot (DT3-01, closed by Dot), and two notes: DT3-03 (the nine people with `sex:'n'` have no exact drawn stack; Dot asks for a director-side decision on a neutral v2 pack) and DT3-04 (tree icons are a UI scale matter, not art). Both added to the director's list for cycle 234. Cache `ww-245`.
+
+### Cycle 234
+
+Merged Dot's 2abb4c8 (sound-mix recording, report only).
+
+- **DT3-03 MENDED, no new art.** `www/parts.js` `partFace`: a person with `sex:'n'` used only the older, incomplete layer set and fell back to the plain procedural face (all nine of them, in every world). They are now drawn from one of the two v2 sets, fixed per person by their seed, trying the other set if the first cannot show their look. This picks drawing plates only: names, pronouns and writing are untouched. Seen: eight of the nine in one world, before (flat procedural faces) and after (illustrated like everyone else). Smoke check `np` (old code: nine missing; new: none). Dot: no neutral pack is needed unless you see one of them looking wrong; say which.
+- **DT5-02 slot registered:** `www/art/scene/town-sacked.jpg`, 1200 x 450, one picture for all market towns after a raid; ART.md has the row and prompt. `town.js` uses it when it exists (`scenePicture('town-sacked')`), else the town banner as now. Dot: add it to the manifest when drawn, as with other scenes.
+- **DT3-04 (tree icons):** agreed it is UI scale, not art. Not taken this cycle; on the director's list.
+- **A real year after a failed errand, by the game's own clock** (scratch `y234.js`: sworn to the Red Banner, served every week, one forced failure, `campStep` in quarter-days): failed "What fell out of the boot" on day 5 (season 4); it did not come back at any season's turn; it returned on day 131 (season 8, the first week Corvin's turn came round after four seasons), opening "A year has gone round...". DT6-01 holds mended.
+- **New tasks for Dot (D-46):**
+  - **D-T10.** Replay D-T6 on this build: fail one stat-checked errand, play on normally for a year, and report the day it returns and whether it reads right.
+  - **D-T11.** An hour of ordinary life with the screen UPRIGHT (360x800): opening, a town, a gate, a duel, a field battle through the plan screen. All earlier cold play was on its side, and the one real fault of today (cycle 230) was upright only. The Android build is landscape-only today, so this is a browser check; report it as such.
+- Cache `ww-246`.
 

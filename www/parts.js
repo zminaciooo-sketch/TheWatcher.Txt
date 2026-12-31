@@ -85,7 +85,8 @@ function partFace(c){if(!META.set.ill||!ART.list||!c||!c.look||c.cal)return null
   part={eyes:partIris(L.eyeL||L.eye,L.glow),eyesR:partIris(L.eyeR||L.eyeL||L.eye,L.glow),fit:oc,head:oc,acc:oc,lips:okHex(L.lips)?L.lips:mix(L.skin,'#b0455a',.45)},
   lid=mix('#ffffff',L.skin,clamp((.75-pLum(pRgb(L.skin)))*.9,0,.45));   // whites and lids sit in the shade of darker skin
  // v2 sets use separate anatomical plates. Never mix v1 and v2; if a v2 set cannot represent the look, try the old whole set.
- let pack=(c.sex==='m'||c.sex==='f')?`v2/${c.sex}/`:'',use=pack?partChoose(want,seed,pack):null;
+ /* DT3-03: people who are neither (sex 'n': Quill, Sable, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) had only the older set, which is incomplete. They are now drawn from one of the two newer sets, fixed per person by their seed, trying the other if the first cannot show their look. This chooses drawing plates only; nothing about the person changes */
+ let pack=(c.sex==='m'||c.sex==='f')?`v2/${c.sex}/`:`v2/${(Math.abs(Math.floor(+seed||0))%2)?'f':'m'}/`,use=partChoose(want,seed,pack);if(!use&&c.sex!=='m'&&c.sex!=='f'){pack=pack==='v2/f/'?'v2/m/':'v2/f/';use=partChoose(want,seed,pack)}
  if(!use){pack='';use=partChoose(want,seed,pack)}if(!use)return null;
  const sig=pack+use.map(u=>u.join(':')).join('|')+[hc,L.skin,part.eyes,part.eyesR,oc,part.lips,fc,seed,L.glow?'g':'',want.face,want.eyes,want.brow,c.alive===false?'x':''].join(),hit=PART.cache.get(sig);if(hit)return hit;
  /* every picture must be in memory before the stack can be made; until then the drawn portrait shows, and the screen redraws when they arrive */

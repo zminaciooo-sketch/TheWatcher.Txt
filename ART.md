@@ -26,6 +26,7 @@ Shown as the banner at the top of each menu. Keep the focus in the middle third;
 | `castle.jpg` | Castle courtyard | a grey stone keep on a rise, gatehouse and towers, soldiers on the wall walk |
 | `village.jpg` | Village green | a thatched farming village, a well, chickens, wary villagers, fields behind |
 | `tavern.jpg` | Tavern | a crowded tavern interior by firelight, mercenaries at long tables, dice and tankards |
+| `town-sacked.jpg` | A market town after a raid (registered cycle 234 for DT5-02; one picture for all three market towns; until it exists the town banner shows) | a small unwalled market town the morning after a raid: shuttered stalls, a barred inn door, an emptied street, an overturned cart; aftermath, no bodies, no banner or insignia |
 | `market.jpg` | Market | a busy market square, stalls of grain, weapons and cloth under awnings |
 | `arena.jpg` | Arena and training yard | a sand fighting pit ringed by a wooden stand full of spectators |
 | `temple.jpg` | Temple | a quiet stone temple interior, candles, a healer tending a wounded soldier |

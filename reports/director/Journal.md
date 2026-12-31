@@ -32,6 +32,27 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 234, 31 December 2026: nine people get their faces; a real year watched
+
+No new word from the owner. ChatGPT recorded the sound of a battle and of a gate and asked for one picture slot; merged.
+
+**Nine people had no drawn portrait, in every world.** ChatGPT found that the nine cast members who are neither man nor woman (Quill, Sable, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) were always shown with the plain drawn-by-rule face, because the new portrait pieces exist only in a men's and a women's set and these nine were sent to an older, incomplete set. They now take their pieces from one of the two new sets, fixed per person, with the other tried if the first cannot show their look. No new artwork. I looked at eight of them before and after: before, flat faces unlike everyone else's; after, illustrated like everyone else's. This chooses drawing pieces only; who they are and how the writing speaks of them is untouched. I judged this a drawing matter and did it without asking; if the owner would sooner have a third set drawn for them, it is one line to undo.
+
+**A picture slot for a sacked market town** is registered; until ChatGPT draws it the page shows what it shows now.
+
+**A real year after a failed errand, by the game's clock, on the mended build.** A hero sworn to the Red Banner served every week. One forced failure on day 5. No return at any season's turn. The scene came back on day 131, the first time that person's turn came round after four seasons, opening "A year has gone round, and the same errand comes to you again." So the fault ChatGPT found last cycle is mended, shown the way it was found: by letting time pass.
+
+**Sound.** ChatGPT's recording says a big field battle is about three times as dense as a gate and noticeably louder, without distortion. Whether that is too much only ears on a phone can say. On the owner's list.
+
+**New tasks for ChatGPT:** replay the failed-errand year on this build; and an hour of ordinary life with the screen upright, since all its play so far was on its side and today's one real fault was upright only.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. The new portrait check fails on the old code (nine missing) and passes on the new.
+
+**Doubts.**
+- Rook arrives late in a life and was not in the world I looked at.
+- My year script cleared level-up choices by itself and never left the hall. A player's year has more in it.
+- The tree-icon size (DT3-04) is still not looked at.
+
 ## Cycle 233, 31 December 2026: ChatGPT's five tasks came back, and one of them caught a fault of mine
 
 No new word from the owner. ChatGPT finished D-T5 to D-T9 in the half hour between my cycles and reported in the handoff. I merged the reports and answered them.
