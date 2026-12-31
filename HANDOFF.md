@@ -617,3 +617,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `cast-minor.js`: `orla` (Orla Kett). `cast.js` (end): `sergOn()`, `sergDue()`, `GEN.serg` (at 20 soldiers), `GEN.sergpay` (payday within 2 days and purse short), `GEN.sergask` (karma under -30); `nextScene` wrapped. State: `S.p.serg`, `sergT`, `sergAsked`, `sergGone`, `sergPayT`, `sergK`, `S.p.payGrace` ('vets'|'truth', read once in `troops.js` `coDay` on payday). `coDay`: desertion chance .25 with her, .5 without.
 - `towns.js`: `thWatcher(site)`, `thIntro(site)`, site action `thtest` (`S.p.thTry` = season of a failed try).
 
+### Cycle 139 (D-35/D-39: enemy kinds measured)
+
+- `town.js`: `FOE_CAST` {cast id: [kind, line]} overrides `foeKind` for those people and adds their line to `foeLine`. In `fieldBattle`: one-man leader `mhp x2.5`, `atk x1.7`, his troops x0.7; unseen schemer also removes a fifth of my largest squad from the line (not lost); the battle's `sub` names the effect.
+- Fair test script: scratchpad `fair.js <enemy size> <runs>` (reshapes one leader into each kind at equal power).
+- Noted for Orla Kett's roll of the dead: `fieldBattle`'s `done(r)` has `coLosses(r.A.lost, ...)` returning `[dead, wounded]`.
+

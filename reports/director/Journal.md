@@ -32,6 +32,54 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 139, 31 December 2026: each kind of great enemy, measured (D-35, D-39)
+
+Owner: "last rank enemies should have diversity, some will be really strong commanders, some will be expert as subterfuge and will nerf you or your army, some will be all men armies, some will be balanced (once again add factions, characters and map size if need be)".
+
+All automatic runs for the last version were green.
+
+**The debt from cycle 131:** I had built the four kinds and never shown that a player would feel them.
+
+**The fair test.** One hero, one army of mine (60 soldiers), one enemy army (35 and 14), and ONE enemy leader reshaped into each kind at equal power. Ten battles each, played by the machine.
+
+First reading, before changes:
+| Led by | I won | Length | My losses | Their losses | Leader's kills |
+|---|---|---|---|---|---|
+| Balanced | 1 in 10 | 70 s | 74% | 53% | 13 |
+| Commander | 0 | 49 s | 69% | 30% | 13 |
+| Schemer, unseen | 0 | 33 s | 53% | 12% | 8 |
+| Schemer, seen through | 5 in 10 | 59 s | 57% | 61% | 9 |
+| One-man army (old) | 2 kills more than balanced in an earlier run | | | | |
+The commander and the schemer were felt. **The one-man army was not**: his only difference was a rule that barely moved his kills (14 against 16).
+
+**Changed.**
+- **One-man army:** he brings a third fewer soldiers, and is himself two and a half times as hard to kill and hits 1.7 times as hard. (A first try at two fifths fewer soldiers made him lose every battle; a second at three times the health left him untouched with 40 kills. This is the third.)
+- **Schemer, a second trick:** unseen, a fifth of your largest squad "are not in the line this morning". They are not lost, only absent.
+- **The battle banner names it:** "A commander: their line is slow to break", "A schemer: your company is shaken, and 8 are not in the line", "A schemer, seen through", "A one-man army: the leader is the fight".
+
+After, in a harder world (the balanced case there is already lost):
+| Led by | Length | My losses | Their losses | Leader's kills | Leader's health at the end |
+|---|---|---|---|---|---|
+| Balanced | 43 s | 70% | 16% | 22 | 54% |
+| Commander | 38 s | 67% | 8% | 19 | 65% |
+| Schemer, unseen | 31 s | 50% | 6% | 12 | 80% |
+| Schemer, seen through | 47 s | 70% | 24% | 22 | 40% |
+| One-man army | 38 s | 75% | 16% | 37 | 82% |
+Read: a commander's army loses half as many. An unseen schemer breaks my side a quarter sooner. Seen through, he is a balanced captain. The one-man leader does two thirds more of the killing with a third fewer soldiers.
+
+**The people of the stories fight as who they are (D-39).** Sixteen of the cast now have a kind set by their story, not by a sum of stats, and a line of their own on the encounter card:
+- Kael Dokgo, one-man army: "has burned a line of pikes without raising his voice. The Circle sends soldiers with him so that someone can carry back the report."
+- Ysolde Vael, commander: "has drilled the Halvern foot since she was sixteen. They do not break while she is watching, and she is always watching."
+- Cassian Voss, schemer: "has never fought a fair battle and does not intend to start. Look to your water, and your sergeants."
+- Also Veyra, Garrick, Jaeho, Lucan, Bastien, Dorian (one-man); Rurik, Matthias, Aldric (commanders); Seol Jin, Ravenna, Brannagh, Odile (schemers).
+
+**Doubts.**
+- The two tables are from different worlds (a new world each run), so "before" and "after" are not a like-for-like pair. Within a table the rows are fair.
+- My "coin-flip" was not one: between 30 and 40 enemy soldiers the result swings from always winning to always losing. Battles tip hard once one side starts to break. That steepness is itself worth a cycle.
+- No pictures this cycle: the encounter card line and the battle banner were checked as text by the play test, not looked at.
+- Ten battles a row is few. The "5 in 10" against a seen schemer, beside "1 in 10" against a balanced captain, is noise I cannot explain away.
+- Still no new factions or map (the owner allowed them "if need be").
+
 ## Cycle 138, 30 December 2026: a sergeant for the company; let into the Court by a person (D-34, D-39)
 
 Owner: "add characters if need be, more story, more background" and "who is he? ... if the characters have their stories, the world is connected, it feels alive."
@@ -56,7 +104,7 @@ All automatic runs for the last version were green.
 - She speaks at three moments. The roll of the dead after a costly battle, which is the scene her story most calls for, is not built: I did not find a clean place where a battle's losses are kept.
 - She does not march or fight. She is a voice and a number, not a unit on the field.
 - If she is not alive in a world (she can die like anyone), Command falls back to the plain lines, with no other sergeant to take her place.
-- Her first scene and the karma scene were not pictured. The picture of the Court introduction was taken and not looked at.
+- Her first scene and the karma scene were not pictured. (The Court introduction picture was looked at after this entry was written and reads well: Dahlia Han, 33%, the 120-gold seat below.)
 
 ## Cycle 137, 30 December 2026: the company talks (D-34, D-39, Fellowship)
 
