@@ -9574,6 +9574,64 @@
           false
         ]
       ]
+    },
+    "battle.rally-1": {
+      "file": "battle.rally-1.ogg",
+      "duration": 1.35,
+      "bytes": 13801,
+      "sha256": "1ff993a0c3a305ed5f3e5c69d165d29975277652a6fd9bb3fc510a51644c1105",
+      "layers": [
+        [
+          "fs:horn",
+          1,
+          0,
+          1.12,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.42,
+          0.39,
+          0.87,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.32,
+          0.56,
+          1.1,
+          false
+        ]
+      ]
+    },
+    "battle.rally-2": {
+      "file": "battle.rally-2.ogg",
+      "duration": 1.35,
+      "bytes": 13620,
+      "sha256": "db49dc2eb52cca94f8b0bfee435c962c1d901bd0505e8c3d9cd0990fcfa55380",
+      "layers": [
+        [
+          "fs:horn",
+          1,
+          0,
+          0.98,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail1.wav",
+          0.4,
+          0.32,
+          0.94,
+          false
+        ],
+        [
+          "rpg:inventory/chainmail2.wav",
+          0.34,
+          0.52,
+          1.13,
+          false
+        ]
+      ]
     }
   }
 }

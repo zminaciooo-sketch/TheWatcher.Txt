@@ -1,7 +1,7 @@
 {
   "load": {
-    "files": 376,
-    "ready": 376,
+    "files": 378,
+    "ready": 378,
     "pending": 0,
     "failed": [],
     "voices": 0,
@@ -14,7 +14,7 @@
     "takes": {},
     "errors": 0,
     "maxDecodes": 4,
-    "decodedBytes": 31808560,
+    "decodedBytes": 32154160,
     "decodeBudget": 41943040
   },
   "initial": {
@@ -1607,7 +1607,7 @@
   },
   "parity": {
     "a": {
-      "hp": 9990.685,
+      "hp": 9989.65,
       "calls": 1,
       "fx": [
         [
@@ -1618,7 +1618,7 @@
       ]
     },
     "b": {
-      "hp": 9990.685,
+      "hp": 9989.65,
       "calls": 1,
       "fx": [
         [
@@ -1646,20 +1646,95 @@
     "burst": true,
     "played": true
   },
+  "rallies": [
+    {
+      "mute": false,
+      "n": 1,
+      "route": {
+        "group": "horn",
+        "ids": [
+          "battle.rally-1.ogg",
+          "battle.rally-2.ogg"
+        ]
+      },
+      "setting": 1,
+      "muted": false,
+      "sn": {
+        "battle.rally": 30960.899999999907
+      },
+      "fall": 0,
+      "drop": 0,
+      "returned": true,
+      "delta": 9,
+      "points": 9,
+      "once": 0,
+      "played": 1,
+      "duplicateQuiet": true,
+      "take": "battle.rally-1.ogg"
+    },
+    {
+      "mute": false,
+      "n": 1,
+      "route": {
+        "group": "horn",
+        "ids": [
+          "battle.rally-1.ogg",
+          "battle.rally-2.ogg"
+        ]
+      },
+      "setting": 1,
+      "muted": false,
+      "sn": {
+        "battle.rally": 32684.399999999907
+      },
+      "fall": 0,
+      "drop": 0,
+      "returned": true,
+      "delta": 9,
+      "points": 9,
+      "once": 0,
+      "played": 1,
+      "duplicateQuiet": true,
+      "take": "battle.rally-2.ogg"
+    },
+    {
+      "mute": true,
+      "n": 1,
+      "route": {
+        "group": "horn",
+        "ids": [
+          "battle.rally-1.ogg",
+          "battle.rally-2.ogg"
+        ]
+      },
+      "setting": 1,
+      "muted": true,
+      "sn": {},
+      "fall": 0,
+      "drop": 0,
+      "returned": true,
+      "delta": 9,
+      "points": 9,
+      "once": 0,
+      "played": 0,
+      "duplicateQuiet": true,
+      "take": null
+    }
+  ],
   "stress": {
-    "files": 376,
-    "ready": 376,
+    "files": 378,
+    "ready": 378,
     "pending": 0,
     "failed": [],
-    "voices": 7,
-    "played": 86,
+    "voices": 5,
+    "played": 88,
     "dropped": 2006,
     "fallback": 0,
-    "maxVoices": 7,
+    "maxVoices": 5,
     "per": {
       "tap": 3,
       "sys": 1,
-      "horn": 2,
+      "horn": 4,
       "dagger-swing": 3,
       "sword-swing": 3,
       "female-effort": 8,
@@ -1740,6 +1815,7 @@
       "wpn.inf.sword": 1,
       "wpn.bow.shot.crossbow": 1,
       "syn.fire+wind": 1,
+      "battle.rally": 2,
       "sword": 1,
       "ice": 1,
       "coin": 1,
@@ -1804,6 +1880,8 @@
       "wpn.inf.sword-1.ogg": 1,
       "crossbow-1.ogg": 1,
       "syn.fire+wind.ogg": 1,
+      "battle.rally-1.ogg": 1,
+      "battle.rally-2.ogg": 1,
       "sword-1.ogg": 1,
       "ice-1.ogg": 1,
       "coin-1.ogg": 1,
@@ -1812,16 +1890,16 @@
     },
     "errors": 0,
     "maxDecodes": 4,
-    "decodedBytes": 31808560,
+    "decodedBytes": 32154160,
     "decodeBudget": 41943040
   },
   "cache": {
-    "n": 376,
+    "n": 378,
     "controlled": true
   },
   "offline": {
-    "files": 376,
-    "ready": 376,
+    "files": 378,
+    "ready": 378,
     "pending": 0,
     "failed": [],
     "voices": 0,
@@ -1834,7 +1912,7 @@
     "takes": {},
     "errors": 0,
     "maxDecodes": 4,
-    "decodedBytes": 31808560,
+    "decodedBytes": 32154160,
     "decodeBudget": 41943040
   },
   "offlinePlay": true,

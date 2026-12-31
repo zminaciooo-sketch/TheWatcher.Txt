@@ -1,0 +1,220 @@
+{
+  "proof": {
+    "seed": 1718942825,
+    "measure": {
+      "map/ground-wood": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "map/ground-peak": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "map/ground-ruin": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "map/ground-town": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "map/ground-port": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "map/ground-keep": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          64,
+          64
+        ]
+      },
+      "map/ground-sea": {
+        "draws": 1,
+        "variants": [],
+        "sample": [
+          0,
+          0,
+          96,
+          96
+        ]
+      },
+      "map/trees": {
+        "draws": 1814,
+        "variants": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "sample": [
+          128,
+          256,
+          128,
+          128,
+          428.6962940953765,
+          -15.42592243481835,
+          24.44192513262853,
+          24.44192513262853
+        ]
+      },
+      "map/peaks": {
+        "draws": 599,
+        "variants": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "sample": [
+          256,
+          384,
+          128,
+          128,
+          577.241592841316,
+          9.084405240218615,
+          41.0639948386699,
+          41.0639948386699
+        ]
+      },
+      "map/fields": {
+        "draws": 195,
+        "variants": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "sample": [
+          384,
+          128,
+          128,
+          128,
+          476.63543943478726,
+          90.56707223318517,
+          15,
+          15
+        ]
+      }
+    },
+    "missing": {
+      "map/ground-sea": {
+        "changed": 300160,
+        "mae": 3.139,
+        "calls": 0,
+        "otherKeys": 9
+      },
+      "map/trees": {
+        "changed": 228674,
+        "mae": 6.757,
+        "calls": 0,
+        "otherKeys": 9
+      },
+      "map/peaks": {
+        "changed": 122791,
+        "mae": 4.394,
+        "calls": 0,
+        "otherKeys": 9
+      },
+      "map/fields": {
+        "changed": 23948,
+        "mae": 0.368,
+        "calls": 0,
+        "otherKeys": 9
+      }
+    },
+    "allMissing": {
+      "changed": 837459,
+      "mae": 18.873,
+      "calls": 0
+    },
+    "roundTrip": {
+      "changed": 0,
+      "mae": 0
+    },
+    "sameState": true,
+    "stableSites": true,
+    "routeLength": 1,
+    "fullMs": 413,
+    "fallbackMs": 188,
+    "restoredMs": 214
+  },
+  "routeProof": {
+    "roundTrip": true,
+    "dest": "m5",
+    "target": "m5",
+    "path": 1,
+    "runBefore": false,
+    "runAfter": false
+  },
+  "errors": []
+}

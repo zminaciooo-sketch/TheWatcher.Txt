@@ -2254,5 +2254,17 @@
     "peak": 0.675,
     "rms": 0.115,
     "decoded_seconds": 0.474
+  },
+  {
+    "clip": "battle.rally-1",
+    "peak": 0.681,
+    "rms": 0.206,
+    "decoded_seconds": 1.35
+  },
+  {
+    "clip": "battle.rally-2",
+    "peak": 0.676,
+    "rms": 0.201,
+    "decoded_seconds": 1.35
   }
 ]

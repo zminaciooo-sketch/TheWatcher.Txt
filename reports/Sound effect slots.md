@@ -1,6 +1,6 @@
 # Sound effect slots (D-24)
 
-Current SFX-3: **376 files**, 3,192,185 runtime bytes, 200 distinct CC0 inputs. SFX-3 adds 14 settlement-service one-shots, preserving all 362 existing clips. See SOUND.md and www/snd/provenance.json. Tables below retain family fallbacks; exact skill/signature/weapon slot files now take precedence.
+Current SFX-4: **378 files**, 3,219,606 runtime bytes, 200 distinct CC0 inputs. SFX-4 adds two native Rally treatments, preserving all 376 previous clips. See SOUND.md and www/snd/provenance.json. Tables below retain family fallbacks; exact skill/signature/weapon slot files now take precedence.
 
 ## Actual arena weapon routing
 
@@ -165,3 +165,9 @@ Current SFX-3: **376 files**, 3,192,185 runtime bytes, 200 distinct CC0 inputs. 
 | `gate.open/close/lord`, `duel.open` | 4 distinct scene cues |
 
 No known assigned exact event is missing. Ambience loops are not implemented; mix on physical Android, distinct new director events and further ambience are possible follow-ups. No new game state or soundtrack modifications.
+
+## SFX-4 native field Rally
+
+| Slot | Takes | Native event |
+|---|---:|---|
+| `battle.rally` | 2 | once-per-battle successful Rally; duplicate / blocked / bot muted |

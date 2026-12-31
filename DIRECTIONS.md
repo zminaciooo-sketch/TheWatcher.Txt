@@ -68,7 +68,7 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-31 | Skill tree branches | "while not increasing massively the amount of skill points a player gets, there's a lot to add: Different playstyles mean that a commander, or a merchant need their own paths. This way the commander branches for example, can rival the power of a player that focuses on becoming a one man army. (no need for synergies). But so: economy, military, assassin... I don't know think of the classes per say that we are creating through the different playstyles and create the branches that reward them. Here are some rules: 4 ultimates are still the limit, but not all skills in these branches are for battle, some are for trading for example. If a player divides all their skill points equally through all the branches, by the time they reach the calamity they have all the mid tier skill options, but no ultimates (this is for you to balance the cost of each new unlock). A player that does the original plan of unlocking 4 ultimates, should still be able to get most minor skills or some mid tier" | Open |
 
-| D-32 | The world map's look (art by ChatGPT/Dot) | "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)". Reading: the director maps the slots and what the map needs; Dot makes the art. | Open |
+| D-32 | The world map's look (art by ChatGPT/Dot) | "The map needs to be revised, we've overhauled the other graphics, I think the map should look more in tune with it (chat gpt for the artwork)". Reading: the director maps the slots and what the map needs; Dot makes the art. | Art and live map verified (cycle 129 follow-up); owner eye pending |
 
 | D-33 | Trade goods | Asked whether to keep trade goods by the sack: "by the sack is fine". | Standing |
 
@@ -118,6 +118,8 @@ Things the owner has said that are not work yet. Move one up into the table when
 ## Log
 
 Newest first. One line each: date, what was added or changed, by whom.
+
+- 2026-12-31: D-32 cycle 129 live map verified with all seven ground textures and three stamp atlases, runtime fallbacks and route preview. Two optional assets retained but unused. (Dot)
 
 - 2026-12-30: D-30 art complete (80 unique icons, plus previews); D-32 all 12 mapped art files prepared, six live land textures; remaining native map wiring is for the director. (Dot)
 
