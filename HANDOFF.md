@@ -753,3 +753,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` (end): `ERRANDS` keyed by banner key (`crown, banner, choir, circle, court`), rows `[cast id, text]`; `errandOf(f)` picks by `p.stand`. `player.js` `serve` uses it for the result text and gives the person +3. To add an errand, add a row.
 
+### Cycle 164 (errand scenes; job pay)
+
+- `cast.js` (end): `ERRAND_SCENE[key]=[row index in ERRANDS, c=>scene]`, `errandScene(f)`, `GEN.errand`; flags `err<key>` (done), and `kingMoss`, `bannerPlot`, `orchard` (set, not yet read by anything). `player.js` `serve` sets `p.scene` when the row is drawn and no scene is pending.
+- `town.js` job board button states gold and food.
+

@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 164, 31 December 2026: an errand with a choice in it; job pay shown (D-39)
+
+Owner: "Options should often be stat and percentage based." And D-39: "who is the merchant? ... What do we gain? Who is he?"
+
+All automatic runs for the last version were green.
+
+**Job board pay shown.** The board said "Simple. Pays partly in food" and nothing else. It now reads, for a first-rank hero: "Simple. Pays 55 gold and 10 food; fail and you are hurt" (93 for tricky, 132 for dangerous). **A correction to cycle 162's table:** I left the job board out of it. At 55 to 132 gold for about four days it is the best early pay in the game, better than a lord's errands.
+
+**One errand under each banner now ends on a choice.** Once a life, the first time that errand comes round. Each grows from what that person is written to be hiding.
+
+| Banner | Person | What you find | The middle answer (a stat check, chance shown) |
+|---|---|---|---|
+| Crown | Tamsin Oake | the packet splits: it is gate-moss, a hanging matter under the king's own law | tell her you know (Charm) |
+| Red Banner | Brannagh Crowe | the third barn holds twice the tally, and a Hollow Court man is counting it too | ask what the Banner is being sold for (Wit) |
+| Choir | Dorian Graves | a net-mender who said the Abbey's doors were barred from outside; "Was she lying?" She was not | make him hear it (Charm) |
+| Ashen Circle | Thessaly Cheon | the other bidder was a student, Hyerin Baek, spending her whole stipend | slip her the book (Agility) |
+| Hollow Court | Lucan Moyong | thirty-two trees in a very straight row, and one more in a pot by his door | ask who the trees are for (Charm) |
+
+- Each has a plain answer (do as asked), the checked one, and usually a third that takes it to someone else (the marshal, the lieutenant, Cassian Voss), with a cost to the person you went behind.
+- Lucan, when the check succeeds: "He tells you one name. Only one. It takes him some time. 'The Queen said I might stop,' he says. 'Four years ago. I find I do not know how.'"
+- Texts run 232 to 284 characters; answers carry the terms.
+
+**Seen.** By taps, serving until the scene came: Crown, Red Banner and Hollow Court, each read from the screen with its chance (58 to 66 in a hundred for a new hero) and one answer taken. One picture looked at, and it showed a fault.
+
+**A fault found by the picture and fixed.** The Choir's scene about Dorian Graves came after the errand for Liora Yoon, under her portrait. I had numbered the row wrongly. Fixed, and the play test now checks that each scene names its own person.
+
+**Not seen.**
+- **The Choir and the Circle scenes arriving in play.** In my staging another written scene had taken the slot both times, and the errand's scene steps aside when that happens (it comes at the next round instead). The play test covers them directly; I did not watch them arrive by taps.
+
+**Doubts.**
+- Three flags are set and read by nothing yet ("you know what the king's cough is", the quartermaster's plan, the orchard). Cycle 159 was spent paying off two flags like these; I have just made three more. They need consequences or they are decoration.
+- A new hero passes these checks about three times in five. I did not tune that.
+
 ## Cycle 163, 31 December 2026: what the lord's errand was (D-39)
 
 Owner (D-39): "if the characters have their stories, the world is connected, it feels alive ... If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct..."

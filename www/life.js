@@ -51,7 +51,7 @@ function guildHalls(s,head,back){const p=S.p,m=me(),n=Object.keys(gl()).length;
   if(!g)return`<div class="card" style="border-left:3px solid ${G.col}"><strong>${esc(G.n)}</strong><br><small>${esc(G.d)} ${G.perk(1).replace(/\.$/,'')} on joining, more with every rank.</small>${b(`Join<small>${gFee()} gold</small>`,'guild','join:'+id,'choice',n>=GMAX||m.gold<gFee()?'disabled':'')}</div>`;
   const nx=g.rk<4?GNEED[g.rk+1]:0;
   return`<div class="card" style="border-left:3px solid ${G.col}"><strong style="color:${G.col}">${esc(G.n)}</strong> <small>${GRANK[g.rk]} · standing ${g.st}${nx?' of '+nx+' for '+GRANK[g.rk+1]:''}</small><br><small>${G.perk(g.rk+1)}. ${G.deed}</small>
-   ${b(`${G.work}<b>${STATS[G.stat]} ${gOdds(id)}%</b><small>Three days. Standing, a little pay${id==='merch'||id==='adv'?' and food':''}</small>`,'guild','work:'+id,'choice go')}
+   ${b(`${G.work}<b>${STATS[G.stat]} ${gOdds(id)}%</b><small>Three days. If it goes well: guild standing +3, ${Math.round(18*GM[S.p.tier-1]*(1+gIn(id).rk*.3))} gold${id==='merch'||id==='adv'?' and '+(4+(S.p.tier-1)*2)+' food':''}</small>`,'guild','work:'+id,'choice go')}
    <h3>Guild stores</h3>${G.gear.map(([rk,slot,base,name,r,gx],i)=>{const ok=g.rk>=rk,c=gPrice(r);return b(`<strong style="color:${RARC[r]}">${esc(name)}</strong><b>${ok?c+' gold':GRANK[rk]}</b><small>${RAR[r]} ${SLOT[slot].toLowerCase()} · ${base.toLowerCase()}. ${modText(gx)} on top of its own</small>`,'guild','buy:'+id+':'+i,'choice',ok&&m.gold>=c?'':'disabled')}).join('')}
    <div class="row">${b('Leave the guild','guild','leave:'+id,'bad')}</div></div>`}).join('')}${back}`]}
 function guildAct(x){const[a,id,i]=x.split(':'),p=S.p,m=me(),G=GUILD[id],T=p.tier-1;if(!G||busy())return;
