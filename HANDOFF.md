@@ -782,3 +782,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `town.js`: person page says a marching lord may move; renounce button states standing lost.
 - Known, open: the map's bottom line shows only the newest note, so "cannot make the wages" is replaced within the day.
 
+### Cycle 171 (bad-news chip)
+
+- `tidings.js` (end): `note` wrapped so a `'bad'` note is marked `u:1` (unread) with its day; `mvHud` adds `.chip.warn.wrong`; `SH.wrong` lists the last five; opening clears. Any module that calls `note(text,'bad')` gets this for free.
+- `town.js`: job board door states the pay range.
+

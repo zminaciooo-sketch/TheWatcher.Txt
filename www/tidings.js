@@ -55,3 +55,12 @@ A.call=function(n){callGo(n);draw()};
  dayRule(function dayCalls(){callDaily()});
  const h1=mvHud;mvHud=function(){h1();const e=$('mvhud'),p=S.p;if(!e||!me()||!p||!p.calls||!p.calls.length)return;const k=p.calls[0],c=C(k.who);if(!c)return;const left=k.until-S.tick;
   e.insertAdjacentHTML('beforeend',`<button class="chip warn call" data-a="call" data-x="${k.n}">${esc(callName(c))}'s ${CALL_WORD[k.kind]} · ${esc(S.regions[k.reg]?.n||'')} · ${left<=0?'this season':'by next season'}</button>`)}}
+/* cycle 171: bad news stays in front of the player until it is read. The map's bottom line shows only the newest note, so
+   "You cannot make the wages" was gone within the day (cycle 170). A note of kind 'bad' is marked unread; a red chip counts them; opening it clears them. */
+{const n0=note;note=function(t,k){n0(t,k);const p=S.p;if(p&&k==='bad'&&p.life.length){const e=p.life.at(-1);if(e.t===t){e.u=1;e.d=S.camp?Math.floor(S.camp.d%DAYS)+1:0}}};
+ const wrongNew=()=>S.p?S.p.life.filter(e=>e.u):[];
+ SH.wrong=function(){const p=S.p,N=UI.wrongNew||[],L=p.life.filter(e=>e.k==='bad').slice(-5).reverse();
+  return['What went wrong',L.length?`<p class="dim">The last things that went against you, newest first.</p>${L.map(e=>`<p>${N.includes(e)?'<b class="gold">New</b> · ':''}<small>${SEASON[e.s]} ${e.y}${e.d?', day '+e.d:''}</small><br>${esc(e.t)}</p>`).join('')}`:'<p class="dim">Nothing has gone against you yet.</p>']};
+ const a0=A.sheet;A.sheet=function(k){if(k==='wrong'&&S&&S.p){UI.wrongNew=wrongNew();for(const e of UI.wrongNew)delete e.u}return a0(k)};
+ const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!me()||!S.p)return;const n=wrongNew().length;if(n)e.insertAdjacentHTML('beforeend',`<button class="chip warn wrong" data-a="sheet" data-x="wrong">${n===1?'Something went wrong':n+' things went wrong'}: read</button>`)}}
+

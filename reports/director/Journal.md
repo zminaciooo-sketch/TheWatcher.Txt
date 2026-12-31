@@ -32,6 +32,37 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 171, 31 December 2026: bad news that waits; why the hero is poor
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Bad news now waits to be read.** The map's bottom line shows only the newest note, so "You cannot make the wages" was gone within the day (cycle 170). Now a note of that kind puts a red chip on the map, "Something went wrong: read" or "2 things went wrong: read", which stays until opened. Opening it lists the last five, newest first, with the new ones marked.
+- Staged: a missed payday, then two ordinary notes. The bottom line read "An ordinary thing."; the chip still read "2 things went wrong: read". Pictured, opened, list read from the screen, chip gone afterwards.
+- The second thing on the list was a surprise: "Sable Ferrow hears about your awakening and stops smiling. You have a rival now." That is written as bad news, so it counts. I think that is right.
+
+**Why the hero is poor: the ledger.** From the played life of cycle 169, every change in gold, by the press that caused it.
+
+| | Days 1 to 40 | Days 41 to 80 |
+|---|---|---|
+| **Earned** | 140: errand 42, dice 48, tavern board 35, other 15 | 163: tavern board 70, errand 50, pit 40, fields 3 |
+| **Spent** | 240: hired swords 124, recruits 48, wages 41, food 22, other 5 | 123: dice 75, recruits 36, grooms 12 |
+
+- **About 300 gold earned in eighty days.** One errand in each forty. Wages went unpaid in the second forty.
+- **The hero never opened the job board.** Not once in eighty days and four town visits. A simple job pays 55 gold for four days; ten of them would have tripled his income.
+- Why not: on a phone the town page is 1,720 points tall and the screen is 360. The job board is the third door, at 403: just below the first screen. Its label said "3 postings" and nothing about pay. The tavern and the market are above it.
+- The first forty days' money went on soldiers (172 of 240) that the second forty could not pay.
+
+**One fix.** The job board's door now reads "3 postings. Paid work: 55 to 132 gold a job, about four days each". I did not move it up the page.
+
+**The tavern's throwing board** pays about 35 gold once a week per town at no cost. With four towns that is up to 140 a week for nothing, more than a job. Reported, not changed.
+
+**What I take from this.** The hero is poor because the paying work is quiet and the spending is loud. Recruits and hired swords are the first buttons on a village and a tavern page; the work that pays for them is a scroll away and did not say it paid. That is a fault of arrangement, and it is cheap to mend. It does not answer how fast a life should rise, which is still yours.
+
+**Doubts.**
+- The driver presses the first button it has not pressed. A person scrolls. But a person also has no reason to scroll past a tavern to a door that says "3 postings".
+- The day shown on a bad note can be a day off at the turn of a season.
+- I did not picture the job board's new label, only read it in the play test.
+
 ## Cycle 170, 31 December 2026: small repairs, and where a fallen court goes
 
 No new word from the owner. All automatic runs for the last version were green.
