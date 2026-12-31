@@ -675,3 +675,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `guide.js` `mvHud` wrap: chip `.chip.pts` ("N skill points to spend", opens the tree) when `treePts()>0`, after the opening's first stage.
 - `life.js` `mkFamily`: foster and unnamed families draw from `LNC` (missed in cycle 145).
 
+### Cycle 147 (rulings from the stories)
+
+- `cast.js`: `ruleRepay()` (0 if `flags.crownDebt`; 1 if last Silas ruling was `wave` or Ottilie's regard >= 25; else .5), used by `depthSeason` to settle `S.p.crownLoan`; `ruleRoad(d)` / `ruleRoadSay()` with `S.p.roads` (-1, 0, 1) and counters `S.p.n.roadNo` / `roadYes`; `RULES.accused` (a written companion in the party with greed or grudge >= 7, in a town the hero holds; petitioner = the town's `host` or `maker`).
+- `depth.js` and `depthui.js`: land income multiplier includes `S.p.roads` (+.05 / -.1); the Court page shows `ruleRoadSay()`.
+

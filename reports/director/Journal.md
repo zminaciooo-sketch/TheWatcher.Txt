@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 147, 31 December 2026: the ambition hint confirmed; three rulings that follow from the stories
+
+Owner (D-38): "the best tutorials are show not tell." Owner (D-39): "if the characters have their stories, the world is connected, it feels alive."
+
+All automatic runs for the last version were green.
+
+**Owed from cycle 146, now seen.** A new life by taps, introduction skipped by its own button, first gate cleared: the map hint showed; I pressed it; **the ambition hint then appeared by itself**: "Choose an ambition from the chip at the top of the map. It gives you something to aim for and pays a reward when you reach it." The same picture shows the "3 skill points to spend" chip uncovered. Looked at.
+
+**Built (cycle 143's doubts).**
+1. **The chancellor repays by her story, not a coin toss.** Odile Sterling owes Ottilie Winterhall, and Silas carries the interest. She pays whoever her creditor would mind her not paying. The lending choice now says which you are: "She pays those her creditor speaks for: about one time in two for a stranger. Wave her carter through, or be in Grandmother Ottilie's good books, and it is certain"; after waving Silas through: "...and you are one"; after opening the wagon: "You opened her wagon: she will not pay you", and the refusal then reads that the loan is "under review".
+2. **A companion accused before the lord.** When the hero holds a town and marches with a written companion who is greedy or holds grudges, the town's own innkeeper or workshop-keeper (the names the town page already uses) brings the charge that fits: took a fifth where the toll is a tenth, or "broke his jaw for it in my common room, in front of forty people, and then paid for the chair". Stand by them, make them pay it back, or dismiss them (they leave for their home). Effects stated on each choice. Pictured and looked at; dismissing removed the companion.
+3. **The warden's matter changes the land.** Refuse Halward Pryce twice and the roads are "unsafe and carters go round": rents a tenth lower until he is helped; the second refusal says so before you choose. Help him twice and they are "called safe": rents a twentieth higher. The Court page says which.
+
+**Doubts.**
+- My staged test used the dying king as the accused companion. The rule takes any written companion with a tendency of 7 or more out of 9, which eight of the first eight I listed have: it will fire for nearly everyone, and it should be rarer.
+- The accusation's "50 gold to Nessa" comes from the companion's share, so nothing visible moves except regard and karma.
+- The road ruling changes rents only for a hero with their own banner (rents are paid to a faction leader); a hero holding land as someone's lord sees the words and no change.
+- The Court page's road line and the repayment itself (two seasons later) were checked by figures, not seen by taps.
+- Pictures looked at this cycle: 2 (the plan said 5).
+
 ## Cycle 146, 31 December 2026: what to do next, said by the game
 
 Owner (D-38): "the best tutorials are show not tell."
