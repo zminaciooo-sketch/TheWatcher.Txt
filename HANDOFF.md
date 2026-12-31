@@ -481,6 +481,9 @@ Reconstructed the D-T9 same-size mixed fixture on a new native world because the
 
 - **DT16-08 — Immediate companion dismiss/reinvite grants bond again without time or cost.** **Saw:** Daehyun initial actual invite day141 increases +58→+66; normal dismissal same day leaves +66, immediately re-invite same day increases +66→+74, no gold or day consumed. Done one rejoin to confirm actual cargo capacity, not repeatedly exploited. **Where:** ordinary Colm Trade life, same day141 companion page. **Repeat:** recruit eligible companion, ask them to leave, immediately invite again and inspect bond/purse/day. **Confidence:** High for actual +8 repeat on one rejoin; medium regarding unlimited repeat possibility (not tested), first join reward reasonable. If intended reward for joining once, filter repeated same-day recruit or clarify relationship consequence; no cause inference or script changes by Dot.
 
+
+**DT16-07 fully verified intended larger order path:** Merchant Prince Colm retained Daehyun companion, actual capacity6. Bought two grain d130 @19 and four d148 @15, exact cost98, market displayed rounded average16. Native six-sack Beadgate order completed d155 at 67+11/sack, purse1337→1805 exact +468, all six consumed; filled count16, profit ledger4448→4818 (+370 =468−98). Thus larger orders are genuinely possible after companion recruitment and rounded average does not corrupt exact cost basis. Initial solo-blocked order is a missing cargo-upgrade explanation only, not a balance/payout bug or a universal impossible order. Merchant Prince wages25→21 exactly debited d147, as advertised15% rounding. No script change.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
