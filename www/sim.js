@@ -108,8 +108,11 @@ const TRUCE=4;
 function truceOn(a,b){return!!(a&&b&&a.truce&&a.truce[b.id]>S.tick)}
 function lastStand(l){return!!l&&lands(l)===1&&(l.sued||0)<2}
 function terms(w,l,land){if(!w||!l||w===l)return;if(l.war===w.id||w.war===l.id){w.war=null;l.war=null}const u=S.tick+TRUCE;(w.truce=w.truce||{})[l.id]=u;(l.truce=l.truce||{})[w.id]=u;w.host[l.id]=l.host[w.id]=25;
- if(land)say(`The ${l.name} yields ${land} to the ${w.name}. A year's truce.`,3,[w.leader,l.leader],'war');
- else{const g=Math.min(l.gold,Math.max(60,Math.round(l.gold*.5)));l.gold-=g;w.gold+=g;l.sued=(l.sued||0)+1;say(`The ${l.name} buys a year's peace from the ${w.name}${g?`: ${g} gold`:''}.`,3,[w.leader,l.leader],'war')}}
+ let g=0;if(land)say(`The ${l.name} yields ${land} to the ${w.name}. A year's truce.`,3,[w.leader,l.leader],'war');
+ else{g=Math.min(l.gold,Math.max(60,Math.round(l.gold*.5)));l.gold-=g;w.gold+=g;l.sued=(l.sued||0)+1;say(`The ${l.name} buys a year's peace from the ${w.name}${g?`: ${g} gold`:''}.`,3,[w.leader,l.leader],'war')}
+ /* cycle 220: a hero sworn to either banner is told on a card, once, when nothing else is on screen (shown by peaceCard) */
+ const h=S.p&&typeof me==='function'&&me();if(h&&h.alive&&(h.fac===l.id||h.fac===w.id))S.p.peace={won:h.fac===w.id,w:w.name,l:l.name,land:land||'',g}}
+function peaceCard(){const p=S.p,k=p&&p.peace;if(!k||busy()||UI.sheets.length||(S.camp&&S.camp.enc))return false;delete p.peace;const what=k.land?`${k.land} is given up`:k.g?`${k.g} gold is paid over`:'nothing is paid, for there is nothing left to pay with';res(k.won?'Your banner has its terms':'Your banner asks for terms',k.won?`The war with the ${k.l} is over. They would not fight on: ${what}, and a truce is sworn for a year. Nobody under your banner may march on them until it runs out.`:`The war with the ${k.w} is over, and it was not won. ${what[0].toUpperCase()+what.slice(1)}, and a truce is sworn for a year. The banner still stands, and so does your oath to it.`,'A year of truce');return true}
 function war(a,b){if(!a||!b||a===b||a.war||b.war)return false;if(truceOn(a,b))return false;a.war=b.id;b.war=a.id;say(`War. The ${a.name} marches on the ${b.name}.`,3,[a.leader,b.leader],'war');return true}
 const fpow=f=>adults().filter(c=>c.fac===f.id).reduce((s,c)=>s+power(c),0)+lands(f)*60+f.gold*.2+(f.army||0)*4*(1+(C(f.off?.marshal)?.alive?Math.min(1,power(C(f.off.marshal))/600):0));
 function take(w,l){if(lastStand(l))return terms(w,l,null);const R=S.regions,mine=R.map((r,i)=>r.o===l.id?i:-1).filter(i=>i>=0),adj=mine.filter(i=>R[i].adj.some(j=>R[j].o===w.id)),g=pick(adj.length?adj:mine);if(g===undefined)return;R[g].o=w.id;say(`The ${w.name} takes ${R[g].n} from the ${l.name}.`,1,[],'war');if(lands(l)&&l.war===w.id)terms(w,l,R[g].n)}

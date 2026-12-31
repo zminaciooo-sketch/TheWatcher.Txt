@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 220, 31 December 2026: orders nobody could fill; stock that refilled late
+
+The owner withdrew the question about gate artwork ("Ah never mind. Maybe I was mistaken"). I told them they were not mistaken and asked whether to make the drawn version the default. No answer yet, so nothing is changed there. All automatic runs for the last version were green.
+
+**Orders that could never be filled.** The other worker suspected it after a trading life: "The four concurrent orders asked for herbs and cloth; not one of those goods was offered at any of the four observed markets." It was right, and it was worse than a missing hint. A world has about four towns and seven kinds of goods. Orders were written for goods that no town in that world makes at all. A trader could carry nothing to fill them. Now a town only posts an order for goods made somewhere on the island, and the order says where, as far as the hero has seen:
+
+> Over the going price. ... You carry 0 of 2. Ironware is made in Cinder Row and Redwater Ford.
+
+or "You have not yet seen where ironware is made."
+
+**A cost of that mend, stated plainly.** Six of the ten written orders, each with a person and a reason behind it (the shrine's fever herbs, cloth for forty orphans, the librarian's books), are for goods most worlds do not make. They will now seldom appear. That is honest, but it hides good writing. The cure is the approved town work: new towns should make the missing goods.
+
+**Stock refilled late.** "0 left this season" stayed on screen after the season turned. Cause: the stock counted a season as thirty days and a season is twenty-eight. So it was two days late in summer, four in autumn, and later each season. Read on screen: 0 on the last day of spring, 6 on the first of summer.
+
+**A card for the hero's own banner.** A sworn hero is now told once, on a card, when their banner's war ends in terms. Losing: "The war with the Ashen Circle is over, and it was not won. 137 gold is paid over, and a truce is sworn for a year. The banner still stands, and so does your oath to it." Winning: "They would not fight on: Redwater Ford is given up..." Picture looked at.
+
+**The gate clock.** Last cycle's doubt is closed: the clock runs (5:29, 5:27, 5:24, 5:21 over ten seconds). My script had switched on the stand-in fighter, which waits to be stepped by the script.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, with a new check for all four changes.
+
+**Doubts.**
+- With fewer kinds of order, a trader's season is thinner until more towns exist.
+- The peace card shows on the map only. A hero who sits inside a town page sees it on leaving.
+- Not reached this cycle: one writing finding, overlapping labels at deployment, and the tap test of the market, company and battle screens.
+
 ## Cycle 219, 31 December 2026: the owner asks why the gates still look plain
 
 **The owner wrote:** "I see the survivors part is still with no graphics update, so you want chat to take care of the artworks of the mobs and bosses and mob attacks?"
