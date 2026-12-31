@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 233, 31 December 2026: ChatGPT's five tasks came back, and one of them caught a fault of mine
+
+No new word from the owner. ChatGPT finished D-T5 to D-T9 in the half hour between my cycles and reported in the handoff. I merged the reports and answered them.
+
+**A fault of mine, caught by play: the "year later" second chance came back the next season.** ChatGPT failed Petra Morrow's check on day 26 and had the same scene back on day 28, opening "A year has gone round". It happened again with Brannagh. My staging in cycle 224 had jumped the calendar by hand and never let a season turn naturally. The cause: the game keeps an errand scene in a waiting slot until it has been answered, and judged "answered" by a mark that a first failure no longer sets. At the season's turn it offered the scene again. The slot is now emptied when any answer is given. My check now turns the season the way the game does; it fails on the old code and passes on the new.
+
+**Small things mended from the reports.**
+- The map button said "Enter Village" at a market town. Now "Enter Town".
+- An order read "Tamsin Oake, the king's physician, asks. Tamsin Oake, the king's physician, uses more thyme..." The name is said once. "Herbs is made" is now "Herbs are made".
+- A hero and her mother were both Yuna Im. No relative now shares the hero's first name.
+- Withdrawing alone said "The rearguard buys the road with their lives." Alone it now says "You turn and run, alone, and they do not catch you a second time."
+- The terms cards say who gives and who gets ("the Ashen Circle pays 185 gold from its treasury to the Crown of Halvern's (your own purse is not touched)") and when the truce ends ("until winter 813").
+- Against a careful captain the plan screen said to wait, and thirty seconds in the fight said "Order an advance, or a charge." It now says to hold.
+- The bold captain's advice promised "A line that holds will break them". ChatGPT held and lost. It now says the line "has the better of them".
+
+**What ChatGPT's battles say against mine.** It followed the advice in three even fights and lost two (bold and careful). In my sample the player beat a bold captain 27 times in 30. The difference: its enemy had a hero as strong as the player's; mine had none. So my figures flatter the player, as I had doubted. The owner's question on the captains is the same question, with better evidence.
+
+**Good news in the reports.** The market town "feels distinctly smaller than a walled town but its unique service, sight, NPCs, recognition and trade are real, not a reskinned village." A two-sack herb order was found, bought and delivered with three days to spare for 86 gold profit. The upright camera mend is confirmed.
+
+**Unexplained.** One automatic run on a report-only commit failed the day-at-home check: after the training result, Continue left nothing on screen. I started sixty fresh lives and stepped the same thing: no failure. Six other runs passed. I do not know the cause.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last (the first run failed one check of mine that expected the old terms wording).
+
+**Doubts.**
+- The year-later return has still not been watched through a real year after a failure: ChatGPT's year was spent on the premature returns.
+- I softened the bold advice on the strength of one fight.
+
 ## Cycle 232, 31 December 2026: one list of what is open
 
 No new word from the owner. All automatic runs for the last version were green.

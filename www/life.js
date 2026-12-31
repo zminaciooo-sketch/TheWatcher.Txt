@@ -93,8 +93,8 @@ function mkFamily(c,origin){const p=S.p,H0=HOUSE_OK(origin)&&typeof UI!=='undefi
  const put=x=>{x.loc=c.loc;x.fac=null;fam.push(x);return x},par=[];
  for(let i=0;i<F0.par;i++){const hc=H&&H.cls[i],x=put(mk({sex:F0.par===1?'f':['f','m'][i],age:ri(34,47),ln,cls:hc&&CLS[hc]?hc:CLS[F0.cls]?F0.cls:'farmer'}));if(H&&H.tr[i])x.traits=H.tr[i].slice();par.push(x);
   if(i<(F0.dead||0)){x.alive=false;x.died=year()-1;x.cause='the night the house fell'}}
- if(par.length===2)bond(par[0],par[1],70,'spouse');
- const sibs=[];for(let i=0,n=ri(F0.sib[0],F0.sib[1]);i<n;i++){const old=i===0&&rnd()<.5,x=put(old?mk({age:ri(17,21),ln,cls:CLS[F0.cls]?F0.cls:'farmer'}):mk({child:1,age:ri(6,13),ln}));x.par=par.map(q=>q.id);sibs.push(x)}
+ if(par.length===2)bond(par[0],par[1],70,'spouse');/* DT5-05: nobody in the house shares the hero's first name (a hero and mother both 'Yuna Im'); checked again after the siblings below */const sameFirst=()=>{const f0=c.name.trim().split(/\s+/)[0];for(const x of fam){let n=0;while(x.name.split(/\s+/)[0]===f0&&n++<8){const y=mk({sex:x.sex,age:x.age,ln});x.name=y.name;delete S.chars[y.id]}}};sameFirst();
+ const sibs=[];for(let i=0,n=ri(F0.sib[0],F0.sib[1]);i<n;i++){const old=i===0&&rnd()<.5,x=put(old?mk({age:ri(17,21),ln,cls:CLS[F0.cls]?F0.cls:'farmer'}):mk({child:1,age:ri(6,13),ln}));x.par=par.map(q=>q.id);sibs.push(x)}sameFirst();
  c.par=par.map(q=>q.id);
  for(const x of par){bond(c,x,clamp(F0.bond+(H?H.bond:0),5,95),'kin');for(const s of sibs)bond(s,x,60,'kin')}
  for(const s of sibs){bond(c,s,F0.sibBond??Math.round(F0.bond*.8),'kin');for(const t of sibs)if(t!==s&&!rel(s,t).t)bond(s,t,45,'kin')}

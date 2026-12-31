@@ -93,9 +93,13 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Mend the bold and careful captains? Bold wins 3 of 30 even fights at large size, careful 25 of 30. Proposed: bold charges only from close; careful waits less long. (228)
 - The drawn plan screen on a wide phone is a narrow upright strip: turn the field on its side for wide screens, or show only the near half while placing? (229)
 - The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
+- DT9-01: a 202-soldier drawn battle had frame stalls of up to 167 ms in Dot's headless browser. Needs the owner's phone to say whether it matters. (233)
 - Further gameplay depth of any kind waits for the owner's word (D-44).
 
 **Mine to do, no decision needed**
+- One automatic run (Dot's commit cfc8a48, no script change in it) failed the day-at-home check: after the training result, Continue left no scene. Not reproduced in 60 fresh lives stepped alone, nor in six other runs. Unexplained. (233)
+- DT5-04: at the far-out zoom a market town's icon and its castle's overlap, and a tap takes the castle. (233)
+- DT9-02: in a crowded fight the heroes' names, bars, skill names and damage numbers stack over the melee. (233)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
 - The field-names rule and the label tap area on the map have no exact check. (228, 231)
@@ -104,9 +108,10 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - A scripted hall errand at both orientations with real taps (the hero must be sworn first). (231)
 
 **Dot's**
-- Tasks D-T5 to D-T9 (below): market town cold, failed errand a year on, terms cards, battle advice, drawn combat moving.
+- D-T5 to D-T9 are done and answered (cycle 233). No new tasks set yet.
 - DT3-01 title crop, DT3-04 small skill-tree icons, DT3-07 dense battle sound: pictures, icons and ears.
 - DT3-03 nine procedural faces in exact mode.
+- DT5-02: a sacked market town still shows its lively banner; a reusable 'sacked town' picture slot if Dot wants to draw one (say so and the director registers it). (233)
 
 **Closed since cycle 200, for the record:** telling at the next meeting, Yield and powers, one errand a week, wars end in terms, seven towns, small tavern purse, second chance, battle advice and reserve line, drawn combat default (D-47), joining band named, name taps on the map, squashed upright battlefield, squad names, upright gate size, edge arrows under the hint line; home seats and refuges closed unbuilt.
 
@@ -1257,4 +1262,20 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `www/surv.js`: new `svTopEdge()`; the gate's edge arrows (chest, boss, elite) are clamped below the status and hint lines, which wrap to more lines on an upright phone (was a fixed 70 px, which put "chest" on the hint line). Smoke check `te`.
 - The pale notice on the keep page ("Company: who marches with you") is the opening's menu-unlock notice (`OPEN_SAY` in `opening.js`), shown once on the first place entered: intended.
 - Cache `ww-243`. Pace: with the approved list finished, cycles now run every 30 minutes.
+
+### Cycle 233: Dot's D-T5 to D-T9 answered
+
+Merged Dot's six report commits (HANDOFF only). Findings and what was done:
+
+- **DT6-01 MENDED (a real fault of cycle 224).** A failed errand check came back at the very next season, saying "A year has gone round". Cause: the scene stayed in `p.errQ` (the "still waiting to be shown" slot) because only a set flag cleared it, and a first failure no longer sets the flag; `nextScene` re-offered it at the season's turn. `GEN.errand`'s `run` now clears `p.errQ` once any answer is given. The `ef` smoke check now includes this step; it fails on the old code and passes on the new.
+- DT5-01 MENDED: the map button reads "Enter Town" at a market town (`town.js`). The recruit tip ("Villages give volunteers and food") left: it is true of market towns too.
+- DT5-03 MENDED: an order whose reason opens with the person's name is not introduced twice; "herbs/charms/books are made" (`towns.js`).
+- DT5-05 MENDED: no relative shares the hero's first name (`mkFamily` in `life.js`, `sameFirst`).
+- DT6-02 MENDED: withdrawing alone reads "You turn and run, alone, and they do not catch you a second time." (`town.js`).
+- DT7-01, -02 MENDED: terms cards say "the X yields LAND to the Y" / "the X pays N gold from its treasury to the Y's (your own purse is not touched)", and the truce's end "(until winter 813)". `S.p.peace` now carries `u` (`sim.js`).
+- DT8-01 MENDED: against a careful captain the in-fight prompt before 70 s says to hold, not to advance (`battle.js`). DT8-02: bold advice softened to "A line that holds has the better of them."
+- DT5-02 (sacked banner art), DT5-04 (icon overlap far out), DT9-01 (frame stalls), DT9-02 (labels in the melee): on the open list, not mended.
+- D-T9 confirms the upright camera mend and the edge arrows.
+- Smoke check `dw` for the wording; `pk` updated to the new terms wording. Cache `ww-244`.
+- Dot's D-T8 single fights: following the advice lost against bold and careful, won against slippery. Consistent with the director's 10-a-cell sample only for careful; against bold my sample had the player win 27 of 30. Dot's fight had an enemy hero of equal power; mine had none. The owner's open question on captains stands, now with this evidence that an enemy hero changes it.
 
