@@ -420,6 +420,9 @@ Our hero down all six, enemy hero down four (survived both line battles). Actual
 
 - **DT13-09 — Company page says “You ride alone” beside a recruited companion.** **Saw:** Sera and Yerin won a real two-person field battle against ten Mountain Reavers, +145 gold/3 prisoners, ransom48; afterward company shows Yerin as companion directly above “You ride alone”. **Where:** ordinary Sera Shadow life, company sheet, Autumn814. **Repeat:** recruit a companion without soldier stacks, open Company after a real battle. **Confidence:** High for visible contradiction, low severity; likely means no soldiers, not no companion. Distinct from DT11-07's already-mended victory result wording. Director to review copy only; no script change by Dot.
 
+
+- **DT13-10 — Rank and life-tier progression are easy to conflate on Your Path.** **Saw:** Sera evolved Debt Collector to Dread and broke through actual rank C on Autumn814 day26, chose permanent Shadow path, map says rank C / Power211 / next B. Your Path also shows C Power211 and Path: Shadow, but the prose still reads “Survivor. Next: Reach power 250 and fame 45. You have power 211 and fame 26”, the identical target shown before breakthrough at rank D / Power134 / fame21. Map title is “Blooded”. **Where:** ordinary Sera Shadow life, Your Path before and after rank C, screenshots at both actual states. **Repeat:** view Your Path at rank D, advance by normal debt collection/evolution to C, choose Shadow, compare map and page labels. **Confidence:** High for observed wording, low as a bug claim: rank and life-tier are distinct underlying progressions and the fixed threshold may be intended. Explicitly label the latter as life-tier rather than “Next” alone, if useful for clarity. This is a UX note, not a balance/code diagnosis. No game script changes.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
