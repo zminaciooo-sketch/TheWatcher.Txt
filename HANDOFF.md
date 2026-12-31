@@ -686,3 +686,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `town.js`: `renounce` asks with `confirm` and states standing and land lost. `guide.js`: an offered ambition already met says so.
 - `cast.js`: `ruleProne(c)` narrows the accused-companion matter.
 
+### Cycle 149 (D-39, Shadow: the warden's book)
+
+- `towns.js` (before `thJobs`): `wardenCrown(reg)`, `wardenMark(j)` (called from `thDo`'s `fin`; `S.p.marks` last 5 `{n,d,ask}`), `wardenDue()` (two marks, on Crown land, once a season via `S.p.wardenT`), `GEN.warden`, `wardenWatch(reg)` (`S.p.wardenW` = last season watched; `thJobs` takes 15 off `pc` there and says so in `odds`), a `nextScene` wrap; site rule `siteWardenBook` (tavern). `S.p.n.warden` counts meetings.
+- `town.js` `foeLine`: the one-man-army line uses the person's pronoun.
+- The Journal's cycle 149 entry holds a state-of-the-game table of the five ways.
+

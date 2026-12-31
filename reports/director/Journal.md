@@ -32,6 +32,56 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 149, 31 December 2026: the state of the game, for the owner; the warden's book (D-34, D-39, Shadow)
+
+Owner: "make sure there's truly enough depth around the game for all five ways" and "If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct that they'd have high value prisoners from the thieves guild".
+
+All automatic runs for the last version were green.
+
+### The state of the game
+
+What each of the five ways has gained since you asked for depth (D-34), with the cycle that built it.
+
+| Way | What it has now | Still thin |
+|---|---|---|
+| **Command** | A named sergeant who speaks for the ranks (138). The roll of the dead after a costly battle (140). A Rally button (142). Great enemies of four kinds: commanders, schemers, one-man armies, balanced (131, 139). | Battles tip hard: a slightly smaller side nearly always loses (141). One plan, the shield wall, beats the rest (142). |
+| **Trade** | Goods by the sack (119), lost on a bad road (120). Orders that come from named people's needs, and a rival trader (134, 136). Grandmother Winterhall's loan (140). | A loan only adds gold. One rival. Four towns to trade between. |
+| **Shadow** | The Hollow Court by name; nine jobs, each with who asks, why and what is gained (135). Let in by a person, not a fee (138). The road warden's book (this cycle). | Seven of the nine jobs can be done once in a life. A held prisoner can still be talked to as if free. |
+| **Crown** | Land pays by its size (127). Matters brought before a hero who rules: five people, each from their own story (143, 147). | The matters repeat each year with one changed line. |
+| **Fellowship** | Companions with a tie talk by the fire: five pairs fully written, the rest built from the tie (137). When five march with you they ask what it is for, and the answer is kept (137). A companion accused in your own town (147, narrowed 148). | Nothing later refers to the answer you gave. The built scenes have three shapes. |
+
+**How this was checked.** Each piece was seen once by taps with a picture, and has a line in the automatic play test. None has been played across a whole life. The two lives played by taps (145, 148) reached day 20 and day 30 only, so nearly everything in the table sits later than anything I have watched a player reach.
+
+**Three questions only you can answer.**
+1. **Towns.** There are four. Trade, the Court's work and the court matters all lean on them. I would add two or three, each with its own people. I will not change the map without your word.
+2. **Pacing.** Cycle 126 measured a year at about 35 minutes and a life at many hours. Cycle 148 saw the other side: a careful player met about ten cards in thirty days. Faster days, or more happening in each?
+3. **The shield wall.** With the same hero and enemy, no plan won 6 of 14 battles and the shield wall won 14 of 14 (142). Should the other plans be raised to it, or the wall given a weakness (say, to archers or a flank)?
+
+### Pictures owed from cycle 148
+
+Eight pictures from the day-30 life looked at: the skill tree, the ambition sheet, a person's page, a town twice, its market, a meeting on the road, the map at day 30.
+- **One plain fault, fixed.** A woman who is a one-man army was described "An army is a courtesy she extends ... He brings a third fewer soldiers". The line now follows the person: "She brings".
+- No cut-off text or overlap found in those eight. The town page's second visit reads well: "The gate guard half remembers you. Garrick Fenn, the salt-boiler, gives you a second look."
+- Short notices at the top cover the page title for a moment (seen on three pictures). Left alone.
+- Cycle 148's closed choice is now pictured, on the new scene below: greyed, "Needs 120 gold. You have 40". The ambition line "You have already done this" is still not pictured.
+
+### Built: the warden's book (Shadow)
+
+Shadow was the way with the fewest cycles. Its open doubt from cycle 135: "Halward Pryce patrols in words only."
+
+His entry says he "rides the same forty miles every week with twelve men and a book of cart-marks", and holds to honour (8 of 9).
+- **Work for the Court on Crown land goes into his book**, done or only tried. The tavern's back room tells you how many entries he has.
+- **At two entries he is waiting** the next time you stand on Crown land, once a season. "I have the nights and I have the cart-marks. What I have not had is a face."
+- **Three answers, and no bribe.** Confess and pay (60 gold an entry): the book is cleared, the Crown thinks a little better of you, the one who asked a little worse. Lie (Charm against his Wit; 10% and 39% for two new heroes): he rides on, entries kept; fail, and his men stand at every Crown gate, the Court's work there 15 harder until the season after next. Or give him the name of who asked: cleared, the Crown +6, and the asker and the Hollow Queen do not forget.
+
+**Seen.** The scene pictured twice (300 gold, and 40 gold with the fine closed). A failed lie by figures: gold 300 to 180, Crown 0 to -6.
+
+**Doubts.**
+- The "15 harder" was checked by the play test with a land handed to the Crown for the purpose. In the staged world no job that season lay on Crown land, so I have not seen the changed chance on a real card.
+- Only two of the nine jobs are tied to Crown land by their people. In many worlds the book may fill slowly or never.
+- He still does not ride the map. He appears.
+- Naming the asker has no consequence beyond regard. The Court does not throw you out.
+
 ## Cycle 148, 31 December 2026: a second life by taps, to day 30; three fixes
 
 Owner (D-38): "the best tutorials are show not tell."
