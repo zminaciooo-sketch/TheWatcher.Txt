@@ -39,7 +39,10 @@ const fitBounds=()=>{
 };
 P.follow=()=>{
  if(!P.cam||P.cam.free)return;
- let c=P.cam;if(BT.phase==='plan'){c.x=FW/2;c.y=FH/2;c.zoom=1;return fitBounds()}
+ let c=P.cam;if(BT.phase==='plan'){c.x=FW/2;c.y=FH/2;c.zoom=1;
+  // director, D-49 (owner: "Show only the near side"): on a wide screen the whole 440x640 field was a narrow upright strip. While placing, frame the player's own zone and a little beyond it; P.planWhole (the "Whole field" button) shows it all.
+  if(!P.planWhole&&BT.vw>BT.vh*1.15&&typeof btZone==='function'){const[z0,z1]=btZone(),top=Math.max(0,z0-70),base=Math.min(BT.vw/FW,BT.vh/FH);c.zoom=clamp(Math.min(BT.vw/FW,BT.vh/(FH-top))/base,1,3.1);c.y=(top+FH)/2}
+  return fitBounds()}
  // Auto camera follows real active soldier positions, never changes gameplay or collision.
  const U=BT.U.filter(u=>u.st===0);if(!U.length)return;
  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;

@@ -91,7 +91,7 @@ function aiDay(p){const cp=S.camp,pp=cp.pp,M=S.me&&!pp.in&&!cp.enc;
   if(M&&dist(p,pp)<30&&visibleToFoe(p)){const fr=fightRate(p);if(fr<.92){p.chase='me';return}if(fr>1.4&&dist(p,pp)<18&&p.k==='bandit'){p.chase=null;return flee(p,pp)}}
   if(p.chase==='me'&&(!M||dist(p,pp)>40))p.chase=null;if(p.chase)return;
   if(!p.path||!p.path.length){const[hx,hy]=p.home||[p.x,p.y],x=hx+ri(-30,30),y=hy+ri(-26,26);if(isLand(x,y))pGo(p,x,y)}}
- else if(p.k==='caravan'){if(p.rest>0){p.rest--;return}if(p.in){const T=campSites().filter(s=>s.kind==='town'&&s.id!==p.in&&!facAt(p.fac,siteOwner(s)));if(!T.length)return;const g=S.regions[site(p.in).reg];g.w=clamp(g.w+1,5,100);pGoSite(p,pick(T),'visit')}}
+ else if(p.k==='caravan'){if(p.rest>0){p.rest--;return}if(p.in){const T=campSites().filter(s=>s.kind==='town'&&s.id!==p.in&&!facAt(p.fac,siteOwner(s)));if(!T.length)return;const g=S.regions[site(p.in).reg];g.w=clamp(g.w+1,5,100);if(p.robbed){p.robbed=0;p.gold=Math.max(p.gold||0,60)}/* a caravan emptied by night (DT13-04) leaves its next town with a new strongbox */pGoSite(p,pick(T),'visit')}}
  else if(p.k==='cal'){const c=C(p.lead);if(!c?.alive)return delParty(p);const s=mainOf(c.loc);if(dist(p,s)>10&&(!p.path||!p.path.length))pGo(p,s.x+ri(-6,6),s.y+ri(-6,6));if(M&&dist(p,pp)<26)p.chase='me';else p.chase=null}}
 const visibleToFoe=p=>!(S.p&&hasCls('shadow')&&rnd()<.35*clsK());
 function arrive(p){const g=p.goal;p.path=null;if(!g)return;const s=site(g.s);if(!s){p.goal=null;return}

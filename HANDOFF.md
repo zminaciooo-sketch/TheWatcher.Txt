@@ -95,7 +95,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Nothing else is waiting: the six questions were answered on 31 Dec (D-48 to D-53).
 
 **Mine to do, no decision needed**
-- D-49 plan screen on a wide phone shows the near side. (242)
+- The 'day at home' check fails by chance when a boon card is waiting on top (seen cycle 245, first run): make the check answer the boon first. (245)
 - D-53 frame stalls: NOT reproduced by the director (cycle 244 figures below); waits on Dot's D-T15 recording. (244)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
@@ -1577,4 +1577,15 @@ The owner's words are in DIRECTIONS.md. State of each:
 - Smoke check `tv2`. Cache `ww-255`.
 
 **D-T14 read.** Dot's six matched battles: wall lost to bold (closely), wall beat careful, line and charge lost four of four. Agrees with the director's figures.
+
+### Cycle 245: the plan screen shows the near side (D-49)
+
+No new commits from Dot. Smoke (main and branch) and Android green for 32c7e61.
+
+- **D-49 DONE.** `P.follow` in `combat2d.js` (Dot's file; marked "director, D-49"): in the plan phase, when the battle view is wider than tall, the camera frames the player's own zone and 70 field units beyond it. On an 800x360 phone the view shows 340 of the field's 640 units and soldiers are drawn at nearly twice the size (scale .47 to .88). The upright battle view is also wider than tall (360 by about 290), so it gains the same. A "Whole field" / "Near side" button sits at the end of the Plans row (`data-bt=whole`, `COMBAT2D.planWhole`, reset at `btOpen`).
+- Tested with a real tap at 800x360: bows chosen, field tapped, the squad landed exactly where the finger was (field 101,504).
+- The enemy is not in the near view at all; "Whole field" shows them. **Dot: say if you would rather own this camera change yourself.**
+- A caravan emptied by night gets a new strongbox when it leaves its next town (`camp.js`), no longer empty for good.
+- Smoke check `pn2`. Cache `ww-256`.
+- The first full smoke run failed four checks by chance (a boon card on top during the day at home, and three that follow from it); the second run passed. On the list to pin.
 

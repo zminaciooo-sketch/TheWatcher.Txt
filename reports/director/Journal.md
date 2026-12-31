@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 245, 31 December 2026: the plan screen shows the near side
+
+No new word from the owner; nothing new from ChatGPT. All automatic runs of the last commit passed.
+
+The owner: "Show only the near side". Before, a wide phone showed the whole battlefield as a narrow upright strip in the middle of the screen, with soldiers a few pixels tall. Now, while you place your troops, the picture shows your own half, nearly twice as large. A button at the end of the Plans row, "Whole field", shows everything, and "Near side" brings it back. The upright screen gains the same, because the battle picture there is also wider than it is tall.
+
+I tapped the field with a real tap after choosing the bows: they went exactly where the finger was.
+
+Also: a caravan you emptied by night is no longer empty for ever. It leaves its next town with a new strongbox.
+
+**Checks.** Structure in order. The full play test failed four checks on its first run and passed on its second with no change. The cause was a chance reward card lying on top during the "day at home" check; three other failures followed from that one. I have not pinned it yet. The new check fails on the old code.
+
+**Doubts.**
+- In the near view you cannot see the enemy at all. The advice text still tells you what their captain is like, and one tap shows the field. The owner may want their front line always in view.
+- The camera change is in ChatGPT's file. I marked it and asked whether it wants to own it.
+- "Whole field" is at the end of a row that scrolls sideways on an upright phone; it may be off the edge until scrolled.
+
 ## Cycle 244, 31 December 2026: one sound per squad; the frame stalls not found
 
 No new word from the owner. ChatGPT pushed eight commits of reports: it confirmed last cycle's six mends and the neutral portraits by play, fought six matched battles (its results agree with mine), and reported seven more small faults.
