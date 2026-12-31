@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 187, 31 December 2026: the ring from both ends; and why scenes went missing in play
+
+No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39 ("the world is connected"). Nothing changes pace.
+
+**Garrick Hale: "The other second"** (Crown). His written secret: thirty-eight years ago the king gave him a ring, a purse and a village to ride to; he has watched the boy ever since. Corvin Ashdown's: a Vael signet from a mother who kept an inn. On screen, at the duel he would rather not win:
+> "Garrick asks him, too lightly, whether the lieutenant still favours his left knee in wet weather. 'Ashdown? He does.' Garrick nods as if it were news about the price of oats, and is no good to anyone for a quarter of an hour."
+
+Answers: ask him later how he knows a Banner lieutenant's knee (Charm 55%), or hold the coat. Asked well: "I was nine. Nobody looks at a farrier's boy on a horse. The king gave me a ring, a purse and a village to ride to, and there was a woman at an inn with a newborn."
+
+(The entries make Garrick 47 and the ride 38 years ago. So he was nine. I wrote that in, and it makes the secret better.)
+
+**Used the same cycle, both ways.**
+- Corvin's quest, for a hero who knows: a new answer, "A farrier's boy carried it to your mother. He is the king's champion now, and he has watched you ever since." He says: "Hale. He keeps turning up. Every bad year I have had, there was a knight at the edge of it who had no reason to be there. I thought he was sizing us up."
+- Garrick's quest, for a hero who saw the ring fall: "There is another boy I was told to watch. You have been in his camp. Does he still keep it in his boot?"
+
+Eleven errands now end on a choice.
+
+**A life played sworn; and a real fault.** The driver found no Banner keep and swore to the Choir of Dawn instead. To day 52:
+- The Swear button read "Liora Yoon needs water and names..." and the first errand was Liora Yoon's. Matches.
+- Day 37: Oswin Thornbury's scene **"The side that is not asked"** played ("Ask Oswin who the man is · Charm 38%"). Four of the eleven have now been met in play.
+- **Day 32: Dorian Graves's scene never appeared.** Straight after his errand's card came a chance scene, "Snowbloom" (a child, a tincture, a climb). It had taken the place of Dorian's scene, which was then lost; and on day 47 his errand was told in full again with no scene.
+
+This is the same thing that happened to Thessaly Cheon in cycle 184, which I could not explain then. Five days pass in one press; anything the days throw up can land on top of the errand's scene.
+
+**Fixed.** An errand's scene is now remembered until one of its answers has been given. If something else takes its place, it comes back when that is done. Checked in the play test (displaced, returns; answered, does not return).
+
+**Doubts.**
+- I have not replayed a life to see the fix work in play; the check stages it.
+- The driver's "press the checked answer" rule fired on nothing I can quote; Oswin's scene line is cut off in the log before the answer. Unknown whether a checked answer has yet been pressed in play.
+- Three lives sworn, and none to the Red Banner or the Hollow Court.
+- The same displacement can happen to any scene set during a five-day action, not only errands. I fixed errands.
+
 ## Cycle 186, 31 December 2026: the fifteen errand-givers, counted
 
 No new word from the owner. Automatic runs for the last version green (one still running on main when read; the same code passed on the branch). Direction applied, D-39. Nothing changes pace.

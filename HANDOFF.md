@@ -835,3 +835,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js`: `SWEAR_HOOK` is now keyed by cast id (all fifteen errand-givers); `swearHook(f)` names whoever `errandOf` gives at standing 1.
 - Journal cycle 186 has a table of the fifteen errand-givers: scene, consequence, quest, met in play.
 
+### Cycle 187
+
+- `cast.js`: `ERRAND_THIRD` (crown row 2, Garrick; sets `garrickRode`), `ERRAND_TABLES=[ERRAND_SCENE,ERRAND_MORE,ERRAND_THIRD]`; scene object's `more` is the table index (0, 1, 2); `errFlag(q)`; `p.errQ` holds an errand scene until answered and a `nextScene` wrap re-offers it if another scene displaced it. `GEN.castq`: Corvin answer when `garrickRode`; Garrick sentence when `corvinRing`.
+
