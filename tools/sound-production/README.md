@@ -4,3 +4,5 @@ See ../../SOUND.md and ../../www/snd/provenance.json. All inputs are CC0. To reb
 SFX-2: use `python tools/sound-production/build.py --source-dir /tmp/ww-sfx --expand-only` to preserve the original 73 files and rebuild the 289 new recipes. Omit --expand-only to rebuild the whole pack. The full Kenney index lists the additional exact raw takes used by expansion.py. The new browser proof tests exact live game IDs, per-slot take rotation, actual automatic synergy bursts, and offline loading.
 
 SFX-3 settlement service cues: use `python tools/sound-production/build.py --source-dir /tmp/ww-sfx3 --settlements-only` to preserve the existing 362 files. All source and output hashes are recorded in provenance.json.
+
+SFX-4 field Rally: `python tools/sound-production/build.py --source-dir /tmp/ww-sfx4 --rally-only` preserves all 376 earlier runtime files; needs only the already verified Freesound horn and original artisticdude RPG archive. No Kenney index is required for this scoped operation.

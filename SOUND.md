@@ -126,7 +126,7 @@ Named here so files and code agree when they arrive. Ask the director to add the
 
 | File | Source | Licence |
 | --- | --- | --- |
-| All 376 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
+| All 378 sampled files | Exact source, licence, hash and recipe in `www/snd/provenance.json` | CC0-1.0 |
 
 ## Dot production implementation (SFX-1)
 
@@ -169,3 +169,10 @@ CC0 1.0 allows redistribution and adaptation; credits retained voluntarily and a
 ## SFX-3 settlement service cues (cycles 69–70)
 
 Eight village and six castle identities now have a short, distinct physical service cue in `town.village.<kind>` and `town.castle.<kind>`. The new exact files play on a successful `A.vil` or `A.cas` action; unsuccessful chance offers still fire the existing bad cue, cooldown/blocked actions stay silent. Fallback remains coin. Sources are the existing verified CC0 packs (five additional exact raw takes); all 362 previous runtime audio files are preserved byte-for-byte. The 376-file manifest totals 3,192,185 bytes. No loops or music changes. Recipes: `tools/sound-production/settlements.py`; rebuild only this batch via `build.py --source-dir <sources> --settlements-only`.
+
+
+## SFX-4: field Rally (director cycle 142)
+
+The native once-per-battle hero Rally now asks for `battle.rally` instead of the generic reward chime. Two distinct short horn-and-armour response treatments, separate from the existing Rallying Cry ability, rotate across successful plays. Only a permitted successful Rally emits; a rejected/repeated action and muted headless battle stay quiet. It uses the horn category and priority 2, the existing loader and legacy `up` synth fallback. No change to Charisma, morale, soldier states, costs or timing.
+
+Sources: three previously verified raw CC0 inputs (adharca horn and artisticdude's two chainmail takes); exact hashes reverified. All previous 376 outputs and 200 input records unchanged. New total **378 files / 3,219,606 runtime bytes**, no new source credits, music or ambience. Recipe `tools/sound-production/rally.py`; reproduce only this batch with `build.py --source-dir <sources> --rally-only`.

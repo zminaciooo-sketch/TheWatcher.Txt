@@ -4,7 +4,7 @@ Kenney mirror files; no music is used. Requires numpy, ffmpeg and ffprobe."""
 import argparse,hashlib,json,math,subprocess
 from pathlib import Path
 import numpy as np
-P=argparse.ArgumentParser();P.add_argument('--source-dir',type=Path,required=True);P.add_argument('--expand-only',action='store_true');P.add_argument('--settlements-only',action='store_true');a=P.parse_args()
+P=argparse.ArgumentParser();P.add_argument('--source-dir',type=Path,required=True);P.add_argument('--expand-only',action='store_true');P.add_argument('--settlements-only',action='store_true');P.add_argument('--rally-only',action='store_true');a=P.parse_args()
 root=a.source_dir; out=Path(__file__).resolve().parents[2]/'www/snd'
 out.mkdir(parents=True,exist_ok=True)
 sr=32000
@@ -17,7 +17,7 @@ PACK={
 FS={
  'horn':('adharca','https://freesound.org/people/adharca/sounds/539956/','https://cdn.freesound.org/previews/539/539956_4366671-hq.mp3'),
  'fire':('hnhnh','https://freesound.org/people/hnhnh/sounds/244926/','https://cdn.freesound.org/previews/244/244926_3983630-hq.mp3')}
-idx={s['id']:s for s in json.loads((root/'index.json').read_text())['sounds']}
+idx={} if a.rally_only else {s['id']:s for s in json.loads((root/'index.json').read_text())['sounds']}
 sources={};cache={}
 def load(key):
  if key in cache:return cache[key]
@@ -133,11 +133,17 @@ expand(D,L,R,B,K,M,F)
 from settlements import settlements
 prior_names=set(D)
 settlements(D,L,R,B,K)
-previous=json.loads((out/'provenance.json').read_text()) if a.expand_only or a.settlements_only else {'sources':{},'clips':{}}
+settlement_names=set(D)-prior_names
+from rally import rally
+prior_rally=set(D)
+rally(D,L,R)
+rally_names=set(D)-prior_rally
+previous=json.loads((out/'provenance.json').read_text()) if a.expand_only or a.settlements_only or a.rally_only else {'sources':{},'clips':{}}
 manifest=dict(previous['clips'])
 for name,layers in D.items():
- if a.settlements_only and name in prior_names:continue
- if a.expand_only and name in old_names:continue
+ if a.rally_only and name not in rally_names:continue
+ if a.settlements_only and name not in settlement_names:continue
+ if a.expand_only and (name in old_names or name in settlement_names or name in rally_names):continue
  samples=[]
  for key,g,t,p,rev in layers:
   x=resample(load(key),p);x=x[::-1].copy() if rev else x
@@ -151,7 +157,7 @@ for name,layers in D.items():
   if n>0:mix[t:t+n]+=x[:n]
  mix*=.68/max(.001,np.max(np.abs(mix))); fade=min(int(sr*(.32 if name=='horn-1' else .17 if name=='fire-1' else .018)),len(mix)//4);mix[-fade:]*=np.linspace(1,0,fade)
  target=out/(name+'.ogg')
- subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-c:a','libvorbis','-q:a','3',str(target)],input=mix.tobytes(),check=True)
+ subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-c:a','libvorbis','-q:a','3',*(['-fflags','+bitexact'] if name in rally_names else []),str(target)],input=mix.tobytes(),check=True)
  manifest[name]={'file':target.name,'duration':round(length/sr,3),'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'layers':layers}
 for key,value in sources.items():
  if key in previous['sources']:assert value['sha256']==previous['sources'][key]['sha256'],key

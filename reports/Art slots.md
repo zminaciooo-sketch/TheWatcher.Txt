@@ -476,11 +476,11 @@ Seeded geography stays in code. Prepared assets are separate from the renderer, 
 | `map/ground-town.jpg` | 512 × 512 seamless land texture | live | yes |
 | `map/ground-port.jpg` | 512 × 512 seamless land texture | live | yes |
 | `map/ground-keep.jpg` | 512 × 512 seamless land texture | live | yes |
-| `map/ground-sea.jpg` | 512 × 512 seamless sea texture | ready for wiring | yes |
-| `map/trees.png` | 512 × 512 atlas, 16 transparent stamps | ready for wiring | yes |
-| `map/peaks.png` | 512 × 512 atlas, 16 transparent stamps | ready for wiring | yes |
-| `map/fields.png` | 512 × 512 atlas, 16 transparent stamps | ready for wiring | yes |
-| `map/road.png` | 256 × 64 horizontal repeat | ready for wiring | yes |
+| `map/ground-sea.jpg` | 512 × 512 seamless sea texture | live | yes |
+| `map/trees.png` | 512 × 512 atlas, 16 transparent stamps | live | yes |
+| `map/peaks.png` | 512 × 512 atlas, 16 transparent stamps | live | yes |
+| `map/fields.png` | 512 × 512 atlas, 16 transparent stamps | live | yes |
+| `map/road.png` | 256 × 64 horizontal repeat | prepared; native dashed roads retained | yes |
 | `map/frame.png` | 1600 × 720 optional transparent edge | optional, not wired | yes |
 
 **12/12 map art files drawn.**
