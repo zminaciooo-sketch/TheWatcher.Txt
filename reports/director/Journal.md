@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 143, 31 December 2026: what ruling asks (D-34, D-39: the Crown way)
+
+Owner: "make sure there's truly enough depth around the game for all five ways. To make sure if this, add characters if need be, more story, more background" and "If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct..."
+
+All automatic runs for the last version were green.
+
+**What ruling asked before this cycle:** nothing. Land paid gold each season, edicts were set once, and no one ever came to the lord with anything.
+
+**Built: one matter a season for a hero who holds land,** brought by a named person, only when the thing is true in the world, each waiting a year before it can return.
+- **Silas Venn, the chancellor's carter** (when your land borders the Crown's): his covered wagon crosses your land. Wave him through, charge the toll (60 gold), or have the load opened. Opening it shows what his story says he carries: the Crown's interest, in coin, to "an old lady in Cinder Row who knits". "Now you carry it too," he says, "and you do not even get the wage."
+- **Halward Pryce, warden of the king's road** (when a bandit band is truly camped near your land; the scene gives their number): "I have twelve men and forty miles. I have never asked the marshal for more. I am asking you." Lend soldiers, pay 150 gold for remounts (either removes that band from the map), or refuse.
+- **Edda Marsh, the harbour clerk** (when you hold a town or port; once): what to do with the slip she copies for Mirae Sterling. Keep it, stop it (Mirae fills orders four days later from then on), or have it sent to you (40 gold more a season).
+- **A neighbour's riders move your boundary stones** (when a faction beside your land is at odds with you): the text changes with the kind of leader they have (cycle 139). Post soldiers, talk (Charisma, stated), or let the forty paces go (rents lost, stated).
+- **Odile Sterling, the chancellor in debt** (two holdings and 500 gold): asks a loan for the Crown, 650 back in two seasons, "she repays about one time in two", stated. If you opened Silas's wagon, the letter reads differently.
+
+**Remembered.** The last six rulings are kept. The same person refers to the last one: after an opened wagon, "Silas Venn again, with two of the warden's riders this time, who look at you and not at the road", and the choice to open it is gone. Seen in a picture.
+
+**Seen by taps:** five seasons in one world: Silas, Halward, Edda, the border (Aldric Vael's riders; Charisma 26%), Odile, then Silas again a year later with his changed line. True conditions in that world: Silas, Halward, Edda, Odile at first; the border after the Crown's regard fell. Two pictures looked at.
+
+An ambition on the Crown way: "A lord who is asked: rule on three matters."
+
+**Doubts.**
+- Five matters, each once a year: a lord sees them all in under two years and then sees them again with one changed line.
+- The first picture showed choices without their effects; I added them to the buttons and did not picture it again.
+- Nothing the lord rules changes his land itself (no unrest, no growth). Regard and gold only, except the band leaving the map and Mirae's later day.
+- No scene yet for a companion accused before the lord, which was in the plan.
+- The chancellor's repayment is a coin toss. Her story could decide it (she is in debt to Ottilie; a hero who is Ottilie's friend might be repaid first).
+
 ## Cycle 142, 31 December 2026: a correction, a steadier battle test, and a Rally button
 
 Owner: "This way the player has more control over the battle."

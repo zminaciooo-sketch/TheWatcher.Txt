@@ -641,3 +641,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - Correction to cycle 141: soldiers do break and run, and fled soldiers are not counted dead (`btEnd` tallies only `st===2`).
 - Measured in two worlds: shield wall won 14 of 14 where no plan won 6 of 14 (60 vs 48 soldiers), with a third of the dead. No other plan has a measured use.
 
+### Cycle 143 (court matters for a landed hero)
+
+- `cast.js` (end): `RULES` {silas, halward, edda, border, odile: `ok(L)`, `make(L,person)`}, `ruleMine()` (regions with `lord===hero` or owned by the hero's faction), `ruleDue()` (one a season via `S.p.ruleT`; each matter waits 4 ticks; oldest first), `GEN.rule`, `ruleLast(who)`, `ruleKeep`, `ruleStand(fac,n)`, `ruleBandits(L)`; state `S.p.rulings` (last 6 {who,what,t}), `S.p.n.rulings`, `S.p.flags.crownDebt`, `S.p.slip`, `S.p.crownLoan={due,owe}`.
+- `depth.js` `depthSeason`: +40 gold with `S.p.slip`; settles `S.p.crownLoan` (even chance).
+- `towns.js` `trLimit`: +4 days after the ruling `edda: stop`. `guide.js`: ambition `rulings` (crown).
+

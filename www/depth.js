@@ -113,7 +113,7 @@ function depthSeason(){const m=me(),p=S.p;if(!m||!p)return;
   if(S.tick>=(p.rivalT||8)&&!p.queue.some(q=>q.who===rv.id)){p.rivalT=S.tick+ri(10,16);p.queue.push({id:p.tier>=4&&!p.flags.rfinal?'rival_final':p.tier>=2&&!p.flags.rtruce&&rel(m,rv).v>-60?'rival_truce':'rival',at:S.tick+1,who:rv.id})}}
  else if(p.rival&&rnd()<.08){p.rival=null;pickRival()}
  const f=myFac();if(f){f.army|=0;f.edicts=f.edicts||[];const E=k=>f.edicts.includes(k),base=landsYield(f),st=officer(f,'steward');let mult=1+(E('markets')?.5:0)-(E('mercy')?.2:0)+(hasCls('sovereign')?clsK():0)+(st?clamp(st.stats.wit/400,0,.5):0)+wayK('inc');
-  const up=Math.round(f.army*.5);m.gold+=Math.round(base*mult);if(m.gold>=up)m.gold-=up;else{f.army=Math.round(f.army*.8);note('You cannot pay your soldiers. A fifth of them go home.','bad')}
+  const up=Math.round(f.army*.5);m.gold+=Math.round(base*mult);if(p.slip)m.gold+=40;if(p.crownLoan&&S.tick>=p.crownLoan.due){const L=p.crownLoan;p.crownLoan=null;if(rnd()<.5){m.gold+=L.owe;note(`The chancellor repays your loan: ${L.owe} gold, to the day.`,'up')}else note('The chancellor regrets that the autumn rents were disappointing. Your 500 gold is not coming back.','bad')}if(m.gold>=up)m.gold-=up;else{f.army=Math.round(f.army*.8);note('You cannot pay your soldiers. A fifth of them go home.','bad')}
   if(E('conscript')){f.army+=6;m.karma=clamp(m.karma-1,-200,200)}if(E('inquisition')){S.threat=clamp(S.threat-1.2,0,100);m.karma=clamp(m.karma-2,-200,200)}if(E('mercy')){m.karma=clamp(m.karma+1,-200,200);m.fame+=2}
   if(E('academy'))for(const c of adults().filter(c=>c.fac===f.id&&c!==m).slice(0,12))c.stats[pick(['str','agi','mag'])]+=ri(1,3)+p.tier}
  if(p.trib>0&&!p.scene&&!busy()&&S.tick>=(p.tribSkip||0))p.scene={gen:'trib'}}
