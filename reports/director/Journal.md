@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 210, 31 December 2026: I measured the wrong fight. The real one, measured
+
+No new word from the owner. No code changed. Both automatic runs for the last version were green.
+
+**Correction to cycles 205 and 209.** A player led into a fight by a scene does not get the card with Strike, Guard and Feint. That card shows for about half a second and then the game opens **the ring**: single combat in real time, "Stand where the ring is bright and your blows land in full." My scripts pressed buttons inside that half second, so "Run works ten of ten" and "a hint-following hero wins ten of ten" were both measured on a screen no player uses. The table of Strike, Guard and Feint in cycle 209 is real code, but it is not the fight a player has. I found this only because the picture from cycle 204, which I had taken and not looked at, shows the ring. Looked at now: a wide ring, the foe at the centre in a bright band, the hero a dot outside it, two bars, "Single combat · Too far", and one button, "Pause".
+
+**The real fight, staged and read:**
+
+| Question | Answer, from the screen or the game's own state |
+|---|---|
+| Is there a way out? | Yes, but not on the ring. "Pause" opens: "Paused · Single combat with Archive Warden. · Go on · **Yield** · You walk away from it". Pressed, both fights: "You run. It is not a story you will tell. ... does not follow. Fame -4 · Health -10%". |
+| Can an equal fight be won? | The game's own stand-in player (the one the play test uses in gates) won the Archive Warden five times of five, in 40 to 49 seconds, at full health. |
+| What if the player does nothing? | Equal opponent: dead in 17 seconds. Ysolde Vael (power 568 against 91): dead in 11 seconds. |
+| Does the ring show the two powers? | No. The half-second card did. The ring shows two bars and the opponent's name. |
+
+**So, plainly.** The archive is a fair fight for a player who moves. The favour ("Go with her") puts a new hero in a ring with someone six to eight times stronger, with about eleven seconds, no figures on the screen, and the way out behind a button marked "Pause". My worry of cycle 204 was right in kind and I then talked myself out of it on a false measure.
+
+**Proposal for the owner, not built** (it replaces the one in cycle 204): in single combat, put "Yield" on the ring itself beside "Pause" whenever yielding is allowed, and show the two powers under the bars. Two small things on one screen. They change nobody's strength. I would decide this second, after opening a quest when earned.
+
+**Why no played life this cycle.** The life needs a hero who can fight the ring, and my fighter was built for the card. The game's stand-in can be switched on by a script; next cycle the played life uses it, and yields when the other is more than half again stronger.
+
+**My errors, added to the list in the sixth note:** two cycles' findings measured on a half-second screen; a picture taken and not looked at for six cycles.
+
+**Doubts.**
+- The stand-in is not a person. Five wins at full health says the fight can be won cleanly, not that a first-time player's thumbs will.
+- "Eleven seconds" is a hero standing still. A player who backs away lasts longer; I did not measure how long.
+- I have not checked whether the half-second card can be seen by a player at all, or whether a quick thumb can press "Strike" on it and get the other fight.
+
 ## Cycle 209, 31 December 2026: a new hero who follows the hints wins an equal fight, ten times of ten
 
 No new word from the owner. No code changed. All automatic runs for the last version were green (play test on both branches, and the phone build), so the death-in-a-town mend and the gate fix both held.

@@ -927,3 +927,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. The duel's pairing table (`depth.js` `hit()`, `D[action][intent]` = dealt/taken) is written out in Journal cycle 209. A hint-following day-1 hero beat an equal Archive Warden 10 of 10 in 3-4 turns.
 
+### Cycle 210
+
+- No code. CORRECTION: a scene's fight opens the ring duel (`fightOpen()`, `duel.js`), not the Strike/Guard/Feint card, which shows only until the next redraw; cycles 205 and 209 measured the card. In the ring, "Yield" is behind "Pause" (`d.spec.flee`); powers are not shown. Proposal to surface both awaits the owner.
+
