@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 194, 31 December 2026: are my checks too easy? Measured. The walk-through is not done
+
+No new word from the owner. All automatic runs for the last version were green (including the check I edited late last cycle). No code changed.
+
+**The difficulty of my fifteen scenes.** Twenty fresh heroes, on their first day, shown the odds my scenes would show them:
+
+| My check | Lowest | Middle | Highest |
+|---|---|---|---|
+| Charm, difficulty 19 | 51% | 67% | 77% |
+| Wit, difficulty 19 | 37% | 48% | 57% |
+| Agility, difficulty 18 | 36% | 52% | 68% |
+
+The game's own chance scenes use difficulties from 8 to 40; the commonest are 14, 20, 22, 24 and 26. For one hero, Charm showed 95% at 14, 76% at 19 and 57% at 24. So mine sit in the easier half of what the game already asks, and are not out of line: about a coin's toss to two in three for a new hero, rising as the hero grows (the 95% seen in cycle 189 was a hero whose wits had grown). **No numbers changed.** The odds fall as a hero's rank rises, because the game scales every difficulty by rank; that is the game's rule, not mine.
+
+One thing this shows: a new hero's Charm is noticeably better than their Wit, so the Wit scenes (Kael Dokgo, Liora Yoon, Ysolde Vael) are the hard ones early. I think that is right for those three people.
+
+**How often a person can be talked to.** Read from the code: a hero's three actions are refilled every time an action passes time, so there is no real limit on talks beyond the days they take. Cycle 193's "an afternoon or two" stands.
+
+**The walk-through by taps: not done.** I meant to walk the whole chain (scene, card, the person's page, talks, the season's turn, the quest) with no staging. I got as far as finding how a player reaches a person's page: a hall lists the people who are in it at that moment ("In the hall: Petra Morrow"), and tapping one opens their page. My staging then put the hero in the wrong keep, the measurement above had taken most of the cycle (a harness fault of mine cost three runs), and I stopped. So the chain remains proven link by link, never end to end. First thing next cycle.
+
+**A doubt this raises.** "In the hall" shows only who is there now. Nari Seo, in the world I looked at, was not in the keep I expected. If the person a hero needs to tell is out with a company, the page line says so ("You must ride there"), but the hall does not. Whether a player can find a named person easily is not something I have tested.
+
 ## Cycle 193, 31 December 2026: a correction (it is talks, not two hundred days), and pointers to what a hero has learned
 
 No new word from the owner. Automatic runs for the last version were green. Nothing changes pace; the conditions for a person's quest opening are untouched.

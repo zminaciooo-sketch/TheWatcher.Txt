@@ -863,3 +863,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` (end of file): `QUEST_READS` (cast id -> flags its quest reads; add a row when `GEN.castq` gains a reader), `tellWho` (appended to an errand scene's result), `tellLine` + an `SH.char` wrap (first line of a person's page). Knowledge answers in `GEN.castq` are now `unshift`ed: they are `choices[0]`.
 
+### Cycle 194
+
+- No code. Measured: errand-scene checks (dc 18 to 20) show a new hero 37% to 77%; in line with events.js (dc 8 to 40). Actions refill on every time-passing action (`timed`, town.js).
+
