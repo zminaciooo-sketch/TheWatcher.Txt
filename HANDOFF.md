@@ -931,3 +931,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. CORRECTION: a scene's fight opens the ring duel (`fightOpen()`, `duel.js`), not the Strike/Guard/Feint card, which shows only until the next redraw; cycles 205 and 209 measured the card. In the ring, "Yield" is behind "Pause" (`d.spec.flee`); powers are not shown. Proposal to surface both awaits the owner.
 
+### Cycle 211
+
+- No code. With a real tap the ring is up within 50 ms; the Strike/Guard/Feint card is never visible (no fault). A free Choir life to day 54 met five errand scenes, earned two hearings by day 19, and no quest opened: at each season's turn the people were out with companies while the hero served in their hall.
+

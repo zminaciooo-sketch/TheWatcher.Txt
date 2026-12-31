@@ -32,6 +32,41 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 211, 31 December 2026: a free life to day 54, and what it shows about being heard
+
+No new word from the owner. No code changed. Both automatic runs for the last version were green.
+
+**The "half-second card" does not exist for a player.** Pressed with a real tap and photographed at 50, 200, 400, 700 and 1200 milliseconds, looked at: the ring is up at 50 milliseconds and nothing else is ever on screen. The card with Strike, Guard and Feint sits underneath, unseen; my scripts had been pressing a hidden button. So there are not two fights for one scene, and nothing to mend. The ring also gives a line of advice I had not noticed: "Ysolde. Slow and wide. Stay out of the swing and step in after it."
+
+**A free life, at last a long one.** Nothing staged. The hero yields in the ring to anyone half again stronger, lets the game's stand-in fight otherwise, and does what the screen says about people. It swore to the Choir of Dawn and lived to day 54 when my time ran out.
+
+| Day | What happened |
+|---|---|
+| 2 | Sparring with the foster father: the driver yielded (he is four times stronger). Mine to fix: a spar is not a fight to flee. |
+| 12 | Liora Yoon's errand, then **"The carter's arm"**. Checked answer, success: "'Healed, or only convinced,' she says. 'I have wondered.'" The card: "Dorian Graves would want to hear this." |
+| 12 | Hall: "You have something to tell: Dorian Graves · their company near Kingsgrave". Pressed; rode; met his company the same day. |
+| 12-13 | **Five talks on the road**, each from "Speak with Dorian". On the fifth: "Dorian Graves is quiet for a while, and then, without being pressed, tells you..." His past, told. He "raises a hand in greeting" now. |
+| 14 | Liora Yoon in the hall: one talk and she tells her past too. Her page: "She will hear it when the season turns, if you are with her then. She leads a company and will not wait: stay beside it." |
+| 19 | Dorian Graves's errand, then **"One question"**. |
+| 24 | Oswin Thornbury's errand, then **"The side that is not asked"**. Failed: "'A man who needs a bed,' Oswin says, and hands you the next loaf." |
+| 29 | Liora Yoon again (no scene left), a chance scene, and a breakthrough to rank D. |
+| 34 | Dorian Graves, **"No sixth hearing"** (built in cycle 206, met here unstaged). Failed: "'The sea,' says Dorian Graves. 'Burn it.'" |
+| 39 | Oswin Thornbury, **"What was in the sacks"** (cycle 199, unstaged). Success: "He gives them like a roll-call, and answers 'dead' to four of them himself." |
+| 44-54 | Three more services. Standing 9. The hall now lists three people: "You have something to tell: Oswin Thornbury · Dorian Graves · Liora Yoon". |
+
+**Did any consequence arrive? No. And this time it is not only my driver.** By day 19 the hero had done everything the screen asked for two people: found the thing, ridden out, talked until each told their past, been told "she will hear it when the season turns, if you are with her then." Then it went on serving in their own hall, a week at a time, for thirty-five more days. At least one season turned. Nobody heard anything, because at the turn each of them was out with a company and the hero was in the keep.
+
+Part is my driver: it chose "Serve" over riding out to stay beside Liora Yoon. But look at what a player is asked to choose between. Serving is the life: fifty gold and a step of standing each week, and it is how the scenes arrive. Being heard needs the hero to stop serving and trail a marching company until an unseen date. The hero who works hardest for the Choir is the one least likely to be heard by it. Three people were waiting by day 49 and the list only grows.
+
+**This is the plainest case yet for the first question in the sixth note:** when the hero has something to tell and the person will hear it, let the telling happen at their next meeting, in the hall or on the road, instead of at a season's turn. I have not built it. It changes when a quest opens, which is pace, and it is yours to say.
+
+**Also seen.** Five scenes in seven weeks under one banner, two of them second scenes: a hall no longer runs dry in three services. The second scenes arrived in the right order after the first.
+
+**Doubts.**
+- One life. A player who reads "stay beside it" might simply do so; I am arguing from what the game rewards, not from a person's choice.
+- The driver yielded a training spar, and it did not fight any real duel, so the stand-in fighter is still untested in a played life.
+- I did not look at what the hero's standing of 8 brought ("one who has served is given something to hold"): the driver pressed past it.
+
 ## Cycle 210, 31 December 2026: I measured the wrong fight. The real one, measured
 
 No new word from the owner. No code changed. Both automatic runs for the last version were green.
