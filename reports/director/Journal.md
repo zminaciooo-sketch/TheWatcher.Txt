@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 231, 31 December 2026: the played stretch upright; names on the field
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Five more play tests in fresh worlds: all passed.** The three red runs of today were checks of mine that depended on the world or on timing; with those mended, none failed in five.
+
+**The played stretch again, phone upright, real taps.** Map tap; into a keep, where a hero who has sworn to nobody is offered the oath and no errands (as designed); herbs bought for 32 and sold for 44 in the next town; a gate for thirty seconds by dragging; bandits, shield wall, spoils. Every button was under the finger. No error.
+
+**Names on the battlefield.** With seven squads the names still sat on each other ("Companions · Advance" over "Foot 3 · Advance"). The order is already written on the chips beside the field, so the field now shows the short name ("Foot 2") and writes the order only on the squad you have chosen, and on a reserve. Seen both ways up, with nothing chosen and with the horse chosen: clean.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last.
+
+**Doubts.**
+- The names rule has no check of its own; a later change to the field drawing could undo it unseen.
+- On the keep page a pale banner ("Company: who marches with you") sat over the picture for a moment. It is a passing notice, but I did not find what raised it.
+- A scripted stretch presses what I tell it to. It does not get lost, which is the thing a person does.
+
 ## Cycle 230, 31 December 2026: a played stretch with real taps, and a squashed battlefield
 
 No new word from the owner. All automatic runs for the last version were green.

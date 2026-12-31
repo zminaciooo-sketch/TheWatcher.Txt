@@ -1174,3 +1174,10 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Tried and taken back: framing the drawn plan view on the two armies. They span nearly the whole field, so it gained 9%. The narrow strip on a wide phone stays open with the owner.
 - Cache `ww-241`.
 
+### Cycle 231
+
+- Five full play tests in fresh worlds, all passed (after the three world- or timing-dependent checks mended in cycles 224, 225 and 229).
+- Played stretch with real taps at 360x800 (scratch `p231.js`): map tap, keep (an unsworn hero is offered the oath, not errands: as designed), buy herbs 32 and sell 44, gate 30 s by dragging, encounter to plan to shield wall to spoils. No error, no covered or cut-off button.
+- `www/battle.js` field names: the order is written only on the chosen squad and on a reserve ("Horse · Hold"); the others show the short name ("Foot 2"). Names no longer pile up either way up. No smoke check (a drawing rule); seen at both orientations, with nothing chosen and with the horse chosen.
+- Cache `ww-242`.
+
