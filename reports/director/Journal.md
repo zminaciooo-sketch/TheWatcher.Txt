@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 156, 31 December 2026: a holding lost is now said; the warden's watch measured (D-36, D-39)
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**How a holding can be lost (read from the code).** Four ways, and none of them told the player anything:
+1. An army besieges the land and takes it.
+2. In a war fought far from the player, a land changes banner in one line of the chronicle.
+3. A banner holding more than it can watch has its weakest land rise and shut its gates. Each grant of unclaimed land makes this more likely: my cycle 154 doubt was right.
+4. The oath ends (cast out, or renounced; renouncing already asked first since cycle 148).
+
+Cycle 155's simulated life 1 was most likely way 2 or 3; I did not replay that life, so this is a reading, not a finding.
+
+**Built.**
+- **Warnings.** "The Ashen Circle is besieging Plum Ridge, which you hold. Ride there: holding it against a siege raises your standing by two; lose it and the land goes with it." And: "Unrest in Plum Ridge, which you hold ... Walls of two levels keep a land from rising." (Both rules already existed; the player was never told.)
+- **The loss, said.** A written scene names what happened in each of the four ways. Taken: "The Hollow Deep has fallen to the Ashen Circle. It was not a war you chose: it came over the hill as wars do. Your steward got out with the rent-rolls and little else."
+- **What is left.** Standing is kept. Two answers: hold the lord to it (offered a holding again at standing +2), or "It was mine to keep, and I did not keep it" (the lord +10, offered again at +4).
+
+**Seen.** Staged: siege, unrest, capture, the scene, the first answer, and the revolt and broken-oath wordings. One picture looked at. Not seen in a played life.
+
+**The warden's watch, measured (cycle 149's doubt).** Chance of each Court job on Crown land, without and with the watch. Two worlds; the third run failed in my harness, not in the game.
+
+| Hero | Without | Under watch |
+|---|---|---|
+| Starting stats | 18 to 38 | 5 to 23 |
+| Five times | 33 to 58 | 18 to 43 |
+| Twenty-five times | 53 to 76 | 38 to 61 |
+
+My rule was to soften it only if a five-times hero fell below 10. None did (lowest 18). Left as it is; doubt closed. A starting hero is all but shut out of Crown land for a season (5), which is what being watched by the warden should mean.
+
+**Doubts.**
+- The siege warning tells the player to ride there. I did not check that a sworn holder who arrives can join the defence; if not, the note promises something the game does not give. First thing next cycle.
+- A march still makes its banner likelier to lose land to unrest. The warning names the cure (walls), which the holder can now build (cycle 155), but a new holder with 300 gold to spare is not certain.
+
 ## Cycle 155, 31 December 2026: the holding over two years (simulated); something to spend gold on (D-36, D-39)
 
 Owner (D-39): "who is the merchant? why should we free this prisoner from the keep? What do we gain? Who is he?"

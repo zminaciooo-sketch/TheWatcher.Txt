@@ -720,3 +720,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` (end): `SH.region` wrapped: for land with `lord===hero` not owned by the hero's own faction, a Build block (same `RB` rows, `A.rbuild`) and `fundBlock`; `grantDoor()` (button to `A.region(i)`, shown in `town.js` under "Your oath"); `FUND_COST`, `fundCan(g)`, `A.rfund(i)` (flags `fund`, `fundAt`); `GEN.sergroll` offers the fund as its first answer when `flags.fund`.
 
+### Cycle 156 (a lost holding is said)
+
+- `cast.js` (end): `grantWatch()` runs each day (wrapped on `coDay`): notes a siege (`p.grantSg`) or unrest (`p.grantUn`) on `p.grant`'s land; when the land's owner, lord or the hero's faction no longer match, clears `p.grant` and sets `p.grantLost={reg,fac,how:'taken'|'revolt'|'oath',by}`. `GEN.grantlost` (at the season's scene) sets `p.grantNo`.
+
