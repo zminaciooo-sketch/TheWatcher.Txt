@@ -90,16 +90,15 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 ## Open as of cycle 232 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
-- Mend the bold and careful captains? Bold wins 3 of 30 even fights at large size, careful 25 of 30. Proposed: bold charges only from close; careful waits less long. (228)
-- The drawn plan screen on a wide phone is a narrow upright strip: turn the field on its side for wide screens, or show only the near half while placing? (229)
 - The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
-- DT11-04: in wartime, a hero who pays a fine to one enemy lord can be run down and fined again by another lord of the same banner days later. Should a paid fine buy a stretch of grace from that banner? (238)
-- Skills on a wide phone (800x360): only the top third of the whole wheel shows without scrolling; the wheel is 408 px square in a 360 px screen. A layout choice (wheel beside the text at screen height, or open zoomed). (235)
-- DT3-07: the field battle is about three times as dense in sound as a gate and 6.7 LU louder, without clipping (Dot's recording in `tools/sound-production/mix-review/`). Whether it is too much needs the owner's ears on a phone. (234)
-- DT9-01: a 202-soldier drawn battle had frame stalls of up to 167 ms in Dot's headless browser. Needs the owner's phone to say whether it matters. (233)
 - Further gameplay depth of any kind waits for the owner's word (D-44).
+- Nothing else is waiting: the six questions were answered on 31 Dec (D-48 to D-53).
 
 **Mine to do, no decision needed**
+- D-48 captains: find what makes the careful captain win 29 of 30 with a hero on the field, and mend with figures. (242)
+- D-49 plan screen on a wide phone shows the near side. (242)
+- D-53 one sound per squad; find and remove frame stalls in a 200-soldier drawn battle. (242)
+- D-50: route `sex:'n'` to `v2/n/` when Dot's set arrives. (242)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
 - The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
@@ -1430,4 +1429,16 @@ No new commits from Dot. All of this text is drawn in `battle.js` (`btDraw`), no
 - A skill's floating name is drawn 12 px higher, clear of its caster's name.
 - Seen before and after, both ways up. Smoke check `hnm`. Cache `ww-252`.
 - Not changed: the squad banners and the hero bars themselves, which still crowd in a melee of 200.
+
+### Cycle 242: the owner answered all six open questions (D-48 to D-53)
+
+The owner's words are in DIRECTIONS.md. State of each:
+
+- **D-51 DONE.** Skills opens zoomed in; "Show the whole tree" zooms out (`TV.zoom` starts at 1 in `skills.js`). Seen both ways up.
+- **D-52 DONE.** A fine paid to a banner the hero's banner is at war with buys ten days in which that banner's lords do not run the hero down (`p.grace[fid]`, `graceOf` in `camp.js`, set in the confess branch in `towns.js`). The result says so and says the gates stay shut. Smoke check `gr2`.
+- **D-50 FOR DOT: a third portrait set, `www/art/part/v2/n/`,** same plates, names and sizes as `v2/m` and `v2/f`, for the nine people with `sex:'n'` (Quill, Sable, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook). When the files are in the manifest tell the director, who will route `sex:'n'` to `v2/n/` in `parts.js` (one line; until then the cycle 234 routing stays).
+- **D-48 NOT DONE, and the facts changed.** The mend I had proposed (bold charges from close, careful loses patience sooner) was tried and measured and changed nothing, so it was taken out again. New measurement, 10 fights a cell, 73 a side, WITH an enemy hero as strong as the player's (as Dot's D-T8 had): against the bold captain the player wins line 3, wall 10, charge 0 of 10; against the careful captain line 0, wall 1, charge 0 of 10. Without an enemy hero (cycle 228) it was 10/10/7 and 1/3/1. So the careful captain is far too strong either way, the bold one is only weak to the wall, and an enemy hero swings a battle more than any plan. Next cycle: find what the careful captain's reserve and waiting give him (`btFresh`, `keep`, defend mode) and what a hero is worth against seventy soldiers, then mend with figures.
+- **D-49 NOT DONE** (plan screen on a wide phone shows the near side). Needs the plan camera in `combat2d.js` (`P.follow`, plan phase); the director will make the change there and mark it, as with the bout line, unless Dot objects.
+- **D-53 NOT DONE** (one sound per squad; remove frame stalls). Dot's recording counted 215 cues accepted and 278 dropped in 22 s of a 202-soldier battle. Plan: in `battle.js`, a swing or hit sounds once per squad per beat, not per soldier; then measure frame times in a 200-soldier drawn battle and find the stalls.
+- Cache `ww-253`.
 

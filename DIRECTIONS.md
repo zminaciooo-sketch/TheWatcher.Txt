@@ -98,6 +98,12 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-46 | Further tasks for the art and sound worker (Dot, ChatGPT) | "Ok once they are done with these tasks, you are free to ask more of them" | Standing. When Dot has finished the D-45 list, the director may set it further tasks in `HANDOFF.md` without asking. |
 | D-47 | Drawn combat is the default | "Yes, make the drawn gate art the default. And I think chat also already drew the new 2d animation for the battles too!" | Done 31 Dec 2026 (cycle 226). Gates, ring duels and field battles are drawn by default (one switch, `META.set.combat2d`, Menu > "Drawn combat"); the switch stays so a player can go back. Applies whenever combat pictures are touched |
+| D-48 | Mend the captains | "Yes mend the captains" | 31 Dec 2026, answering: mend the bold and the careful captain, or leave them? Bold wins too rarely, careful too often. Applies to the battle captains' tempers |
+| D-49 | Plan screen on a wide phone shows the near side | "Show only the near side" | 31 Dec 2026. On a wide phone the drawn plan screen shows the player's half of the field while placing, not the whole field as a narrow strip |
+| D-50 | A third portrait set for neutral people | "Another set sounds good" | 31 Dec 2026. The nine cast people who are neither man nor woman get their own drawn set from Dot; until it exists they keep the pieces chosen in cycle 234 |
+| D-51 | Skills opens zoomed in | "Open it in zoomed in and allow a zoom out option" | 31 Dec 2026. The skill wheel opens zoomed in, with a button to see the whole wheel |
+| D-52 | A paid fine buys days of grace | "Yes you should have should have some days of grace" | 31 Dec 2026. In wartime, after confessing and paying a fine to a banner, that banner's companies leave the hero alone for some days |
+| D-53 | Battle sound and frames: optimise | "Frame stalls matter and not every swing needs a sound effect (one for squad for example is enough) optimize it" | 31 Dec 2026. Applies whenever battle sound or battle drawing is touched: one sound per squad is enough, and frame stalls in big battles are to be removed |
 
 Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
 
@@ -175,3 +181,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 31 Dec 2026: D-45 added: the owner approved the director's task list for Dot and will order Dot to follow it. (Director)
 - 31 Dec 2026: D-46 added: the director may set Dot further tasks once the D-45 list is done. (Director)
 - 31 Dec 2026: D-47 added: the owner said yes to drawn gate art as the default, and noted Dot has drawn the 2D battles too. (Director)
+- 31 Dec 2026: D-48 to D-53 added from the owner's six answers to the director's open questions: mend the captains; plan screen shows the near side; a third portrait set; Skills opens zoomed in with a zoom-out; a paid fine buys days of grace; frame stalls matter and one sound per squad is enough. (Director)

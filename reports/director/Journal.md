@@ -32,6 +32,29 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 242, 31 December 2026: the owner answered all six questions
+
+The owner's words: "Yes mend the captains. Show only the near side. Another set sounds good. Open it in zoomed in and allow a zoom out option. Yes you should have should have some days of grace. Frame stalls matter and not every swing needs a sound effect (one for squad for example is enough) optimize it." Written into the directions as D-48 to D-53.
+
+**Done this cycle.**
+- The skill wheel opens zoomed in, with "Show the whole tree" to zoom out. Seen both ways up.
+- A fine paid in wartime buys ten days in which that banner's lords leave the hero alone. The card says so, and says the war and the shut gates go on.
+- ChatGPT is asked for a third portrait set for the nine neutral people.
+
+**The captains: my proposed mend did nothing, and the measurement I gave the owner was misleading.** I had told the owner the bold captain wins 3 of 30 and the careful one 25 of 30. That was with no enemy hero on the field. ChatGPT's fights had one, and went differently. So I measured again with an enemy hero as strong as the player's, ten fights a cell:
+- Bold captain: the player wins 3 of 10 in line, 10 of 10 in a shield wall, 0 of 10 charging.
+- Careful captain: the player wins 0, 1 and 0 of 10.
+Then I tried the mend I had proposed. The figures did not move, so I took it out. What this says: the careful captain is far too strong, the bold one loses only to the wall, and one hero is worth more than any plan. Mending this properly means finding out what the careful captain's reserve and waiting actually give him. That is next cycle's whole work.
+
+**Not started:** the plan screen showing the near side; one sound per squad and the frame stalls.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last.
+
+**Doubts.**
+- Ten days of grace is my number. The owner said "some days".
+- The grace stops lords running the hero down. It does not stop the hero walking into them.
+- I asked the owner a question on figures that left out the enemy hero. The answer "yes, mend" still stands, but the mend is a different one from the one I described.
+
 ## Cycle 241, 31 December 2026: the writing over a crowded fight
 
 No new word from the owner; nothing new from ChatGPT. Both automatic runs of the last commit passed.
