@@ -702,3 +702,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js` (end): `OATH_BACK` (per `S.p.oath`: `when()`, `by(c)` scoring who speaks), `oathBackDue()`, `GEN.oathback`, a `nextScene` wrap; state `S.p.oathBack` ('yes'|'wait'|'gold'), `S.p.oathHold` (a `coDay` wrap keeps morale at 30 or more while a gate of rank 3+ is open), `S.p.oathHome`.
 - `index.html`: landscape `#toast` sits at 96px from the top (below chips and sheet titles), narrower.
 
+### Cycle 152 (D-39, Crown: second visits)
+
+- `cast.js`: `RULE2` {silas, halward, border}`(L,c,last)` returns a scene or null; `GEN.rule` uses it when `ruleLast(k)` exists and `S.p.flags['r2'+k]` is unset (each sets it: once). State: `S.p.pass` (+50 gold a season, `depth.js` beside `p.slip`), flags `r2silasEnd` (carter no longer comes), `post` (warden no longer asks; `p.roads=1`), `'stones'+facId` (that boundary settled), `crownHush`, `crownKnown` (set, read by nothing yet). To add a second visit for another matter, add a key to `RULE2`.
+

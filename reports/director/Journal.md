@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 152, 31 December 2026: court matters come back as the consequence of what you ruled (D-34, D-39, Crown)
+
+Owner: "The gameplay needs to be supported by a world that has the depth for it."
+
+All automatic runs for the last version were green.
+
+**Before.** A matter brought before a ruling hero came back each year as the same question with one changed opening line.
+
+**Now three of them return, once, as what your first ruling caused.** Seven second visits in all.
+
+*Silas Venn, the chancellor's carter*
+- **You waved him through:** he comes with two wagons. "The second is hers. Her own, not the Crown's. She sends it this way now because the lord of the land does not ask. I am telling you because you did not ask." Let both pass (120 gold comes back, no letter), toll the second (90 gold), or turn it back (the marshal princess hears you keep a clean road).
+- **You charged the toll:** the chancellor has done the sum and offers a fixed fee: 50 gold more each season for a road where her wagon is never stopped. Take it and the matter never comes again.
+- **You opened the load:** he comes with no wagon and a purse. "She asks what it costs for you to have seen flour. For what it is worth, I told her you would not take it." Take the 200; send it back; or send it back and write to the marshal princess what the wagon carries.
+
+*Halward Pryce, warden of the king's road*
+- **You refused him:** he returns with the widow of a carter from the cart that was overdue. "You said you would see to it. I have written down what was seen to." Pay the blood-price and his remounts (250), ride out with ten soldiers yourself, or hold your ground: rents fall a tenth at once.
+- **You helped him:** he brings a drawing. A post on your boundary, his riders, your cost (300 gold): the roads are called safe for good and he need not ask again.
+
+*Riders on the boundary*
+- **You let the forty paces go:** they take a hundred, and a clerk brings a letter proposing you hold the land of them. Pay, post soldiers, or answer the leader alone (Charisma).
+- **You posted soldiers:** the leader comes in person. "You answered stones with spears. I wanted to see who does that." Ask them to your table, or propose a line witnessed by both sides: if it holds, that boundary is settled for good.
+
+**Seen.** All seven staged after the first ruling of each kind and read in full; two pictured (the widow; the purse). One by taps to its end: the fixed fee signed, the seasonal 50 gold set, the wagon no longer due. The play test checks that the carter's three second visits differ, happen once, and that the fee ends the matter.
+
+**Doubts.**
+- Staged, like last cycle's scene. A hero must hold land for two years to meet any of these. Next cycle measures how many simulated lives get that far.
+- Only the carter's branch has a line in the play test. The warden's and the boundary's were read, not checked automatically.
+- "Take the 200" and "write to the princess" set a mark (hush kept; the debt known) that nothing reads yet. The princess does not act on the letter.
+- The seasonal 50 gold is not listed on the Court page, where the slip's 40 is not listed either.
+- If the hero cannot afford the blood-price and has no army, the widow's scene has one usable answer.
+
 ## Cycle 151, 31 December 2026: what you said by the fire comes back; notices moved off the chips (D-34, D-39, Fellowship)
 
 Owner: "if the characters have their stories, the world is connected, it feels alive."
