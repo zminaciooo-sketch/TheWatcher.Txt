@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 192, 31 December 2026: the consequences work, and almost nobody would reach them
+
+No new word from the owner. All automatic runs for the last version were green. No code changed this cycle.
+
+**The Red Banner's keep can be reached.** I asked the game's own route-finder from a hero's first village: a route comes back to every banner's keep (Lantern Pass for the Banner, about the same distance as the others). The game is not at fault. My driver stops moving on the open map around day 7 in some lives, before it ever aims at a keep; I did not trace why and stopped spending time on it.
+
+**A consequence, seen on screen.** With the knowledge from "Nine stakes" held, Nari Seo's own quest opened and read:
+> "...I have been told to wait by someone better at it than you." Nine names. You have driven nine stakes.
+
+A fourth answer was there: "Kael Dokgo is doing it again. Nine stakes in a ring, in a field that is not there any more". Pressed. "She stops with the satchel half on. 'Nine. Then he has read the shelf too, and taken the other lesson from it.' ... (Nari Seo: +20. She will name him in the Salt Market.)" It works as written.
+
+**But I had to stage it, and here is why that matters.** I read how a person's own quest opens. The player cannot open it. The game opens it by itself, at the turn of a season, only when all of these are true:
+1. the person **feels 45 or more** toward the hero;
+2. the person has already **told the hero their past** (which itself needs a talk, an "ask", and a feeling of 25);
+3. the hero is standing where they are;
+4. it has not happened before for that person, and no other person's quest opened in the last two seasons.
+
+An errand raises the feeling by 3. A good answer in an errand scene raises it by 6 to 22. A new hero starts at 0 to 3. From errands alone, 45 is about fourteen errands for one person, and a hall gives each of its three people one errand in three: roughly **forty services, two hundred days**. With talks it is faster; I have not measured how much.
+
+So the fifteen consequences I wrote in cycles 181 to 191 sit behind a door that a played life to day 50 does not come near. They are real and they work. They are also, for most players, unseen. This is the largest finding since the lost scenes, and it is about my own work.
+
+**Two smaller things from the picture.** In Nari's quest at phone size, only two of the four answers show without scrolling; the new one is last. And the quest's title is just her name.
+
+**What I think should be done (not built; some of it is yours to decide).**
+- *Mine, writing only, next cycle:* when a scene gives the hero something a person's quest will use, say so on the result card: "Nari Seo would want to hear this." And put the new answer first, not last.
+- *Yours, because it changes how fast things open:* let knowledge open the door. A hero who holds something a person needs to hear could be heard at a lower feeling (say 20, not 45) and without the "past" step. It is the same question as how fast a life rises (open question 1), from the side of story.
+
+**Doubts.**
+- "Two hundred days" is arithmetic from the code, not a played life.
+- I have not counted how fast talking raises a feeling; a player who talks to one person every visit may reach 45 far sooner.
+- Staged by setting the feeling to 45 directly. The answer and result were read from the top card and one picture.
+
 ## Cycle 191, 31 December 2026: the last two errand scenes; why the driver never reached the Red Banner
 
 No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.

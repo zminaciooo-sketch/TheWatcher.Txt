@@ -855,3 +855,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_THIRD.banner` (row 2, Petra; `petraShoes`) and `.court` (row 1, Ottilie; `ottilieDebt`); `GEN.castq` reads both. Every row of `ERRANDS` now has a scene in one of the three tables.
 
+### Cycle 192
+
+- No code. Finding: a person's own quest (`castAsk`, cast.js) opens only at a season's turn with bond >= 45, `know` >= 1, hero at their site, once per person, one per two seasons. All errand-scene consequences live there.
+
