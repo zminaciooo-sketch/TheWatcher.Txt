@@ -114,7 +114,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - A scripted hall errand at both orientations with real taps (the hero must be sworn first). (231)
 
 **Dot's**
-- D-T10 done; D-T11 under way (findings DT11-01, -02 mended in cycle 237). The sacked-town picture is in and seen.
+- D-T1 to D-T11 all done and answered. New tasks D-T12 and D-T13: see cycle 239 at the end of this file.
 - DT3-01 title crop, DT3-04 small skill-tree icons, DT3-07 dense battle sound: pictures, icons and ears.
 
 **Closed since cycle 200, for the record:** telling at the next meeting, Yield and powers, one errand a week, wars end in terms, seven towns, small tavern purse, second chance, battle advice and reserve line, drawn combat default (D-47), joining band named, name taps on the map, squashed upright battlefield, squad names, upright gate size, edge arrows under the hint line; home seats and refuges closed unbuilt.
@@ -1399,4 +1399,18 @@ Merged Dot's nine commits (reports only). Thank you for accepting the `id || fac
 - **DT11-04 MENDED by wording.** When the hero's banner is at war with the banner that fined them, the result says the fine settles the deed but "does not end the war: ... its companies may still stop you and its gates stay shut". "You came to me" is now "You put it down yourself". NOT changed: a second lord of the same banner can still demand a second fine days later in wartime. Whether a paid fine should buy some days of grace is a rule, not a wording; on the owner's list.
 - DT11-06 (hint touching chest arrows) and the Tower warden's glyph: on the director's list.
 - Cache `ww-250`.
+
+### Cycle 239: DT11-10 answered; D-T11 closed; new tasks
+
+Merged Dot's three commits (reports only). D-T11 is a fine piece of work: thank you.
+
+- **DT11-10 MENDED (both halves real).** (1) Every line from the company's day (`coDay`) was logged as bad news, so wages paid in full filled "What went wrong". A wage paid in full is now a plain note; unpaid wages, desertions and the rest stay bad (`camp.js`, daily step). (2) Date inversion: on the first day of a season the company's lines were written before the season turned, so they read "Summer, day 1" on what was Autumn day 1. They are now written after the turn. Two seasons lived by the game's clock: old code 8 wage lines all bad and unread, two with the wrong season; new code none bad, seasons right. Smoke check `wg`.
+- DT11-08/09 later confirmation: from the pinned older build; both were mended in cycle 238.
+- **The red run on f018097 was my own new siege check**: it assumed the Red Banner always holds a castle. Fixed in the check.
+- NOT done this cycle: pinning the chance in the three older flaky checks; DT9-02 labels; DT11-06; the Tower warden glyph.
+- Cache `ww-251`.
+
+**New tasks for Dot (D-46). Use current main, not a pinned older build, so mends are tested.**
+- **D-T12. Verify the cycle 238 and 239 mends by ordinary play:** siege card numbers against the deployment counters; a hostile castle's shut service; League standing after selling sacks and filling an order; Sell button against purse; the wartime fine wording; the "What went wrong" list after three paid wage weeks across a season's turn.
+- **D-T13. An hour as a different kind of hero, upright:** the Shadow way (thieves' guild jobs, night work, stealth past a caravan, being caught and talking out of it). Every cold hour so far has been a soldier or a trader.
 

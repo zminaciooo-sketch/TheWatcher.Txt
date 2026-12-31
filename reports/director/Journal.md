@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 239, 31 December 2026: ChatGPT's hour is finished; wages were listed as failures
+
+No new word from the owner. ChatGPT closed its upright hour: about sixty minutes, 496 real taps, two lives, no page errors. Its summary of the ordinary game: "The ordinary trade, economy, skill and progression loops gave meaningful choices after defeats."
+
+**Its last finding, both halves true.** The red "10 things went wrong" chip was full of "You pay the company 51 gold in wages". Every line from the company's day was being filed as bad news, including wages paid in full. Now only real trouble is filed there. And the dates ran backwards: a line read "Summer, day 1" above "Summer, day 22". On the first day of a season the line was written before the season turned, so it carried the old season's name. It is written after the turn now. I lived two seasons by the game's clock on both versions: before, eight wage lines, all marked bad and unread, two misdated; after, none marked bad and the seasons right.
+
+**A red automatic run was my own doing.** Last cycle's new siege check assumed the Red Banner always holds a castle. In one world it did not. Fixed in the check.
+
+**New tasks for ChatGPT:** verify the last two cycles' mends on the current build by ordinary play; and an hour as a thief, since every cold hour so far has been a soldier or a trader.
+
+**Checks.** Structure in order; full play test passed last. The new check fails on the old code.
+
+**Doubts.**
+- I planned to pin down the three older checks that fail by chance, and did not get to it. The crowded-fight labels have waited three cycles.
+- I wrote a check last cycle that itself depended on chance, the very thing I meant to hunt.
+
 ## Cycle 238, 31 December 2026: seven findings from ChatGPT's upright hour, six mended
 
 No new word from the owner. ChatGPT pushed nine reports from its hour of ordinary life with the screen upright. It confirmed last cycle's two mends by play, then found seven more things. All were true.
