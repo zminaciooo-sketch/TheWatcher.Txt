@@ -32,6 +32,35 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 157, 31 December 2026: the siege promise checked; a shop to put gold into (D-34, D-39)
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The promise in last cycle's siege warning.** Read from the code: a sworn hero who is inside a site of their own banner when the besiegers storm it is given command of the defence, and winning gives standing +2. That holds for a land they hold. But "ride there" was loose: you must be inside the walls on the day. The note now says so: "Be inside its walls when they bring the ladders and the defence is yours to command." Read, not played: I did not stage an assault.
+
+**Built: the shop with the south window (the Trade way).**
+Dahlia Han's entry: "She has saved almost enough to buy the lease on a real shop with a real window. She also knows too much to be allowed to leave." Her existing order for charms says the lease is unsigned.
+
+- **Who and why.** Once you are a factor (three orders filled), Dahlia has something to put to you; a button for it is on the Salt Market's market page. "A shop with a merchant's name on the lease is a merchant's shop. They do not lean on people Grandmother lends to. I need a name beside mine, and I am short."
+- **The stake.** 300, 600 or 1,200 gold, your choice. The first is about one of Grandmother's loans to a factor.
+- **The result.** Decided at the end of the next season, as things stand then. If the shop opens you are paid double; if not, the stock is sold off and you get half back.
+- **The odds, stated in the offer and on the market page while you wait.** 50 in a hundred, then:
+  - +15 if you have filled her order for charms ("honest stock, with a bill she can show");
+  - +10 if Grandmother likes you;
+  - -15 if the Hollow Court has a grievance with you;
+  - -20 if the banner holding the Salt Market is at war.
+  So 15 to 75 in a hundred. Two of the four are in the player's hands before the day.
+- **For her, either way.** Opens: her name on a window, and you may take only your stake back and leave her the rest (she likes you far more). Fails: she is back behind the buttons, the Court notes your name, and you may leave her your half for the next lease; she asks again in three seasons.
+
+**Why these figures.** At 50 the venture returns a quarter over its stake on average; at 75, three fifths; at 15 it loses a quarter. Grandmother's loan costs 6 to 40 in a hundred, so borrowing to buy in pays only if you have improved the odds first. That is the point of it.
+
+**Seen.** By taps: the button on the market page, the offer, 600 put in (gold 1,500 to 900), the waiting line, the shop opening (gold to 2,100), and the failure's wording. Two pictures looked at. The offer is long: the odds run to the foot of the card and the answers need a scroll.
+
+**Doubts.**
+- The offer's text is too long for one card on a phone. To be cut or split.
+- I first reused the odds lines to explain the outcome and they read wrongly ("the shelves are bare" in a shop that opened). Fixed before commit; mentioned because the first full test run passed without the new check in it, and I ran it again.
+- One venture, once. Trade still has one rival and four towns.
+
 ## Cycle 156, 31 December 2026: a holding lost is now said; the warden's watch measured (D-36, D-39)
 
 No new word from the owner. All automatic runs for the last version were green.

@@ -724,3 +724,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` (end): `grantWatch()` runs each day (wrapped on `coDay`): notes a siege (`p.grantSg`) or unrest (`p.grantUn`) on `p.grant`'s land; when the land's owner, lord or the hero's faction no longer match, clears `p.grant` and sets `p.grantLost={reg,fac,how:'taken'|'revolt'|'oath',by}`. `GEN.grantlost` (at the season's scene) sets `p.grantNo`.
 
+### Cycle 157 (Dahlia Han's shop: a venture)
+
+- `towns.js` (end): `SHOP_STAKES`, `shopOdds()` (`{n,L,bad}`), `shopDue()`, `GEN.shop`, `GEN.shopend`, `A.shopask` (button added through a `trFace` wrap on Dahlia's home town). State: `p.vent={stake,due,roll}`, `p.shopNo`, `p.flags.vent`, `p.flags.ventOpen`. NOTE: `p.shop` is the camp's stock of wares and is unrelated.
+

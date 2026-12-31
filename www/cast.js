@@ -394,7 +394,7 @@ function grantDoor(){const m=me();if(!m)return'';return S.regions.map((g,i)=>g.l
    it revolts because its banner holds too much (revolt), or the oath ends (cast out, renounced). Each day the holding is checked; a siege or unrest is announced once, and a loss is said. */
 function grantWatch(){const p=S.p,m=me(),g=p&&p.grant;if(!g||!m)return;const r=S.regions[g.reg],f=F(g.fac);if(!r){p.grant=null;return}
  const s=typeof mainOf==='function'?mainOf(g.reg):null,st=s?sst(s.id):null,sg=st&&st.siege;
- if(sg&&!p.grantSg){p.grantSg=1;const by=sg.fac&&F(sg.fac)?`The ${F(sg.fac).name}`:'An army';note(`${by} is besieging ${r.n}, which you hold. Ride there: holding it against a siege raises your standing by two; lose it and the land goes with it.`,'bad');UI.toast(`${cap(r.n)} is under siege`)}else if(!sg)p.grantSg=0;
+ if(sg&&!p.grantSg){p.grantSg=1;const by=sg.fac&&F(sg.fac)?`The ${F(sg.fac).name}`:'An army';note(`${by} is besieging ${r.n}, which you hold. Be inside its walls when they bring the ladders and the defence is yours to command: holding it raises your standing by two. Lose it and the land goes with it.`,'bad');UI.toast(`${cap(r.n)} is under siege`)}else if(!sg)p.grantSg=0;
  if((r.un|0)>=1&&!p.grantUn){p.grantUn=1;note(`Unrest in ${r.n}, which you hold. The ${f?f.name:'banner'} holds more land than it can watch. Walls of two levels keep a land from rising.`,'bad');UI.toast(`Unrest in ${r.n}`)}else if(!(r.un|0))p.grantUn=0;
  const how=m.fac!==g.fac?'oath':!r.o?'revolt':r.o!==g.fac?'taken':r.lord!==m.id?'taken':null;if(!how)return;
  if(r.lord===m.id)r.lord=null;p.grant=null;p.grantLost={reg:g.reg,fac:g.fac,how,by:r.o&&r.o!==g.fac?r.o:null,t:S.tick};note(`You no longer hold ${r.n}.`,'bad');UI.toast(`${cap(r.n)} is lost`)}
