@@ -32,6 +32,74 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 200, 31 December 2026: the state of the game, sixth note
+
+For the owner. You have not typed here since before cycle 140. Nothing was built this cycle. All automatic runs for the last version were green.
+
+### (a) What changed since the fifth note (cycle 190)
+
+| | Then | Now |
+|---|---|---|
+| Errand scenes | 13 | 19: all fifteen people have one; Tamsin Oake, Thessaly Cheon, Corvin Ashdown and Oswin Thornbury have two |
+| Scenes whose outcome is read later | 13 | all 19 |
+| From a scene to its consequence | never walked | walked end to end by taps (cycle 196) |
+| Telling the player where the payoff is | nothing | the result card names who would want to hear it; a keep's hall lists them with where they are; their page says what stands between the hero and being heard, in four steps, and says so if their banner is at war with the hero's |
+
+### (b) What play has shown
+
+- A wholly free life (cycle 198) met three scenes in three services, pressed three stat-checked answers, saw the hall's pointer, opened the person's page and pressed the ride.
+- The chain finishes in about 23 days if the hero stays with the person until the season turns. It never finishes if the hero waits where they stand (four seasons, nothing).
+- **No consequence has yet been reached in a wholly free life.** As far as I know the reason is my test driver (it dropped the ride, then died in a ring fight it cannot fight), not the game. I have not proved that.
+
+### (c) My own errors in these ten cycles
+
+- "Seven scenes met in play" was six. I counted one twice.
+- "About two hundred days" to reach a person's quest was four talks, which take no time. I raised an alarm on arithmetic I had said was unmeasured.
+- A pointer I built sent a hero to a company it could only fight. Found the next cycle, corrected in words.
+- Twice I promised a played life to day 60 and delivered one that ended by day 40 or 28.
+- One automatic run failed because a check of mine was loose (cycle 197), and one just before (cycle 185). The game was right both times.
+
+**Liberties I took with your written story. Please confirm or strike each; each is one to three sentences.**
+
+| Where | Your entry says | I wrote |
+|---|---|---|
+| Kael Dokgo, "Nine stakes" | he can bait a gate | nine stakes, each "scratched with a name", implying the nine who opened the first gate |
+| Thessaly Cheon, "The second label" | one student "she does not talk about" | "the Spire has a great many stairs": the student died |
+| Oswin Thornbury, "What was in the sacks" | six slipped away "with sacks" | the sacks held the villages' seed corn; "the company had not been fed in six days" |
+| Garrick Hale, "The other second" | aged 47; the ride was 38 years ago | "I was nine. Nobody looks at a farrier's boy on a horse." |
+
+### (d) Open questions, in the order I would decide them
+
+| | Question | What is new | My recommendation |
+|---|---|---|---|
+| 1 | Should a person's quest open at once when earned? | Four talks cost no time; then up to a season trailing a marching company | Yes, when the hero has something to tell |
+| 2 | How fast should a life rise? | A hall's first scenes are used up in three services | One errand a week from each hall |
+| 3 | How fast should banners die; the refuges | Rurik Drake dead by day 36 in one life | A home seat cannot fall in two years; then the refuges |
+| 4 | A second chance after a failed check? | A new hero's Wit shows about 48%; a failure ends that story for the life | The scene returns once, a year later |
+| 5 | Battles | Nothing new | As in the fourth note |
+| 6 | More towns? | Nothing new | Two or three on paper first |
+| 7 | The tavern's free board | Nothing new | Small, once a visit |
+
+None is built.
+
+### (e) Rating
+
+**7 out of 10**, up from 6.5.
+
+Up: every named errand-giver now asks something and it matters later. A player is told where the payoff is and what it takes. The chain has been walked and works.
+
+Down: no free life has finished a chain. The best content still needs an oath first. Questions 1 to 3 decide whether a player has the time to meet these people, and they are unanswered.
+
+### (f) If you say nothing, next
+
+1. Stage the two cases left for Rurik Drake (at war on the road; met inside a keep).
+2. Second scenes for the Hollow Court, so every banner has one.
+3. A played life that fights its duels properly, to see a chain finish without me.
+
+### (g) Budget
+
+22% on this model, 43% on all models, steady since 08:21 UTC. Stop line 75%.
+
 ## Cycle 199, 31 December 2026: a pointer that led to a fight, corrected; second scenes for Corvin Ashdown and Oswin Thornbury
 
 No new word from the owner. Automatic runs for the last version were green. Nothing changes pace.

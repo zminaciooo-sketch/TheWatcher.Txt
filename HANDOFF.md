@@ -887,3 +887,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_FOURTH` gained banner row 1 (Corvin, `corvinLevy`) and choir row 0 (Oswin, `fordNames`); `tellWar(c)` makes the pointers say when a person rides under a banner at war with the hero's (a hostile company's card has no "Speak").
 
+### Cycle 200
+
+- No code. Journal cycle 200 is the sixth state-of-the-game note: seven open owner questions in order, and four liberties taken with the written cast for the owner to confirm or strike.
+
