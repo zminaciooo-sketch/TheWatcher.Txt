@@ -745,3 +745,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `town.js`: recruit and food buttons are drawn disabled when gold is short (with "You have N"). `skills.js`: a caught pickpocket's message states the standing lost. `tidings.js`: chip reads "News of X and N more".
 
+### Cycle 162
+
+- `guide.js`: `S.p.ambSeen` (season the ambition list was last opened with nothing chosen); the map chip takes class `quiet` for that season, or reads "An ambition is met: take the reward". `index.html`: `#mvhud .chip.amb.quiet`.
+

@@ -51,7 +51,7 @@ const ambOf=id=>AMB.find(x=>x[0]===id),ambOpen=()=>{const a=ambState(),seen={};r
 function ambCheck(){const m=me();if(!m||!S.p||S.over)return;const a=ambState(),x=a.cur&&ambOf(a.cur);if(!x)return;const[h,n]=x[3](a);if(h<n)return;
  const r=x[4];a.done.push(x[0]);a.cur=null;if(r.gold)m.gold+=r.gold;if(r.fame)m.fame=(m.fame||0)+r.fame;if(r.mor)S.p.mor=Math.min(100,S.p.mor+r.mor);
  say(`Ambition fulfilled: ${x[1]}. ${cap(ambPay(r))} gained.`,2,[m.id],'up');sfx('up');buzz(30);UI.toast(`Ambition fulfilled: ${x[1]}`)}
-SH.amb=function(){const a=ambState(),cur=a.cur&&ambOf(a.cur),line=x=>{const[h,n]=x[3](a);return`${esc(x[2])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`};
+SH.amb=function(){const a=ambState(),cur=a.cur&&ambOf(a.cur);if(!cur&&S.p&&S.camp)S.p.ambSeen=Math.floor(S.camp.d/28);const line=x=>{const[h,n]=x[3](a);return`${esc(x[2])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`};
  return['Ambition',`${cur?`<p class="where here"><strong>${esc(cur[1])}</strong><br>${line(cur)}<br><small>Reward: ${ambPay(cur[4])}</small></p><p class="dim">You may set it aside and choose another. Nothing is lost.</p>`:'<p>What will you set your company to? Choose one. Reaching it pays a reward, and then you choose again.</p>'}
  ${ambOpen().filter(x=>x!==cur).map(x=>`<button class="choice" data-a="amb" data-x="${x[0]}">${esc(x[1])}<small>${(v=>v[0]>=v[1]?'You have already done this: choose it to take the reward · ':'')(x[3](ambState()))}${AMB_WAYN[ambWay(x)]} · ${line(x)} · ${ambPay(x[4])}</small></button>`).join('')||'<p class="dim">You have done everything this list can ask. The island is yours to shape.</p>'}
  ${a.done.length?`<h3>Fulfilled</h3><p class="dim">${a.done.map(i=>esc(ambOf(i)?.[1]||i)).join(' · ')}</p>`:''}`]};
@@ -60,8 +60,8 @@ A.amb=function(id){const a=ambState();if(!ambOf(id)||a.done.includes(id))return;
 function guideTick(){if(!S||UI.view!=='game'||!me()||!S.camp||BT.on||document.querySelector('.modal'))return;const top=UI.sheets.at(-1);
  if(!top){tip('map');if(META.tips?.map&&!ambState().cur)tip('amb')}else if(top.k==='site'){const s=site(top.id);if(s)tip(s.kind==='village'?'village':s.kind==='castle'?'castle':'town')}else if(top.k==='company')tip('company')}
 {const d0=draw;draw=function(){d0();try{if(S&&me()&&S.p&&!S.over)ambCheck();const t=$('tip');if(t&&!t.hidden&&t.dataset.ctx!==tipCtx())t.hidden=true;guideTick()}catch(e){console.warn(e)}};
- const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!S||!me()||!S.p)return;const a=ambState(),x=a.cur&&ambOf(a.cur);let t='Choose an ambition';if(x){const[h,n]=x[3](a);t=`${esc(x[1])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`}
-  e.insertAdjacentHTML('beforeend',`<button class="chip amb ${x?'':'warn'}" data-a="sheet" data-x="amb">${t}</button>`);
+ const h0=mvHud;mvHud=function(){h0();const e=$('mvhud');if(!e||!S||!me()||!S.p)return;const a=ambState(),x=a.cur&&ambOf(a.cur);let t='Choose an ambition',cls=x?'':'warn';if(!x){/* cycle 162: the chip nagged for forty days. Once the list has been looked at it goes quiet for the season, unless a reward is waiting */const met=ambOpen().some(y=>{const v=y[3](a);return v[0]>=v[1]});if(met)t='An ambition is met: take the reward';else if(S.p.ambSeen===Math.floor(S.camp.d/28))cls='quiet'}if(x){const[h,n]=x[3](a);t=`${esc(x[1])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`}
+  e.insertAdjacentHTML('beforeend',`<button class="chip amb ${cls}" data-a="sheet" data-x="amb">${t}</button>`);
   /* cycle 146: unspent skill points were said only by a dot on the portrait and a line on the hero's page */
   const pts=typeof treePts==='function'?treePts():0;if(pts>0&&!(S.p.flags&&S.p.flags.intro)&&(typeof openStage!=='function'||openStage()>0))e.insertAdjacentHTML('beforeend',`<button class="chip warn pts" data-a="sheet" data-x="tree">${pts} skill point${pts===1?'':'s'} to spend</button>`)};
  const b0=btOpen;btOpen=function(spec){b0(spec);const t=$('tip');if(t)t.hidden=true;if(!spec.watch&&!BT.duel)tip(BT.phase==='plan'?'deploy':'fight')};

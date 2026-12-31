@@ -32,6 +32,43 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 162, 31 December 2026: the pit says who you face; the ambition chip goes quiet; what earning looks like early
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The pit (cycle 161, finding 5).** Read from the code: the pit always matches you with someone at 60 to 105 in a hundred of your own strength. So the odds were never bad; my tap-driver lost twice because it does not move in a fight. The button now says what is true: "Single combat, on your own feet: your company watches. Win 40 gold and a little renown. They match you with someone at your strength or a little under it; lose and you are carried out with your health low." When you are hurt it adds your health.
+
+**The ambition chip (finding 6).** It asked "Choose an ambition" in a warning colour for forty days.
+- Once you have opened the list and closed it without choosing, the chip is dimmed for the rest of the season.
+- If one of the ambitions on offer is already met, it says so instead: "An ambition is met: take the reward".
+- At the next season it asks once more.
+
+**What earning looks like early (finding 4).** A fresh hero with six levies, staged; figures from the game.
+
+| Each week it costs | Gold |
+|---|---|
+| Wages, six levies at 2 | 12 |
+| Food, about 5 a week at 1.8 gold each | 9 |
+| **Together** | **21** |
+
+| Way to earn | Pays | Takes | Needs |
+|---|---|---|---|
+| The lord's errands | 50 gold, standing +1 | 5 days | an oath |
+| The pit | 40 gold, win only | half a day | health over three tenths |
+| Guild work ("Guard a wedding", Strength 75%) | part in food; gold not read | n/a | n/a |
+| Dice | up to 100 won or lost; wins 38 in a hundred and up with luck | an action | 10 gold |
+| Two days in the fields | 8 food, no gold | 2 days | a village |
+| Trade orders, the back alleys, gates | not staged | n/a | n/a |
+
+- **Upkeep is not what broke the driver.** Six levies cost 21 a week; errands alone pay 70 a week. It went broke hiring swords at 16 to 66 gold each the moment a button offered them (now shut when unaffordable, cycle 161) and filling wagons.
+- So I propose no change to pay. The honest finding is that my driver is a bad measure of money.
+
+**Seen.** The pit's new wording read from the arena page by staging. The chip: its "an ambition is met" form read from the screen; its dimmed form is covered by the play test only (which may have taken the "met" path in that world), and I have no picture of it. One picture taken, not useful: the chip is hidden during the opening days.
+
+**Doubts.**
+- The dimmed chip is unseen by me. If the dimming is too faint or too strong I would not know.
+- "Guild work pays partly in food" still shows no gold figure before you take it.
+
 ## Cycle 161, 31 December 2026: a life played by taps to day 40 (D-38)
 
 No new word from the owner. All automatic runs for the last version were green.
