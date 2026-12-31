@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "name": "field",
+      "seconds": 22,
+      "played": 215,
+      "dropped": 278,
+      "fallback": 0,
+      "maxVoices": 9,
+      "per": {
+        "horn": 1,
+        "bow": 33,
+        "spear": 33,
+        "sword": 73,
+        "hit": 42,
+        "male-effort": 5,
+        "thud": 15,
+        "female-effort": 4,
+        "poison": 1,
+        "fall": 7,
+        "sig-rush": 1
+      },
+      "files": 378
+    },
+    {
+      "name": "gate",
+      "seconds": 22,
+      "played": 76,
+      "dropped": 13,
+      "fallback": 0,
+      "maxVoices": 9,
+      "per": {
+        "horn": 1,
+        "hit": 19,
+        "male-effort": 11,
+        "spear-swing": 22,
+        "monster": 19,
+        "shard": 4
+      },
+      "files": 378
+    }
+  ],
+  "errs": []
+}
