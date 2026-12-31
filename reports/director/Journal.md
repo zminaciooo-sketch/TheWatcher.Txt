@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 204, 31 December 2026: can one tap put a new hero in a fight far above them?
+
+No new word from the owner. No code changed. Both automatic runs for the last version were green.
+
+**The question.** Twice my scripts walked a fifteen-year-old into a fight and lost. Is the game doing that to players, and does the screen warn? Both cases staged on fresh worlds and read from the screen.
+
+**Case one, the archive: fair.** Tamsin Oake's venture, "A door nobody else can read". Her words are the warning: "I can read the script. You can survive whatever guards it." The answers are "Go together", "Go, and keep what you find", "Some doors are shut for a reason". Pressing the first opens a fight: "You, power 86 · Archive Warden, power 86". The guardian is sized to the hero. The fight screen has a "Run" button. The death in cycle 198 was my script's, which cannot fight.
+
+**Case two, the favour: not fair, and not warned.** "A favor with blood on it":
+
+> "Tamsin Oake closes the door behind her. 'Ysolde Vael took something from me that does not grow back. I am going tonight. I would rather not go alone.'"
+
+Answers as the player sees them: "Go with her", "Talk her out of it · Charm 44%", "Warn Ysolde Vael". The first has nothing on it. Pressed on day 1 by a new hero: "You, power 82 · Ysolde Vael, power 633 · You find Ysolde Vael before dawn." One tap, eight times the hero's strength, and losing a fight to a person is death (cycle 198's card: "Died at 15: killed by..."). There is a "Run" button on the fight screen; I did not measure how often running works.
+
+In fairness to the scene: it names who you are going after, and a player who knows the princess is rank A can judge. A new player on day 28 does not know that.
+
+**How common is it.** Counted in the code, not staged: 23 answers in chance scenes and ventures open a fight with a creature, and those I looked at size the creature to the hero, like the Warden. Three answers open a fight with a named person at that person's full strength: "Go with them" above, "Back the coup" (if the hero is not strong enough: "[the leader] was warned", and the fight begins), and one I did not read ("Stand under it"). None of the three shows odds or the other's power on the button.
+
+**Proposal, not built.** Your direction: "Options should often be stat and percentage based." On an answer that opens a fight with a named person, show what a company's card already shows before an attack ("They would crush you"), or the two powers: "Go with her · Ysolde Vael, power 633 against your 82". The words for companies exist in the game; the wording for a single opponent does not, so this is new text and I have left it for your word. It does not change who wins, only what the player knows before pressing. This is an eighth question for the list in the sixth note; I would put it second, after opening a quest when earned, because it is cheap and it stops a life ending on a tap.
+
+**Doubts.**
+- I did not fight either fight. "Sized to the hero" is from the two numbers on the screen, not from winning.
+- The count of 23 and 3 is from searching the code for the two ways a fight is started; a third way would be missed.
+- Whether "Run" is a real exit at 82 against 633 is unmeasured, and it decides how serious this is.
+
 ## Cycle 203, 31 December 2026: Rurik Drake's two unseen things, seen
 
 No new word from the owner. No code changed. Both automatic runs for the last version were green, so the two gate checks that failed once did not fail again. I did not read them this cycle as I had planned; the time went on the two things below.

@@ -903,3 +903,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Seen on screen: Rurik Drake's quest opens for a Crown hero with the `fordMarks` answer first; a hostile lord's company card offers "Speak first", which opens his page.
 
+### Cycle 204
+
+- No code. Measured: `GEN.ask` revenge ("Go with them", `depth.js` 60) starts `startB(T,{scale:1})` at the target's full power with nothing on the button (82 against 633 on day 1); creature fights from `fightM` are sized to the hero. Proposal to show the powers on such answers awaits the owner.
+
