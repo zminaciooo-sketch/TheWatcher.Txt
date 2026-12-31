@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 167, 31 December 2026: what ended the oaths: the banner itself was destroyed
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The cause, found at last.** Since cycle 155 two simulated lives had lost their sworn banner and I could not say why. I spent cycles 159 and 160 fixing what I guessed: acts against your own banner. This cycle I put a tracer on the hero's banner and ran six one-year lives against a copy of the game.
+
+| Life | Swore to | Day | Oath ended? | Cause |
+|---|---|---|---|---|
+| 1 | Ashen Circle | 14 | no | |
+| 2 | Choir of Dawn | 13 | **day 75** | the Choir lost its last land; the banner was broken |
+| 3 | Crown of Halvern | 11 | no | |
+| 4 | Hollow Court | 15 | no | |
+| 5 | Choir of Dawn | 11 | no | |
+| 6 | Crown of Halvern | 88 | **day 99** | the Crown lost its last land; the banner was broken |
+
+The hero did nothing. **The banner they were sworn to was wiped off the island by another banner**, and everyone under it was cut loose. My guess in 159 and 160 was wrong. Those fixes (a warning and a confirmation before attacking your own side) are still worth having, but they were not the cause.
+
+**Two faults in how that reached the player, both fixed.**
+1. The player was told only by a line of island news. Now the chronicle says: "The Choir of Dawn is broken at Saltmere, and your oath with it. You are sworn to no one (standing 7 to 0). The Red Banner holds the field."
+2. Standing carried over. Life 2 swore to the Hollow Court four days later and arrived with the 7 standing earned under the Choir, one short of being given land. It now falls to 0.
+
+**The bigger finding, not fixed: banners die very fast.** In two lives of six, one of the five banners was gone before day 100, in the first year. In one it was the Crown of Halvern itself. A world with a king, a chancellor, a marshal princess and a dying king's secret loses all of that to a war the player never saw, a third of the way through year one. I have not changed this; it is the island's whole war pace and it is your call. What I would propose: no banner can lose its last land in the first two years, or a banner down to one land fights for it at double strength.
+
+**Also this cycle.**
+- **The two pictures I skipped.** The chancellor's letter with the thyme answer: looked at, reads well, "Wit 75%" shown. Lucan Moyong's invitation: the picture showed my staging was wrong (he was not at home; he was on the road leading a company). Staged again on the road, he joined, and the line about taking a sapling "from beside his door" made no sense there. He now has a second line for the road: "There is a sapling in a pot by my door. It can wait. It has waited four years."
+- **The quartermaster pays your levy once only.** After that the levy says: "Brannagh Crowe paid for you once. She has let it be known she will not do it twice."
+
+**Doubts.**
+- The new "your oath is broken" line goes to the chronicle. I did not look at where it appears on the screen, or whether a player would notice it among the day's notes. It may need a card of its own.
+- The simulated lives lasted about 114 days each, not a full year: the script counts a year shorter than I said. Six lives, about 680 days in all.
+- Lucan leaves a company he leads to join yours. I did not check what happens to that company.
+
 ## Cycle 166, 31 December 2026: three debts paid (D-39)
 
 No new word from the owner. All automatic runs for the last version were green.

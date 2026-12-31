@@ -103,7 +103,7 @@ function lordDown(p,days){const cp=S.camp;if(p.lead)cp.down[p.lead]=cp.d+days;if
 function capture(s,f,by){const g=S.regions[s.reg],old=F(g.o),st=sst(s.id);g.o=f.id;g.w=clamp((g.w||50)-10,5,100);g.lord=null;st.siege=null;st.gar=Math.round(garAim(s)*.4);
  for(const p of parties()){if(p.sg===s.id){p.sg=null;p.goal=null;p.rest=2}if(p.in&&site(p.in).reg===s.reg&&old&&p.fac===old.id){p.in=null;p.rest=0;flee(p,s)}}
  say(`The ${f.name} takes ${g.n}${old?` from the ${old.name}`:''}.`,3,[by||f.leader],'war');
- if(old&&!lands(old)){const e=F(old.war);if(e)e.war=null;old.war=null;say(`The ${old.name} is broken. Its banners are burned in ${g.n}.`,3,[f.leader],'war');for(const c of alive())if(c.fac===old.id)c.fac=rnd()<.5&&c.id!==S.me?f.id:null;old.leader=null;ensureLords()}}
+ if(old&&!lands(old)){const e=F(old.war);if(e)e.war=null;old.war=null;say(`The ${old.name} is broken. Its banners are burned in ${g.n}.`,3,[f.leader],'war');const mine=!!(S.p&&S.me&&C(S.me)&&C(S.me).fac===old.id);for(const c of alive())if(c.fac===old.id)c.fac=rnd()<.5&&c.id!==S.me?f.id:null;if(mine){const s0=S.p.stand||0;S.p.stand=0;S.p.brokeFac={n:old.name,by:f.name,at:g.n,stand:s0};if(typeof note==='function')note(`The ${old.name} is broken at ${g.n}, and your oath with it. You are sworn to no one${s0?' (standing '+s0+' to 0)':''}. The ${f.name} holds the field.`,'bad')}old.leader=null;ensureLords()}}
 function siteDay(s){const cp=S.camp,st=sst(s.id),g=S.regions[s.reg];
  if(s.kind==='village'){if(st.raid>0)st.raid--;else if(cp.d%2===0&&st.rec<3+Math.round((g.w||50)/14))st.rec++;return}if(s.kind==='tower')return;
  if(!st.siege){const aim=garAim(s);if(st.gar<aim)st.gar+=Math.max(1,Math.round(aim*.03));return}

@@ -762,3 +762,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `flags.kingMoss`: extra answer in `RULES.odile` (sets `crownLoan.sure`, honoured in `depth.js`). `flags.bannerPlot`: extra answer in `GEN.levy` for the Red Banner. `flags.orchard`: `inviteBar(c)` / `inviteLine(c)` in `cast.js`, used by `player.js` `party`.
 
+### Cycle 167 (broken banner)
+
+- `camp.js` `capture`: when the hero's banner loses its last land, `p.stand=0`, `p.brokeFac={n,by,at,stand}`, and a chronicle note. Known and NOT changed: banners are destroyed within 100 days in about one life in three.
+- `flags.bannerPaid`: the quartermaster's levy answer is once a life. `inviteLine` has a road variant.
+
