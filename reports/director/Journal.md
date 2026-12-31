@@ -32,6 +32,32 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 182, 31 December 2026: Nari Seo's debt paid; two more errands, and the Ford seen from both sides
+
+No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
+
+**Debt from cycle 181, paid.** Nari Seo's own larger quest (she means to read the nine names in the Salt Market) now knows what the hero learned at her door:
+- A hero who let the prince in or questioned him gets a fourth answer: "The prince asked for one more season. I think he is right" (Charm check). Success: "She puts the satchel down, which you had not thought she could do. 'One season. Not for him. Because you stood at that door and did not lie to me about who came up the stair.'" The names stay unread. Failure reads as her going without you.
+- A hero who learned what she means to say hears one more sentence: "And do not look surprised. He told me you asked."
+
+**Ysolde Vael: "Behind the ford"** (Crown). Her written secret: she tore the Red Banner's contract because her scouts found the villages behind the ford stripped, with Banner coin-marks on the doors. On screen:
+> "On one door-post, under the moss, someone has cut the Red Banner's coin-mark with a knife ... The tally has a column for broken culverts. It has no column for this."
+
+Answers: write it in the margin; look closer first (Wit 57%); or count the culverts as asked. Looking closer finds the mark "cut by hand, in a hurry, and not with the company's iron. Whoever did this was not sent." She says: "Not sent."
+
+**This meets cycle 181's scene from the other side.** Oswin Thornbury knows six men left the Ford with sacks; Ysolde Vael knows only the doors. A hero can now learn either half under different banners. **Used this cycle:** Oswin's own quest text gains a sentence for a hero who knows either half.
+
+**Corvin Ashdown: "What fell out of the boot"** (Red Banner). His written secret: a signet ring with the Vael crest, from a mother who never named his father. On screen: a recruit tips his drying boot by the fire and a ring rolls into the ash. Answers: get it back before the boy looks (Agility 68%), or hand it over crest down and ask nothing: "'My mother kept an inn,' he says, 'and never named my father. He is not dead yet.'" Pictured.
+
+**Debt, to pay next cycle:** "You know what the lieutenant keeps in his boot" is read by nothing. Nor is the difference between knowing the doors and knowing they were "not sent".
+
+Four of five banners now have two errands that end on a choice. The Hollow Court has one.
+
+**Doubts.**
+- Under the Crown, Ysolde's errand is the first of the three, so a new sworn sword meets a scene with a choice on the very first service. I think that is good; it is a change in feel I did not plan.
+- The Ford is now told in three places (two errands and Oswin's quest). I have not read all three in the order a player might meet them.
+- Three play-test failures were again in my checks: an older check assumed one scene per banner.
+
 ## Cycle 181, 31 December 2026: two errands written from secrets nobody had used
 
 No new word from the owner. Automatic runs green. Direction applied, D-39: "if the characters have their stories, the world is connected, it feels alive".

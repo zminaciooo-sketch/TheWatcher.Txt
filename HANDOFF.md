@@ -813,3 +813,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js`: `ERRAND_MORE={choir:[0,fn],circle:[1,fn]}` second errand scenes; `errandScene` tries `ERRAND_SCENE` then `ERRAND_MORE` (flags `err`+key, then `err`+key+row); scene object carries `more`. Flags set: `fordSix`, `nariWait`, `nariKnown` (the last two unread).
 - `player.js` serve: Oswin's repeat line changes when `flags.fordSix`.
 
+### Cycle 182
+
+- `cast.js` `GEN.castq`: Nari's quest gains an answer when `flags.nariWait` and a sentence when `nariKnown`; Oswin's gains a sentence when `fordSix` or `fordMarks`. `ERRAND_MORE` gains `crown` (row 0, Ysolde; sets `fordMarks` 1 or 2) and `banner` (row 1, Corvin; sets `corvinRing`, unread).
+
