@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 221, 31 December 2026: the towns, measured and put on paper
+
+No new word from the owner; the question about drawn gate artwork is still open and nothing is changed there. All automatic runs for the last version were green.
+
+**Measured first, twenty fresh worlds.** Every world has exactly four towns. The game has seven kinds of goods. A world makes three or four of them. Cinder Row is always smiths and Salt Market always salt; Greywater is a port and repeats salt two times in three. A cloth town exists in one world of twenty. Of the ten written trade orders, between two and six can appear; usually three or four.
+
+**The paper** is at `reports/director/Towns on paper.md`. In short:
+
+1. No two of the old four towns share a trade.
+2. Three new market towns, one beside each of the three heartland castles, where a village already stands. No walls, no garrison; they belong to the castle and change hands with it. They take the three trades nobody else has, so every world makes all seven goods and all ten written orders can appear.
+3. Their names follow their trade: Tanner's Bridge, Leechwell, Inkmere, Beadgate, Millbrook.
+4. Smaller than the old towns on purpose: market, tavern, maker, sight, job board.
+5. No new artwork: the seven trade pictures and five tavern pictures already exist.
+
+Nothing is built. The paper lists six tests I will run before calling it done, including the war measurement of cycle 216, because a new kind of place must not change how banners fare.
+
+**One writing finding closed.** Two errand outcomes left the player holding knowledge the game later assumed. Now the princess says it: "The treasury pays a bill for thyme every month. More thyme than any kitchen uses. So this is what it buys. My father wrote that law." And Corvin: "A Hollow Court man counting our grain, and she knew. Then she is dealing with them behind the captain, and the next levy is where she will have to show her hand." Both read on screen.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step.
+
+**Doubts.**
+- "A village that is also a town" touches about twenty places in the code that ask whether a place is a town. That is where faults will come from.
+- Three more taverns each with free board could make the first season too easy. The smaller, once-a-visit board the owner approved should be built in the same stretch.
+- Not reached again: overlapping labels at deployment, and the tap test of the market, company and battle screens. Two cycles running; they go first next time or I say they are dropped.
+
 ## Cycle 220, 31 December 2026: orders nobody could fill; stock that refilled late
 
 The owner withdrew the question about gate artwork ("Ah never mind. Maybe I was mistaken"). I told them they were not mistaken and asked whether to make the drawn version the default. No answer yet, so nothing is changed there. All automatic runs for the last version were green.
