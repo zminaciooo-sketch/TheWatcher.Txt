@@ -55,11 +55,13 @@ function dlOpen(spec){const m=me(),a=spec.A.heroes[0],b=spec.B.heroes[0],q=clamp
   for(const q of SV.B){const ex=P.x-q.x,ey=P.y-q.y,e=Math.hypot(ex,ey)||1;if(e<70){const px=-q.vy,py=q.vx,pd=Math.hypot(px,py)||1,s=(ex*px+ey*py)>0?1:-1;x+=px/pd*s*3;y+=py/pd*s*3}}
   const n=Math.hypot(x,y);return n>1?[x/n,y/n]:[x,y]};
  const h0=svHud;svHud=function(full){h0(full);const d=SV.duel;if(!d||!SV.el||SV.bot)return;const b=SV.boss,o=SV.el.querySelector('#svobj'),z=b?dlZone(b):0;{const t=SV.el.querySelector('#svt');if(t)t.textContent=''}if(o)o.textContent='Single combat'+(b?' · '+(z===0?'In reach':z<0?'Too close':'Too far'):'');
+  /* D-40 (owner, 31 Dec 2026): the way out and the two strengths are on the ring itself, not behind Pause */
+  {const top=SV.el.querySelector('#svtop'),pw=S.p&&S.p.battle&&S.p.battle.pw;if(o&&pw&&me())o.textContent+=' · You '+Math.round(power(me()))+' · '+d.spec.B.heroes[0].name.split(' ')[0]+' '+Math.round(pw);if(top&&d.spec.flee&&!top.querySelector('#dlyield')){const pz=top.querySelector('button[data-x=pause]');if(pz)pz.insertAdjacentHTML('beforebegin','<button data-a="surv" data-x="leave" id="dlyield">Yield</button>')}}
   if(full||SV.phase!=='run'){const pn=SV.el.querySelector('#svpanel');let h='';const nm=esc(d.spec.B.heroes[0].name);
    if(SV.phase==='pause')h=`<h2>Paused</h2><p>Single combat with ${nm}.</p><div class="opts"><button data-a="surv" data-x="resume"><strong>Go on</strong></button>${d.spec.flee?`<button data-a="surv" data-x="leave"><strong>Yield</strong><small>You walk away from it</small></button>`:''}</div>`;
    else if(SV.phase==='end')h=SV.dead?`<h2 style="color:var(--hot)">You fall</h2><p>${nm} is still standing.</p><div class="opts"><button data-a="surv" data-x="end"><strong>It is over</strong></button></div>`:`<h2>${nm} is down</h2><p>You are the one still standing.</p><div class="opts"><button data-a="surv" data-x="end"><strong>Lower your weapon</strong></button></div>`;
    if(h&&pn.dataset.dl!==SV.phase){pn.hidden=false;pn.innerHTML=`<div class="in">${h}</div>`;pn.dataset.dl=SV.phase}else if(!h)pn.dataset.dl=''}};
- const a0=svAct;svAct=function(x){if(SV.duel&&x==='leave'&&!SV.duel.spec.flee)return;return a0(x)};
+ const a0=svAct;svAct=function(x){if(SV.duel&&x==='leave'&&!SV.duel.spec.flee)return;if(SV.duel&&x==='leave'&&SV.phase==='run')SV.phase='pause';return a0(x)};
  /* the ring, the band, and the pips */
  const d0=svDraw;svDraw=function(){d0();const b=SV.boss;if(!b||!SV.el||(!SV.duel&&b.dgM===undefined))return;const g=SV.el.querySelector('canvas').getContext('2d'),P=SV.P,z=SV.z*SV.dpr,cx=P.x-SV.W/SV.z/2,cy=P.y-SV.H/SV.z/2;g.save();g.setTransform(z,0,0,z,-cx*z,-cy*z);
   if(SV.duel){g.strokeStyle='#a8895c';g.lineWidth=6;g.beginPath();g.arc(SV_W/2,SV_H/2,DL_R,0,7);g.stroke();const[lo,hi]=dlBand(),zn=dlZone(b);g.globalAlpha=zn===0?.34:.14;g.strokeStyle=zn===0?'#f2c94c':'#f1e6cc';g.lineWidth=hi-lo;g.beginPath();g.arc(b.x,b.y,(lo+hi)/2,0,7);g.stroke();g.globalAlpha=1}

@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 214, 31 December 2026: the way out is on the ring; one errand a week
+
+**The owner wrote three more times.** "Yes I confirm them all and seeing as this is the last thing in terms of depth fi gameplay we're adding, for now. What should we use chat gpt for? Play testing, debugging, polishing?" Then: "Yes, write the task list for chat gpt in the handoff. I will also directly order it to obey these new things you're asking". Then: "Ok once they are done with these tasks, you are free to ask more of them". Recorded as D-43 (the six liberties stand), D-44 (the approved list is the last depth for now), D-45 (the task list for the other worker, now in the handoff) and D-46 (I may set it more when it is done).
+
+**A correction I made to myself in front of the owner.** I had told them the towns' own look and the skill icons were still bare. Before writing the task list I counted: all 288 picture slots are drawn. The list I wrote asks for eyes instead: read my writing against the cast, play cold and report, look at each picture in place.
+
+**Built, two of the approved changes.**
+
+*The ring.* In single combat the top of the screen now reads, for the favour fight, "Single combat · Too far · You 82 · Ysolde 593", and a "Yield" button sits beside "Pause". Pressed with a real tap from the ring: "You run. It is not a story you will tell. Ysolde Vael does not follow. Fame -4 · Health -10%". The pit shows "Yield" too (it always allowed it) and no powers, since the pit matches you. Picture looked at: both buttons clear of the bars, the line readable.
+
+*One errand a week.* After a service, the hall is shut until seven days after it began. The keep's page says: "The hall has nothing more for you for 2 more days. One errand a week." Staged by taps: served on day 0; on day 5 the Serve button was gone and that line stood in its place. Picture looked at.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed after the last change, with a new check for each of the two.
+
+**Doubts.**
+- I did not measure thirty days of serving as I had promised: my script failed to pass the idle days on the map. By arithmetic it was six services in thirty days and is now four or five. A played count is owed.
+- "Yield" on the ring is one tap with no second question. A slip of the thumb costs 4 fame and a tenth of health. It sits in the top corner, away from where thumbs play; a phone will say whether that is far enough.
+- A spar could not be staged this cycle, so I have not seen whether it shows "Yield". The rule for when yielding is allowed was not changed.
+- The two idle days a week are meant to send the hero out of the hall: to the people they have something to tell, the job board, a gate. I have not yet watched a life use them so.
+
 ## Cycle 213, 31 December 2026: the owner answers; the first approved change is built
 
 **The owner wrote, twice.** First: "So how are we doing?" and then asked me to put the older questions again. Then:

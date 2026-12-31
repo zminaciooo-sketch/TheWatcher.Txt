@@ -971,3 +971,9 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Owner's answers recorded: D-40 (all open recommendations approved), D-41 (a lost war ends in terms, not destruction), D-42 (towns may be expanded once tested).
 - `www/cast.js`: `tellLine(c)` now offers `Tell them now` (`data-a="soc" data-x="tell:<id>"`) when the person is known, trusts the hero (45) and is near; `tellNow(id)` opens `castq` at once. `castAsk()` unchanged. Smoke check `tn`. Cache `ww-224`.
 
+### Cycle 214
+
+- `www/duel.js` (in the `svHud` wrap): the caption gains "You N · Name M" when `S.p.battle.pw` exists; a `#dlyield` button (`data-a="surv" data-x="leave"`) is added beside Pause when `d.spec.flee`; `svAct('leave')` now works from the run phase in a duel. Smoke check `yd`.
+- `www/player.js`: `serveWait()`, `serveOr(btn)`, and `p.serveT` (day the hall has work again, service day + 7); the three Serve buttons (`town.js` twice, `ui.js`) go through `serveOr`. Smoke check `sw`; older smoke loops reset `S.p.serveT`. Cache `ww-225`.
+- D-43 to D-46 recorded. "Tasks for Dot" section added above "Recent work".
+

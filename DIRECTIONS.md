@@ -96,6 +96,8 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-45 | What the art and sound worker (Dot, ChatGPT) does now | "Yes, write the task list for chat gpt in the handoff. I will also directly order it to obey these new things you're asking" | Standing. The list is in `HANDOFF.md` ("Tasks for Dot"): read the writing against the cast, play cold and report, look at every picture in place, stand by for the new towns. Dot reports findings and mends only its own files; the director mends the scripts. |
 
+| D-46 | Further tasks for the art and sound worker (Dot, ChatGPT) | "Ok once they are done with these tasks, you are free to ask more of them" | Standing. When Dot has finished the D-45 list, the director may set it further tasks in `HANDOFF.md` without asking. |
+
 Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
 
 ### Sound-production refinement (owner, 30 December 2026)
@@ -170,3 +172,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 31 Dec 2026: D-40 to D-42 added from the owner's answer to the director's restated questions: all recommendations accepted; factions should last longer and a lost war ends in terms, not destruction; the towns may be expanded without asking once tested. (Director)
 - 31 Dec 2026: D-43 (the director's story liberties confirmed) and D-44 (the approved list is the last gameplay depth for now) added from the owner's reply. (Director)
 - 31 Dec 2026: D-45 added: the owner approved the director's task list for Dot and will order Dot to follow it. (Director)
+- 31 Dec 2026: D-46 added: the director may set Dot further tasks once the D-45 list is done. (Director)
