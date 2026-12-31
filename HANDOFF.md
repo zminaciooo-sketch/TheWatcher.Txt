@@ -483,6 +483,9 @@ Reconstructed the D-T9 same-size mixed fixture on a new native world because the
 
 **DT16-07 fully verified intended larger order path:** Merchant Prince Colm retained Daehyun companion, actual capacity6. Bought two grain d130 @19 and four d148 @15, exact cost98, market displayed rounded average16. Native six-sack Beadgate order completed d155 at 67+11/sack, purse1337→1805 exact +468, all six consumed; filled count16, profit ledger4448→4818 (+370 =468−98). Thus larger orders are genuinely possible after companion recruitment and rounded average does not corrupt exact cost basis. Initial solo-blocked order is a missing cargo-upgrade explanation only, not a balance/payout bug or a universal impossible order. Merchant Prince wages25→21 exactly debited d147, as advertised15% rounding. No script change.
 
+
+DT16-07 final corroboration: exact previously blocked five-sack Cinder Row herb order type later succeeded naturally with Daehyun and 6/6 cargo d160: delivered five at58+15 premium, one remained and sold61 after town standing, purse2071→2497 total+426. No underlying broken ordering; optional guidance to companion cargo capacity is only open presentation note.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
