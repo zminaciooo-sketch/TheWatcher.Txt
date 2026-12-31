@@ -623,3 +623,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - Fair test script: scratchpad `fair.js <enemy size> <runs>` (reshapes one leader into each kind at equal power).
 - Noted for Orla Kett's roll of the dead: `fieldBattle`'s `done(r)` has `coLosses(r.A.lost, ...)` returning `[dead, wounded]`.
 
+### Cycle 140 (the roll of the dead; the loan)
+
+- `cast.js`: `sergRoll(dead,lost,mine)` (called from `fieldBattle`'s `done`; counts `S.p.n.fallen`, queues `S.p.sergRollQ` once a season when dead >= max(5, a tenth)), `GEN.sergroll`.
+- `towns.js`: `trLoanTerms(person)`, `trLoan(person)`, `trLoanLate()`, `A.twn('loan:take'|'loan:pay')`; `S.p.loan={owe,due,amt}`, `S.p.loanN`. Late loans cut `thJobs` pay by a fifth.
+- `battle.js`: the battle's `spec.sub` (enemy kind) is shown at the top of the planning panel.
+

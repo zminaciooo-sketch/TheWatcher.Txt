@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 140, 31 December 2026: the roll of the dead; Grandmother's loan; the pictures owed (D-34, D-39)
+
+Owner: "add characters if need be, more story, more background" and "if the characters have their stories, the world is connected, it feels alive."
+
+All automatic runs for the last version were green.
+
+**Orla Kett's roll of the dead** (the scene her story most called for, missing in cycle 138). After a battle that costs the company a tenth of itself, and five at least, she comes with the count, the squad that had the worst of it, the place, and a running total she keeps for the whole life: "9 did not answer this evening, at Hollowfield. The Man-at-Arms had the worst of it. The roll stands at 51 who answer and 9 who will not, since I have carried it. ... At the Ford nobody said anything to the families, because there was nobody left to say it. What do we say to these?"
+- Send 8 gold to each family (stated total; morale +8, karma, and Petra Morrow, who keeps the Banner's fund, hears of it).
+- Say the names yourself (Charisma, stated: 43% for a new hero and 9 dead; morale +6, or -3 if it "sounds like a list").
+- "We march at dawn." (morale -6; she reads it anyway.)
+Once a season.
+
+**Ottilie Winterhall's loan.** Her entry says she lends "at a rate that depends entirely on how much she likes them, and has never written a figure down: the Queen writes them for her". So:
+- To a trader of standing (a factor), in the Cinder Row market: "Borrow from Grandmother, 400 gold. Owe 520 by the end of next season: 30 in the hundred, which is what she thinks of you so far. The better she likes you, the less it is." The rate runs from 40 down to 6 with her regard.
+- Late: "I have not sent anyone, dear. I never do. I told Ravenna, and she wrote it down." The Hollow Court's work then pays a fifth less (seen: 80, 150, 120 became 64, 120, 96) until it is paid.
+- On time: she thinks better of you and the next loan is half as large again. One loan at a time.
+
+**The pictures owed from cycle 139, now looked at.**
+- Encounter card: "A commander. Aldric Vael has kept the peace for forty-four years, mostly by having an army nobody wished to test." Reads well.
+- Battle: **a fault found.** The kind was written on the battle's sub-title, which the word "Deployment" replaces during planning: exactly when the player needs it. It now stands at the top of the planning panel: "A commander: their line is slow to break." Pictured again and seen.
+- A second fault found in a picture: Ottilie said "worth lending to. Not yet." directly under a button offering a loan. Reworded, and her greeting moved above the offer. Not pictured again.
+
+**Doubts.**
+- In my staged battle the roll scene did not come up first; another queued scene did. It is not lost (it waits), but I have not seen it arrive straight after a real battle played by taps.
+- The roll counts only the dead from the hero's own soldiers. Companions who fall are not on it.
+- The loan's only use is more gold, and cycle 126 measured gold piling up unused late in a life. It matters early, for a trader's first big cargo, and probably not after.
+- "Court prices rise" from the plan was not built; only the Court's pay falls.
+
 ## Cycle 139, 31 December 2026: each kind of great enemy, measured (D-35, D-39)
 
 Owner: "last rank enemies should have diversity, some will be really strong commanders, some will be expert as subterfuge and will nerf you or your army, some will be all men armies, some will be balanced (once again add factions, characters and map size if need be)".
