@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 166, 31 December 2026: three debts paid (D-39)
+
+No new word from the owner. All automatic runs for the last version were green.
+
+Last cycle's note listed three things the player is told they now know, which changed nothing. Each now has one use, and the scene that gives the knowledge says what the use is.
+
+1. **"You know what the king's cough is."** When the chancellor writes asking you to lend the Crown 500 gold, there is a new answer: "Lend the 500, and add a line: you know what the treasury's 'thyme' is (repaid for certain; she will not forgive it)". A Wit check. Pass: the loan is repaid to the day, and Odile Sterling thinks 15 worse of you. Fail: "You put it too plainly"; the loan is made like any other and she still thinks worse of you. I chose the chancellor over the physician because the secret is a hanging matter kept off the treasury's books, and the chancellor keeps the books.
+2. **"You know what the quartermaster is planning."** When the Red Banner calls you to its levy: "Send the rider to the quartermaster: Brannagh Crowe can find ten days in her own books (no cost; she will know why)". Result: "Brannagh Crowe has paid your scutage out of the barns nobody counts, and you both know what that makes you." Standing +1, Brannagh -8, karma -3.
+3. **"You know what the orchard is."** Lucan Moyong will march with you at a regard of 15, where everyone else asks 40. When he joins: "Lucan Moyong takes the sapling in the pot from beside his door, looks at it, and sets it down again where it was. 'Not yet,' he says, to it. He brings a spade instead of a sword, and then, after a moment, the sword too."
+
+**A limit I found while building the third.** Lucan is one of the strongest people on the island, and the game already refuses a companion more than two and a half times your strength ("not ready to follow someone he would have to carry"). I left that rule alone. So a new hero who learns the orchard cannot use it yet, and the scene now says so: "once you are strong enough that he would not have to carry you."
+
+**Seen.** Staged: the Banner's levy with its new answer, read from the screen and taken (standing 9 to 10); one picture looked at, and it also shows scutage correctly shut at 125 gold against 136. The chancellor's letter with its new answer: read from the scene's data, not pictured. Lucan: play test only.
+
+**Doubts.**
+- Two of three were not looked at in a picture, against my own rule from last cycle.
+- The levy's new answer costs nothing but regard and karma. It may be the obvious choice every time; it can be taken at every levy, not once.
+- The chancellor's letter is now about 460 characters with three answers, a little over the measure.
+
 ## Cycle 165, 31 December 2026: the state of the game, third note
 
 For the owner. You have not typed here since before cycle 140; this is where things stand. Nothing was built this cycle. All automatic runs for the last version were green.

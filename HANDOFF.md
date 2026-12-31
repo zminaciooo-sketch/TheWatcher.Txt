@@ -758,3 +758,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js` (end): `ERRAND_SCENE[key]=[row index in ERRANDS, c=>scene]`, `errandScene(f)`, `GEN.errand`; flags `err<key>` (done), and `kingMoss`, `bannerPlot`, `orchard` (set, not yet read by anything). `player.js` `serve` sets `p.scene` when the row is drawn and no scene is pending.
 - `town.js` job board button states gold and food.
 
+### Cycle 166 (flags given uses)
+
+- `flags.kingMoss`: extra answer in `RULES.odile` (sets `crownLoan.sure`, honoured in `depth.js`). `flags.bannerPlot`: extra answer in `GEN.levy` for the Red Banner. `flags.orchard`: `inviteBar(c)` / `inviteLine(c)` in `cast.js`, used by `player.js` `party`.
+
