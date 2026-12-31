@@ -32,6 +32,37 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 228, 31 December 2026: tapping a place's name, and a larger battle sample
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Mended: tapping a place's name on the map.** ChatGPT tapped the words "Dawn Chapel" and was sent after a lord's company standing beside it. The game looked only at icons, and the company's icon was nearer the finger than the chapel's. Now a tap on a written name goes to that place, unless the finger is squarely on a company. My first check of this failed for a reason of my own: I had moved the company out of the hero's sight, so the game rightly ignored it.
+
+**Left as it is: the outrun and talk lines** when a second band will join. They are worked out against the band in front of you, and the card now says in bold that another will join a fight.
+
+**A larger battle sample: ten fights a cell, large companies (73 a side).** Player's wins out of ten:
+
+| Enemy captain | Advance in line | Shield wall | All-out charge |
+|---|---|---|---|
+| Bold | 10 | 10 | 7 |
+| Careful | 1 | 3 | 1 |
+| Slippery | 3 | 9 | 4 |
+
+- **The bold captain** won 3 of 30. Still nearly helpless.
+- **The careful captain** won 25 of 30. At this size no plan beats it more than three times in ten. The advice I corrected last cycle (shield wall) is the best of a bad lot; with three fights a cell I had read it as 5 of 6. The smaller sample flattered it.
+- **The shield wall** is best or equal in every row.
+
+So the three tempers are not three kinds of problem; they are easy, hard and middling. I change nothing (the owner's word: no further depth for now), but these are the mends I would put to the owner:
+
+1. *Bold:* its foot charges from 130 paces and arrives strung out. Let it charge only from close, so it arrives as a line. Changes: the bold captain alone.
+2. *Careful:* it keeps a reserve AND waits behind its line. Make its patience shorter (it now waits 42 to 58 seconds), so that waiting it out with a wall works as the advice says. Changes: the careful captain alone.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, with a new check for the name tap.
+
+**Doubts.**
+- The sample gives the player a hero and the enemy none. With an enemy lord on the field the careful captain would be harder still.
+- The name's width is estimated from its letter count, not measured, so the tap area can be a few pixels off at the ends of a long name.
+
 ## Cycle 227, 31 December 2026: the fifth note, ChatGPT's next tasks, and a band that joined unannounced
 
 No new word from the owner since the yes on drawn combat. (The scheduled note for this cycle still listed that question as open; it is settled, D-47.)

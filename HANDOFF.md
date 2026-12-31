@@ -1150,3 +1150,10 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `reports/director/State of the game, fifth note.md` written. Cache `ww-238`.
 - Still open with the owner: the bold captain is not strengthened.
 
+### Cycle 228
+
+- DT2-07 MENDED. `www/mapview.js`: new `mvLabelAt(px,py)` (the place whose written name is under a screen point; same rule as the drawing for which names show). `mvTap` sends a tap on a name to that place unless a company is within 9 px of the finger. Smoke check `ml`.
+- Encounter card's Outrun / Talk lines left as they are: they are worked out against the band in front (`outBand` in `towns.js`), and the card now says another band will join if it comes to a fight.
+- Larger battle sample (scratch `b228.js`; large companies, 73 a side, player has a hero and the enemy none, 10 fights a cell; player's wins): bold: line 10, wall 10, charge 7. Careful: line 1, wall 3, charge 1. Slippery: line 3, wall 9, charge 4. So at large size the careful captain beats every plan most of the time; the corrected advice (shield wall) is still the best of the three. Nothing changed in the battle rules (D-44). Two candidate mends are in the Journal for the owner to choose.
+- Cache `ww-239`.
+
