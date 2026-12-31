@@ -408,4 +408,24 @@ GEN.grantlost=function(){const p=S.p,m=me(),q=p.grantLost;if(!q)return null;cons
   {t:`Hold ${l.name.split(' ')[0]} to it: one who has served is owed something to hold`,ok:{text:`The answer comes back in ${sub(l)[2]} own hand. It says yes, and it says when. (At standing ${p.stand+2} you will be offered a holding again.)`,fx:{},run(){p.grantNo=p.stand+2;end();return''}}},
   {t:'"It was mine to keep, and I did not keep it." Ask for nothing',ok:{text:`${l.name} reads that twice, by all accounts, and keeps the letter. (${l.name}: +10. Karma +3. At standing ${p.stand+4} you will be offered a holding again.)`,fx:{karma:3},run(){p.grantNo=p.stand+4;bond(m,l,10);end();return''}}}]}};
 {const n0=nextScene;nextScene=function(){const q=(S.p&&!busyS()&&S.cast&&S.camp&&S.p.grantLost)?{gen:'grantlost'}:null;if(q&&sceneEv(q)){S.p.scene=q;return}return n0()}}
+/* cycle 163 (D-39): five days of a lord's errands were one line, "You carry out the X's business". Each banner's errands are now what that banner, as written, would send someone to do,
+   for a person of theirs from the cast. Rows: [cast id, text]. The row is chosen by standing, so the same one does not come twice running; a row whose person is dead is passed over.
+   Pay and standing are unchanged (player.js `serve`); the person named comes to know the hero a little (+3). */
+const ERRANDS={
+ crown:[['ysolde','Five days on the east road with a tally for Ysolde Vael: every milestone, every broken culvert, every farm with a new roof. The marshal reads it standing up and asks about the one bridge you missed.'],
+  ['tamsin','Tamsin Oake, the king\'s physician, wants a packet fetched from a herb-wife three valleys off. She does not say for whom. You are told not to stop at inns, and the packet smells of thyme.'],
+  ['garrick','Garrick Hale, the king\'s champion, needs someone to stand second at a duel he would rather not win. You hold his coat for five days of waiting and eleven breaths of fighting. He seems faintly sorry about it.']],
+ banner:[['brannagh','Brannagh Crowe, the quartermaster, sends you to count grain in three barns the Crown\'s factors are not looking at. She knows the answer already. She wants to know whether you will bring back the same one.'],
+  ['corvin','Corvin Ashdown has four recruits too frightened to go to the captain, and you walk the picket line with them for five nights until they are only as frightened as everybody else.'],
+  ['petra','Petra Morrow needs a cartload of mending taken up from the Ford and brought back done. Half of it did not need mending. You carry it anyway, and there is soup.']],
+ choir:[['oswin','Oswin Thornbury, at the gate of Dawn Chapel, hands you a list of the pilgrims who arrived this week and asks you to find out, gently, which of them can pay for a bed and which must not be asked. There is flour on the list.'],
+  ['liora','Five days carrying water and names at the harbour shrine for Liora Yoon, who has not turned anyone away yet. By the third day you know the line by its coughs.'],
+  ['dorian','Dorian Graves, the inquisitor, has you sit in the back of five hearings and say nothing. Afterwards he asks you one question about each. You find you answer more than he asked.']],
+ circle:[['thessaly','Thessaly Cheon sends you to buy a crate of books before anyone else can, and to write down who else was bidding. She does not open the crate. She reads your list twice.'],
+  ['nari','Nari Seo needs someone to stand by a door in the Ashen Spire for five nights and knock if the light under it changes colour. It changes once. She says the quiet part at supper: that it should not have.'],
+  ['kael','Kael Dokgo, the Circle\'s war-mage, wants a field paced out and staked, far from anything. You do not ask what for. Soldiers who have fought beside him ask not to again, and now you know the size of the reason.']],
+ court:[['cassian','Cassian Voss gives you five names in Cinder Row and asks you to call on each, be good company, and mention the date. Nobody is late with a payment. Nobody ever is.'],
+  ['ottilie','Grandmother Ottilie has you carry a knitting bag across the Row and back each morning for five days. It is heavier going than coming. She never writes a figure down, and now neither have you.'],
+  ['lucan','Lucan Moyong, a gardener on Plum Ridge, needs a sapling brought up from Cinder Row and planted at the end of a very straight row. You dig where he points. The ground there has been dug before.']]};
+function errandOf(f){const p=S.p,m=me(),k=Object.keys(FACK).find(x=>FACK[x]===f.name),L=(ERRANDS[k]||[]).map(r=>[castC(r[0]),r[1]]).filter(r=>r[0]&&r[0].alive&&r[0].id!==m.id);if(!L.length)return null;return L[(p.stand||0)%L.length]}
 

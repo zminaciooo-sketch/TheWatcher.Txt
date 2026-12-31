@@ -749,3 +749,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `guide.js`: `S.p.ambSeen` (season the ambition list was last opened with nothing chosen); the map chip takes class `quiet` for that season, or reads "An ambition is met: take the reward". `index.html`: `#mvhud .chip.amb.quiet`.
 
+### Cycle 163 (errands)
+
+- `cast.js` (end): `ERRANDS` keyed by banner key (`crown, banner, choir, circle, court`), rows `[cast id, text]`; `errandOf(f)` picks by `p.stand`. `player.js` `serve` uses it for the result text and gives the person +3. To add an errand, add a row.
+

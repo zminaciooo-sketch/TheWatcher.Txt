@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 163, 31 December 2026: what the lord's errand was (D-39)
+
+Owner (D-39): "if the characters have their stories, the world is connected, it feels alive ... If we have a lord who's described as someone that thoroughly patrols their lands, you can intelligently deduct..."
+
+All automatic runs for the last version were green.
+
+**The dimmed chip, seen.** Pictured loud and quiet. Quiet, it is grey with no warning border and still readable beside the others. Left as it is.
+
+**The errand.** Five days of a lord's errands used to say one thing under every banner: "You carry out the Crown of Halvern's business in Mistfall. They notice." Now each of the five banners has three errands, each for a person of theirs from the cast, each what that banner as written would send someone to do. Pay and standing are unchanged; the person named comes to know you a little (+3).
+
+Some of the fifteen:
+- **Crown, for Ysolde Vael:** "Five days on the east road with a tally: every milestone, every broken culvert, every farm with a new roof. The marshal reads it standing up and asks about the one bridge you missed."
+- **Crown, for Tamsin Oake:** "...wants a packet fetched from a herb-wife three valleys off. She does not say for whom. You are told not to stop at inns, and the packet smells of thyme." (The king's cough, which the player may not know yet.)
+- **Red Banner, for Brannagh Crowe:** "...sends you to count grain in three barns the Crown's factors are not looking at. She knows the answer already. She wants to know whether you will bring back the same one."
+- **Choir, for Dorian Graves:** "...has you sit in the back of five hearings and say nothing. Afterwards he asks you one question about each. You find you answer more than he asked."
+- **Hollow Court, for Lucan Moyong:** "...needs a sapling brought up from Cinder Row and planted at the end of a very straight row. You dig where he points. The ground there has been dug before."
+- **Ashen Circle, for Kael Dokgo:** "...wants a field paced out and staked, far from anything. You do not ask what for."
+
+The errand is chosen by your standing, so the same one does not come twice running. A person who has died is passed over. A banner raised by someone outside the written five keeps the old plain line.
+
+**Seen.** By taps: served three times under the Hollow Court and three under the Choir; six different result cards read; one picture looked at. The cast check passes (every name is a real person).
+
+**Doubts.**
+- Three errands a banner means the fourth service repeats the first. Reaching a holding takes eight.
+- The card's title is still "Time well spent", which is the title for every way of spending a day.
+- These are lines to read, not things to do. The five days are still one press. A real errand with a choice in it would be the next step, and I have not built it.
+
 ## Cycle 162, 31 December 2026: the pit says who you face; the ambition chip goes quiet; what earning looks like early
 
 No new word from the owner. All automatic runs for the last version were green.
