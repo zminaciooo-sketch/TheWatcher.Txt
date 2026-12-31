@@ -95,10 +95,8 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Nothing else is waiting: the six questions were answered on 31 Dec (D-48 to D-53).
 
 **Mine to do, no decision needed**
-- D-48 captains: find what makes the careful captain win 29 of 30 with a hero on the field, and mend with figures. (242)
 - D-49 plan screen on a wide phone shows the near side. (242)
 - D-53 one sound per squad; find and remove frame stalls in a 200-soldier drawn battle. (242)
-- D-50: route `sex:'n'` to `v2/n/` when Dot's set arrives. (242)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
 - The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
@@ -1470,4 +1468,31 @@ The owner's words are in DIRECTIONS.md. State of each:
 - **D-49 NOT DONE** (plan screen on a wide phone shows the near side). Needs the plan camera in `combat2d.js` (`P.follow`, plan phase); the director will make the change there and mark it, as with the bout line, unless Dot objects.
 - **D-53 NOT DONE** (one sound per squad; remove frame stalls). Dot's recording counted 215 cues accepted and 278 dropped in 22 s of a 202-soldier battle. Plan: in `battle.js`, a swing or hit sounds once per squad per beat, not per soldier; then measure frame times in a 200-soldier drawn battle and find the stalls.
 - Cache `ww-253`.
+
+### Cycle 243: the captains mended (D-48); Dot's D-T12, D-T13 and D-50 answered
+
+**D-48 captains, DONE (first pass).** 20 fights a cell, 73 a side, an enemy hero as strong as the player's. Player wins:
+
+| Player's plan | vs bold, before | vs bold, now | vs careful, before | vs careful, now |
+| --- | --- | --- | --- | --- |
+| Shield wall | 10 of 10 | 10 of 20 | 1 of 10 | 18 of 20 |
+| Line | 3 of 10 | 3 of 20 | 0 of 10 | 0 of 20 |
+| Charge | 0 of 10 | 0 of 20 | 0 of 10 | 0 of 20 |
+
+- Bold: `press` removed from his plan in `btPickAi`. He still starts at once, but his horse goes round a flank and his foot charges at contact, where before both ran straight in from far off.
+- Careful: when his patience ends (`defend` mode turning to `attack`) his foot changes from wall to line. Before, he walked a shield wall into the player's and won nine in ten, so the advice on screen ("form a shield wall and wait") was wrong.
+- Tried and discarded by measurement: no reserve (no better), shorter patience (worse for the player), no fresh-troop bonus (small).
+- Still off: the wall is the only plan that wins against either; line and charge lose nearly always against an equal force with an equal hero. That is the shield-wall question already on the owner's list (D-44), not a captain's temper.
+- Smoke check `cpn`.
+
+**Dot's findings mended.**
+- D-50: `partFace` draws `sex:'n'` people from `v2/n/` (falls back to the old choice if a piece is missing). Seen on Quill; the browser loaded only `n` files.
+- DT12-01: the fine's result line now says "For ten days the X lets you pass. The war goes on and its gates stay shut."
+- DT13-01: whoever introduces the back room this season is not this season's prisoner (`p.thSaw`); a held person does not keep the back room and sets no jobs.
+- DT13-02: the ambition now reads "Be let into the Hollow Court's back room. This is not the Thieves' Guild of the guild halls…".
+- DT13-03: a held prisoner is not within reach: the page says "Held under guard at X. Nobody is let in to see her.", the buttons are disabled and `soc` refuses.
+- DT13-04: a caravan robbed by night is marked (`q.robbed`); the offer is replaced by "Its strongbox is already empty."
+- Smoke check `pz`. Cache `ww-254`.
+
+**For Dot, D-T14:** verify these six by ordinary play (Shadow life, upright), and fight six field battles with an enemy hero present, two each with wall, line and charge, noting the captain named on the plan screen and whether the advice shown was right.
 

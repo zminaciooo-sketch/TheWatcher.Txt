@@ -35,7 +35,7 @@ const AMB=[ // id, name, what it asks, [have, need], reward
  ['trader','A known trader','Make 2,000 gold of profit carrying goods.',()=>[S.p.n.profit||0,2000],{fame:40,gold:200},'trade'],
  ['magnate','The one they borrow from','Make 15,000 gold of profit carrying goods.',()=>[S.p.n.profit||0,15000],{fame:150},'trade'],
  ['night','A hand in the dark','Rob a caravan by night and get away unseen.',()=>[S.p.n.night||0,1],{gold:60},'shadow'],
- ['backroom','The back room','Be let into the thieves\' guild. They find you, once you have robbed someone: ask in a town tavern.',()=>[S.p.thief?1:0,1],{fame:15,gold:100},'shadow'],
+ ['backroom','The back room','Be let into the Hollow Court\'s back room. This is not the Thieves\' Guild of the guild halls, which anyone may join for a fee: the Court finds you, once you have robbed someone: ask in a town tavern.',()=>[S.p.thief?1:0,1],{fame:15,gold:100},'shadow'],
  ['ghost','Nobody saw','Rob five caravans by night without being seen.',()=>[S.p.n.night||0,5],{fame:60,gold:400},'shadow'],
  ['friend','Someone at your side','Have a companion march with you.',()=>[S.p.party.length,1],{mor:8,fame:5},'fellow'],
  ['bonds','Three who would follow','Hold three bonds of 60 or more.',()=>[Object.values(me().rel||{}).filter(r=>r.v>=60).length,3],{fame:30,mor:8},'fellow'],

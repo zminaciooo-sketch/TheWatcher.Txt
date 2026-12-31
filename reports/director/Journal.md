@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 243, 31 December 2026: the captains mended; ChatGPT's reports answered
+
+No new word from the owner. ChatGPT pushed five commits: the third portrait set (147 files), its check of my last two cycles' mends by ordinary play (all held), and four findings from an hour as a thief.
+
+**The captains** (the owner: "Yes mend the captains"). I tried four levers one at a time before choosing. Two mattered:
+- The bold captain used to send horse and foot straight in from far off, and broke on any shield wall. Now he still comes at once but in order, horse round a flank.
+- The careful captain, when his patience ran out, walked his own shield wall into yours and won nine in ten. So the advice on screen, "form a shield wall and wait", was simply wrong. Now he comes on in line.
+
+Twenty fights a cell, equal armies, equal heroes:
+- Against the bold captain a shield wall wins 10 of 20 (before: every time). Line 3 of 20, charge 0.
+- Against the careful captain a shield wall wins 18 of 20 (before: 1 of 10). Line and charge 0.
+
+**ChatGPT's findings, mended.**
+- The nine neutral people now use their own drawn set.
+- The fine's result card says the ten days and that the war goes on.
+- The woman who lets you into the thieves' back room is no longer, on the same day, described as a prisoner in a keep.
+- A prisoner can no longer be sparred with: her page says she is held and nobody is let in.
+- A caravan whose strongbox you emptied cannot be robbed again.
+- The ambition now says the back room is not the same thing as the Thieves' Guild of the guild halls.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. Both new checks fail on the old code.
+
+**Doubts.**
+- Eighteen of twenty against the careful captain is higher than I aimed for (six or seven in ten). The advice is at least true now.
+- Line and charge lose almost always against an equal force. The shield wall being the one good plan is a question already with the owner; I did not touch it.
+- Twenty fights a cell still swings: the same code gave 1 of 10 and 4 of 10 on two runs.
+- A robbed caravan stays empty for good. It should perhaps refill at its next town.
+
 ## Cycle 242, 31 December 2026: the owner answered all six questions
 
 The owner's words: "Yes mend the captains. Show only the near side. Another set sounds good. Open it in zoomed in and allow a zoom out option. Yes you should have should have some days of grace. Frame stalls matter and not every swing needs a sound effect (one for squad for example is enough) optimize it." Written into the directions as D-48 to D-53.
