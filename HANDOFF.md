@@ -706,3 +706,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `RULE2` {silas, halward, border}`(L,c,last)` returns a scene or null; `GEN.rule` uses it when `ruleLast(k)` exists and `S.p.flags['r2'+k]` is unset (each sets it: once). State: `S.p.pass` (+50 gold a season, `depth.js` beside `p.slip`), flags `r2silasEnd` (carter no longer comes), `post` (warden no longer asks; `p.roads=1`), `'stones'+facId` (that boundary settled), `crownHush`, `crownKnown` (set, read by nothing yet). To add a second visit for another matter, add a key to `RULE2`.
 
+### Cycle 153 (measurement only)
+
+- No code change. A two-year simulated fighting life (scratchpad `life153.js`, not in the repo) never held land: land comes only from `capture` in a siege or an own banner; `p.stand` does nothing past 4. Party size is `3+wayK('pcap')`, so the five-companion scenes need the Fellowship branch (t1 and t5). See the Journal, cycle 153.
+

@@ -32,6 +32,48 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 153, 31 December 2026: how far a life gets (a simulation, not play)
+
+Owner (D-34): "make sure there's truly enough depth around the game for all five ways."
+
+All automatic runs for the last version were green. Nothing in the game changed this cycle.
+
+**Why.** The last four cycles built scenes that need five companions, land, two years of ruling, or membership of the Hollow Court. None was reached in play. So: do lives get there?
+
+**What ran.** A script that lives by the game's own actions for two game years (224 days): closes gates it is strong enough for, takes quests, recruits when three weeks of wages are covered, fights weaker bands, swears to the nearest lord and serves him, and talks to and invites the people wherever it stands. Fights are resolved by the game's own automatic play. **This is a simulation of one cautious fighting life, not a person playing.** It never trades, never robs, and always takes the first answer on a card. Five lives finished; a sixth died in its first year.
+
+| After two years | Life 1 | Life 2 | Life 3 | Life 4 | Life 5 |
+|---|---|---|---|---|---|
+| Rank | C | C | C | C | C |
+| Gold | 4,435 | 4,270 | 5,313 | 4,718 | n/a |
+| Soldiers | 22 | 16 | 12 | 20 | n/a |
+| Companions (most ever) | 2 | 3 | 3 | 3 | n/a |
+| Standing with their lord | 21 | 20 | 20 | 21 | n/a |
+| Land held | none | none | none | none | none |
+| Sergeant | no | no | no | no | no |
+| "What is this for?" asked | no | no | no | no | no |
+| Companions' fireside scene | 0 | 0 | 0 | 0 | 0 |
+| Court matter ruled | 0 | 0 | 0 | 0 | 0 |
+
+(Life 5's closing figures were cut off by the time limit; its log shows the same shape.)
+
+**What the simulated lives never met, and the rule that keeps it away.**
+1. **Land, and so every court matter (cycles 143, 147, 152).** Land comes only from taking a place by siege, or raising your own banner. Serving a lord pays gold and standing, and standing does nothing after 4 (the right to challenge for the banner). These lives reached standing 20 and held nothing. **This is the clearest finding: a loyal sworn sword is never given so much as a village.**
+2. **"What is this for?" and its recall (137, 151).** The party holds three. A fourth and fifth companion each need a step on the Fellowship branch of the skill tree, the fifth being five steps deep. So the scene belongs to a player who commits to that branch. That may be what you want; it is worth knowing.
+3. **Companions at all.** About 80 invitations a life, 2 or 3 accepted: a person must feel 40 toward you first. Fair, but with three seats, two companions who share a written tie (needed for a fireside scene) will be rare.
+4. **The sergeant (138, 140).** She comes at twenty soldiers. Two lives ended at 20 and 22 and had not met her; I did not find out why (possibly reached twenty only at the end). Unexplained.
+5. **The Hollow Court, the warden's book (135, 149).** Needs a caravan robbed first. The script never robs. Not measured.
+6. **Grandmother's loan (140).** Needs three orders filled. The script never trades. Not measured.
+
+**Also seen.** Gold piles up: over 4,000 by year two with nothing these lives wanted to buy. Only one of the five lives fought a single field battle; the bands near them were never weak enough for a cautious rule.
+
+**Doubts about the simulated player.**
+- It is one kind of player. A trader or a thief would meet other pieces and miss these.
+- It answers every card with the first choice, which may have turned things down (perhaps the sergeant).
+- Five lives. The shape was the same in all five, but five is few.
+
+**What I will do next.** Finding 1. A lord who has been served long and well should grant a small holding: it is what your direction on land describes ("small amount ... enough to never have to worry about food and start gathering a small amount of low tier troops"). The piece will be a named lord's grant at a stated standing, and it opens the Crown way's matters to a player who never besieges anything.
+
 ## Cycle 152, 31 December 2026: court matters come back as the consequence of what you ruled (D-34, D-39, Crown)
 
 Owner: "The gameplay needs to be supported by a world that has the depth for it."
