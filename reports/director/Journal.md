@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 219, 31 December 2026: the owner asks why the gates still look plain
+
+**The owner wrote:** "I see the survivors part is still with no graphics update, so you want chat to take care of the artworks of the mobs and bosses and mob attacks?"
+
+**What I found.** The artwork already exists. The other worker drew a stone floor, six kinds of monster, all fifteen gate lords and motions for all sixteen weapons. It is behind a switch in the menu, "Illustrated combat (experimental)", and that switch is off unless the player turns it on. I opened the same gate both ways and looked at both pictures: off, brown dots on a dark grid; on, a drawn hero, a skeleton and a chest on flagstones. So the owner sees plain shapes because of a default, not because art is missing. I asked the owner whether to make the drawn version the default. I did not change it: it is marked experimental by the worker who made it, and the other worker's own review (below) says the drawn figures read small on an upright phone.
+
+**Mended this cycle, each read on screen.**
+- After talking to someone from their page, Continue comes back to their page. Before, it dropped to the town. Staged with Brannagh: Talk, "Encourage her", Continue, her page again.
+- The card for defending a wall now says who is stronger: "By strength, not heads: theirs about 6660, yours with the garrison about 4303. They are much the stronger; the postern is no shame." Before, it gave head counts only, and 60 against 42 looked safe when it was not.
+- A child of the written cast is no longer drawn with a moustache (the eight-year-old Ashby).
+
+**The other worker finished its picture-and-sound review**: seven findings. One mended (the moustache). The rest are about size and layout: the title crops out the eye in landscape, skill-tree pictures are 8 to 19 pixels, deployment labels overlap, gate figures are small on an upright phone, a big battle fires many sword sounds. Not taken yet.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed as the last step, with a new check.
+
+**Doubts.**
+- The strength numbers (6660, 4303) are on a different scale from the "Power 81" a player sees on their own page. The verdict in words is what matters; the numbers may confuse.
+- In both gate pictures the clock read 5:30 after nine seconds. I did not find out whether the fight was waiting on a hint or the clock was stuck.
+- Still open from earlier lists: a trade order naming goods nobody nearby makes; stock refilling late; one writing finding; no card when the hero's own banner yields.
+
 ## Cycle 218, 31 December 2026: every control tapped by position; the storm of a last hold staged
 
 No new word from the owner. All automatic runs for the last version were green. The other worker finished its third cold life (68 days, a fighting life) with four more findings.

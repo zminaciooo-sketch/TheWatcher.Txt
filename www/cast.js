@@ -18,7 +18,7 @@ function castMk(e){const f=e.fac?castFac(e.fac):null,c=mk({name:e.n,sex:e.sex,ag
  const pool=skPool(e.rank==='E'?'D':e.rank);if(pool.length){c.sid=pick(pool);c.skill=[SK[c.sid].n,SK[c.sid].r]}
  /* strength is set to the middle of their rank, keeping the shape their class gave them */
  const want=(CRANK[e.rank]||110)*(e.age<16?.5:1)*(.97+rnd()*.12),k0=Math.max(.2,(want-(RANKB[c.skill[1]]||0))/Math.max(1,basePower(c)-(RANKB[c.skill[1]]||0)));for(const k in c.stats)c.stats[k]=Math.max(3,Math.round(c.stats[k]*k0));
- if(e.look)c.look=normLook({...c.look,...e.look},c.sex,c.cls);else if(e.age>=56)c.look.hair=e.age>=66?'#e6e2da':'#a59f98';
+ if(e.look)c.look=normLook({...c.look,...e.look},c.sex,c.cls);else if(e.age>=56)c.look.hair=e.age>=66?'#e6e2da':'#a59f98';if(e.age<16&&c.look)c.look.beard='none';/* cycle 219: a child is not drawn with a moustache */
  c.cid=e.id;c.fac0=c.fac;c.home=c.loc=regByName(e.home);c.fame=CFAME[e.rank]||0;c.know=0;c.gold+=tend(c,'greed')*15;S.cast.ids[e.id]=c.id;if(e.lead&&f&&!S.cast.late){f.leader=c.id;if(f.kind==='kingdom')c.look.head='crown'}return c}
 /* ties: written once, held both ways */
 function castTies(only){for(const e of CAST)for(const s of e.ties||[]){let[b,type,v,la,lb]=s.split(':');const hid=b[0]==='!';if(hid)b=b.slice(1);if(only&&e.id!==only&&b!==only)continue;
@@ -631,4 +631,6 @@ function tellNow(id){const c=C(id),m=me(),p=S.p;if(!c||!m||busy()||!tellLine(c)|
 function tellWar(c){return typeof lordParty==='function'&&lordParty(c)&&typeof facHostile==='function'&&facHostile(c.fac)}
 function tellHall(here){if(!S.p||!S.cast||!me())return'';const fl=S.p.flags,L=[];for(const id of TELL_ANS){const c=castC(id);if(!c||!c.alive||c.asked||here.includes(c)||!QUEST_READS[id].some(k=>fl[k]))continue;L.push(c)}
  return L.length?`<p class="work">You have something to tell: ${L.slice(0,4).map(c=>b(`${esc(c.name)}<small>${esc(whereIs(c))}${tellWar(c)?' · at war with your banner':''}</small>`,'open',c.id)).join('')}</p>`:''}
-
+/* cycle 219 (DT2-04): after a talk begun from a person's page, Continue returns to that page, not to the hall behind it */
+{const s0=A.soc,c0=A.cont;A.soc=function(x){const top=UI.sheets[UI.sheets.length-1],id=String(x).split(':')[1];UI.backTo=top&&top.k==='char'&&String(top.id)===id?{id:top.id,under:UI.sheets.slice(0,-1)}:null;return s0(x)};
+ A.cont=function(){const r=c0.apply(this,arguments),bk=UI.backTo;if(bk&&S&&S.p&&me()&&!busy()&&!(S.camp&&S.camp.enc)){UI.backTo=null;const c=C(bk.id),top=UI.sheets[UI.sheets.length-1];if(c&&c.alive&&nearMe(c)&&!(top&&top.k==='char')){if(bk.under.length)UI.sheets=bk.under.slice();UI.sheets.push({k:'char',id:bk.id});draw()}}return r}}
