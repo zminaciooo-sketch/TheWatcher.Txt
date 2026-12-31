@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 184, 31 December 2026: a scene met in play at last; a fault it showed; the way in; Rurik Drake
+
+No new word from the owner. All automatic runs for the last version were green. Directions applied: D-39 (a connected world), D-38 ("the best tutorials are show not tell"). Nothing changes pace.
+
+**A life that swears.** Fifty days by taps on a copy. The hero walked to the nearest keep on day 9 and swore to the Ashen Circle. From the log:
+- Day 25, first service: "An errand for Nari Seo", and straight after it the scene from cycle 181, **"One more season"**, with its three answers ("Ask him what she is waiting to do · Wit 95%"). The driver let the prince in: "They talk until the lamp gutters. You hear her laugh once, which you had not known she did."
+- Day 40: the repeat line, as written: "Five more nights at the door for Nari Seo. The light does not change. She looks more worried by that, not less."
+- Day 45: "Kael Dokgo wants another field staked, further out than the last. The last one, you notice on the way, is not there any more."
+
+So one of the Circle's two scenes was met, on the first service. First time any of the ten has been seen in play.
+
+**A fault the life showed, fixed.** Thessaly Cheon's errand came in full on day 35 and again, word for word, on day 50. Her scene with a choice could not play in that world (it needs a second person alive), and my cycle-174 rule read "a scene is due" as "do not shorten". Now a scene that cannot play does not hold back the short line. Checked in the play test.
+
+**The way in.** The Swear button's small print said only "Fight their wars, hold land of them, rise in their councils". It now adds one sentence in the world's voice, naming the first person in that hall with work:
+- "Ysolde Vael has a road that needs walking."
+- "Brannagh Crowe has barns that want counting, and does not say why."
+- "Oswin Thornbury has a list he cannot finish alone."
+- "Thessaly Cheon has a crate that must not be opened on the way."
+- "Cassian Voss has five names in Cinder Row."
+
+Pictured at Halvern Keep. It is seen in play too: the log's swear button reads "... rise in their councils. Thessaly Cheon ...".
+
+**The Ford read through.** Rurik Drake's entry says four hundred and six dead; Ysolde Vael's says "four hundred of them", in her voice; Oswin Thornbury counted "four hundred and six". "Nine years" everywhere. No contradiction; nothing changed.
+
+**Rurik Drake can now be told.** In his own quest (he unfolds the banner with the names sewn in), a hero who learned either half of the Ford on an errand gets one more answer: "Six of yours left the Ford on the third night, with sacks. That is why she tore it." He answers: "Nine years I have read these names and called her a thief." With both halves: "Then it was six men, and not my company, and not her spite." Stated: Rurik Drake +20 or +30; the Crown and the Red Banner less at odds.
+
+**Debt carried:** "You know Cassian Voss is copying the Ledger" (cycle 183) is still read by nothing.
+
+**Doubts.**
+- Why Thessaly's scene could not play in that world I did not trace; I fixed what it broke.
+- Service is five days a press, so the hero served six times in forty days and reached standing 6. Slower than my cycle-173 figure of land on day 58 suggested for a hero who starts on day 25.
+- The driver always takes the first answer. Nobody has yet pressed a stat-checked answer in play.
+
 ## Cycle 183, 31 December 2026: Corvin's debt paid; the Court's second errand; a played life that met none of it
 
 No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.

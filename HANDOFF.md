@@ -821,3 +821,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` `GEN.castq`: Corvin (`corvinRing`) and Oswin (`fordMarks===2`) variants. `ERRAND_MORE.court` (row 0, Cassian; sets `cassianPages` 1 or 2, unread). All five banners now have two errand scenes.
 
+### Cycle 184
+
+- `cast.js`: `SWEAR_HOOK`, `swearHook(f)` (used in `town.js` Swear button small text); `GEN.castq` Rurik answer when `fordSix`/`fordMarks` (sets `truthford`).
+- `player.js` serve: the short repeat line is held back only by an errand scene that can actually play (`es2`).
+
