@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 151, 31 December 2026: what you said by the fire comes back; notices moved off the chips (D-34, D-39, Fellowship)
+
+Owner: "if the characters have their stories, the world is connected, it feels alive."
+
+All automatic runs for the last version were green.
+
+**Notices moved.** On a phone held sideways the short notices sat at the very top, over the map's chips and each page's title. They now appear below both, and are a little smaller. Pictured on the map (the "Wages 12 in 2d" chip clear above it) and on a town page (title clear). A notice can still lie across the first lines of a card for its two and a half seconds.
+
+**Built: the company remembers your answer.** In cycle 137 five companions ask "What is this for?" and the answer was kept but never heard of again. Now, once in a life, when the thing you named actually arrives, the companion it matters most to says so.
+- **"To stand in front of the Calamity"**: when a gate of rank B or worse opens, or the threat passes half. The boldest companion has been to look. "I wanted to hear you say it again, now that it is not a thing you say by a fire." Say it is time: morale +12, and the company's heart will not fall below 30 while such a gate stands. Say not yet: that companion thinks less of you; everyone drills and gains a little strength.
+- **"One place nobody can take"**: when you first hold land. The most steadfast companion walks its bounds twice. "If this is the place, say so, and I will stop keeping my boots by the door." Name it: the land grows richer by 8, morale +8. Or say the place is still ahead.
+- **"For each other"**: when the company's heart drops under 40. The warmest companion starts the bread round the long way. "You said this was for each other. This is what that costs." Say it again: morale +18. Or open the purse (100 gold): morale +8, and "That is not what you said."
+
+Who speaks is chosen by their written nature (bold, honour, warmth, and their goal), and the card names them by their role: "Tamsin Oake, the king's physician".
+
+**Seen.** All three staged with five written companions and read; two pictured. The first picture lacked the speaker's face at the top of the card; fixed and pictured again. The purse choice showed closed with "Needs 100 gold. You have 3" (cycle 148's rule at work).
+
+**Doubts.**
+- Staged, not reached. Nobody has yet played a life to five companions, so I do not know how many players will ever see either scene.
+- The words are mine for the occasion; only the speaker's name and role come from their entry. A companion's own voice (their written sayings) is not in the speech.
+- "Richer by 8" has no scale for the player, like the other wealth figures.
+
 ## Cycle 150, 31 December 2026: nobody pleads twice in one night; three things owed, pictured
 
 Owner (D-38): "the best tutorials are show not tell."

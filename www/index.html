@@ -124,7 +124,7 @@ details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;mi
 #battle .btctl{grid-column:2;grid-row:1/3;overflow-y:auto;border-top:0;border-left:1px solid var(--line);padding-right:calc(8px + env(safe-area-inset-right))}
 #battle .btctl .scroll{flex-wrap:wrap;overflow:visible}
 #battle .btctl>.row:last-child{position:sticky;bottom:calc(-8px - env(safe-area-inset-bottom));background:#15100a;padding:6px 0 calc(8px + env(safe-area-inset-bottom));margin-top:4px;z-index:2}
-#toast{top:calc(10px + env(safe-area-inset-top))}#tip{bottom:10px}
+#toast{top:calc(96px + env(safe-area-inset-top));max-width:380px;padding:7px 12px}#tip{bottom:10px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#flash{display:none}}
 small,.dim,label,.chip,.pill,.bars,.stat,.btside,.bthint,.navrow button,#mvstat,#mvtick,.btctl .lbl,.seg>span,#feed time{font-family:var(--ui)}.bttitle strong,#btend h2,.navrow #age{font-family:var(--head)}

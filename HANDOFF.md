@@ -697,3 +697,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `asks.js`: on a fall `askDone` sets `c.gm.fellT=S.tick` and clears that person's cached plea on every open gate; `gateAsk` skips anyone with `gm.fellT===S.tick`. A test that expects a given person to ask must clear `gm.fellT` first.
 - The wages warning already exists (`mapview.js` chip when `payShort()&&payIn()<=3`; `GEN.sergpay`).
 
+### Cycle 151 (the oath recalled; notices)
+
+- `cast.js` (end): `OATH_BACK` (per `S.p.oath`: `when()`, `by(c)` scoring who speaks), `oathBackDue()`, `GEN.oathback`, a `nextScene` wrap; state `S.p.oathBack` ('yes'|'wait'|'gold'), `S.p.oathHold` (a `coDay` wrap keeps morale at 30 or more while a gate of rank 3+ is open), `S.p.oathHome`.
+- `index.html`: landscape `#toast` sits at 96px from the top (below chips and sheet titles), narrower.
+
