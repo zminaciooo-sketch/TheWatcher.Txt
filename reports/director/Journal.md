@@ -32,6 +32,48 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 179, 31 December 2026: 108 battles, four plans against three kinds of captain (a report; nothing built)
+
+No new word from the owner. Automatic runs green. No code changed.
+
+**Last cycle's two surprises, traced.**
+- **Orders changing without me: intended, and announced.** Three rules, all written down in the code with their reasons. Foot told to advance charges when it reaches the enemy. Bows told to advance stop when in range. Horse left on "Hold" goes in a second and a half after the lines meet, with the words "The lines have met. Your horse goes in." Troops put in reserve are left alone. So the answer to "can I save my best troops" is yes, by reserve, not by "Hold". The message shows for three seconds; the order buttons then read "Charge" with nothing to say why.
+- **The enemy's named mode is true.** In six openings the word on the screen matched the mode the enemy used every time (slippery = kite, careful = defend, bold = attack). My doubt came from asking the game a second time, which rolled again. My mistake.
+
+**The fights.** Even sides, three sizes, four plans, three kinds of captain, three fights each: 108 in all. Run by the game's own step at full speed, not watched. "Hand" is: horse held, then sent in by the Horse and Charge buttons as the lines meet.
+
+Wins out of three:
+
+| Captain | Size | Advance in line | Shield wall | By hand | All-out charge |
+|---|---|---|---|---|---|
+| Bold | small | 3 | 3 | 3 | 3 |
+| Bold | middle | 3 | 3 | 3 | 3 |
+| Bold | large | 3 | 3 | 3 | 3 |
+| Careful | small | 3 | 3 | 3 | 3 |
+| Careful | middle | 1 | **3** | 2 | **0** |
+| Careful | large | 2 | 1 | 0 | 0 |
+| Slippery | small | 3 | 2 | 3 | 1 |
+| Slippery | middle | 3 | 3 | 2 | 3 |
+| Slippery | large | 2 | 3 | 1 | **0** |
+| **All 27** | | **23** | **24** | **20** | **16** |
+
+**What this says.**
+- **The plan matters more than luck.** Against a careful captain at middle size: shield wall 3 of 3, all-out charge 0 of 3. That is your "more control over the battle", and it is real.
+- **The shield wall is the best single plan but no longer beats everything** (the claim from cycle 142). It lost two of three at large size against a careful captain, where advancing in line won two of three. It is also by far the cheapest in soldiers: against a slippery captain at middle size it lost **2 of 41**, where advancing lost 24.
+- **A bold captain cannot win an even fight** against any plan: 36 of 36. That mode is the weak one.
+- **All-out charge is a trap** against anything but a bold captain (7 of 18).
+- **My hand plan did worse than the ready-made ones** (20 against 23 and 24). Sending the horse in by hand at the meeting of the lines is what the game already does for you.
+- **The screen's advice is mostly right.** Bold: "A line that holds will break them": yes, the wall wins with the fewest losses. Slippery: "Hold your foot in a wall": yes. Careful: "Go forward in line": doubtful; at middle size the line won 1 of 3 and the wall 3 of 3.
+- **Length.** 38 to 145 seconds, typically about a minute; a wall against a slippery captain at small size ran 228 seconds, mostly waiting.
+
+**For your decision on battles** (nothing to be built without your word). The frame you asked for is there and works: plan, groups, orders, named enemy modes. The gaps I can now name: the bold captain never wins; the advice for the careful captain may point the wrong way; a held horse is not held unless in reserve and the screen explains that for three seconds only; the hand of the player during the fight adds nothing over the presets, so far as one hand plan shows.
+
+**Doubts.**
+- Three fights a cell. A cell of 2 against 3 means nothing; I lean only on the cells of 0 and 3 and on the totals.
+- Even sides only, plain ground, no companions beyond the hero, no walls. Real fights are rarely even.
+- Not watched: I read results, not the look of the fight.
+- My one hand plan is one idea of clever play; a better player would find others.
+
 ## Cycle 178, 31 December 2026: three battles played by taps (a report; nothing built)
 
 No new word from the owner. All automatic runs for the last version were green. No code changed this cycle.
