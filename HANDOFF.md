@@ -378,6 +378,9 @@ Fresh, actual 800×360 browser life, Taemin Thatcher of Cinder Row sworn to the 
 
 **DT13-03 later corroboration:** Winter 813 day 25 at Tanner's Bridge tavern after a second failed Yerin rescue, the tavern lists Yerin “At the tables”, while her person page still says “Held at Halvern Keep by Halward Pryce” and social options are enabled. High confidence for observed simultaneous imprisonment/tavern presence; separate location from actual Halvern spar, same continuity/access issue. No new cause claim.
 
+
+- **DT13-06 — Warden's promised “next time” encounter was not observed on repeated native land entry.** **Saw:** Winter day25 at Tanner's Bridge back-room tavern, two warden entries and warning “He will be waiting the next time you stand on [Crown land]”. Sera left to Red Banner Mistfall, crossed to Crown-held Ninth Gate (before its ownership changed), rested/camped on road and returned to still-Crown Halvern/Tanner; no warden scene appeared, other native gate scene did. Spring 814 day12 successfully rescued Yerin (+150); back room then shows three entries and same warning. **Where:** ordinary Sera Shadow life, Winter day25 → Spring814 day12, Crown/Red border travel, native upright browser. **Repeat:** accrue warden entries by unsuccessful back-room rescues, read the warning, leave the Crown territory and re-enter a currently Crown-held site/road, wait/rest and observe encounters. **Confidence:** Medium; exact warning and absence on these actual travels observed, but unknown whether a specific route or additional hidden condition is intended. If delayed/probabilistic, “next time” overstates certainty. No diagnosis or script change by Dot.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
