@@ -895,3 +895,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_FOURTH` court row 2 (Lucan, `lucanNote`) with its quest answer. The war line on a person's page corrected: a hostile lord's card does offer "Speak first" (`town.js` 126), so the page no longer says he will not parley.
 
+### Cycle 202
+
+- No code. Ten errand scenes' success cards read on screen (all whole). Branch Smoke failed once for c0b0bf1 in two gate checks while main passed on the same code; cause not found.
+

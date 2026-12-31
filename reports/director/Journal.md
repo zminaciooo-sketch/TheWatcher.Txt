@@ -32,6 +32,41 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 202, 31 December 2026: every success line seen on a screen; no content
+
+No new word from the owner. No code changed. Nothing new was written this cycle; I only looked.
+
+**An automatic run failed** on the branch for the last version (main passed, same code; the phone build passed). The two checks that failed are old gate checks, "kills give levels and gifts, and chests can be opened" and "the lord comes at its hour...", not anything from this stretch. A row for the failure table (cycle 123): same code, one run green and one red, both failures inside a gate fight, so the likely cause is the gate checks' timing on a slow machine. I did not find the cause and did not change the checks. If it fails again I will.
+
+**Ten success lines, read from the screen.** Each scene staged by taps on a fresh world; the hero's stats left alone; only the roll forced to succeed. The odds are what a new hero saw.
+
+| Scene | Odds shown | The result begins | Card names who to tell | Flag |
+|---|---|---|---|---|
+| Garrick Hale, "The other second" | Charm 55% | "He folds the coat himself. 'I was nine. Nobody looks at a..." | yes: Corvin Ashdown | yes |
+| Kael Dokgo, "Nine stakes" | Wit 45% | "'A gate,' he says, as another man would say 'a well'." | yes: Nari Seo | yes |
+| Liora Yoon, "The carter's arm" | Wit 52% | "There is no knot in the bone where a break should have knit." | yes: Dorian Graves | yes |
+| Petra Morrow, "Under the mending" | Charm 74% | "'The princess's,' says Petra Morrow. 'Her money feeds the children she orphaned...'" | no | yes |
+| Grandmother Ottilie, "What comes back" | Charm 81% | "'Tea,' she says. 'A card with my name on it.'" | no | yes |
+| Tamsin Oake, "The price of thyme" | Wit 35% | "'Grey cloak. Ink on his cuffs. He counted his change twice...'" | no | yes |
+| Thessaly Cheon, "The second label" | Charm 56% | "'A student who would not go,' she says, and it is plainly the first time in years." | no | yes |
+| Corvin Ashdown, "A ledger with pikes" | Wit 45% | "You count it out: four in five nights, against a levy of two hundred." | no | yes |
+| Oswin Thornbury, "What was in the sacks" | Charm 57% | "He gives them like a roll-call, and answers 'dead' to four of them himself." | no | yes |
+| Lucan Moyong, "Under the stone" | Wit 49% | "'The heir's,' you say. He sets down the trowel. 'Three days,' he says." | no | yes |
+
+All ten texts are whole, none cut off, none taller than the window. No wrong names.
+
+**What the table shows that I had not noticed.** Where the person to tell is someone else, the card says so. Where the one who can use it is the same person who just spoke (seven of the ten), the card says nothing. The hall does: after Tamsin Oake's scene the keep showed "You have something to tell: Tamsin Oake · Halvern Keep", and after Petra Morrow's, "You have something to tell: Petra Morrow · their company near the Salt Market". So the pointer exists one screen later. Whether the card itself should hint ("She will remember that you asked.") is a wording choice; I changed nothing, having twice lately changed words too fast.
+
+**Rurik Drake, at peace, by taps.** A Crown hero rode to his company (day 5), pressed "Speak with Rurik", and talked eight times without leaving the road: after each talk the company's card returns with "Speak again with Rurik". His past was told on the third talk; he felt 56 toward the hero by the eighth (45 is needed). So a hero of another banner can earn the hearing. **I did not see his quest open**: my script's following loop ran out before a season turned. Third cycle running that this last step for him is unseen.
+
+**Where a player lands after a talk on the road:** back on the company's card, which reads "You have spoken with Rurik. He thinks better of you than before (14, it was 0)." with "Ride on" and "Speak again". That is clear and good, and answers a doubt open since cycle 196. In cycle 196 I said four talks with Nari Seo were made "by taps"; her page was in fact reopened by my script between talks. The taps exist, as seen here, but I had not used them.
+
+**Not done:** the wartime card. Still read from code only.
+
+**Doubts.**
+- Odds for the same answer differ world to world (Tamsin's Wit answer showed 35% here, 41% and 54% elsewhere) because each new hero's stats differ. A 35% answer that closes a story for the whole life is harsh; that is question 4 of the sixth note.
+- I forced the roll. So these are the words on success, not proof the roll is fair.
+
 ## Cycle 201, 31 December 2026: I was wrong about war; a second scene for the Court
 
 No new word from the owner. Automatic runs for the last version were green. Nothing changes pace.
