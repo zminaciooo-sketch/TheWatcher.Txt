@@ -223,7 +223,7 @@ function die(why){const m=me(),p=S.p;if(!m||!p)return;if(m.sss.kind==='regress'&
  S.inherit={gold:Math.round(m.gold*.7),eq:p.eq,home:p.home,sss:{kind:m.sss.kind,name:m.sss.name},stats:clone(m.stats),from:m.name};
  const led=F(m.fac)?.leader===m.id?m.fac:null;m.safe=false;kill(m,why,null,true);
  if(m.fame>250&&!led){const f=mkFac(`${m.karma>=0?'Disciples':'Heirs'} of ${m.name.split(' ')[0]}`,m.karma>=0?'#8fd6cf':'#ff6b57',m.karma>=0?'faith':'cult'),g=freeRegion();if(g>=0){S.regions[g].o=f.id;succeed(f);say(`Those who loved or feared ${m.name} raise a banner in that name.`,3,[],'power')}}
- S.over={id:m.id,name:m.name,why,age:m.age,tier:p.tier,rib,soul,pw:L.pw,n:p.n,tower:p.tower,feats:p.feats.length};S.me=null;S.p=null;sfx('death')}
+ S.over={id:m.id,name:m.name,why,age:m.age,tier:p.tier,rib,soul,pw:L.pw,n:p.n,tower:p.tower,feats:p.feats.length};S.me=null;S.p=null;/* a town or keep page left open would go on drawing for a hero who is gone, and throw (seen in CI's random play, cycle 207) */if(typeof UI!=='undefined')UI.sheets=[];sfx('death')}
 function heirTo(id){const c=C(id),I=S.inherit;if(!c?.alive)return false;let g=0;while(c.age<18&&c.alive&&g++<80)worldTick();if(!c.alive)return false;
  become(c,I?.sss.kind||'debt',I?.sss.name);const p=S.p;if(I){c.gold+=I.gold;p.eq=I.eq;p.home=I.home;for(const k in STATS)c.stats[k]+=Math.round(I.stats[k]*.08)}p.flags.heir=1;S.inherit=null;
  say(`${c.name} takes up the name and the unfinished work of ${I?.from||'a parent'}.`,3,[c.id],'power');p.scene={id:'awake'};prog();return true}

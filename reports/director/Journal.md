@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 208, 31 December 2026: the fault behind the failed run, found and mended
+
+No new word from the owner. Both automatic runs for the last version were green, so the gate walk's fix held on its first two tries.
+
+**The fault.** Last cycle the automatic play test saw script errors during random button presses, and I could only say that something had acted when there was no living hero. Reproduced here in three tries:
+
+- A hero stands in a town (or a keep) with its page open.
+- The hero dies.
+- The game clears the hero, and then the open page tries to draw itself for a hero who is gone. It throws: "Cannot read properties of null (reading 'tier')", from the town page's own drawing. Every redraw after that throws again.
+
+With only the map open, a death raised nothing. So it needs a page open at the moment of death, which random pressing can manage (a fight entered from a town, lost) and a player can too.
+
+What a player would have seen: I cannot say for certain, because in my staging the error stopped my script before any picture. At best a frozen town page under the death card; at worst no death card.
+
+**The mend.** When a life ends, open pages are closed. One line, in the function that ends a life, with a note saying why. Not a catch-all: the page has nothing to show for a dead hero, so it should not be open.
+
+**Staged after the mend,** with a town page open and again with a keep page open: the hero dies, no page remains, no script error in the next second and a half, and all 39 visible buttons pressed once each raise none. Picture looked at: the death card stands alone and whole ("Minjun Thatcher · The Brief Candle · Died at 15 ... Your soul keeps 2 points for the next life. · Be reborn in this world · Stay as the Watcher").
+
+**A new check** in the play test: a hero dies with a town page open; the page must close and the screen must still draw. Full play test passes here.
+
+Row for the failure table (cycle 123): "script errors in random play, main, 9b37349. Cause: an open site page drawn after the hero's death. Age: unknown, likely old; found only because random presses happened to die in a town. Lesson: the play test's error line should carry the trail (added cycle 207); a fault seen once in a random run is still a fault."
+
+**Not done:** the fighter that reads the fight screen properly; "Stand under it"; the two sketches. The fault came first and took the cycle.
+
+**Doubts.**
+- The second message in that failed run, "(reading 'battle')" sixteen times, I did not reproduce separately. I believe it was the same open page throwing on each redraw after the first error, and that closing the page removes it. That is belief, not proof; the new trail in the log will say if it returns.
+- Closing every page at death also closes one a player might want (say, the chronicle). The death card comes up over the map either way, and the pages can be reopened.
+
 ## Cycle 207, 31 December 2026: both automatic runs failed; one cause mended, one not found
 
 No new word from the owner. No change to the game. The play test itself changed in two places.

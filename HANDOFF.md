@@ -919,3 +919,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `tools/smoke.js` only: the first gate walk answers a gift pick (it used to stop there, failing two gate checks in CI); script errors now print the top of their stack. OPEN FAULT: in "Random play" CI saw `Cannot read properties of null (reading 'tier')` / `(reading 'battle')`: some button acts when `S.p` is null (after a death). Not located.
 
+### Cycle 208
+
+- `player.js` `die()`: clears `UI.sheets` after `S.p=null` (an open site page drew for a dead hero and threw `reading 'tier'` at `town.js` 170; the cycle-207 open fault). Smoke check added.
+
