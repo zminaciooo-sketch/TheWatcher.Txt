@@ -32,6 +32,33 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 195, 31 December 2026: the chain walked by taps, as far as the first talk; one gap found and closed
+
+No new word from the owner. Automatic runs for the last version were green. Nothing changes pace.
+
+**The walk.** One world, sworn to the Ashen Circle, everything after the oath by taps on what was on top.
+
+| Leg | What happened | Proven by taps? |
+|---|---|---|
+| Serve; the errand; "Nine stakes" | Appeared as written. The Wit answer showed 38% to 59% across worlds and failed three times before it succeeded | yes |
+| The result card | Ended: "(Kael Dokgo: +6. You know he can make a gate open where he wants.) Nari Seo would want to hear this." | yes |
+| Finding Nari Seo | **Nothing to tap.** The hall read "No lord is in residence. They are out with their companies." Her name was on the card and nowhere on the screen | **no: fixed, below** |
+| Her page | "You have something to tell her. She does not know you well enough to hear it yet. Talk; ask about her past." Then: "Riding with 20 soldiers. At their company near Ashen Spire... [Ride to where they are now]" | yes, once reachable |
+| The ride | Tapped. The hero rode out and met her company: "Nari Seo rides under the banner of the Ashen Circle with 1 Archmagister, 2 Ashen Wardens... She waits to hear what you want. [Speak with Nari]" | yes |
+| The first talk | "Encourage her": "'You will get there,' you say, and find you mean it. Nari Seo breathes out." Bond +16 | yes |
+| Further talks, the season's turn, the quest | **Not reached by taps.** After the first talk my script lost its place (a keep page was lying under her page and it read that) | no |
+
+**The gap, closed.** A keep's hall now lists the people the hero has something to tell who are not in it, each a button to their page: "You have something to tell: [Nari Seo · Ashen Spire]". Tapped in a second walk: it opened her page, with the line on top (looked at in a picture). Only people whose quest gains an answer are listed; Kael Dokgo appeared in my first version, to be told about his own stakes, and I took him out.
+
+**What a player would still trip on (not fixed; I name them).**
+1. The Wit answer failed three worlds in four. On a failure the hero learns nothing, the scene is spent for that life, and the whole chain behind it never starts. That is how a check should work; but it means about half of new heroes never see the Kael and Nari story at all. *Yours to weigh:* whether a failed check on these should leave a second chance later.
+2. She was on the road. The page says so honestly ("she may have moved on before you arrive"), and the ride worked here because she was close.
+3. The last leg is still the narrow one: her quest opens only at a season's turn with the hero beside her, and she is a company on the march. I have not seen it open by taps. Until I do, I cannot say a player can finish this chain at all without luck.
+
+**Doubts.**
+- Three cycles on this chain and the last two legs remain unwalked. The first legs kept turning up real gaps, which is why; but the end is where I most expect trouble.
+- The hall list shows at most four names. A hero who has learned many things sees four.
+
 ## Cycle 194, 31 December 2026: are my checks too easy? Measured. The walk-through is not done
 
 No new word from the owner. All automatic runs for the last version were green (including the check I edited late last cycle). No code changed.

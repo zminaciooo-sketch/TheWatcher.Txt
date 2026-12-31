@@ -551,8 +551,14 @@ function errFlag(q){const E=ERRAND_TABLES[q.more||0][q.k];return'err'+q.k+(q.mor
    QUEST_READS: cast id -> the flags its quest (GEN.castq) reads. tellWho names another living person who would want to hear a thing just learned.
    The person's page says the hero has something to tell them, and whether they will hear it yet (castAsk's own conditions; not changed). */
 const QUEST_READS={nari:['kaelBait','nariWait'],kael:['kaelBait'],corvin:['garrickRode','corvinRing'],garrick:['corvinRing'],rurik:['fordSix','fordMarks'],oswin:['fordSix','fordMarks'],brannagh:['cassianPages'],cassian:['cassianPages'],dorian:['dorianDoor','lioraDoubt'],thessaly:['thessalyList'],liora:['lioraDoubt'],petra:['petraShoes'],ottilie:['ottilieDebt']};
-function tellWho(f0,from){const fl=S.p.flags;for(const k in fl)if(fl[k]&&!f0[k])for(const id in QUEST_READS)if(QUEST_READS[id].includes(k)){const c=castC(id);if(c&&c.alive&&c!==from)return` ${c.name} would want to hear this.`}return''}
-function tellLine(c){const R=c&&c.cid&&QUEST_READS[c.cid],fl=S.p&&S.p.flags;if(!R||!fl||!c.alive||c.asked||!R.some(k=>fl[k]))return'';const m=me(),ready=(c.know||0)>=1&&rel(m,c).v>=45,P=sub(c);
+/* only people whose quest gains an ANSWER from what the hero knows (the others only gain a sentence) */
+const TELL_ANS=['nari','corvin','rurik','brannagh','dorian','liora','petra','ottilie'];
+function tellWho(f0,from){const fl=S.p.flags;for(const k in fl)if(fl[k]&&!f0[k])for(const id of TELL_ANS)if(QUEST_READS[id].includes(k)){const c=castC(id);if(c&&c.alive&&c!==from)return` ${c.name} would want to hear this.`}return''}
+function tellLine(c){const R=c&&c.cid&&TELL_ANS.includes(c.cid)&&QUEST_READS[c.cid],fl=S.p&&S.p.flags;if(!R||!fl||!c.alive||c.asked||!R.some(k=>fl[k]))return'';const m=me(),ready=(c.know||0)>=1&&rel(m,c).v>=45,P=sub(c);
  return`<p class="work">You have something to tell ${P[1]}. ${ready?cap(P[0])+' will hear it when the season turns, if you are here.':(c.know||0)<1?cap(P[0])+' '+(P[0]==='they'?'do':'does')+' not know you well enough to hear it yet. Talk; ask about '+P[2]+' past.':cap(P[0])+' '+(P[0]==='they'?'do':'does')+' not trust you enough to hear it yet (feels '+Math.round(rel(m,c).v)+'; 45 is enough).'}</p>`}
 {const c0=SH.char;SH.char=function(s){const r=c0(s),c=C(s.id);if(!S.cast||!c||!c.cid||c===me()||!me())return r;const t=tellLine(c);if(!t)return r;const i=r[1].indexOf('<p');r[1]=i>=0?r[1].slice(0,i)+t+r[1].slice(i):t+r[1];return r}}
+/* cycle 195: a walk by taps showed the card names who would want to hear a thing, and then there was nothing to tap: the hall lists only who is in it.
+   The hall now lists the people the hero has something to tell who are NOT in it, each a button to their page (which says where they are and offers the ride). */
+function tellHall(here){if(!S.p||!S.cast||!me())return'';const fl=S.p.flags,L=[];for(const id of TELL_ANS){const c=castC(id);if(!c||!c.alive||c.asked||here.includes(c)||!QUEST_READS[id].some(k=>fl[k]))continue;L.push(c)}
+ return L.length?`<p class="work">You have something to tell: ${L.slice(0,4).map(c=>b(`${esc(c.name)}<small>${esc(whereIs(c))}</small>`,'open',c.id)).join('')}</p>`:''}
 

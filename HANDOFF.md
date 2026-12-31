@@ -867,3 +867,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. Measured: errand-scene checks (dc 18 to 20) show a new hero 37% to 77%; in line with events.js (dc 8 to 40). Actions refill on every time-passing action (`timed`, town.js).
 
+### Cycle 195
+
+- `cast.js`: `TELL_ANS` (people whose quest gains an answer; the pointers use only these), `tellHall(here)`; `town.js` hall calls it after the list of who is in residence.
+
