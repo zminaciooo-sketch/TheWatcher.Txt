@@ -377,6 +377,9 @@ Fresh, actual 800×360 browser life, Taemin Thatcher of Cinder Row sworn to the 
 
 **DT13-04 second reproduction:** later actual Red Banner nine-guard caravan, +280 first successful night theft, then same roster and 72% strongbox option still enabled next day. Second attempt failed. Repeat availability reproduced with different faction; duplicate gold payout still not confirmed.
 
+
+**DT13-03 later corroboration:** Winter 813 day 25 at Tanner's Bridge tavern after a second failed Yerin rescue, the tavern lists Yerin “At the tables”, while her person page still says “Held at Halvern Keep by Halward Pryce” and social options are enabled. High confidence for observed simultaneous imprisonment/tavern presence; separate location from actual Halvern spar, same continuity/access issue. No new cause claim.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
