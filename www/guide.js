@@ -47,7 +47,7 @@ const AMB_WAY={five:'command',blood:'command',fifteen:'command','five wins':'com
 function ambHeld(){const m=me();if(!m)return 0;return S.regions.filter(g=>g.lord===m.id||(g.o&&F(g.o)&&F(g.o).leader===m.id)).length}
 function ambState(){const p=S.p;if(!p.amb)p.amb={cur:null,done:[],won:0};return p.amb}
 const ambOf=id=>AMB.find(x=>x[0]===id),ambOpen=()=>{const a=ambState(),seen={};return AMB.filter(x=>!a.done.includes(x[0])&&!seen[ambWay(x)]&&(seen[ambWay(x)]=1))},
- ambPay=r=>[r.gold?r.gold+' gold':'',r.fame?r.fame+' renown':'',r.mor?'morale':''].filter(Boolean).join(', ');
+ ambPay=r=>[r.gold?r.gold+' gold':'',r.fame?r.fame+' renown':'',r.mor?'morale +'+r.mor:''].filter(Boolean).join(', ');
 function ambCheck(){const m=me();if(!m||!S.p||S.over)return;const a=ambState(),x=a.cur&&ambOf(a.cur);if(!x)return;const[h,n]=x[3](a);if(h<n)return;
  const r=x[4];a.done.push(x[0]);a.cur=null;if(r.gold)m.gold+=r.gold;if(r.fame)m.fame=(m.fame||0)+r.fame;if(r.mor)S.p.mor=Math.min(100,S.p.mor+r.mor);
  say(`Ambition fulfilled: ${x[1]}. ${cap(ambPay(r))} gained.`,2,[m.id],'up');sfx('up');buzz(30);UI.toast(`Ambition fulfilled: ${x[1]}`)}

@@ -804,3 +804,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `skills.js` `SH.tree`: `first1` line shown while `t.got` is empty; battle skill options show `Power p; about cd*4 seconds between uses`.
 
+### Cycle 177
+
+- `guide.js` `ambPay`: morale shown with its number. `depth.js`: the rival note is not counted as unread bad news.
+

@@ -97,7 +97,7 @@ function npcAsk(){const m=me(),p=S.p;if(S.tick<(p.askT||0))return null;for(const
   if(!t||!t.alive)continue;p.askT=S.tick+5;return{gen:'ask',who:c.id,tgt:t.id,t2,goal:g,k:ri(0,99)}}return null}
 /* ---------- the rival ---------- */
 function pickRival(){const m=me(),p=S.p,c=shuffle(adults().filter(x=>x!==m&&!isLeader(x)&&x.age<34&&!p.party.includes(x.id)))[0];if(!c)return;p.rival=c.id;c.goal='power';bond(m,c,-25);c.fav=true;if(!c.titles.includes('Rival'))c.titles.push('Rival');
- note(`Somewhere on this island, ${c.name} hears about your awakening and stops smiling. You have a rival now.`,'bad')}
+ note(`Somewhere on this island, ${c.name} hears about your awakening and stops smiling. You have a rival now.`,'bad');delete S.p.life.at(-1).u /* a rival is news, not something that went wrong (cycle 177) */}
 /* ---------- running a faction ---------- */
 const EDICTS={conscript:['Conscription','Army +6 every season. Karma suffers.'],markets:['Open markets','Income +50%.'],academy:['War academy','Your members train every season.'],inquisition:['Inquisition','The calamity gathers slower. Karma suffers.'],mercy:['Mercy laws','Fame and karma every season. Income -20%.']},OFFICES={marshal:['Marshal','Their strength multiplies your army'],steward:['Steward','Their wit raises your income'],spy:['Spymaster','They end plots against you early']};
 const myFac=()=>{const m=me(),f=m&&F(m.fac);return f&&f.leader===m.id?f:null},officer=(f,k)=>{const c=C(f.off?.[k]);return c&&c.alive&&c.fac===f.id?c:null},armyPw=f=>(f.army||0)*4*(1+(officer(f,'marshal')?Math.min(1,power(officer(f,'marshal'))/600):0));

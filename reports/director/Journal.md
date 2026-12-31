@@ -32,6 +32,27 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 177, 31 December 2026: the ambition chip, opened as a new player would
+
+No new word from the owner. All automatic runs for the last version were green. Why this: "Choose an ambition" sat unopened for 80 days in the first played life.
+
+**The screen is in good order.** One tap from the chip, read from the screen:
+- "What will you set your company to? Choose one. Reaching it pays a reward, and then you choose again."
+- Six choices, each naming its way, its test, its progress as a number and its reward before choosing: "Gather a following · Command · Lead five soldiers or companions · 0/5 · 40 gold, morale". The others: "A full purse" (your own strength), "Under a banner" (Crown), "A first cargo" (Trade), "A hand in the dark" (Shadow), "Someone at your side" (Fellowship). All five ways are there by name.
+- Two taps to choose. The map chip then reads "Someone at your side 0/1".
+- Opened again: "You may set it aside and choose another. Nothing is lost."
+- When met, it paid at once and offered the next in the same way: "Three who would follow · Fellowship · Hold three bonds of 60 or more."
+
+So the chip was unopened because my drivers do not open chips, not because the screen fails. I have now said this about three screens in a row (bad news, skills, ambition); the drivers are the weak instrument here.
+
+**Two small faults fixed.**
+- "morale" was the one reward without a number. Now "40 gold, morale +6". Pictured.
+- **A fresh life opened with a red chip, "Something went wrong: read", on day one.** It was the line about gaining a rival. A rival is news, not a fault; it no longer raises that chip. Read from the screen: the day-one chips are now date, company, food, ambition, skill points and the first thread.
+
+**Not changed.**
+- Day one still shows two red chips (ambition, skill points) before the player has done anything.
+- I staged the "met" ambition by putting a companion in the party; I did not see the reward card a player would see, because the staging cleared it.
+
 ## Cycle 176, 31 December 2026: the skill tree, opened as a new player would
 
 No new word from the owner. All automatic runs for the last version were green. Why this: all three played heroes ended with 3 to 9 unspent points.
