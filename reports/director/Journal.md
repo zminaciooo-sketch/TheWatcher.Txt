@@ -32,6 +32,36 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 159, 31 December 2026: acts against your own banner say what they cost; two loose flags given consequences
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**What ends an oath: not reproduced, so fixed from reading.**
+- Three more simulated lives, traced: none lost its oath. One of the three is void: I broke a script for a minute while it ran (my error; the committed code was never broken).
+- So I cannot name the act that ended the oath in cycles 155 and 158. Reading the code, one rule does it: any act that angers a banner strikes you from its rolls if it is your own. Four acts reach it:
+  1. attacking one of your banner's parties or caravans. The button said "It will mean war with the Crown of Halvern", which is false for your own banner;
+  2. raiding one of its villages ("Its lord will hear of it");
+  3. laying siege to one of its places;
+  4. being caught on a Court job on its land. This one struck you off for the smallest offence in the game.
+
+**Built.**
+- The attack and raid buttons now say, when the target is your own banner: "They are your own banner: this ends your oath, your standing (9) and the land you hold of them".
+- **A rule changed, mine:** a small offence against your own banner (being caught at a Court job) now costs 3 standing instead of the oath. Attacking, raiding and besieging still end it.
+- Not done: the siege button has no such line yet.
+
+**Two flags that nothing read (cycle 152's doubt).** Both come from the second visit of Silas Venn, the chancellor's carter.
+- **You took the chancellor's 200 gold to keep quiet.** Now: "The chancellor now has a reason to keep your name out of books: the warden's fines against you are halved." The warden's scene shows it: "A slip in the chancellor's hand is pinned to the page: the fines are to be halved. He has not torn it out, and he would like to."
+- **You wrote to the marshal princess.** Now: "The marshal keeps a short list: sworn to the Crown, you will be given a holding at standing 6, not 8." The keep's page shows the lower figure.
+
+**Seen.** Staged: both button labels read from the screen, standing 9 to 6 for the small offence, the oath ended by the large one and the holding recorded as lost, fine 120 to 60, the Crown's threshold 6. One picture looked at; in it the attack button is below the fold of the card, so its warning is read only after scrolling.
+
+**Simulation, two valid lives (not play):** both took a holding (days 138 and 110), built everything and the fund's house, kept the land, and ended with 2,172 and 2,526 gold.
+
+**Doubts.**
+- The cause of the two lost oaths is still unproven. The fix covers every way I can find; if there is a fifth, it is not covered.
+- The warning sits in a button's small print, below the fold on the encounter card. An act that costs a built-up holding may deserve a confirm, as renouncing has.
+- The halved fine rewards taking a bribe. That is the story as written (the chancellor protects her own), but it is a reward for the low road with no later cost.
+
 ## Cycle 158, 31 December 2026: two long scenes cut; two years simulated with gold to spend
 
 No new word from the owner. All automatic runs for the last version were green.

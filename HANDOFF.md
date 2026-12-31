@@ -732,3 +732,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - A scene's text should stay under about 450 characters if it has a portrait and two answers (800x360). Terms and odds go in the answers' labels. `shopOdds()` now also returns `sh` (short labels).
 
+### Cycle 159 (own-banner warnings; two flags)
+
+- `town.js`: `oathCost(fid)` (text if the act is against the hero's own banner; used in the Attack and Raid labels); `angerFac` with `n<30` against your own banner now costs 3 standing, not the oath.
+- `cast.js`: `grantAt()` (8, or 6 for the Crown's sworn with `flags.crownKnown`); `towns.js`: `wardenFine()` halves with `flags.crownHush`.
+
