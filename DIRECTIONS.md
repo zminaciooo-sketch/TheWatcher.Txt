@@ -90,6 +90,10 @@ Reading (D-23, 2026-12-30): keep working autonomously through all available assi
 
 | D-42 | New towns | "I give the extra directive that o ne you've tested the towns and are happy with that, you should expand on that without asking for permission" | Standing. Once the new towns are tested and the director is satisfied, expand on them without asking. |
 
+| D-43 | The director's liberties with the owner's written stories (Kael Dokgo's nine named stakes; Thessaly Cheon's student died; Oswin Thornbury's seed corn and six unfed days; Garrick Hale rode at nine; Nari Seo still carries the Circle's report and her reading of it; thirty-two trees) | "Yes I confirm them all" | Confirmed 31 Dec 2026. They stand as written. |
+
+| D-44 | New gameplay depth | "seeing as this is the last thing in terms of depth fi gameplay we're adding, for now" | Standing. After the list approved in D-40 to D-42 is built, add no further gameplay depth until the owner says; work turns to testing, mending and polish. |
+
 Reading (D-24, 2026-12-30): build a coherent non-musical sound-effect library, starting with verified public-domain/CC0 sources; record origin and licence, wire in using existing audio events, avoid duplicate assets, respect the mute setting and native gameplay. Music is separate. Communicate work and hooks to the director through HANDOFF.md; keep D-23 cadence and no paid credits.
 
 ### Sound-production refinement (owner, 30 December 2026)
@@ -162,3 +166,4 @@ Newest first. One line each: date, what was added or changed, by whom.
 - 30 Dec 2026: D-39 first applied (cycle 135): the thieves' work rebuilt as the Hollow Court's, nine jobs written from cast stories, three people added to the cast (Halward Pryce, Maud Tarn, Silas Venn). Town orders still to be redone the same way.
 - 30 Dec 2026: D-39 applied to trade (cycle 136): ten orders written from cast stories, Mirae Sterling as the rival trader, Edda Marsh added to the cast.
 - 31 Dec 2026: D-40 to D-42 added from the owner's answer to the director's restated questions: all recommendations accepted; factions should last longer and a lost war ends in terms, not destruction; the towns may be expanded without asking once tested. (Director)
+- 31 Dec 2026: D-43 (the director's story liberties confirmed) and D-44 (the approved list is the last gameplay depth for now) added from the owner's reply. (Director)
