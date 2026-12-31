@@ -817,3 +817,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` `GEN.castq`: Nari's quest gains an answer when `flags.nariWait` and a sentence when `nariKnown`; Oswin's gains a sentence when `fordSix` or `fordMarks`. `ERRAND_MORE` gains `crown` (row 0, Ysolde; sets `fordMarks` 1 or 2) and `banner` (row 1, Corvin; sets `corvinRing`, unread).
 
+### Cycle 183
+
+- `cast.js` `GEN.castq`: Corvin (`corvinRing`) and Oswin (`fordMarks===2`) variants. `ERRAND_MORE.court` (row 0, Cassian; sets `cassianPages` 1 or 2, unread). All five banners now have two errand scenes.
+

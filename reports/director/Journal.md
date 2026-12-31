@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 183, 31 December 2026: Corvin's debt paid; the Court's second errand; a played life that met none of it
+
+No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
+
+**Debts paid.**
+- **Corvin Ashdown's quest** opened with "I have never shown that to a living soul", which was false for a hero who had seen the ring fall in the ash. For that hero it now reads: "You have seen it once already, in the ash by a picket fire. 'You never asked. That is why I am asking you.'" His first answer is worth a little more with him.
+- **Oswin Thornbury's quest**, answer "Tell the princess instead": for a hero who had told Ysolde Vael the marks were "not sent", it now ends: "She had it from you already that the marks were not the company's doing. Now she has the six who did it."
+
+**Cassian Voss: "The fifth name"** (Hollow Court). His written secret: he has copied forty pages of the Ledger a line at a time, owns a magistrate already, and means to own the Banner's quartermaster. On screen:
+> "The fifth is a magistrate, who owes nobody, goes grey when you mention the date, and gives you a sealed note 'for Mr Voss. Not for the house. For him.' ... the paper is ruled the way only one book in Cinder Row is ruled."
+
+Answers: lift the seal and read it (Agility 66%); deliver it sealed; or take it to Ravenna Rook, the Hollow Queen. Read: "The next name in the margin is Brannagh Crowe" (who, from cycle 164, is already talking to the Court). Taken to the Queen: "He was always going to. I had hoped for another year." Pictured.
+
+All five banners now have two errands that end on a choice: ten in all.
+
+**Debt:** "You know Cassian Voss is copying the Ledger" is read by nothing.
+
+**The played life met none of the ten.** Sixty days, by taps, on a copy. The hero took seven jobs and fought in the pit three times and **never swore to anyone**, so never served, so never met an errand. The work strip I added in cycle 172 did its job too well for this driver: it always found paid work in town and never walked into a keep. Last cycle's driver swore on day 18 only because it had no such habit.
+
+That is a finding about the game as well as the driver. Ten of the best-written small scenes in the game sit behind an oath, and nothing on the first screens says that swearing is where the stories are. The hint on first entering a castle reads: "Castles belong to lords. Enter the keep to swear an oath or ask for work, or train in the yard."
+
+One good sight in the log: the job result card, titled since cycle 174: "Map the tunnels under the Drowned Abbey · Harder than advertised. You bill accordingly."
+
+**Doubts.**
+- I did not rerun the life with a forced oath; next cycle.
+- I looked at one picture of three planned.
+- Ten scenes in three cycles. They are staged and checked one by one, never yet met in play.
+
 ## Cycle 182, 31 December 2026: Nari Seo's debt paid; two more errands, and the Ford seen from both sides
 
 No new word from the owner. All automatic runs for the last version were green. Direction applied, D-39. Nothing changes pace.
