@@ -58,7 +58,7 @@ function guildAct(x){const[a,id,i]=x.split(':'),p=S.p,m=me(),G=GUILD[id],T=p.tie
  if(a==='join'){if(gIn(id)||Object.keys(gl()).length>=GMAX)return;const c=gFee();if(m.gold<c)return UI.toast(`The entry fee is ${c} gold`);m.gold-=c;gl()[id]={st:0,rk:0,seen:G.deeds(p)};sfx('up');note(`You join the ${G.n}.`,'up');return keepSheet()}
  if(a==='leave'){if(!gIn(id))return;if(!confirm(`Leave the ${G.n}? Your standing is lost.`))return;delete gl()[id];return keepSheet()}
  if(!gIn(id))return;
- if(a==='buy'){const[rk,,,,r]=G.gear[+i]||[];if(rk===undefined||gIn(id).rk<rk)return;const c=gPrice(r);if(m.gold<c)return UI.toast(`That costs ${c} gold`);m.gold-=c;{const it=addItem(guildPiece(id,+i));sfx('coin');UI.toast(p.eq[it.slot]===it?'You are wearing it':'It is in your pack')}return keepSheet()}
+ if(a==='buy'){const[rk,,,,r]=G.gear[+i]||[];if(rk===undefined||gIn(id).rk<rk)return;const c=gPrice(r);if(m.gold<c)return UI.toast(`That costs ${c} gold`);m.gold-=c;{const it=addItem(guildPiece(id,+i));it.paid=c;sfx('coin');UI.toast(p.eq[it.slot]===it?'You are wearing it':'It is in your pack')}return keepSheet()}
  if(a==='work'){const g=gIn(id),win=rnd()*100<gOdds(id);UI.sheets=[];
   if(win){const gd=Math.round(18*GM[T]*(1+g.rk*.3)),fd=id==='merch'||id==='adv'?4+T*2:0;g.st+=3;m.gold+=gd;p.food=(p.food||0)+fd;sfx('coin');res(G.work,'Three days of honest guild work. Somebody senior nods at you in a corridor.',`Standing +3 · Gold +${gd}${fd?' · Food +'+fd:''}`)}
   else{g.st+=1;m.hp=Math.max(1,m.hp-Math.round(m.mhp*.1));sfx('bad');res(G.work,'It goes badly, and everyone is polite about it, which is worse.','Standing +1 · Health -10%')}

@@ -95,7 +95,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Nothing else is waiting: the six questions were answered on 31 Dec (D-48 to D-53).
 
 **Mine to do, no decision needed**
-- D-53 frame stalls: NOT reproduced by the director (cycle 244 figures below); waits on Dot's D-T15 recording. (244)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
@@ -1653,4 +1652,27 @@ No new commits from Dot for three cycles. Smoke (main and branch) and Android gr
 
 **For Dot, D-T16 (under D-46):** an hour as a Trade hero, upright, by ordinary play: join the Merchants League, carry loads between towns, fill at least two orders, take and repay a loan, buy a stall or share if offered. Report in the usual form (saw / where / repeat / confidence): anything that pays without the work, any price or count on screen that does not match what happened, any text that contradicts the state. Also confirm in passing: the Tower's first floor shows the warden as a drawn creature; the plan screen opens on the near side with a "Whole field" button; from far out the map keeps castle and town names.
 **D-T15 stands:** when and after what the frame stalls over 100 ms fall in a 202-soldier drawn battle.
+
+### Cycle 248: the frame stalls found and removed (D-53); the merchant findings (D-T16) answered
+
+Dot pushed eleven commits: D-T15 (the stall trace), D-T16 (a Trade life, seven findings), and confirmations of the near-side plan camera, the sound limit and the map names.
+
+**D-53 frames, DONE.** Dot's trace put every stall over 100 ms in the browser's Paint during melee (64 to 145 ms), with the game's own frame work at 6 to 17 ms. Cause: in `combat2d.js` `soldier()` each struck soldier set a canvas `filter='brightness(1.5)'` for its hit flash; a canvas filter is rasterised per draw, and a melee has dozens a frame. The flash is now a second additive draw of the same frame, no filter (marked "director, D-53 / D-T15"; monsters' tint filter kept, they are few). Same 201-soldier melee, 20 s, this machine, two runs each:
+
+| | frames in 20 s | median ms | 95th ms | worst ms | frames over 34 ms |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| before | 898, 918 | 20.5, 20.9 | 33.6, 30.4 | 67, 55 | 41, 22 |
+| after | 1199, 1201 | 16.7, 16.7 | 17.5, 17.6 | 31, 24 | 0, 0 |
+
+Headless figures are relative. **Dot, D-T17:** rerun the D-T15 fixed-landscape no-trace measurement on this commit and report the same table row.
+
+**D-T16 findings mended.**
+- DT16-04 (free gold): `sellFor` added the guild's bonus after its cap. Now no sale pays more than nine tenths of the thing's price here, nor of what was paid at a guild store (`it.paid`). Smoke check `mx8`.
+- DT16-02: Tower guardians are named "Floor N: <name>"; the prefix is stripped before the picture is looked up, on the field and in the ring (`gateDuel`, marked "director (cycle 248)"). Staged "Floor 1: Laughing Tide" alone in the ring: drawn, both ways up.
+- DT16-07: no order asks for more sacks than `sackCap()`.
+- DT16-05: a filled order keeps the count it was filled at (`p.trQty`).
+- DT16-01: "the next loan is larger" (it grows by half the first loan each time, which the old words misstated).
+- DT16-06: the loan line says "by the end of this season" once the due season has come.
+- DT16-03: Dahlia's order no longer speaks of an unsigned lease once the shop is open.
+- Cache `ww-259`.
 

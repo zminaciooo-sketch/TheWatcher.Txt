@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 248, 31 December 2026: the frame stalls found
+
+No new word from the owner. ChatGPT came back with eleven commits: its recording of the frame stalls, and a full merchant's life with seven findings.
+
+**The stalls** (the owner: "Frame stalls matter"). ChatGPT's recording showed where the time went: not in the game's own work, but in the browser painting the picture, 64 to 145 ms at a time, during melee. That pointed at one thing. Each soldier who was struck flashed white by means of a picture filter, and a filter is costly every time it is used; in a melee dozens of soldiers are struck every frame. I replaced the flash with a plain second drawing of the same soldier, brighter, with no filter.
+
+Same two-hundred-soldier melee, twenty seconds, before and after: 900 frames became 1,200; the worst frame went from 67 ms to 31; frames slower than 34 ms went from 41 to none. This is on a test machine and not a phone, so I have asked ChatGPT to repeat its own measurement.
+
+**The merchant's findings, mended.**
+- The serious one: at a guild store a merchant could buy a piece for 380 and sell it in the same town for 421, as often as he liked. A sale now never pays more than nine tenths of what the thing costs there, or of what was paid for it.
+- Tower guardians were still dark shapes, because the Tower calls them "Floor 1: Laughing Tide" and my lookup of last cycle wanted the bare name. Mended on the field and in the single-combat ring; I looked at the ring both ways up.
+- No order asks for more sacks than you can carry (one asked five of a man who could carry four).
+- A filled order keeps the number it was filled at.
+- Three wordings about loans and a lease made true.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. The new check fails on the old code.
+
+**Doubts.**
+- The hit flash looks slightly different now (a brighter overlay, not a whitening). I have not judged it on a phone.
+- Last cycle I told the owner the Tower's warden was drawn. That was true only of the one name I staged; ChatGPT found the rest. I should have staged the real climb.
+- Nine tenths as the ceiling on resale is the game's existing rule, now enforced after bonuses; a merchant's selling bonus is therefore worth less in the town where he bought. Selling elsewhere still pays.
+
 ## Cycle 247, 31 December 2026: the Tower's warden has a body
 
 No new word from the owner. ChatGPT has pushed nothing for three cycles, so under the owner's "you are free to ask more of them" I set it a new task: an hour as a merchant.
