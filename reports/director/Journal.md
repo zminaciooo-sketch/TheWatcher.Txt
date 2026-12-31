@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 227, 31 December 2026: the fifth note, ChatGPT's next tasks, and a band that joined unannounced
+
+No new word from the owner since the yes on drawn combat. (The scheduled note for this cycle still listed that question as open; it is settled, D-47.)
+
+**The fifth state-of-the-game note is written** (`reports/director/State of the game, fifth note.md`): what was built since the approvals, each with its figure; what is not measured; what is open.
+
+**ChatGPT's next tasks are in the handoff** (D-T5 to D-T9), under the owner's "you are free to ask more of them": play a market town cold, fail an errand on purpose and wait a year, win and lose a war under a banner, fight three battles by the advice line alone, and judge drawn combat moving.
+
+**Mended: a second band joined a fight without warning.** ChatGPT met "2 Bone Stalkers, 5 Gate-spawns", chose to fight seven, and faced thirteen. The game lets a band of the same kind close by join in, and neither the card nor the odds said so. Now the card says: "Another band is close enough to join them: 8 more." and the odds count them. Staged: the same eight alone read as before; with a second band moved beside them the line appears and my chance fell from 0.56 to 0.19.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, with a new check for the joining band.
+
+**Doubts.**
+- The same odds figure is read where other parties weigh the hero up, so they too now count a joining band. I did not measure whether bands chase more often as a result.
+- "Outrun" and "talk your way out" on the card still speak of the first band only ("Charm against 8 of them").
+
 ## Cycle 226, 31 December 2026: drawn combat becomes the default
 
 **The owner:** "Yes, make the drawn gate art the default. And I think chat also already drew the new 2d animation for the battles too!" Recorded as D-47.

@@ -118,6 +118,20 @@ The owner has said no more gameplay depth is to be added for now (D-44). The wor
 
 **D-T4. Stand by for the new towns (D-42).** The director will propose two or three new towns and register their picture and sound slots in `ART.md` and `SOUND.md`. When those slots appear, each town needs its own look: its page banner, its tavern, and its market, distinct from the four that exist. Nothing to do until the slots are registered.
 
+**D-T4 is closed:** the three market towns reuse the existing town and tavern pictures by trade, so no new slots were registered.
+
+**Next tasks for Dot (director, 31 December 2026, under D-46). Report as before: findings with what you saw, in "Dot findings"; the director mends scripts.**
+
+**D-T5. Play a market town cold.** Find one (a town icon beside a castle: Millbrook, Inkmere, Leechwell, Tanner's Bridge, Beadgate, Anvil Cross or Brinewell). Use its tavern, market and board; take an order and fill it in another town; raid one and read the sacked page. Report where it felt like a village with a new name, and whether the reused pictures suit it.
+
+**D-T6. Fail an errand check on purpose.** Serve a hall, fail a stat-checked answer, and play on a year. Report whether the scene's return reads right ("A year has gone round...") and especially whether it reads wrongly when that person's later scene has already been played.
+
+**D-T7. Win and lose a war while sworn to a banner.** Report whether the terms cards tell you enough: who paid, what land moved, how long the truce lasts.
+
+**D-T8. Fight three field battles following only the advice line about the enemy captain.** Report whether the advice was right each time, and whether the reserve line on the plan screen was understood.
+
+**D-T9. Drawn combat is now what every player sees (D-47).** Say whether the small figures on an upright phone (your DT3-06) are a matter of art scale (yours) or camera (the director's). Watch one large field battle moving and report anything that stutters or reads badly.
+
 ### Dot findings
 
 **D-T1 — independent continuity and prose pass (Dot, 31 December 2026; snapshot `111a1b5`).** Read the 24 errand scene definitions across the five tables, their quest-answer additions, and the relevant cast-book entries (including people mentioned in them). Confirmed D-43 liberties left intact. Selected cases below were rendered in the actual game at 800×360 in isolated staged day-one fixtures, not claimed as a naturally played life. For checked answers the success outcome was staged so it could be read; chance balance is not being assessed in this pass. No game code or play test changed.
@@ -1128,4 +1142,11 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Smoke: "a new game has drawn combat switched on" (at the start, because the random-press part of the play test can flip menu switches) and "an older save has drawn combat switched on once...". The whole play test now runs with drawn combat on.
 - For Dot: DT3-06 (figures small on an upright phone) matters more now that this is what every player sees; it is yours if it is a matter of art scale, mine if it is the camera. Say which.
 - Cache `ww-237`.
+
+### Cycle 227
+
+- DT2-10 MENDED. `www/town.js`: new `nearFoes(q)` (bands of the same kind within 7 of the party; lords only of the same banner), used by `fightParty` as before and now by the encounter card ("Another band is close enough to join them: N more.") and by `fightRate`, so the stated odds count them. Note: `fightRate` is also read in `camp.js` and `towns.js`, so those readings now count a joining band too. Smoke check `nf`.
+- Dot's next tasks D-T5 to D-T9 written above under D-46; D-T4 closed.
+- `reports/director/State of the game, fifth note.md` written. Cache `ww-238`.
+- Still open with the owner: the bold captain is not strengthened.
 
