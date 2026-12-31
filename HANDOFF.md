@@ -728,3 +728,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `towns.js` (end): `SHOP_STAKES`, `shopOdds()` (`{n,L,bad}`), `shopDue()`, `GEN.shop`, `GEN.shopend`, `A.shopask` (button added through a `trFace` wrap on Dahlia's home town). State: `p.vent={stake,due,roll}`, `p.shopNo`, `p.flags.vent`, `p.flags.ventOpen`. NOTE: `p.shop` is the camp's stock of wares and is unrelated.
 
+### Cycle 158 (scene length)
+
+- A scene's text should stay under about 450 characters if it has a portrait and two answers (800x360). Terms and odds go in the answers' labels. `shopOdds()` now also returns `sh` (short labels).
+

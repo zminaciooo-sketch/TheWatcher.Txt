@@ -32,6 +32,46 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 158, 31 December 2026: two long scenes cut; two years simulated with gold to spend
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Long scenes.** Measured in a staged world, in characters of text:
+
+| Scene | Before | After |
+|---|---|---|
+| Dahlia's offer | 838 | 565 |
+| The grant (Aldric's wording) | 708 | 425 |
+| Holding lost (three wordings) | 272 to 378 | unchanged |
+| Levy | 352 | unchanged |
+| Shop's result (two) | 285, 333 | unchanged |
+
+- One picture set the measure: with a portrait, about 450 characters leaves both answers on screen; about 570 leaves two of four.
+- The shop's odds are now one line: "50 in a hundred that it opens: bare shelves (her order for charms: +15); no word from Grandmother (her liking: +10)." Each answer states its own result: "Put in 600 gold: the lease and the glass (opens: 1200 back; fails: 300)".
+- The grant's terms moved into the answer: "Kneel, and take Mistfall (about 63 gold a season; in their wars you answer the levy, with soldiers or silver)". Aldric lost one sentence (the cough).
+- **Not measured:** the warden, the oath recalled, the second court visits, the sergeant's scenes and the fireside talks. They need more staging than I gave them. Pictures of both cut scenes looked at, before and after.
+
+**Two years, simulated (three lives; not play). The simulation now builds on its holding and houses the fund when it can.**
+
+| | Life 1 | Life 2 | Life 3 |
+|---|---|---|---|
+| Holding taken, day | 138 | never | 138 |
+| Built | market, barracks, shrine, walls x2, fund's house | nothing to build on | the same six |
+| Spent on the holding | 2,400 | 0 | 2,400 |
+| Rents | 285 (4 seasons) | 0 | 138 (2 seasons) |
+| Gold at the end | 1,806 | 3,673 | 631 |
+| Holding at the end | held | none | **lost: the oath ended** |
+| Shop offered | no | no | no |
+
+- **Gold now has somewhere to go.** A life with a holding ends with 600 to 1,800; the one without ends with 3,700, as before.
+- **The shop was never offered:** these lives fill no orders, as expected. It is untested by simulation.
+- **Life 2, "due and never asked", explained.** At each of its three season turns a pick card (`cpick`) the simulation never answers was open, so no written scene could come. A player answers that card. A fault of my simulation, not the game; cycle 154's case was probably the same.
+- **Life 3 lost its holding because its oath ended** (standing back to 1, sworn to a second banner). Cycle 155's life 1 shows the same pattern. I do not yet know what ended the oath; the likeliest cause is the simulation angering its own banner. The loss was recorded; the life ended before the season turned, so the scene that tells it was not seen. Having spent 2,400 on the land first, this is the worst case for a player. To be traced next.
+
+**Doubts.**
+- An oath that can end as a side effect, taking a built-up holding with it, needs a warning at the act that ends it. I have not found the act.
+- Five kinds of scene are still unmeasured for length.
+
 ## Cycle 157, 31 December 2026: the siege promise checked; a shop to put gold into (D-34, D-39)
 
 No new word from the owner. All automatic runs for the last version were green.
