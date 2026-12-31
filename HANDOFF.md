@@ -394,6 +394,22 @@ D-50 actual current-main `c101112` (game cycle243, ww-254), not the earlier art 
 
 D-T14 also observed the updated ambition explicitly distinguishes Hollow Court from Thieves' Guild of guild halls in the native ordinary Sera save, and actual Sable/Nim illustrated neutral portraits render in ordinary play. D-50 and DT13-01/02/03 core fixes confirmed; additional rechecks ongoing.
 
+
+**D-T14 completed, cycle 243 `c101112` (ww-254).** D-50 live neutral pack: 27/27 named exact native draws across three worlds and actual ordinary Sable/Nim pages. Replayed previous actual Sera day13 pre-back-room and post-first-night saves through native saved-life interface on new current build, no altered gameplay state. Four ordinary Shadow regressions confirmed: ambition renamed/distinguishes the two guilds (DT13-02); Yerin introduces and a different held person Nim is selected (DT13-01); held page explicitly under guard and all social options disabled (DT13-03, residual listing only in DT14-01); after native Choir 12-guard 60% night theft succeeded +72, purse291→363, same-day retap of same caravan gave “Its strongbox is already empty. There is nothing left here to take by night.” with no night-rob button (DT13-04). One separate staged wartime fixture reused actual Sohee d114 save (all banners at peace in ordinary life): current Rurik 78-gold fine 312→234 now immediately says “For ten days the Red Banner lets you pass. The war goes on and its gates stay shut”, map log consistent (DT12-01). All six mends' intended effects verified; staged fine and art audit are explicitly not claimed as cold ordinary gameplay. No game or playtest edits.
+
+**Six field-battle comparisons (D-48, staged native fixtures; no forced outcomes).** Identical two sides of 73 soldiers each (30 Footmen/10 Levy/20 Bowmen/13 Squires), one actual Sohee 96-power striker vs one actual Corin Tanner 93-power archer (role differs), strength 7908.7/7905.1, 74 standing each. Independent copies of Sohee's existing ordinary d114 save; actual native plan, selected shield wall/line/charge verified, Begin and speed×4 taps, no additional orders. Enemy captain set to named bold or careful for each matched comparison. Times are game seconds, down/fled are soldier counts:
+
+| Plan / enemy captain | Result | Time | Ours down / fled | Theirs down / fled | Standing us/them |
+|---|---|---:|---:|---:|---:|
+| Wall / bold | Loss | 136.8 | 53 / 20 | 67 / 0 | 0 / 6 |
+| Wall / careful | Win | 156.1 | 57 / 0 | 66 / 7 | 16 / 0 |
+| Line / bold | Loss | 89.4 | 59 / 14 | 56 / 0 | 0 / 18 |
+| Line / careful | Loss | 53.1 | 34 / 39 | 20 / 0 | 0 / 54 |
+| Charge / bold | Loss | 91.4 | 54 / 19 | 57 / 0 | 0 / 16 |
+| Charge / careful | Loss | 69.2 | 43 / 30 | 34 / 0 | 0 / 39 |
+
+Our hero down all six, enemy hero down four (survived both line battles). Actual native bold advice “They will come at you early and hard. A line that holds has the better of them.” Wall was closest loss against bold, not guarantee. Careful advice “They will wait, and they keep men back. A charge spends itself on them. Form a shield wall and wait: they lose patience first.” confirmed: native live prompt said hold or go to them from 23–50s, switched defend→attack near 60s then reserve forward at 66.4s; no contradictory live instruction. Other plans lost decisively. Consistent with director's 20-per-cell trends; one each per captain/plan not general balance proof, shield-wall question already owner-side. No captured page errors or repository script/playtest edits. 35 screenshots and exact action/results trace preserved. One aborted harness input clicked Begin when Charge chip near fixed footer; independently restarted before final verified charge fixture, no claim of actual player inability to scroll. **D-T14 complete.** One new minor residual listing finding DT14-01 only.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
