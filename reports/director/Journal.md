@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 197, 31 December 2026: an automatic run failed (a check of mine); second scenes for Tamsin Oake and Thessaly Cheon
+
+No new word from the owner. Nothing changes pace.
+
+**An automatic run failed** on main for the last version, and passed on the branch with the same code. A row for the failure table (cycle 123): the check "an errand is told in full once and afterwards in a short line" read one exact card out of a run of services, and now and then another card stands in that place. The game was right. The check now looks for the short line anywhere in the later services. Second fault found in the same check while there: it had been passing by luck since halls gained more scenes, because a scene still due makes the errand tell itself in full (as designed). It now marks every scene spent before reading the repeat line.
+
+**Does one tap follow a company?** Read from the code: yes. Tapping a company sets it as the goal, and each step the hero's path is redrawn if the company has moved. So "stay beside it" (cycle 196) is one tap, not a tap a day. Read, not watched for ten days.
+
+**Second scenes**, so a hall lasts longer than three services. Each shows the next time that person's errand comes round after their first scene is spent. Both read from the screen.
+
+*Tamsin Oake, "The price of thyme"* (Crown):
+> "The herb-wife is not at home. A girl is, with the packet and a message: the price has doubled, because someone has been asking in the Salt Market who buys gate-moss for Halvern Keep. She holds the packet out with both hands, as if it were hot."
+
+Answers: ask what the asker looked like (Wit 41%); pay the difference yourself (40 gold); take it at the old price, "She will not argue with a sword". Asked well: "Grey cloak. Ink on his cuffs. He counted his change twice and wrote it down." Used: Tamsin's own quest (the empty jar, "My supplier has gone quiet") gains a first answer, "It is the chancellery asking." She says: "Odile. She has the thyme bills, and she can count. Then I have a season."
+
+*Thessaly Cheon, "The second label"* (Circle). Her written secret counts five students silenced, "and one she does not talk about":
+> "Under the books is a second label, older, in her hand, for the same posting and another name. It has been crossed out with one line. She watches you not read it."
+
+Asked well (Charm 66%): "'A student who would not go. I had the posting written and the cart waiting, and the Spire has a great many stairs.'" Used: in her quest (four names, "I would like someone to tell me not to") a first answer: "The one who would not go. Is that what tonight is?" She says: "No. Not again. I had not let myself count it as five."
+
+Seventeen errand scenes now, every one read later.
+
+**Doubts.**
+- In my staging both stat answers failed on the roll, so the successes above are quoted from what I wrote, and the failures ("'A man,' she says. 'With a hat.'") from the screen.
+- "A great many stairs" says, without saying, that a student died. The owner's entry says only "one she does not talk about". I have chosen what that silence holds. If that is wrong for the story, it is one sentence to change.
+- I did not look at a picture this cycle; the cards were read as text.
+- After a talk on the road, where a player lands: still unread.
+
 ## Cycle 196, 31 December 2026: the chain walked to its end; waiting loses her, following works
 
 No new word from the owner. All automatic runs for the last version were green. Nothing changes pace; the conditions for a quest opening are untouched.

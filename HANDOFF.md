@@ -875,3 +875,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js` `tellLine`: the "will hear it" line tells a player to stay beside a company. Walked by taps: errand scene to quest consequence works if the hero follows the person to the season's turn (`castAsk` unchanged).
 
+### Cycle 197
+
+- `cast.js`: `ERRAND_FOURTH` (second scenes: crown row 1 Tamsin `mossClerk`; circle row 0 Thessaly `thessalyFifth`), flag `'err'+k+row+'b'`; `errFlagOf(k,more)` is the one place a scene's flag name is built. `QUEST_READS`/`TELL_ANS` gained tamsin and thessaly.
+
