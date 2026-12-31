@@ -95,10 +95,8 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Nothing else is waiting: the six questions were answered on 31 Dec (D-48 to D-53).
 
 **Mine to do, no decision needed**
-- The 'day at home' check fails by chance when a boon card is waiting on top (seen cycle 245, first run): make the check answer the boon first. (245)
 - D-53 frame stalls: NOT reproduced by the director (cycle 244 figures below); waits on Dot's D-T15 recording. (244)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
-- DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
 - The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
@@ -1588,4 +1586,14 @@ No new commits from Dot. Smoke (main and branch) and Android green for 32c7e61.
 - A caravan emptied by night gets a new strongbox when it leaves its next town (`camp.js`), no longer empty for good.
 - Smoke check `pn2`. Cache `ww-256`.
 - The first full smoke run failed four checks by chance (a boon card on top during the day at home, and three that follow from it); the second run passed. On the list to pin.
+
+### Cycle 246: small things from the list
+
+No new commits from Dot. Smoke (main and branch) and Android green for de60624.
+
+- The 'day at home' smoke check no longer fails when a chance boon, evolution or class card lies on top: its `contOn` helper puts the card aside. (The three failures that followed it in cycle 245 came from that one; the next full run passed with no change.)
+- Map names are written after all the icons, in order of importance: the place you are in or riding to, then castles, towns, market towns, the rest. Far out, the name dropped for want of room is now the least of them (`LB` in `mvDraw`; `MV.labOut` lists what was dropped). Smoke check `mn2`.
+- DT11-06: chest arrows in a gate keep 24 px below the hint, not 14 (`svTopEdge`). Not staged with a real one-line hint; the arithmetic is an arrow 12 high against a 14 gap.
+- Not done: the Tower's Gate Warden still draws as a dark glyph in the drawn field. Stays on the list.
+- Cache `ww-257`.
 

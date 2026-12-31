@@ -66,18 +66,20 @@ function mvToken(c,p,x,y,s,col,me){const k=p?p.k:'me',im=artImg('icon/party_'+(m
 function mvLabel(c,t,x,y,col,sz){sz=Math.round((sz||12)*(TSCALE[META.set.ts]??1));c.font=`600 ${sz}px Alegreya,Georgia,serif`;c.textAlign='center';
  if(sz<17){const w=c.measureText(t).width/2+3,h=sz*.55,L=MV.lab||(MV.lab=[]);for(let n=0;n<3&&L.some(r=>Math.abs(r[0]-x)<r[2]+w&&Math.abs(r[1]-y)<r[3]+h);n++)y+=sz+1;/* DT5-04: far out, a name that still lies over another after three tries is left out; it was unreadable and hid the icon beneath */if(MV.cam.z<1.6&&sz<14&&L.some(r=>Math.abs(r[0]-x)<r[2]+w&&Math.abs(r[1]-y)<r[3]+h))return;L.push([x,y,w,h])}
  c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.88)';c.strokeText(t,x,y);c.fillStyle=col||'#f1e6cc';c.fillText(t,x,y)}
-function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;MV.lab=[];if(!MV.base||MV.seed!==S.seed)mvBase();mvOwn();const cp=S.camp,pp=cp.pp,z=MV.cam.z,W=MV.W,H=MV.H,m=me();
+function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;MV.lab=[];MV.labOut=[];if(!MV.base||MV.seed!==S.seed)mvBase();mvOwn();const cp=S.camp,pp=cp.pp,z=MV.cam.z,W=MV.W,H=MV.H,m=me();
  MV.cam.x=clamp(MV.cam.x,0,MW);MV.cam.y=clamp(MV.cam.y,0,MH);c.setTransform(MV.dpr,0,0,MV.dpr,0,0);c.fillStyle='#22343a';c.fillRect(0,0,W,H);
  const[ox,oy]=mvS(0,0);c.imageSmoothingEnabled=true;c.drawImage(MV.base,ox,oy,MW*z,MH*z);c.drawImage(MV.own,ox,oy,MW*z,MH*z);
  const is=clamp(z*2.7,10,19),vis=(x,y)=>x>-40&&y>-40&&x<W+40&&y<H+40;
  /* the way ahead */
  if(m&&pp.path&&pp.path.length){c.strokeStyle='rgba(255,236,170,.85)';c.lineWidth=2;c.setLineDash([6,6]);c.beginPath();let[a,b]=mvS(pp.x,pp.y);c.moveTo(a,b);for(const p of pp.path){[a,b]=mvS(p[0],p[1]);c.lineTo(a,b)}c.stroke();c.setLineDash([]);c.fillStyle='#ffecaa';c.beginPath();c.arc(a,b,3.5,0,7);c.fill()}
  /* places */
+ const LB=[];/* names are written after the icons, the place you are in or riding to first, then castles, towns, market towns, the rest: far out, the name left out for want of room is the least of them */
  for(const s of campSites()){const[x,y]=mvS(s.x,s.y);if(!vis(x,y))continue;const f=siteFac(s),st=cp.st[s.id]||{},big=s.kind!=='village'||!!s.mkt;mvIcon(c,s.mkt?'town':s.kind,x,y,s.mkt?is*.82:big?is:is*.72,'',{flag:s.kind==='tower'?null:f?f.color:'#8d8474'});
   if(st.siege){const t=performance.now()/200;c.fillStyle=`rgba(255,${120+Math.sin(t)*40|0},40,.9)`;c.beginPath();c.moveTo(x-is*.9,y-is*.2);c.quadraticCurveTo(x-is*1.25,y-is*1.1,x-is*.8,y-is*1.5+Math.sin(t)*2);c.quadraticCurveTo(x-is*.55,y-is*.8,x-is*.5,y-is*.2);c.fill()}
   if(st.raid>0){c.fillStyle='rgba(40,34,30,.6)';c.beginPath();c.arc(x,y-is*1.2,is*.4,0,7);c.arc(x+is*.3,y-is*1.7,is*.3,0,7);c.fill()}
   if(cp.tour&&cp.tour.site===s.id){c.fillStyle='#f2c94c';c.strokeStyle='#1c130b';c.lineWidth=1;c.beginPath();for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,r=i%2?is*.22:is*.5;c.lineTo(x-is*1.1+Math.cos(a)*r,y-is*1.3+Math.sin(a)*r)}c.closePath();c.fill();c.stroke()}
-  if(big||z>3.2||pp.dest?.id===s.id)mvLabel(c,s.n,x,y+is*.6+11,pp.in===s.id?'#f2c94c':s.kind==='village'?'#e0d2b0':'#fff4d6',big?12.5:11)}
+  if(big||z>3.2||pp.dest?.id===s.id)LB.push([pp.in===s.id||pp.dest?.id===s.id?0:s.kind==='castle'?1:s.kind==='town'?2:s.mkt?3:4,s.n,x,y+is*.6+11,pp.in===s.id?'#f2c94c':s.kind==='village'?'#e0d2b0':'#fff4d6',big?12.5:11])}
+ LB.sort((a,b)=>a[0]-b[0]);MV.labN=0;for(const l of LB){const n0=(MV.lab||[]).length;mvLabel(c,l[1],l[2],l[3],l[4],l[5]);if((MV.lab||[]).length===n0)(MV.labOut=MV.labOut||[]).push(l[0])}
  if(m)for(const g of S.p.gates){if(g.x===undefined)continue;const[x,y]=mvS(g.x,g.y);if(!vis(x,y))continue;const col=g.red?'#ff5f57':RANKC[g.rank];mvIcon(c,'gate',x,y,is*.9,col);if(z>2.6)mvLabel(c,`${g.red?'Red gate':'Gate'} ${RANKS[g.rank][0]}`,x,y+is*.6+9,col,10.5)}
  /* parties */
  const L=parties().filter(p=>!p.in&&canSee(p)).sort((a,b)=>a.y-b.y);

@@ -32,6 +32,21 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 246, 31 December 2026: small things from my own list
+
+No new word from the owner; nothing new from ChatGPT. All automatic runs of the last commit passed.
+
+- The check that failed by chance last cycle is pinned: when a chance reward card lies on top during the "day at home", the check now puts it aside, as a player would answer it.
+- On the map seen from far out, names are now written in order of importance: where you are, then castles, towns, market towns, villages. When there is no room, the name left out is a lesser place, not a castle.
+- In a gate, the arrows that point to chests keep a little more room below the hint line, so they no longer touch it.
+
+**Checks.** Structure in order; full play test passed last. The map check fails on the old code.
+
+**Doubts.**
+- I did not stage a gate with a one-line hint to see the arrows; I widened the gap by arithmetic. ChatGPT reported it and can confirm.
+- The far-out map is still crowded with names. Order helps which ones survive, not how many.
+- The Tower's warden is still a dark shape in the drawn battle. I looked and did not find a quick mend.
+
 ## Cycle 245, 31 December 2026: the plan screen shows the near side
 
 No new word from the owner; nothing new from ChatGPT. All automatic runs of the last commit passed.
