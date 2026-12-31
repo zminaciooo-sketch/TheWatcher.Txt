@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 230, 31 December 2026: a played stretch with real taps, and a squashed battlefield
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Found and mended: on an upright phone the battlefield was squashed and taps landed in the wrong place.** While testing the plan screen upright I tapped the field to move the horse, and the horse did not move; the order changed to "Flank left" instead. The game measured the field's box once, before the order panel was drawn. Upright, the panel then takes most of the screen, so a field drawn for 744 pixels of height was shown in 175: flattened soldiers, flattened names, and a tap on the field that the game read as a tap much lower down. ChatGPT had reported "the field and labels are vertically compressed during deployment" and I had filed it as a layout note. It was a plain fault, in the old drawing as much as the new. The field is now measured again whenever its box changes. After: the horse moved where I tapped. Seen.
+
+**A played stretch, real taps, phone on its side.** Tapped a castle on the map (route marked); bought cloth in Redwater Ford for 36 and sold it in Cinder Row for 46; stepped through a gate and dragged for thirty seconds (seven kills, a level, the gift card); met bandits, chose shield wall, won, read the spoils card. Every button was where the finger went; nothing covered, nothing cut off, no error. I did not play the hall: my script looked for "hall" and pressed a man called Winterhall.
+
+**Gates upright, after last cycle's larger view.** The game's own bot, five runs each way up: health after a minute 99 to 100 on its side, 98 to 100 upright. No harm shown. The bot barely gets hurt at this rank, so a small difference would not show.
+
+**Tried and taken back.** Framing the drawn plan screen on the two armies and not on the whole field: they stand almost a field apart, so it gained nine per cent. The narrow strip on a wide phone is still the owner's question.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. The new check for the field's size fails on the old code and passes on the new: I ran it both ways.
+
+**Doubts.**
+- Upright, the plan screen's field is now right but small (about a third of the screen), because the order panel is long. That is layout, not a fault.
+- Names on the upright plan field still pile over the enemy line when there are seven squads.
+- I filed a real fault as taste two cycles running because the report said "compressed" and I did not look upright myself until today.
+
 ## Cycle 229, 31 December 2026: layout notes, and what drawn combat costs on the plan screen
 
 No new word from the owner.

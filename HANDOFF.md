@@ -1166,3 +1166,11 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - DT3-01 (title crop), DT3-04 (tree icons small), DT3-07 (dense battle sound): not taken; picture crop and icon size are Dot's files and taste, sound needs ears.
 - Cache `ww-240`.
 
+### Cycle 230
+
+- FAULT MENDED (second half of Dot's DT3-05, "field vertically compressed during deployment"). `www/battle.js`: `btCanvas()` measured `#btwrap` once, BEFORE `btCtl()` drew the order panel. On an upright phone the panel then took most of the height: the field was drawn for 744 px and shown squashed into 175, and a tap to place a squad landed elsewhere (in my test it pressed "Flank left" instead). New `btWatchSize()` (a ResizeObserver on `#btwrap`, set at `btOpen`) measures again whenever the box changes. Both drawings (old and drawn) had the fault. Smoke check `fv` (fails on the old code, passes on the new).
+- Played stretch by script with real taps at 800x360 (scratch `p230.js`): map tap to a castle, town market buy (300 to 264 gold) and sell in another town (264 to 310), gate entered and played 30 s by dragging, encounter to plan screen to shield wall to victory card. No error, no covered or cut-off button. The hall step was not played (my script pressed a person named Winterhall for "hall").
+- Gate bot, 5 runs each way up, health left at 60 s: on its side 99-100%, upright (larger view since cycle 229) 98-100%; kills about 98 against 88. No sign the larger upright view makes gates harder; the bot is too strong at rank E to show a small difference.
+- Tried and taken back: framing the drawn plan view on the two armies. They span nearly the whole field, so it gained 9%. The narrow strip on a wide phone stays open with the owner.
+- Cache `ww-241`.
+
