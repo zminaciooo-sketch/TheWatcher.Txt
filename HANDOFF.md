@@ -787,3 +787,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `tidings.js` (end): `note` wrapped so a `'bad'` note is marked `u:1` (unread) with its day; `mvHud` adds `.chip.warn.wrong`; `SH.wrong` lists the last five; opening clears. Any module that calls `note(text,'bad')` gets this for free.
 - `town.js`: job board door states the pay range.
 
+### Cycle 172
+
+- `town.js` `workStrip(s)`: shown on a town page while gold < 200. `player.js` `actTitle(a,t)`: result title per day action.
+

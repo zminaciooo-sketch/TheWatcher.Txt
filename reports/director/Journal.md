@@ -32,6 +32,30 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 172, 31 December 2026: where the work is; titles that say what happened
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**What a phone shows before scrolling.** Pictured at phone size.
+- **A town page, before:** the picture, two lines about the town, then the tavern ("Hire swords..."). The first thing on the screen spends. The first thing that earns, the job board, was below the fold.
+- **A village page:** "Recruit 3 Peasants, 12 gold each" and "Take one, 12 gold". Both spend. "Work the fields" is below.
+
+**One change: a strip at the top of a town page**, shown only while the hero has under 200 gold. Read from the screen and pictured:
+
+> You have 60 gold. Work here: [Job board · 55 to 132 gold] [The pit · 40 gold] [The tavern's board · once a week]
+
+Each is a tap straight to that place; I tapped the first and landed on "Job board at Salt Market". The doors below are in the same order as before.
+
+**"Time well spent" is gone from most results.** Each day action now carries its own title. Read from the screen: "At the yard" (strength), "A round bought", "The dice", "A day of rest", "An errand for Nari Seo". An errand without a named person at its head reads "Five days of errands".
+
+**The bad note's date (last cycle's doubt).** I read both clocks: the note and the map chip use the same one. The mismatch I saw came from my own staging, which had moved the day without moving the season. No change.
+
+**Doubts.**
+- The village page still opens on two buttons that spend. I made one arrangement change, as I set myself, and left it.
+- The strip names the tavern's free board as work. If you decide that board should not pay, the strip must change with it.
+- Six titles asked for, five read: the sixth (training wit) did not produce a result in my staging, I think because a scene had come up. The play test covers the title rule itself.
+- Whether a strip is the right cure, or the doors should simply be reordered, is a matter of taste I have decided alone.
+
 ## Cycle 171, 31 December 2026: bad news that waits; why the hero is poor
 
 No new word from the owner. All automatic runs for the last version were green.
