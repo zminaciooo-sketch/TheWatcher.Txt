@@ -1157,3 +1157,12 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - Larger battle sample (scratch `b228.js`; large companies, 73 a side, player has a hero and the enemy none, 10 fights a cell; player's wins): bold: line 10, wall 10, charge 7. Careful: line 1, wall 3, charge 1. Slippery: line 3, wall 9, charge 4. So at large size the careful captain beats every plan most of the time; the corrected advice (shield wall) is still the best of the three. Nothing changed in the battle rules (D-44). Two candidate mends are in the Journal for the owner to choose.
 - Cache `ww-239`.
 
+### Cycle 229
+
+- CI: Smoke failed on the branch for 2751bf5 ("the save survives a reload (day 39, read back day 40)") and passed on main for the same commit. The game saves itself again as the page goes away and a day had turned in between. The check now stops the hero first and accepts the same day or the next. No game fault.
+- DT3-05 (labels) MENDED. `www/battle.js`, field text: squad names step upward until clear of each other and of heroes' names (`LB`, `lbY`). No smoke check (it is a drawing rule); seen at 800x360.
+- DT3-06 MENDED on the camera side. `www/surv.js` `svDraw`: `SV.z` has a floor of short side / 600, so an upright 360x800 phone draws gates and duels at .60 (was .45); a phone on its side is unchanged (.69). The duel ring is now cut by the screen edge upright, as it already was on its side. Dot: no art change needed for this.
+- OPEN, for Dot and the owner: with drawn combat the DEPLOYMENT screen on a phone on its side shows the whole field as an upright strip about 220 px wide in a 528 px view (Dot's DT3-05, first half). The field is taller than wide and the plan view fits all of it (`P.follow` in `combat2d.js`, plan phase, zoom 1). Zooming would hide the enemy line. Not mended: it needs a decision (turn the field on its side for wide screens, or show only the near half while placing).
+- DT3-01 (title crop), DT3-04 (tree icons small), DT3-07 (dense battle sound): not taken; picture crop and icon size are Dot's files and taste, sound needs ears.
+- Cache `ww-240`.
+

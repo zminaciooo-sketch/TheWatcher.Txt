@@ -32,6 +32,27 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 229, 31 December 2026: layout notes, and what drawn combat costs on the plan screen
+
+No new word from the owner.
+
+**A red run, my test again.** The play test failed on my branch and passed on main for the same version: "the save survives a reload (day 39, read back day 40)". The game saves itself once more as the page closes, and a day had turned in between. A save that is one day newer has survived. The check now stops the hero first and accepts the same day or the next.
+
+**Squad names no longer sit on each other.** On the deployment field "Companions", "Foot 3" and "Bows" were written across one another. Each name now steps upward until it is clear of the others and of the heroes' names. Seen.
+
+**Figures on an upright phone are a third larger.** Gates and duels were drawn at 0.45 scale upright against 0.69 on its side. Upright is now 0.60. The cost: the duel ring no longer fits across an upright screen and is cut by the edges, exactly as it already is cut top and bottom when the phone is on its side. Seen for gate and duel.
+
+**Found while looking, not mended: the plan screen is worse with drawn combat on a phone on its side.** The drawn field is taller than it is wide, and the plan screen shows all of it, so on a wide screen it is an upright strip about 220 pixels wide with dark margins either side. ChatGPT reported this when the art was an experiment. Since today it is what every player sees. The old view looked down the field at an angle and filled the space. I made drawn combat the default on the owner's yes without having looked at this screen on its side; I looked at the running fight, which zooms in and looks fine. That was a gap in my looking.
+
+**Not taken:** the title picture's crop, the small skill-tree icons, the density of battle sound. The first two are pictures and taste; the third needs ears.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last, with a new check on the gate view's size.
+
+**Doubts.**
+- The label rule has no check of its own.
+- A larger gate view upright shows less of the floor to the sides: 600 units across where it was 800. I did not measure whether gates are harder upright as a result.
+- In the upright gate picture the "chest" pointer sits on the hint line at the top left. Small, and not new.
+
 ## Cycle 228, 31 December 2026: tapping a place's name, and a larger battle sample
 
 No new word from the owner. All automatic runs for the last version were green.
