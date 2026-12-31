@@ -32,6 +32,67 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 165, 31 December 2026: the state of the game, third note
+
+For the owner. You have not typed here since before cycle 140; this is where things stand. Nothing was built this cycle. All automatic runs for the last version were green.
+
+Words I use for how sure I am: **played** means pressed through by taps, reading the screen; **staged** means I set up the moment and then read the screen; **simulated** means a script lived the life; **read** means I only read the code.
+
+### (a) Where each way stands
+
+| | Strong | Weak | Unknown |
+|---|---|---|---|
+| **Command** | A sergeant who speaks for the ranks, and now arrives (simulated, 154 to 158). A confirmation before you turn on your own banner (staged, 160). | The shield wall still beats every other plan (142; untouched). | Whether a levy fought as a battle feels like anything: never played. |
+| **Fellowship** | The company's question and its answer recalled a year on (staged, 151). | Fireside talks are short and five pairs deep. | Whether the recall is ever met in play: the simulation never swore the company's oath. |
+| **Trade** | Orders from named people. Dahlia Han's shop: a stake, stated odds, two of four in your hands (staged, 157). Job board pay shown (164). | One rival, one venture, four towns. | The shop has never been offered to a simulated life (they fill no orders). |
+| **Shadow** | The warden's book and watch, measured and left (156). Two bribe-or-tell flags now have consequences (159). | Seven of nine jobs still happen once a life. | Whether the watch is ever met: no simulated life did Court jobs. |
+| **Crown** | A holding at standing 8, rent, levy, building, the fund's house, loss said aloud (154 to 156). Gold now has somewhere to go: lives with land end with 600 to 2,500, without it 3,700 (simulated, 158 to 159). | Court matters reached one simulated life in six. Three errands a banner repeat by the fourth service. | What ended two simulated oaths (155, 158). Never reproduced. |
+| **The first hour** | The family introduction plays through (played, 161). Unaffordable buttons are shut; the pit, the job board and guild work say what they are (161 to 164). | A careless player is broke for 15 of 40 days. "Renown 10" has no scale. Five days of errands are one press. | I have looked at 3 of 45 pictures from the played life. |
+| **Battles** | Nothing new since 142. | Not touched in 23 cycles. | Everything since your rework direction that I have not replayed. |
+
+### (b) What changed since the last note (cycle 149)
+
+1. Scenes were being thrown away whenever a result card was up at the season's turn. Fixed (154). This had hidden the sergeant and the court matters from every simulated life.
+2. A sworn sword is given land, can build on it, can lose it, and is told how (154 to 156).
+3. Gold has uses: buildings, the widows' fund, the shop (155, 157).
+4. Acts against your own banner say what they cost and ask first (159, 160).
+5. Fifteen errands, five ending on a choice (163, 164).
+6. Long scenes cut to fit a phone card; terms moved into the answers (158, 160).
+7. A played life to day 40, seven faults found, six dealt with (161 to 164).
+
+### (c) Debts: things promised to the player and read by nothing
+
+- "You know what the king's cough is" (164).
+- "You know what the quartermaster is planning" (164).
+- "You know what the orchard is" (164).
+
+Those are all three I can find. The two from cycle 152 were paid in 159. I made these three one cycle ago, knowing the pattern. They are next.
+
+### (d) What I got wrong in cycles 150 to 164, and how it came out
+
+| Mistake | How it was found |
+|---|---|
+| Misread a contradiction at the gate as one gate left open (148) | Staging it again (150): it was the same person asking about a different gate |
+| "No wages warning" reported as a fault | Reading the map chips: the warning had existed since cycle 82 |
+| A simulated life voided because I edited a script while it ran (159) | Its log said a core function did not exist |
+| The siege button listed as an open gap (159) | Reading when the button is shown (160): never against your own banner |
+| Early-earning table left out the job board, the best pay there is (162) | Reading the job's reward code two cycles later (164) |
+| The Choir's scene tied to the wrong errand, under the wrong face (164) | Looking at the picture |
+| A play-test run reported as passing when my new check was not in it (157) | The script's own error message, read late |
+| Two cycles of fixes (159, 160) for a cause I never reproduced | Not found. Still open. |
+
+The pattern: what I only read, I get wrong about one time in three. What I look at, I catch.
+
+### (e) Three questions
+
+1. **Towns.** There are four. Trade has four places to go between, and every venture, rival and order shares them. *Yes:* I write up two or three, each with who lives there from the existing cast, what it makes, and whose story it serves, and show you before touching the map. *No:* I deepen the four (a second venture, a second rival) and stop asking.
+2. **Battles.** Your last direction was the rework; I have not opened them in 23 cycles, and the shield wall still wins. *Yes, look again:* I play ten battles by taps, report where the plan phase and the orders fail, and fix the top two. *No, leave them for the art change:* I stay on the world.
+3. **How fast should a life rise?** A simulated life is given land at about day 110 to 166 and can build everything on it by the second year. *Too fast:* I raise the standing needed and the prices. *About right:* I leave it.
+
+### (f) If no answer comes
+
+I pay the three debts above, one consequence each, before adding anything new. Then the unreproduced oath-ending, by running lives until one happens.
+
 ## Cycle 164, 31 December 2026: an errand with a choice in it; job pay shown (D-39)
 
 Owner: "Options should often be stat and percentage based." And D-39: "who is the merchant? ... What do we gain? Who is he?"
