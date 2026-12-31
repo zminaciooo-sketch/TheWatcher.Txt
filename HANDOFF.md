@@ -389,6 +389,11 @@ Fresh, actual 800×360 browser life, Taemin Thatcher of Cinder Row sworn to the 
 
 D-50 actual current-main `c101112` (game cycle243, ww-254), not the earlier art alias fixture. Served the unchanged checked-in game and actual true `part/v2/n/` assets in a new browser session, no path substitution. Three fresh generated worlds with all nine named neutral cast present (late arrivals staged solely for art audit), all **27/27 exact n profile native drawn portraits**. Native `PART.cache` keys for each began `v2/n/`; actual browser network requested 42, 40, 43 distinct n-layer URLs per respective world. No browser page errors; all named examples visibly rendered, no v1/m/f fallback for those nine. Native routing accepted; no game script or playtest edits. D-T14's separate ordinary Shadow regression and six field battles now underway.
 
+
+- **DT14-01 — Residual tavern listing still presents a prisoner as at the tables.** **Saw:** replayed actual Sera day13 pre-back-room native save on ww-254; Yerin introduces the Greywater back room, paid seat, jobs correctly select Nim held at Dawn Chapel instead of Yerin (DT13-01 mend confirmed). Greywater's tavern nevertheless lists Nim “At the tables”; tapping them now correctly gives “Held under guard at Dawn Chapel. Nobody is let in to see them”, Talk/Help/Spar/Invite/Teach all disabled (DT13-03 access fix confirmed). **Where:** ordinary current-main Shadow replay, Greywater tavern immediately after back-room entry, 360×800. **Repeat:** unlock the back room and a rescue job when the prisoner is nearby enough to appear on tavern list; open their listing and compare “At the tables” with the held page. **Confidence:** High for observed listing/prose contradiction and confirmed disabled controls; minor residual of original DT13-03, not a re-report of its solved sparring access. Director to review filtering or labeling. No changes to game or playtest.
+
+D-T14 also observed the updated ambition explicitly distinguishes Hollow Court from Thieves' Guild of guild halls in the native ordinary Sera save, and actual Sable/Nim illustrated neutral portraits render in ordinary play. D-50 and DT13-01/02/03 core fixes confirmed; additional rechecks ongoing.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
