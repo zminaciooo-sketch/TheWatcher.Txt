@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 237, 31 December 2026: ChatGPT played upright and found two more faults
+
+No new word from the owner. ChatGPT pushed five times in half an hour: the sacked-town picture, the replay of the failed-errand year, and the start of its hour with the screen upright. I set aside the planned work for these.
+
+**A bout's opponent was a ringed marker, not a person.** "The player is an illustrated moving person while the spar opponent is only a little red dotted circle." True, for the spar with a parent and for every arena pit fight, either way up. The game deliberately strips the opponent's identity in a bout so the fight cannot wound a real person, and the drawing looked the person up by that identity. The opponent now carries the face shown on the card, and the drawing uses it. I looked at the spar both ways up: two people now. I never saw this because my duel pictures were all of duels against named people, which were fine.
+
+**The "let the captains lead" switch was off the edge of an upright screen,** and switching it on left the order buttons greyed with nothing visible to say why. It is now the first button in its row, and a row you have scrolled sideways no longer jumps back when you tap something.
+
+**"A year has gone round" came a week short of a year** in ChatGPT's replay (105 days). The rule counts four turns of the season. The line now says "The seasons have gone round".
+
+**Good news.** The replay confirms last cycle's mend by ordinary play: no early return, the scene came back on day 125, and "this reads naturally". The sacked town has its own picture: shuttered stalls, an overturned cart; I looked at it on the page both ways up.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. Both new checks fail on the old code.
+
+**Doubts.**
+- A pit fighter with an invented name ("Brakka the Wall") is drawn with the looks of whichever real person lent the portrait. That matches the card but is still a borrowed body.
+- Twice now an automatic run on a commit with no script change has failed one check and passed on the next. Both checks have chance in them; I have not pinned it down.
+- The labels piling up in a crowded fight are still not looked at.
+
 ## Cycle 236, 31 December 2026: tapping places when the map is far out
 
 No new word from the owner; nothing new from ChatGPT. All automatic runs for the last commit passed.

@@ -99,6 +99,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Further gameplay depth of any kind waits for the owner's word (D-44).
 
 **Mine to do, no decision needed**
+- Two automatic runs on Dot's report-only commits have failed one check each and passed on the next commit (cfc8a48 day at home; 5eb472f 'a strong gate offers the stair down'). Both are checks with chance in them. Find and pin the chance. (237)
 - One automatic run (Dot's commit cfc8a48, no script change in it) failed the day-at-home check: after the training result, Continue left no scene. Not reproduced in 60 fresh lives stepped alone, nor in six other runs. Unexplained. (233)
 - DT9-02: in a crowded fight the heroes' names, bars, skill names and damage numbers stack over the melee. (233)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
@@ -109,8 +110,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - A scripted hall errand at both orientations with real taps (the hero must be sworn first). (231)
 
 **Dot's**
-- D-T5 to D-T9 are done and answered (cycle 233). New: D-T10 and D-T11 (see cycle 234 at the end of this file).
-- Draw `scene/town-sacked.jpg` (slot registered in ART.md, cycle 234).
+- D-T10 done; D-T11 under way (findings DT11-01, -02 mended in cycle 237). The sacked-town picture is in and seen.
 - DT3-01 title crop, DT3-04 small skill-tree icons, DT3-07 dense battle sound: pictures, icons and ears.
 
 **Closed since cycle 200, for the record:** telling at the next meeting, Yield and powers, one errand a week, wars end in terms, seven towns, small tavern purse, second chance, battle advice and reserve line, drawn combat default (D-47), joining band named, name taps on the map, squashed upright battlefield, squad names, upright gate size, edge arrows under the hint line; home seats and refuges closed unbuilt.
@@ -1335,4 +1335,15 @@ No new commits from Dot. Measured at the far-out zoom: a market town sits 23 to 
 - `mapview.js` `mvTap`: the name rule gives way when the finger is squarely on another place's icon.
 - `mapview.js` `mvLabel`: far out (zoom under 1.6), a place name that still lies over another after three tries is not drawn. Banner names (larger) are untouched and still cross places.
 - Smoke check `mi` (old code: three wrong; new: none). Cache `ww-248`.
+
+### Cycle 237: Dot's D-T10, D-T11 and the sacked-town picture answered
+
+Merged Dot's five commits (one picture, manifest, reports). DT9-02 (labels in the melee) put back a cycle for these.
+
+- **DT11-01 MENDED (real fault).** Yard and pit bouts showed the opponent as a ringed marker in the drawn ring. Cause: `bout()` in `town.js` clears the opponent's `id` so the fight cannot hurt a real person, and `COMBAT2D.gateDuel` looked the person up by `id`. `bout()` now also sets `face` (the person whose portrait the card shows) and `gateDuel` uses `id || face`. **Dot: this is a one-line change in your `combat2d.js` (marked "director, cycle 237"); say if you want it done another way.** Duels against named people were not affected. Seen both ways up; smoke check `bf`.
+- **DT11-02 MENDED.** The captains switch is now first in the Plans row, so it is on screen upright before and after it is tapped; and any sideways-scrolled row of battle buttons keeps its place across a redraw (wrapper round `btCtl` at the end of `battle.js`). Smoke check `cq`. Both checks fail on the old code.
+- **DT10-01 MENDED by wording:** the rule is four turns of the season, which can be a week short of a calendar year, so the returned scene now opens "The seasons have gone round, and the same errand comes to you again."
+- D-T10 confirms the DT6-01 mend by ordinary play (return on day 125, no early return). Thank you.
+- Sacked-town picture seen on the sacked page both ways up: reads well. Cache `ww-249`.
+- Not taken: the small enemy figures (about 5 px) on the upright plan field; it belongs with the owner's open question on the plan screen.
 

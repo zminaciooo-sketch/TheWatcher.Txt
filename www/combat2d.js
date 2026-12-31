@@ -494,7 +494,7 @@ P.gateBoss=(g,e,hero,t)=>{
 // no inferred new gameplay equipment or changes to duel/skill timings.
 P.gateDuel=(g,e,hero,t)=>{
  if(!P.enabled()||!SV.duel||!e.duel)return false;
- const u=SV.duel.spec?.B?.heroes?.[0],actor=u?.id&&S.chars[u.id];if(!actor?.look)return false;
+ const u=SV.duel.spec?.B?.heroes?.[0],aid=u?.id||u?.face/* director, cycle 237 (DT11-01): yard and pit bouts carry no id, only the face shown */,actor=aid&&S.chars[aid];if(!actor?.look)return false;
  const m=bossVisualPose(e,hero,t,true),name=itemBase(actor.eq?.w);
  const baseFamily=({'Saber':'directional','Longsword':'directional','Spear':'spear','Twin Daggers':'melee-dagger','War Hammer':'melee-hammer','Greataxe':'melee-axe','Iron Fan':'melee-fan','Chain Whip':'melee-whip','Rapier':'line-rapier','Halberd':'line-halberd','Glaive':'line-glaive','War Bow':'ranged-bow','Crossbow':'ranged-crossbow','Staff':'ranged-staff','Wand':'ranged-wand','Throwing Knives':'ranged-knives'})[name]||(u.type==='arc'?'ranged-bow':u.type==='mag'?'ranged-staff':'directional');
  const family=identityOutfitFamily(baseFamily,identityOutfitKit(actor)),key=packKey(family,m.a,'red'),im=identityAtlas(key,actor,get(key));if(!im)return false;
