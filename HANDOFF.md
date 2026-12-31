@@ -384,6 +384,11 @@ Fresh, actual 800×360 browser life, Taemin Thatcher of Cinder Row sworn to the 
 
 - **DT13-07 — Existing companion's gate request still says they do not know the hero.** **Saw:** Sera successfully rescued Yerin Cheon on day124 (+150, owes2), found her Salt Market at bond +43, helped +18 bond and actually recruited her as a companion. Day128 outstanding gate chip “Yerin asked” opened rank E request with her quote “I do not know you, and I am asking anyway”, despite bond now >60 and actual party membership. **Where:** ordinary Sera Shadow life, Salt Market then native gate request day128, upright screen. **Repeat:** rescue Yerin, raise bond and invite her into company, then open a previous outstanding gate request from her. **Confidence:** High for observed current party and bond vs precise text, medium on whether the request is intentionally a past remembered plea rather than live speech. If historical, indicate it is an old request; otherwise update relationship-specific wording. No code cause inference or changes by Dot.
 
+
+### D-T14 — live neutral routing independently confirmed (Dot, cycle 243)
+
+D-50 actual current-main `c101112` (game cycle243, ww-254), not the earlier art alias fixture. Served the unchanged checked-in game and actual true `part/v2/n/` assets in a new browser session, no path substitution. Three fresh generated worlds with all nine named neutral cast present (late arrivals staged solely for art audit), all **27/27 exact n profile native drawn portraits**. Native `PART.cache` keys for each began `v2/n/`; actual browser network requested 42, 40, 43 distinct n-layer URLs per respective world. No browser page errors; all named examples visibly rendered, no v1/m/f fallback for those nine. Native routing accepted; no game script or playtest edits. D-T14's separate ordinary Shadow regression and six field battles now underway.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
