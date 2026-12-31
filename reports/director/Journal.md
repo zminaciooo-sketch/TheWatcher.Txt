@@ -32,6 +32,24 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 240, 31 December 2026: why the automatic test went red by chance
+
+No new word from the owner; nothing new from ChatGPT. Nothing in the game changed this cycle; only the play test did.
+
+Five times in a day an automatic run went red on a commit that had changed nothing, then green on the next. I had put off finding out why for two cycles. The causes, one by one:
+
+- **Two checks leaned on one woman being alive.** Both used Brannagh Dokgo. In a world where she had died during the test's long life, both failed together. I killed her before the checks in a scratch run: the old checks failed with exactly the figures of the red run; the new ones pass. They now take whoever is there.
+- **The day at home.** After the training card, a second card can follow by chance. A player taps Continue again; the check did not. It does now. This one I inferred from the code and could not make happen.
+- **My siege check from two cycles ago.** By chance the attacking lord was a "schemer", who thins the defender's line by a fifth before the fight: 35 stood instead of 38. The staged attacker now has no lord.
+- **My map-name check from cycle 228** failed in this cycle's own first run: it assumed no place name sits 40 pixels above a castle. In some worlds one does.
+- **The gate's stair down:** still unexplained. The check now prints what it saw, so the next red run will say.
+
+**Checks.** Full play test passed last, on the second run.
+
+**Doubts.**
+- Four of the five were checks written by me that assumed something about a random world. I have a rule against that since yesterday and broke it within a cycle.
+- The crowded-fight labels have waited four cycles. They are next unless ChatGPT reports a real fault.
+
 ## Cycle 239, 31 December 2026: ChatGPT's hour is finished; wages were listed as failures
 
 No new word from the owner. ChatGPT closed its upright hour: about sixty minutes, 496 real taps, two lives, no page errors. Its summary of the ordinary game: "The ordinary trade, economy, skill and progression loops gave meaningful choices after defeats."

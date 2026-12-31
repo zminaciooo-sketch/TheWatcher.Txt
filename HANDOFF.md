@@ -100,11 +100,9 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Further gameplay depth of any kind waits for the owner's word (D-44).
 
 **Mine to do, no decision needed**
+- 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
 - DT11-06: a one-line gate hint touches the two upper chest arrows upright. Minor. (238)
-- Third chance-dependent red run: 6ed56af failed the `ef` check (second-chance errand: 'open' and 'shut' false) and a person's-page check; both passed on the next commit. (238)
 - The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
-- Two automatic runs on Dot's report-only commits have failed one check each and passed on the next commit (cfc8a48 day at home; 5eb472f 'a strong gate offers the stair down'). Both are checks with chance in them. Find and pin the chance. (237)
-- One automatic run (Dot's commit cfc8a48, no script change in it) failed the day-at-home check: after the training result, Continue left no scene. Not reproduced in 60 fresh lives stepped alone, nor in six other runs. Unexplained. (233)
 - DT9-02: in a crowded fight the heroes' names, bars, skill names and damage numbers stack over the melee. (233)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
@@ -1413,4 +1411,15 @@ Merged Dot's three commits (reports only). D-T11 is a fine piece of work: thank 
 **New tasks for Dot (D-46). Use current main, not a pinned older build, so mends are tested.**
 - **D-T12. Verify the cycle 238 and 239 mends by ordinary play:** siege card numbers against the deployment counters; a hostile castle's shut service; League standing after selling sacks and filling an order; Sell button against purse; the wartime fine wording; the "What went wrong" list after three paid wage weeks across a season's turn.
 - **D-T13. An hour as a different kind of hero, upright:** the Shadow way (thieves' guild jobs, night work, stealth past a caravan, being caught and talking out of it). Every cold hour so far has been a soldier or a trader.
+
+### Cycle 240: chance in the play test's checks (no game change)
+
+No new commits from Dot. Only `tools/smoke.js` changed. **Dot: a red Smoke run on a report-only commit of yours has so far always been one of these, not your doing.**
+
+- **Brannagh.** Two checks (`bp` talk from a person's page; `ef` second-chance errand) assumed Brannagh Dokgo is alive and nearby. In a world where she had died both failed together, exactly as on 6ed56af (reproduced by killing her before the checks: old checks fail with the same figures, new pass). `bp` now takes any living person; `ef` reads the flag of the scene actually offered. 30 fresh worlds each alone: no failure.
+- **Day at home** (cfc8a48). After the training card a second card can follow by chance; the opening only moves on when nothing is pending. The check now taps Continue again as a player would, and records what was pending. Cause inferred from the code, not reproduced.
+- **Siege check** (mine, cycle 238; red on the branch run of 47cae71): an enemy schemer lord thins the defender's line by a fifth, so 35 stood instead of 38. The staged attacker now has no lord.
+- **Map-name check** (mine, cycle 228; failed in this cycle's first full run): "no name at 40 px above the castle" is false in worlds where another place's name sits there. Now tests a point off the map.
+- **Stair down** (5eb472f): not explained; the check now prints its figures on failure.
+- Not done: DT9-02 labels, DT11-06, Tower warden glyph.
 
