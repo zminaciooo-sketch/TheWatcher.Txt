@@ -32,6 +32,53 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 168, 31 December 2026: the five banners do not last three years
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Measured, not tuned.** I let nine islands run for three years with the hero standing idle, and counted banners.
+
+| World | First banner broken | By | Alive after year 1 | Year 2 | Year 3 |
+|---|---|---|---|---|---|
+| 1 | Choir, day 101 | Crown | 4 | 4 | 3 |
+| 2 | Choir, day 165 | Circle | 5 | 3 | 2 |
+| 3 | Hollow Court, day 60 | Circle | 4 | 2 | 2 |
+| 4 | Choir, day 181 | Crown | 5 | 4 | 3 |
+| 5 | Red Banner, day 32 | Hollow Court | 4 | 3 | 2 |
+| 6 | Crown, day 32 | Red Banner | 3 | 3 | 3 |
+| 7 | Crown, day 33 | Circle | 4 | 2 | 2 |
+| 8 | Choir, day 67 | Red Banner | 3 | 1 | 1 |
+| 9 | Crown, day 64 | Hollow Court | 3 | 2 | 1 |
+| **Average** | | | **3.9** | **2.7** | **2.1** |
+
+- Of 45 banners, 26 were destroyed within three years. In two worlds one banner owned the whole island by year two.
+- The Crown of Halvern was gone within the first year in three worlds of nine, and by the end of year two in five.
+- Each breaking cuts loose or turns between 8 and 14 named people. Their written ties to their banner (the king's physician, the Banner's quartermaster) then describe something that no longer exists.
+- A hero's journey was reckoned in cycle 127 at many years. **The world the stories are written for is mostly gone before the hero is strong enough to matter in it.**
+
+**Why it happens, from the war code.**
+1. **A banner starts with one or two lands.** Losing two sieges is the end. Nothing else matters as much as this.
+2. **A captured place is left with 40% of its garrison**, so whoever just won is easy to hit, and whoever just lost has nothing behind them.
+3. **Nothing defends a last land harder**, and **peace comes one season in ten.** A war nearly always runs until one side is gone. The winner then has more land, more men, and starts the next.
+
+**Three options. I have built none.**
+- **A. The seat holds.** A banner's home castle cannot fall in the first two years, and after that defends at double. Effect: five banners alive through year two in every world; wars become about the second lands. Smallest change.
+- **B. A broken banner lives on as exiles.** Its leader and named people keep the name without land, gather somewhere, and can be restored by a hero who takes their seat back for them. Effect: the table stays as violent, but nothing written is lost, and the Crown way gains its best story. Largest change; fits your words in D-39 ("the world is connected, it feels alive").
+- **C. Peace when one side is down to its seat.** The war ends with terms instead of a burning. Effect: banners shrink but survive; fewer dramatic falls.
+
+**My recommendation: A now, B after.** A is one rule and stops the loss. B is what makes a fall worth having.
+
+**Built: "No banner".** Last cycle's line in the chronicle is now a card of its own, shown once. Staged with the Crown falling to the Red Banner, read from the screen, both pictures looked at:
+
+> "The Crown of Halvern lost its last land at Halvern Keep. The Red Banner burned the banners in the yard. An oath to a banner that is not there binds nobody: you are sworn to no one, and the standing you had earned (6) was written in a book that is ash. Some who served it went over to the Red Banner. Some did not."
+
+Answers: "Ask who is left (Aldric Vael and Ysolde Vael)" tells you whom each now kneels to and where they are, +6 with each; or "Let it lie. There are other halls".
+
+**Doubts.**
+- **The picture showed the king still "at Halvern Keep"**, which the Red Banner had just taken. People do not leave a seat that has fallen. That is option B's ground, and I left it.
+- The hero stood idle in these worlds. A player who fights for their banner would change the table; by how much I do not know.
+- A second, older path for breaking a banner (in the season-by-season war code) does not set the new card. I believe it is unused while armies march on the map, but I did not prove it.
+
 ## Cycle 167, 31 December 2026: what ended the oaths: the banner itself was destroyed
 
 No new word from the owner. All automatic runs for the last version were green.

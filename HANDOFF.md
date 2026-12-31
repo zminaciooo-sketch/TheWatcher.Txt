@@ -767,3 +767,8 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `camp.js` `capture`: when the hero's banner loses its last land, `p.stand=0`, `p.brokeFac={n,by,at,stand}`, and a chronicle note. Known and NOT changed: banners are destroyed within 100 days in about one life in three.
 - `flags.bannerPaid`: the quartermaster's levy answer is once a life. `inviteLine` has a road variant.
 
+### Cycle 168 (No banner card; war pace measured)
+
+- `cast.js` (end): `brokenLeft()`, `brokenDue()`, `GEN.broken` (reads `p.brokeFac`, sets `.seen`).
+- Measured, unchanged, awaiting the owner: across nine idle worlds, banners alive average 3.9 / 2.7 / 2.1 after years 1 / 2 / 3. Options A, B, C are in the Journal, cycle 168.
+
