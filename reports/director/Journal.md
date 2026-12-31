@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 176, 31 December 2026: the skill tree, opened as a new player would
+
+No new word from the owner. All automatic runs for the last version were green. Why this: all three played heroes ended with 3 to 9 unspent points.
+
+**What the first screen shows** (tapped from the chip "5 skill points to spend", read from the screen):
+1. "5 points to spend · 0/104 steps taken."
+2. Two tabs: Elements, Ways of life.
+3. "Ultimates held: 0 of 4 while the Calamity walks."
+4. A paragraph on how the diagram works, and the top third of the diagram. The rest is below the screen.
+
+**Can a new player tell?**
+
+| Question | Answer | From the screen |
+|---|---|---|
+| What a point buys | Yes, after one tap | "Fire affinity · lasting gift · Strength +6 · Learn · 1 point" |
+| What a first choice does, with a number | Gifts yes. **Battle skills no** | "Ember Bolt · A dart of fire." No figure |
+| What cannot be undone | Yes | "Choose one. The other is closed to you unless you start over." |
+| Where the five ways are | Yes | The "Ways of life" tab: Command, Trade, Shadow, Crown, Fellowship. "Sharp eye: everything you buy costs 6% less" |
+| Your rule of four ultimates | Yes, on both tabs | "you may hold only four heights in all, elements and ways together" |
+
+Three taps from the chip to a spent point: chip, a step, Learn. The tree is in better shape than I feared. The reason heroes did not spend is, I think, that nothing on the first screen says where to begin: 104 steps and no first one.
+
+**Two faults fixed, wording only. No balance touched.**
+- A hero who has spent nothing now reads first: "**Your first point:** tap the first small step on any spoke. Each costs 1 point and is a lasting gift, with its figure shown before you spend." It goes away after the first step. Pictured.
+- Battle skills now show their figures before buying: "Ember Bolt · A dart of fire. Power 20; about 12 seconds between uses."
+
+**The rest, not changed.**
+- Most of the diagram is below the first screen on a phone; "Zoom in" is the first button.
+- "Power 20" is not explained anywhere (20 of what?). It lets two skills be compared, no more.
+- Your rule that an even spread reaches every mid-tier skill and no ultimate is a balance rule; the screen does not say it and I do not think it should.
+- "Starting over" (the draught of forgetting) is well explained but sits on the first page of a hero who has nothing to forget.
+- The played drivers never tap the diagram, so "heroes do not spend points" is a fact about my drivers as much as about players.
+
 ## Cycle 175, 31 December 2026: where a fallen banner would go (a report); two small repairs
 
 No new word from the owner. All automatic runs for the last version were green.

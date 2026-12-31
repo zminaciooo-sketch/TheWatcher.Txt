@@ -800,3 +800,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `life.js`: village page work line while gold < 200. `tidings.js`: `res` wrapped so a bad note followed at once by a result card is not counted unread.
 - Journal cycle 175 holds a proposal table (refuges for fallen banners), not built.
 
+### Cycle 176
+
+- `skills.js` `SH.tree`: `first1` line shown while `t.got` is empty; battle skill options show `Power p; about cd*4 seconds between uses`.
+
