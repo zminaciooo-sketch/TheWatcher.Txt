@@ -32,6 +32,37 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 160, 31 December 2026: a confirmation before breaking your own oath; the remaining scenes measured
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**Confirmation.** Attacking a party of your own banner, or raiding one of its villages, now asks first: "They are your own banner: this ends your oath, your standing (9) and the land you hold of them. It cannot be taken back." Saying no leaves everything as it was. Laying siege needs nothing: the siege button is only offered at gates shut against you, which your own banner's never are (I was wrong last cycle to list it as open).
+
+**The remaining scenes, measured** (characters of text; staged, one world):
+
+| Scene | Length | Answers |
+|---|---|---|
+| The company asks what this is for | 479 | 3 |
+| The sergeant arrives | 410 | 2 |
+| Warden's second visit (three forms) | 395 | 3 |
+| The oath recalled (three forms) | 314 to 393 | 2 |
+| Carter's second visit (three forms) | 313 to 381 | 2 or 3 |
+| Sergeant: mood, roll, pay | 289 to 338 | 2 or 3 |
+| The chancellor writes | 335 | 2 |
+| The warden's book | 332 | 3 |
+| Carter and warden, first visits | 254, 267 | 1 to 3 |
+| Fireside talks (four sampled) | 198 to 256 | 3 |
+
+- Only one is over 450, by 29: the company's question, which is three companions speaking in their own words. Left alone.
+- The real fault was an answer, not a text: the chancellor's "Lend the Crown 500 gold" ran to 214 characters. Now: "Lend the Crown 500 gold (owed 650 in two seasons; repaid one time in two)". How to make repayment certain moved into the letter's text.
+- **Not staged:** three court matters (the harbour clerk, the border, the accused); they need people and land I did not set up. So this doubt is mostly closed, not wholly.
+
+**Seen.** The confirmation by the play test only, with the answer forced both ways; a headless browser cannot show a system dialog in a picture. The lengths by staging. No picture this cycle.
+
+**Doubts.**
+- The confirmation is the browser's own dialog, plain and unstyled, like the one for renouncing. On a phone it works but looks foreign to the game.
+- Two cycles of fixes rest on a cause I never reproduced (what ended two simulated oaths).
+
 ## Cycle 159, 31 December 2026: acts against your own banner say what they cost; two loose flags given consequences
 
 No new word from the owner. All automatic runs for the last version were green.
