@@ -32,6 +32,18 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 236, 31 December 2026: tapping places when the map is far out
+
+No new word from the owner; nothing new from ChatGPT. All automatic runs for the last commit passed.
+
+ChatGPT had reported that far out, a tap on a market town took the castle beside it. I measured and tapped. The icons are 10 pixels wide and 14 to 27 apart, and the tap already went to the nearer one. The fault was mine, from cycle 228: I made a tap on a written name go to that place, and far out a neighbour's name lies right across the icon. Tapping the centre of every castle and market town, the old code went to the wrong place 4 times in 15 sideways and 2 in 15 upright. Now a tap squarely on an icon wins over a neighbour's name: none wrong either way.
+
+While there: far out, place names were written on top of one another. A name that cannot find clear room is now left out at that distance. I looked both ways up: names are readable; the large banner names still cross the places, which I left.
+
+**Checks.** Structure in order; full play test passed last. The new check fails on the old code (three wrong) and passes on the new.
+
+**Doubts.** Which name is left out depends on the order places are listed, not on importance; a castle's name could be the one dropped.
+
 ## Cycle 235, 31 December 2026: the skill wheel's small pictures
 
 No new word from the owner; nothing new from ChatGPT. All automatic runs for the last commit passed.

@@ -100,7 +100,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, no decision needed**
 - One automatic run (Dot's commit cfc8a48, no script change in it) failed the day-at-home check: after the training result, Continue left no scene. Not reproduced in 60 fresh lives stepped alone, nor in six other runs. Unexplained. (233)
-- DT5-04: at the far-out zoom a market town's icon and its castle's overlap, and a tap takes the castle. (233)
 - DT9-02: in a crowded fight the heroes' names, bars, skill names and damage numbers stack over the melee. (233)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
@@ -1309,4 +1308,11 @@ Merged Dot's 2abb4c8 (sound-mix recording, report only).
 ### Cycle 235: tree icons (DT3-04)
 
 No new commits from Dot. Measured on the Skills wheel: in the whole-wheel view the pictures are 10 / 15 / 19 px on a wide phone and 8 / 12 / 15 px upright (boon, skill, ultimate); zoomed in they are 24 / 34 / 44 px either way. Dot is right that no repainting fixes the whole view: it is a map, and the zoomed view is where pictures are read. Locked steps were at 42% opacity, which made the zoomed pictures murky; now 60% (`skills.js` `treeSvg`). Looked at whole and zoomed, both ways up. Smoke check `ti`. The wide-phone layout (wheel cut off below the fold) is on the owner's list, not changed. Cache `ww-247`.
+
+### Cycle 236: far-out map taps (DT5-04)
+
+No new commits from Dot. Measured at the far-out zoom: a market town sits 23 to 27 px from its nearest neighbour on a wide phone and 14 to 18 px upright, with 10 px icons. The tap already went to the nearer centre; the fault was the rule of cycle 228 that a tap on a written name goes to that place: far out, a neighbour's name lies across the icon. Real taps on the centre of every castle and market town: old code 4 wrong of 15 sideways, 2 of 15 upright; new code none either way.
+- `mapview.js` `mvTap`: the name rule gives way when the finger is squarely on another place's icon.
+- `mapview.js` `mvLabel`: far out (zoom under 1.6), a place name that still lies over another after three tries is not drawn. Banner names (larger) are untouched and still cross places.
+- Smoke check `mi` (old code: three wrong; new: none). Cache `ww-248`.
 

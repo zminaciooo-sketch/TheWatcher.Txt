@@ -64,7 +64,7 @@ function mvToken(c,p,x,y,s,col,me){const k=p?p.k:'me',im=artImg('icon/party_'+(m
  c.restore()}
 /* labels step down out of each other's way, so a party standing on a town does not hide its name */
 function mvLabel(c,t,x,y,col,sz){sz=Math.round((sz||12)*(TSCALE[META.set.ts]??1));c.font=`600 ${sz}px Alegreya,Georgia,serif`;c.textAlign='center';
- if(sz<17){const w=c.measureText(t).width/2+3,h=sz*.55,L=MV.lab||(MV.lab=[]);for(let n=0;n<3&&L.some(r=>Math.abs(r[0]-x)<r[2]+w&&Math.abs(r[1]-y)<r[3]+h);n++)y+=sz+1;L.push([x,y,w,h])}
+ if(sz<17){const w=c.measureText(t).width/2+3,h=sz*.55,L=MV.lab||(MV.lab=[]);for(let n=0;n<3&&L.some(r=>Math.abs(r[0]-x)<r[2]+w&&Math.abs(r[1]-y)<r[3]+h);n++)y+=sz+1;/* DT5-04: far out, a name that still lies over another after three tries is left out; it was unreadable and hid the icon beneath */if(MV.cam.z<1.6&&sz<14&&L.some(r=>Math.abs(r[0]-x)<r[2]+w&&Math.abs(r[1]-y)<r[3]+h))return;L.push([x,y,w,h])}
  c.lineWidth=3;c.strokeStyle='rgba(20,14,8,.88)';c.strokeText(t,x,y);c.fillStyle=col||'#f1e6cc';c.fillText(t,x,y)}
 function mvDraw(){const c=MV.ctx;if(!c||!S||!S.camp)return;MV.lab=[];if(!MV.base||MV.seed!==S.seed)mvBase();mvOwn();const cp=S.camp,pp=cp.pp,z=MV.cam.z,W=MV.W,H=MV.H,m=me();
  MV.cam.x=clamp(MV.cam.x,0,MW);MV.cam.y=clamp(MV.cam.y,0,MH);c.setTransform(MV.dpr,0,0,MV.dpr,0,0);c.fillStyle='#22343a';c.fillRect(0,0,W,H);
@@ -124,7 +124,7 @@ function mvInput(){const w=$('mapwrap');if(!w||w._mv)return;w._mv=1;const P=new 
 /* the place whose written name lies under a screen point, if any (same rule for which names are shown as in the drawing) */
 function mvLabelAt(px,py){const cp=S.camp,z=MV.cam.z,is=clamp(z*2.7,10,19);for(const s of campSites()){const big=s.kind!=='village'||!!s.mkt;if(!(big||z>3.2||cp.pp.dest?.id===s.id))continue;const[x,y]=mvS(s.x,s.y),ly=y+is*.6+11,w=String(s.n).length*(big?6.6:5.9)/2+4;if(Math.abs(px-x)<=w&&py>=ly-12&&py<=ly+5)return s}return null}
 function mvTap(px,py){if(!S||!S.camp||mvBlocked())return;const cp=S.camp,m=me(),[x,y]=mvM(px,py),z=MV.cam.z,near=(o,r)=>Math.hypot(o.x-x,o.y-y)*z<r;
- const onName=mvLabelAt(px,py);let p=parties().filter(p=>!p.in&&canSee(p)&&near(p,20)).sort((a,b)=>Math.hypot(a.x-x,a.y-y)-Math.hypot(b.x-x,b.y-y))[0],s=campSites().filter(s=>near(s,22)).sort((a,b)=>Math.hypot(a.x-x,a.y-y)-Math.hypot(b.x-x,b.y-y))[0];/* DT2-07: a tap on a place's written name means that place, unless the finger is squarely on a company */if(onName&&!(p&&near(p,9))){s=onName;p=null}
+ const onName=mvLabelAt(px,py);let p=parties().filter(p=>!p.in&&canSee(p)&&near(p,20)).sort((a,b)=>Math.hypot(a.x-x,a.y-y)-Math.hypot(b.x-x,b.y-y))[0],s=campSites().filter(s=>near(s,22)).sort((a,b)=>Math.hypot(a.x-x,a.y-y)-Math.hypot(b.x-x,b.y-y))[0];/* DT2-07: a tap on a place's written name means that place, unless the finger is squarely on a company *//* DT5-04: nor when the finger is squarely on another place's icon, which a neighbour's name can lie across when far out */if(onName&&!(p&&near(p,9))&&!(s&&s!==onName&&near(s,Math.max(7,clamp(z*2.7,10,19)*.6)))){s=onName;p=null}
  if(!m){if(p&&p.lead)return A.open(p.lead);if(s){UI.sel=s.reg;return open({k:'region',i:s.reg})}const g=regAt(x,y);if(g>=0){UI.sel=g;open({k:'region',i:g})}return}
  if(S.p.jail>0)return UI.toast('You are a prisoner. Wait for your chance');
  const gi=S.p.gates.findIndex(g=>g.x!==undefined&&near(g,20)),was=cp.pp.in;MV.wait=false;MV.follow=true;
