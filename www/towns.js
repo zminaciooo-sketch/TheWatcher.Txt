@@ -41,12 +41,22 @@ function twnGoodCost(s){const t=townOf(s),T=S.p.tier-1,g=TWN_GOOD[t.trade];retur
 function twnGoodWhy(s){const t=townOf(s),p=S.p,m=me(),st=sst(s.id);if(st.twnG===S.tick)return'Once a season';if(t.trade==='smith')return!p.eq.w?'You carry no weapon':p.eq.w.tmp?'This one has been tempered already':'';if(t.trade==='herb')return!twnWounded()&&m.hp>=m.mhp?'Nobody is hurt':'';if(t.trade==='charm')return p.twnCharm?'You already carry one':'';return''}
 const twnHash=s=>{let h=2166136261;for(const ch of String(s))h=Math.imul(h^ch.charCodeAt(0),16777619);return h>>>0};
 /* what a town is. Sights and moods are dealt round the towns of a world so neighbours differ; the trade follows the land */
-function townOf(s){if(!s||s.kind!=='town')return null;const C0=townOf.c&&townOf.seed===S.seed?townOf.c:(townOf.seed=S.seed,townOf.c={});if(C0[s.id])return C0[s.id];
- const T=campSites().filter(x=>x.kind==='town'),i=T.indexOf(s),r=mulberry(S.seed^0x70c5),sh=L=>{const a=[...L];for(let k=a.length-1;k>0;k--){const j=Math.floor(r()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a},
-  sights=sh(Object.keys(TWN_SIGHT)),moods=sh(Object.keys(TWN_MOOD)),inland=sh(['smith','loom','charm','grain','herb','book']),g=S.regions[s.reg],h=twnHash(S.seed+s.id);
- const port=g.kind==='port',used=T.slice(0,i).filter(x=>S.regions[x.reg].kind!=='port').length;
+const isTown=s=>!!s&&(s.kind==='town'||!!s.mkt);
+/* cycle 222: trades are dealt for the whole island at once, so that no two towns share one and all seven goods are made somewhere.
+   Old towns first, as before (a name that says a trade; a port takes salt two times in three); a trade already taken passes to the next free one.
+   The market towns (site.mkt) take what is left. */
+function twnPlan(){if(twnPlan.c&&twnPlan.seed===S.seed)return twnPlan.c;const T=campSites().filter(x=>x.kind==='town'),M=campSites().filter(x=>x.mkt),r=mulberry(S.seed^0x70c5),sh=L=>{const a=[...L];for(let k=a.length-1;k>0;k--){const j=Math.floor(r()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a},
+  sights=sh(Object.keys(TWN_SIGHT)),moods=sh(Object.keys(TWN_MOOD)),inland=sh(['smith','loom','charm','grain','herb','book']),taken=new Set(),out={},free=()=>inland.find(k=>!taken.has(k))||['salt','smith'].find(k=>!taken.has(k))||inland[0];
+ for(const s of T){const k=twnByName(s.n);if(k&&!taken.has(k)){out[s.id]=k;taken.add(k)}}
+ T.forEach((s,i)=>{if(out[s.id])return;const g=S.regions[s.reg],h=twnHash(S.seed+s.id),port=g.kind==='port',used=T.slice(0,i).filter(x=>S.regions[x.reg].kind!=='port').length;let k=port&&h%3?'salt':inland[used%inland.length];if(taken.has(k))k=free();out[s.id]=k;taken.add(k)});
+ for(const s of M){const k=free();out[s.id]=k;taken.add(k)}
+ twnPlan.seed=S.seed;return twnPlan.c={trade:out,sights,moods,all:[...T,...M]}}
+const TWN_MKT_NAME={loom:"Tanner's Bridge",herb:'Leechwell',book:'Inkmere',charm:'Beadgate',grain:'Millbrook',smith:'Anvil Cross',salt:'Brinewell'};
+function twnNameMarkets(L){const P=twnPlan();for(const s of L)if(s.mkt&&P.trade[s.id])s.n=TWN_MKT_NAME[P.trade[s.id]]}
+function townOf(s){if(!isTown(s))return null;const C0=townOf.c&&townOf.seed===S.seed?townOf.c:(townOf.seed=S.seed,townOf.c={});if(C0[s.id])return C0[s.id];
+ const P=twnPlan(),i=P.all.indexOf(s),h=twnHash(S.seed+s.id),sights=P.sights,moods=P.moods;
  const nm=(k)=>TWN_FN[(h>>>k)%TWN_FN.length]+' '+TWN_LN[(h>>>(k+5))%TWN_LN.length];
- return C0[s.id]={host:nm(3),maker:nm(11)===nm(3)?TWN_FN[(h>>>2)%TWN_FN.length]+' Vane':nm(11),trade:twnByName(s.n)||(port&&h%3?'salt':inland[used%inland.length]),mood:moods[i%moods.length],sight:sights[i%sights.length],tav:'The '+TWN_TAV1[h%TWN_TAV1.length]+' '+TWN_TAV2[(h>>>8)%TWN_TAV2.length]}}
+ return C0[s.id]={host:nm(3),maker:nm(11)===nm(3)?TWN_FN[(h>>>2)%TWN_FN.length]+' Vane':nm(11),trade:P.trade[s.id],mood:moods[i%moods.length],sight:sights[i%sights.length],tav:'The '+TWN_TAV1[h%TWN_TAV1.length]+' '+TWN_TAV2[(h>>>8)%TWN_TAV2.length],small:!!s.mkt}}
 const twnHere=()=>{const cp=S&&S.camp,id=cp&&cp.pp&&cp.pp.in;return id?townOf(site(id)):null};
 /* the kind of thing an item is, for the purposes of a town's trade */
 const twnCat=it=>it.k==='eq'?it.slot:it.id==='tome'||it.k==='tome'||/tome/i.test(it.n||'')?'tome':/potion|draught|elixir/i.test(it.n||'')||it.id==='potion'?'potion':'';
@@ -187,7 +197,7 @@ const VIL_KIND={
 const vilKind=s=>{const n=s.n||'',k=/apple|orchard|cider/i.test(n)?'orchard':/wool|sheep|ewe|wether|down\b/i.test(n)?'sheep':/bee|honey|mead/i.test(n)?'bees':/brook|ford|water|river|mere|bridge/i.test(n)?'river':/ash|wood|oak|coal|cinder/i.test(n)?'charcoal':/stone|holy|saint|stead|cross/i.test(n)?'shrine':/horse|colt|mare|stall/i.test(n)?'horses':/hop|ale|brew/i.test(n)?'hops':null;return k||Object.keys(VIL_KIND)[twnHash(s.id+'|'+n+'|'+S.seed)%8]};
 const vilCost=k=>Math.round(({mor:10,food:7,wound:14,hide:0,heal:8,speed:12})[VIL_KIND[k][4]]*GM[S.p.tier-1]);
 function vilWhy(s){const k=vilKind(s),e=VIL_KIND[k][4],st=sst(s.id),p=S.p,m=me();if(st.raid>0)return'Nobody will sell to you here';if(!twnWeek(st,'vilD'))return'Once a week';if(m.gold<vilCost(k))return'You cannot pay';if(e==='wound'&&!twnWounded())return'Nobody is wounded';if(e==='heal'&&m.hp>=m.mhp)return'You are not hurt';return''}
-siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village'||!r||typeof r[1]!=='string')return r;const k=vilKind(s),d=VIL_KIND[k],st=sst(s.id),why=vilWhy(s),c=vilCost(k);
+siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village'||(s.mkt&&sst(s.id).raid<=0)||!r||typeof r[1]!=='string')return r;const k=vilKind(s),d=VIL_KIND[k],st=sst(s.id),why=vilWhy(s),c=vilCost(k);
  if(!sh.t&&st.raid<=0&&r[0]===s.n)twnPaint(r,'village-'+k);
  r[1]=r[1].replace('Chickens, a well, and people who stop talking when armed strangers ride in.',d[1]);
  const card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[2]}<small>${c?c+' ':''}${c?d[3]:d[3]}${why?'. '+why:''}</small>`,'vil','go','choice',why?'disabled':'')}`,i=r[1].indexOf('<h3>Supplies');r[1]=i>=0?r[1].slice(0,i)+card+r[1].slice(i):r[1]+card;return r});

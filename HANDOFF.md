@@ -1087,3 +1087,13 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `www/cast.js`: DT1-08 bridging sentences ("Not thyme" via the princess; "The third barn" via Corvin). Cache `ww-232`.
 - Not reached: DT3-05 deployment labels; tap sweep of market / company / field battle.
 
+### Cycle 222: seven towns (D-40, D-42)
+
+- BUILT per `reports/director/Towns on paper.md`. `www/camp.js` `campSites`: village `v<i>a` of each `keep` region gets `mkt:true` (still `kind:'village'`: no garrison, no siege, follows its castle). `www/towns.js`: `isTown(s)`, `twnPlan()` deals trades island-wide (no repeats; market towns take what is left), `TWN_MKT_NAME`, `twnNameMarkets`, `townOf` accepts market towns (`small:true`). `www/town.js`: market-town page (tavern, market, job board, recruits, inn, raid) and its sub-pages; when raided it is an ordinary raided village until it recovers. `www/mapview.js`: town icon and label. `www/opening.js`: the family's village is never a market town.
+- WHY `village` + flag and not `town` + flag: war code asks "is it a village" in six places and all want the answer yes; town-only things (caravans, tournaments, working the crowd, arena, temple, hall) stay with the four old towns.
+- Measured: 10 worlds: 7 towns, 7 different trades, 10 of 10 written orders can post (was 2 to 6). Nine worlds three years: 45 of 45 banners standing (44 before); no siege or capture names a market town.
+- FOR DOT (D-T4): no new picture or sound slots. Market towns reuse `scene/town-<trade>` and `scene/tavern-<mood>`. If the owner wants them to look different from the old town of the same trade, that would be new slots; not asked.
+- Tap sweep finished (market, company, battle plan and running controls, both orientations): nothing unreachable. DT3-05 looked at 800x360: squad labels readable; the hero's name overlaps one squad label; left.
+- NOT built: (6) tavern board small and once a visit. Not measured: a sixty-day trading life before and after; distances between towns.
+- Smoke check `mt`. Cache `ww-233`. Names 996.
+

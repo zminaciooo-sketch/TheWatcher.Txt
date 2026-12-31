@@ -13,7 +13,9 @@ function campSites(){if(CAMP.sites&&CAMP.seed===S.seed)return CAMP.sites;const r
  S.regions.forEach((R,i)=>{const n=R.kind==='town'||R.kind==='port'||R.kind==='keep'?2:1;for(let k=0;k<n;k++){const s=spot(i,R,13);if(s)L.push({id:'v'+i+'abc'[k],reg:i,kind:'village',n:vname(),x:s[0],y:s[1]})}});
  const order=S.regions.map((R,i)=>i).sort((a,b)=>(S.regions[b].kind==='ruin')-(S.regions[a].kind==='ruin')||a-b);
  for(const i of order){const s=spot(i,S.regions[i],12);if(s){L.push({id:'tower',reg:i,kind:'tower',n:'The Tower of Trials',x:s[0],y:s[1]});break}}
- CAMP.sites=L;CAMP.seed=S.seed;CAMP.by={};for(const s of L)CAMP.by[s.id]=s;CAMP.grid=null;CAMP.rc={};return L}
+ /* cycle 222 (D-40, D-42): one village beside each heartland castle is a market town: no walls, no garrison, the castle's in war; a trade, a tavern and a market in peace */
+ S.regions.forEach((R,i)=>{if(R.kind==='keep'){const v=L.find(x=>x.id==='v'+i+'a');if(v)v.mkt=true}});
+ CAMP.sites=L;CAMP.seed=S.seed;CAMP.by={};for(const s of L)CAMP.by[s.id]=s;CAMP.grid=null;CAMP.rc={};if(typeof twnNameMarkets==='function')twnNameMarkets(L);return L}
 const site=id=>(campSites(),CAMP.by[id]),mainOf=i=>site('m'+i),siteOwner=s=>S.regions[s.reg].o,siteFac=s=>F(siteOwner(s));
 function sst(id){const cp=S.camp,s=site(id);if(!cp.st[id]){const g=S.regions[s.reg];cp.st[id]={gar:s.kind==='village'?0:garAim(s),rec:s.kind==='village'?ri(2,5):0,raid:0,siege:null}}return cp.st[id]}
 const garAim=s=>{const g=S.regions[s.reg];return s.kind==='village'||s.kind==='tower'?0:Math.round((g.o?(s.kind==='town'?46:32):18)+(g.fort|0)*14+(g.w||50)/5)},

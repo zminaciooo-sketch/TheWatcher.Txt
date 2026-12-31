@@ -32,6 +32,40 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 222, 31 December 2026: seven towns built
+
+No new word from the owner. All automatic runs for the last version were green. Usage 24% on this model, 47% on all.
+
+**Built, as the paper said.** One village beside each of the three heartland castles is now a small market town. I opened them by taps at both phone orientations and looked at the pictures:
+
+> Inkmere, a market town under the walls of Halvern Keep, of the Crown of Halvern. It has no walls of its own: when Halvern Keep changes hands, so does this. Inkmere is known for its copyists.
+
+Each has its tavern with its own name and keeper ("The Gilded Heron"), a market selling what it makes, a job board, the maker's service and one sight. On the map it has a small town icon and its name. Trades are now dealt for the whole island at once so no two towns share one.
+
+**Measured.**
+
+| | Before | After |
+|---|---|---|
+| Towns in a world | 4 | 7 |
+| Kinds of goods made | 3 or 4 of 7 | 7 of 7, every world (10 worlds) |
+| Written orders that can appear | 2 to 6 of 10 | 10 of 10 |
+| Banners standing after three years, nine worlds | 44 of 45 | 45 of 45 |
+| Sieges or captures of a market town | n/a | none |
+
+**How it is made, in one line.** To the war it is still a village (no garrison, cannot be besieged, goes with its castle). To a visitor it is a town. That choice keeps the war code untouched, which is why the banner count did not move.
+
+**A mistake caught by looking.** The first picture of Inkmere, a town of copyists, showed fish drying on racks: the village picture was being painted over the town's. Mended; the second picture shows book stalls.
+
+**Owed items closed.** The tap test of the market, company page and battle screens found nothing unreachable. Deployment labels at 800 by 360 are readable; the hero's name overlaps one squad label and I left it.
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed as the last step, with a new check (seven towns, seven trades, every order fillable, the page and its rooms, no garrison, shut when raided).
+
+**Doubts.**
+- I have not played a trading life through the new towns. The numbers say the goods exist; they do not say the routes are worth riding.
+- A market town still lets the player recruit and raid like a village. Raiding a town with a tavern in it for "food and coin" may read oddly.
+- The smaller tavern board is not built, and there are now seven taverns.
+- The new towns share pictures with the old town of the same trade when both exist in the game's files; within one world no two towns share a trade, so a player sees each picture once.
+
 ## Cycle 221, 31 December 2026: the towns, measured and put on paper
 
 No new word from the owner; the question about drawn gate artwork is still open and nothing is changed there. All automatic runs for the last version were green.

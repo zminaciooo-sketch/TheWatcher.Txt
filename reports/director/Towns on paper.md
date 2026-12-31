@@ -1,6 +1,6 @@
 # More towns, on paper (cycle 221, 31 December 2026)
 
-Approved by the owner in D-40 ("more towns on paper first") and D-42 ("once you've tested the towns and are happy with that, you should expand on that without asking for permission"). This is the paper. Nothing here is built yet.
+Approved by the owner in D-40 ("more towns on paper first") and D-42 ("once you've tested the towns and are happy with that, you should expand on that without asking for permission"). This is the paper. **Built in cycle 222** as written, with one difference noted at the end.
 
 ## What was measured (twenty fresh worlds)
 
@@ -60,3 +60,12 @@ Approved by the owner in D-40 ("more towns on paper first") and D-42 ("once you'
 - Three more taverns with free board each could make the early game richer than intended. The owner has already approved making the board small and once a visit; that should be built in the same stretch.
 - Names that follow the trade mean the same spot on the map has a different name in different worlds. That is already true of villages.
 - The other worker has asked to be told when new picture slots appear (its task D-T4). This plan needs none. If the owner wants each new town to look different from the old one of the same trade, that is new artwork and a task for it.
+
+## As built (cycle 222)
+
+- Ten worlds: seven towns, seven different trades, ten of ten written orders able to post.
+- Nine worlds for three years: 45 of 45 banners standing; no army camped at or captured a market town.
+- A market town also keeps a village's recruits and can be raided; when raided it is a plain raided village until it recovers.
+- Difference from the paper: the old towns' trades were kept wherever they did not repeat, so in most old saves only Greywater changes.
+- Still owed from the test list: the sixty-day trading life before and after, and the distances.
+
