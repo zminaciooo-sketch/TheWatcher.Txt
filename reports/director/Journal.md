@@ -32,6 +32,39 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 169, 31 December 2026: days 40 to 80, played by taps
+
+No new word from the owner. All automatic runs for the last version were green.
+
+**The life.** A fresh hero, driven by taps on whatever was on top, to day 80. From day 40: trained four stats, swore to the Ashen Circle at day 55, worked a village's fields twice, climbed for a herb (83% shown, failed, hurt, karma +14), cleared a gate his foster mother sent word of, drank with strangers, threw dice twice, ran one errand, won one pit fight. Twelve pictures looked at.
+
+**What the forty days showed.**
+
+| | What happened | Kind |
+|---|---|---|
+| 1 | **Gold was 0 on most days.** 5, 40, 0, 50, 38, 2, 0, 35, 0, 40. The same as days 1 to 40. | nothing worth doing |
+| 2 | **Dice: "Up to 100 gold on the table."** It staked everything he had, twice (40, then 35), and lost both. Nothing said it takes all you carry, or the chance. | cost not stated: **fixed** |
+| 3 | **Payday with an empty purse, twice.** The map's bottom line said "You cannot make the wages. Men leave". The company went 5 to 4. It did not say how many, or what was owed. | cost not stated: **fixed** |
+| 4 | **The pit opponent was called "The."** The picture shows "The. Stand where the ring is bright". The fighter was "The Laughing Twin", cut to a first word. "Old Senn" would be "Old." | fault: **fixed** |
+| 5 | **"Ride to them" chased a lord who was moving.** Three days' ride to where the Archmage had been; she was gone. Twice. | cost not stated |
+| 6 | "Throw at the board" pays about 35 gold every visit, at no cost. It was the hero's main income. | too generous? |
+| 7 | "Renounce your oath: You will be a free sword again" was pressed by the driver, then he swore again: standing 1 to 0. The button does not say standing is lost (the confirmation does). | small |
+| 8 | "Gate cleared ... Gold +0". | small; may be the driver's scripted win |
+| 9 | The same "Time well spent" title on six different results. | repeated text |
+
+**What from cycles 154 to 168 was met.** One errand, a plain one: "Nari Seo needs someone to stand by a door in the Ashen Spire for five nights ... Gold +50 · Fame +4 · Standing 1 · Nari Seo +3". It read well. **Nothing else was met**: no errand with a choice, no sergeant, no grant, no levy, no shop, no warden. In forty days of ordinary play a new hero reaches none of it. Standing was 1 at day 80; the grant needs 8.
+
+**Fixed.**
+- Dice button, read from the screen and pictured: "You stake 35 gold, all you carry: double it or lose it. You win about 48 times in a hundred (Luck)".
+- Missed payday: "You cannot make the wages: 14 gold owed, 14 short. 1 of your 5 soldiers leaves, and the rest are counting what they are owed. (Morale -18.)"
+- Pit fighters keep their whole names.
+
+**What this says, beyond the three fixes.** Eighty days played, and the hero is poor the whole time, sworn at standing 1, and has met almost nothing I have built since cycle 150. The work of the last fifteen cycles sits behind a wall that a new player does not reach in the first two seasons. That is either right (a slow rise is the design) or the biggest fault in the game. It is your third question from cycle 165, how fast a life should rise, and this is the evidence for it.
+
+**Doubts.**
+- The driver is not a player. It gambles, renounces oaths and chases lords because buttons are there. A person would be less poor. But a person would also be less thorough, and would meet less.
+- The pit fix and the wages line were not looked at in a picture, only run in the play test.
+
 ## Cycle 168, 31 December 2026: the five banners do not last three years
 
 No new word from the owner. All automatic runs for the last version were green.

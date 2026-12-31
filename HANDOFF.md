@@ -772,3 +772,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 - `cast.js` (end): `brokenLeft()`, `brokenDue()`, `GEN.broken` (reads `p.brokeFac`, sets `.seen`).
 - Measured, unchanged, awaiting the owner: across nine idle worlds, banners alive average 3.9 / 2.7 / 2.1 after years 1 / 2 / 3. Options A, B, C are in the Journal, cycle 168.
 
+### Cycle 169 (three small fixes from play)
+
+- `town.js`: `bout` keeps a pit fighter's whole name; dice button states stake and chance. `troops.js` `coDay`: a missed payday says how many left and what was owed.
+
