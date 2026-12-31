@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 212, 31 December 2026: second scenes for Ysolde Vael and Nari Seo
+
+No new word from the owner. Both automatic runs for the last version were green.
+
+**Built.** Two more people have a second scene, each drawn only from the owner's entry for that person, and each used at once as a first answer in that person's own quest. Nine of the fifteen now have two scenes; twenty-four scenes in all.
+
+| Person | Scene | The checked answer, when it succeeds | Then, in their quest |
+|---|---|---|---|
+| Ysolde Vael | "The last night": she is awake over the map of Redwater Ford and asks "Do you sleep?" | "'Four hundred men,' she says. 'They held that ford for me. I count them, and I never get to the end.'" | A new first answer: "You count four hundred every night. Pay it for them, and stop counting". It ends as "Pay them" does: "The Crown and the Red Banner are less at odds." |
+| Nari Seo | "Not a report": in her satchel with the nine names is the report the Circle wrote about her village. "Go on," she says. "Ask." | "'They came two days late and they wrote a report... writing it down feels like having come.' She buckles the satchel. 'I will not write one.'" | A new first answer: "You said you would not write a report. Then read them, and I will stand there". It ends as "Stand beside her" does, with a closer bond. |
+
+**Read on screen before saving:** each scene with the roll forced to succeed and to fail, and each quest with its new answer pressed. One picture looked at (Ysolde Vael's success card: whole, nothing cut off). The failures read: "'Culverts,' says Ysolde Vael, and reads the tally standing up." and "'To remember the handwriting,' she says, and that is all she says."
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed after the last change, with both new scenes added to its second-scene check.
+
+**Doubts.**
+- Two small liberties with the entries, for the owner to confirm or strike with the earlier four: Nari Seo still carries the Circle's report; and her line "writing it down feels like having come" is my reading of why she joined.
+- The new quest answers lead to results the quests already had, so they change nothing about pace; but they are also the best answers, with no roll. A player who earned the scene simply gets the good ending. That may be too easy.
+- As cycle 211 showed, none of this is met in free play until a quest opens, and quests rarely open. I am adding rooms to a house whose door sticks. That door is the owner's to decide.
+
 ## Cycle 211, 31 December 2026: a free life to day 54, and what it shows about being heard
 
 No new word from the owner. No code changed. Both automatic runs for the last version were green.

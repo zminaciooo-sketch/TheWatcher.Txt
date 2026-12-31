@@ -935,3 +935,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - No code. With a real tap the ring is up within 50 ms; the Strike/Guard/Feint card is never visible (no fault). A free Choir life to day 54 met five errand scenes, earned two hearings by day 19, and no quest opened: at each season's turn the people were out with companies while the hero served in their hall.
 
+### Cycle 212
+
+- `www/cast.js`: `ERRAND_FIFTH` gains crown row 0 (Ysolde Vael, "The last night", flag `ysoldeCount`) and circle row 1 (Nari Seo, "Not a report", flag `nariReport`); each adds a first answer in that person's quest (`GEN.castq`, block "cycle 212"); `QUEST_READS` and `TELL_ANS` updated. Smoke check `s2` covers both. Cache `ww-223`.
+
