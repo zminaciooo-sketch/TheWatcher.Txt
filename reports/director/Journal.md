@@ -32,6 +32,34 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 198, 31 December 2026: a free life that followed the pointers, as far as it lived
+
+No new word from the owner. All automatic runs for the last version were green (the steadied check held). No code changed.
+
+**The life.** A fresh hero, nothing staged; the driver taught only to do what the screen now says. Sworn to the Crown on day 12. From the log:
+
+| Day | What happened |
+|---|---|
+| 17 | Tamsin Oake's errand, then **"Not thyme"**. Pressed the stat-checked answer. Success: "Then you know what he is dying of, and that this is the only thing that slows it. I have told him it is thyme." |
+| 22 | Garrick Hale's errand, then **"The other second"**. Pressed "Ask him, later, how he knows a Banner lieutenant's knee · Charm 54%". Failed: "'One hears things in a yard,' says Garrick Hale, who has never repeated a thing heard in a yard in his life." |
+| 27 | Ysolde Vael's errand, then **"Behind the ford"**. Pressed the checked answer. Success: "The mark is cut by hand, in a hurry, and not with the company's iron. Whoever did this was not sent." |
+| 27 | Back in the hall, the new line: **"You have something to tell: Rurik Drake · their company near Redwater Ford"**. Pressed. His page: "You have something to tell him. He does not know you well enough to hear it yet. Talk; ask about his past." and "Riding with 51 soldiers... [Ride to where they are now]". Pressed. |
+| 27 | **Here the chain broke, and it was my driver.** On the map its older rule ("go to a town or keep") chose a new goal and overwrote the ride. The hero walked back into Halvern Keep. |
+| 28 | A chance scene: Tamsin Oake, who by now felt 25 toward the hero, "has found a sealed archive under the Hollow Deep. 'The wards will admit two.'" Accepted. A fight with an Archive Warden. My driver cannot fight in the ring; it lost, and **the hero died, aged 15**. |
+
+**What this shows.**
+- Three services, three scenes, three stat-checked answers pressed in a free life (two succeeded). The scenes arrive reliably now.
+- The pointer chain works in play as far as it was followed: scene, then the hall naming who to tell and where he is, then his page saying what to do, then the ride offered. Four steps, all on screen, none staged.
+- No consequence was reached. Not because the game hid it this time, but because my driver dropped the ride and then died in a duel it cannot fight.
+- A small good thing I did not plan: Tamsin Oake, warmed by the errand scene, came to the hero with a venture of her own the next day. The people are starting to answer back.
+
+**One thing to notice, not a fault.** The hero is sworn to the Crown, and the person who "would want to hear" what Ysolde Vael's tally found is Rurik Drake, captain of the Red Banner, riding with 51 soldiers. Carrying a truth to the other side's captain is exactly the story I wanted. Whether a Crown hero can ride up to a Banner company and talk, when the two are at war, I have not tried.
+
+**Doubts.**
+- A life that ends on day 28 says little about days 28 to 60. This is the second cycle I have promised a life to day 60 and not delivered one.
+- The death is my driver's (it loses every ring fight by design). But a real new player, fifteen years old and 95 power, invited into an archive by a friend, may also lose to an Archive Warden; I do not know that fight's odds.
+- The driver now has rules stacked on rules, and two of them fought. Its failures are costing more cycles than the game's.
+
 ## Cycle 197, 31 December 2026: an automatic run failed (a check of mine); second scenes for Tamsin Oake and Thessaly Cheon
 
 No new word from the owner. Nothing changes pace.

@@ -879,3 +879,7 @@ Final combined verification through director cycle 142: 378 clips pass level aud
 
 - `cast.js`: `ERRAND_FOURTH` (second scenes: crown row 1 Tamsin `mossClerk`; circle row 0 Thessaly `thessalyFifth`), flag `'err'+k+row+'b'`; `errFlagOf(k,more)` is the one place a scene's flag name is built. `QUEST_READS`/`TELL_ANS` gained tamsin and thessaly.
 
+### Cycle 198
+
+- No code. A free Crown life met three errand scenes in three services and the hall's "something to tell" pointer; the scratch driver dropped the ride and died in a ring fight on day 28.
+
