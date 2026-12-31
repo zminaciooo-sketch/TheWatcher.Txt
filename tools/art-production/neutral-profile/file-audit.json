@@ -1,0 +1,827 @@
+{
+  "count": 147,
+  "novel": [
+    {
+      "file": "eyes/droopy.png",
+      "bbox": [
+        189,
+        214,
+        326,
+        234
+      ],
+      "bytes": 5578,
+      "sha256": "b2518faaf1463f4dfa2d2f56b8bc8e56e2d65c332f01d9bd9d791c01f72a0dd1",
+      "visible_pixels": 1078
+    },
+    {
+      "file": "eyes/droopy.tint.png",
+      "bbox": [
+        212,
+        221,
+        303,
+        228
+      ],
+      "bytes": 1630,
+      "sha256": "923eaa49ab57f6cb6ee34bc06918b7ce86bf3f0e9b31fedabd7c0830b6ff90a1",
+      "visible_pixels": 114
+    },
+    {
+      "file": "eyes/narrow.png",
+      "bbox": [
+        190,
+        215,
+        326,
+        231
+      ],
+      "bytes": 4968,
+      "sha256": "0ea37e3387ff584787dd71e9b734d5577f002f32af1823472c62b64ea1cb9945",
+      "visible_pixels": 868
+    },
+    {
+      "file": "eyes/narrow.tint.png",
+      "bbox": [
+        212,
+        221,
+        303,
+        227
+      ],
+      "bytes": 1591,
+      "sha256": "c4445f5741a10fb3b2b43b367b6f11765adf0441c5c1b1bcf098b4451254fbbf",
+      "visible_pixels": 99
+    },
+    {
+      "file": "eyes/round.png",
+      "bbox": [
+        190,
+        211,
+        325,
+        238
+      ],
+      "bytes": 7286,
+      "sha256": "ef4cb311ffd2ffc53d17e6b642e78cf7d86f360e08f36ad331bb72c40898f9f8",
+      "visible_pixels": 1524
+    },
+    {
+      "file": "eyes/round.tint.png",
+      "bbox": [
+        211,
+        218,
+        304,
+        230
+      ],
+      "bytes": 2097,
+      "sha256": "5da965d9cd59dc8efa273211c60bab88ccf30c7686b979a934b88cd3c6fe7577",
+      "visible_pixels": 251
+    },
+    {
+      "file": "eyes/sharp.png",
+      "bbox": [
+        189,
+        213,
+        326,
+        234
+      ],
+      "bytes": 5987,
+      "sha256": "f3e91fd9d29d4b688f79007c5fc85fc107b2ff948233146c61703900fd22fde9",
+      "visible_pixels": 1135
+    },
+    {
+      "file": "eyes/sharp.tint.png",
+      "bbox": [
+        212,
+        220,
+        303,
+        228
+      ],
+      "bytes": 1753,
+      "sha256": "54d2bb7e9e57be4d336aaf3233f890a08270d2f45fca3c579b40a7025f5e8667",
+      "visible_pixels": 152
+    },
+    {
+      "file": "eyes/wide.png",
+      "bbox": [
+        189,
+        211,
+        326,
+        236
+      ],
+      "bytes": 6860,
+      "sha256": "19d6b3fe0e17080a4018b9e2c48947626b91956189581a5596b054f9e9d2057a",
+      "visible_pixels": 1394
+    },
+    {
+      "file": "eyes/wide.tint.png",
+      "bbox": [
+        211,
+        218,
+        304,
+        229
+      ],
+      "bytes": 2046,
+      "sha256": "c141c6c43166231eb6491d89bec1be7aef8ae3a85e0de117c8428fb7c458cc03",
+      "visible_pixels": 233
+    },
+    {
+      "file": "face/long.png",
+      "bbox": [
+        0,
+        73,
+        512,
+        512
+      ],
+      "bytes": 83810,
+      "sha256": "977ed7e391556a1a42b64d4ab4d186653803bc42b2c6aeb17e5ff80247b155bf",
+      "visible_pixels": 97418
+    },
+    {
+      "file": "face/oval.png",
+      "bbox": [
+        0,
+        77,
+        512,
+        512
+      ],
+      "bytes": 85408,
+      "sha256": "f52ccd531663248b7255b50cc89484bdb7987a15821c8f5857f86fc20d89e1a9",
+      "visible_pixels": 97370
+    },
+    {
+      "file": "face/round.png",
+      "bbox": [
+        0,
+        76,
+        512,
+        512
+      ],
+      "bytes": 83783,
+      "sha256": "3ca333d1ea9ee3bc1d96db83ff94fe032245d9698068b193dd17e020da6f6c08",
+      "visible_pixels": 97383
+    },
+    {
+      "file": "face/sharp.png",
+      "bbox": [
+        0,
+        77,
+        512,
+        512
+      ],
+      "bytes": 83715,
+      "sha256": "0bed18e95279759d1a825fc083d05d719bed8a2caf9dfefd7bc01b2f571dc79a",
+      "visible_pixels": 97350
+    },
+    {
+      "file": "face/square.png",
+      "bbox": [
+        0,
+        85,
+        512,
+        512
+      ],
+      "bytes": 84636,
+      "sha256": "1017da3c0695dc552f26cc228579f9f666e17b9d5804d06e5dd5b39f6ab5c271",
+      "visible_pixels": 97029
+    },
+    {
+      "file": "fit/armor.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 110459,
+      "sha256": "6a8655a88539abe349d85ada91d42270343e90e6b399a3b1764cc8e43f609581",
+      "visible_pixels": 39436
+    },
+    {
+      "file": "fit/armor.tint.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 45950,
+      "sha256": "e43390c52e0ac0bb7a42c5e22051656ad89b82305e8e5141c128a959f99ccd2f",
+      "visible_pixels": 16417
+    },
+    {
+      "file": "fit/cloak.png",
+      "bbox": [
+        0,
+        351,
+        512,
+        512
+      ],
+      "bytes": 60016,
+      "sha256": "a1c1a55fb3ea265b6253db8132ec987bcd4049135bca57e7893933e5a444855f",
+      "visible_pixels": 16561
+    },
+    {
+      "file": "fit/cloak.tint.png",
+      "bbox": [
+        0,
+        351,
+        512,
+        512
+      ],
+      "bytes": 102436,
+      "sha256": "ed40f963b41da9f17229652469b5b0a8ed6c5a9bdfb4f76d92b4ff9a91edbdb4",
+      "visible_pixels": 42607
+    },
+    {
+      "file": "fit/coat.png",
+      "bbox": [
+        0,
+        350,
+        512,
+        512
+      ],
+      "bytes": 69289,
+      "sha256": "76b24fc9998420011ed3effed3b896ffe82d1ab58c1e0d8c2c46e40e72a4e998",
+      "visible_pixels": 22299
+    },
+    {
+      "file": "fit/coat.tint.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 71409,
+      "sha256": "d5d8cda20109fcbfeb7405f17693dc8cf5e001b8ce41cdbc6719720058ef7e9e",
+      "visible_pixels": 33326
+    },
+    {
+      "file": "fit/gown.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 63411,
+      "sha256": "95d13fb849505a313cfa230b0b5b3b46d5964630ff4acd11560e251de0bab036",
+      "visible_pixels": 15301
+    },
+    {
+      "file": "fit/gown.tint.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 102343,
+      "sha256": "8b579426908cdf357905477343c62e3e048e68984a25b809037f184d4c33528c",
+      "visible_pixels": 41408
+    },
+    {
+      "file": "fit/rags.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 60431,
+      "sha256": "c2b10644415f5d7dc3dd4fa05666c2021e81698ced9c2deac8f56c79a34aaf9e",
+      "visible_pixels": 15971
+    },
+    {
+      "file": "fit/rags.tint.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 99875,
+      "sha256": "a0d45e7e45aca2bad6ac8b50f0caba8129a3f4885a30491adf6c84b274b1064f",
+      "visible_pixels": 40831
+    },
+    {
+      "file": "fit/robe.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 74628,
+      "sha256": "bd7685c1203bbe03f0eb6e464ebc2ea47878507d4919c99c63654c4908260ed8",
+      "visible_pixels": 19815
+    },
+    {
+      "file": "fit/robe.tint.png",
+      "bbox": [
+        0,
+        349,
+        512,
+        512
+      ],
+      "bytes": 90131,
+      "sha256": "78a1ddc2a9d8cba21ac68dcb1eb505f45f2cd6dc4f767190e1ac5f51d56c7590",
+      "visible_pixels": 36892
+    },
+    {
+      "file": "fit/tunic.png",
+      "bbox": [
+        0,
+        350,
+        512,
+        512
+      ],
+      "bytes": 55290,
+      "sha256": "98528e8e9baa5bd5b31cee6501ed9bac47454100a7b2a9d54038a9455b76ad83",
+      "visible_pixels": 15780
+    },
+    {
+      "file": "fit/tunic.tint.png",
+      "bbox": [
+        0,
+        352,
+        512,
+        512
+      ],
+      "bytes": 89592,
+      "sha256": "8f10fcc65aab6c57ee810397de119f5b423ed71efc80846b7913a43f40bb6f46",
+      "visible_pixels": 40545
+    }
+  ],
+  "reused": {
+    "acc/blindfold.png": {
+      "sha256": "031e9bb49b9f4bee6cd9935b8b1fc508663fb5314eda7ddebf1fcafeb4eaaaa6",
+      "source": "part/v2/m/acc/blindfold.png"
+    },
+    "acc/earring.png": {
+      "sha256": "a9ae1233faf5a33b00be5f66fd56001c2a9a68932136421bc85d0e3ebf4d9801",
+      "source": "part/v2/m/acc/earring.png"
+    },
+    "acc/eyepatch.png": {
+      "sha256": "52ec2d3f140559889dd75a8bb1561288a472b14bebf72a06b8be1e5943678f7c",
+      "source": "part/v2/m/acc/eyepatch.png"
+    },
+    "acc/glasses.png": {
+      "sha256": "3cb140e68a7fc2136aeab72801c1a90ea1a69a2e40eba80be33b890cd3897756",
+      "source": "part/v2/m/acc/glasses.png"
+    },
+    "acc/mask.png": {
+      "sha256": "edaa52b618322472d2041de5800fec442f29d4025f1475d631bd69b7c37845a8",
+      "source": "part/v2/m/acc/mask.png"
+    },
+    "acc/monocle.png": {
+      "sha256": "cff1b64a7c5315cf48be280552f3878bae83aa660992e6f999f5558e8f8878f0",
+      "source": "part/v2/m/acc/monocle.png"
+    },
+    "beard/full.png": {
+      "sha256": "040b35c5e6a4b75a1a664cc3bc569ed991f2e758800ac3164cc4e72ca8ad1cca",
+      "source": "part/v2/m/beard/full.png"
+    },
+    "beard/goatee.png": {
+      "sha256": "b2d426787ae659abeeca9775f3479b4766ad931d5b99c6e43e913d8c2a31ffdc",
+      "source": "part/v2/m/beard/goatee.png"
+    },
+    "beard/mustache.png": {
+      "sha256": "49734d0b5e54efe581fc547968263aa477cf733c672198ffccbb5edee638c50c",
+      "source": "part/v2/m/beard/mustache.png"
+    },
+    "beard/stubble.png": {
+      "sha256": "22cde03b82927b9ae5e6693c2d63bdd1599f4944289ceb0d221ee0171e03fb79",
+      "source": "part/v2/m/beard/stubble.png"
+    },
+    "brow/arched.png": {
+      "sha256": "1762555145f5daffc68e828c2a32bb1771572b92deb8376d2217f362d55f33de",
+      "source": "part/v2/f/brow/arched.png"
+    },
+    "brow/slashed.png": {
+      "sha256": "a1efcde9db452dd93afe677fcdec1a7b5260e1bdde8991fdfa247459716f8880",
+      "source": "part/v2/m/brow/slashed.png"
+    },
+    "brow/straight.png": {
+      "sha256": "e224e38ab10537b71a5492784ef704b9dd3b676bf01b5a3df1775dbd638c8031",
+      "source": "part/v2/f/brow/straight.png"
+    },
+    "brow/thick.png": {
+      "sha256": "eef111f0e861bbb0e12e2b3f5930f3303abc87e348e9abdf9de57da1ef6d7c09",
+      "source": "part/v2/m/brow/thick.png"
+    },
+    "brow/thin.png": {
+      "sha256": "351fbae80fbf0ab1c52223c47a89561c0e13e206f4a679c335357c61eb8cb604",
+      "source": "part/v2/f/brow/thin.png"
+    },
+    "ears/beast.png": {
+      "sha256": "3e555d6d6232b482f19528c111760c8b930cd97b4b5eca417b63a94cec5f4745",
+      "source": "part/v2/m/ears/beast.png"
+    },
+    "ears/elf.png": {
+      "sha256": "701c33995590e87dfdfa8ce705f3c7169fb9927e94c2c4ce9205ae54a9ce170b",
+      "source": "part/v2/m/ears/elf.png"
+    },
+    "fit/ashenmantle.png": {
+      "sha256": "5f2b0c442d627c65cf87f8c856f55fddea16ea6518a989028c7bf183119243dd",
+      "source": "part/v2/m/fit/ashenmantle.png"
+    },
+    "fit/battlerobe.png": {
+      "sha256": "42849c6425a3f060b2ff7857ce3c81743050dea4fcc4a80336fec8f6842d00f9",
+      "source": "part/v2/m/fit/battlerobe.png"
+    },
+    "fit/brigandine.png": {
+      "sha256": "a708c3e2c652dc13410ec19d9bb6eb1ba58c85db55562edc98ad55636a94b49e",
+      "source": "part/v2/m/fit/brigandine.png"
+    },
+    "fit/chainmail.png": {
+      "sha256": "90d90a1cdc25a232282e35e3e182edfa9e3203768d111ff4294246ed6644670f",
+      "source": "part/v2/m/fit/chainmail.png"
+    },
+    "fit/deeproad.png": {
+      "sha256": "3b18fedf196efcc5efaa3e09fb2be7a3104db18ebc635856a38b93de7a2399b8",
+      "source": "part/v2/m/fit/deeproad.png"
+    },
+    "fit/duelcoat.png": {
+      "sha256": "d7537599cd64730237b4052264c9004e53c1c4ea9d5067821a906155dca537c9",
+      "source": "part/v2/m/fit/duelcoat.png"
+    },
+    "fit/firstsilence.png": {
+      "sha256": "ad9283b57d17f4e1367a0ca2c41f8bdc75e1f631405d2dbd5433fda437bbcdb6",
+      "source": "part/v2/m/fit/firstsilence.png"
+    },
+    "fit/gambeson.png": {
+      "sha256": "03fc33368e7b57776b2e8a51d561604a05092373c9d855cc90f7c8579f88d74d",
+      "source": "part/v2/m/fit/gambeson.png"
+    },
+    "fit/hide.png": {
+      "sha256": "633ccd43e546726baddf9e0423e4f67b7258c3478ab82f581f47758c12aa013a",
+      "source": "part/v2/m/fit/hide.png"
+    },
+    "fit/hollowshroud.png": {
+      "sha256": "e181b18c4cb5fa311c70b3dde9e3f38ea1a9ac28a5cb640e50a22db4f9b7d723",
+      "source": "part/v2/m/fit/hollowshroud.png"
+    },
+    "fit/lamellar.png": {
+      "sha256": "5466cea42e60f54c998d3642ff0376078040f02face707d1488f681809c1e4b3",
+      "source": "part/v2/m/fit/lamellar.png"
+    },
+    "fit/leathers.png": {
+      "sha256": "957da1b72d03975eb0b3a664b95783f7fe024ef91ceeeeaa8cff63c9d4808be4",
+      "source": "part/v2/m/fit/leathers.png"
+    },
+    "fit/pilgrimcoat.png": {
+      "sha256": "4e4bdc054eb0568ba3cf63e31703e784a400b7705a6ac235ca86ba17a6db8e49",
+      "source": "part/v2/m/fit/pilgrimcoat.png"
+    },
+    "fit/plate.png": {
+      "sha256": "104663f39b910793dd019c840f1b3af35b6524ee7d4ef5f37ab05d5c6108a0a7",
+      "source": "part/v2/m/fit/plate.png"
+    },
+    "fit/scale.png": {
+      "sha256": "6c4823dc76175b7e3de6d4ae3e5aabe68b1d0e055911c4826aed14e6af014e34",
+      "source": "part/v2/m/fit/scale.png"
+    },
+    "fit/wardenplate.png": {
+      "sha256": "acb72aabd5396da0c096498243637d560c52b60cec1ac91864801d88093c895b",
+      "source": "part/v2/m/fit/wardenplate.png"
+    },
+    "fit/wrap.png": {
+      "sha256": "2049dee8c03a08ccf204d454ce093ea358a09747a38537597b8e3768b324d25c",
+      "source": "part/v2/m/fit/wrap.png"
+    },
+    "hb/bob.png": {
+      "sha256": "fbf4058f1a1b6a885c4168d9f25242d4cf306a1a259f7523ec9bc151d683aa26",
+      "source": "part/v2/m/hb/bob.png"
+    },
+    "hb/braid.png": {
+      "sha256": "ee1ec49cd2beab04c756779bca99c763b5845cd6fbd2ab48d4f401e39bdfd11b",
+      "source": "part/v2/f/hb/braid.png"
+    },
+    "hb/bun.png": {
+      "sha256": "179e2d6c930f9a4d8dae1a24bdfbe36531f117902a0e576572c3fb6e8b007995",
+      "source": "part/v2/m/hb/bun.png"
+    },
+    "hb/cascade.png": {
+      "sha256": "28c33866eae204a01dd5e765566f718542d5a9086a3816239bd475c75b017495",
+      "source": "part/v2/f/hb/cascade.png"
+    },
+    "hb/long.png": {
+      "sha256": "926d262c6bdeb29a82df73611c93c0abd3db89cf6819b350a937cabb0a012417",
+      "source": "part/v2/f/hb/long.png"
+    },
+    "hb/mane.png": {
+      "sha256": "0d3ddba0d6905213f63f9a8c2bcec90993cf4c0ea93ee55a7303df96345784c8",
+      "source": "part/v2/m/hb/mane.png"
+    },
+    "hb/ponytail.png": {
+      "sha256": "d7e44ed1f31fd82232d08157c9fe756665d071ade32186e999a242ab5922f9b3",
+      "source": "part/v2/m/hb/ponytail.png"
+    },
+    "hb/twin.png": {
+      "sha256": "364fe26d25fbbb466c12a002b65b8623b2f084ff377efe72e314b995ed7a3448",
+      "source": "part/v2/f/hb/twin.png"
+    },
+    "hb/wavy.png": {
+      "sha256": "c782c559c21c0ff649c5ca6ef6dea7e4afd8f9fe7b2867dc5a4ba9e38e7e69e1",
+      "source": "part/v2/f/hb/wavy.png"
+    },
+    "head/circlet.png": {
+      "sha256": "6607d08722f3d2f86b3a1879bf384ef59079b15d403b65a674e26028dd48cf26",
+      "source": "part/v2/m/head/circlet.png"
+    },
+    "head/crown.png": {
+      "sha256": "9cf3790dc6dadfd97dacc67ee33fc8e0fea071f97f51fb08c0031b0051a7ac76",
+      "source": "part/v2/m/head/crown.png"
+    },
+    "head/demonhorns.png": {
+      "sha256": "b4d598953d0501de4ba9c93da2e4a54595e8a0fda60c4e8e86596f3df5051a6e",
+      "source": "part/v2/m/head/demonhorns.png"
+    },
+    "head/hairpin.png": {
+      "sha256": "ed175aaaeb6f8b30789ebdebaf7b290efd168712187aded66d099f1ab4cba91e",
+      "source": "part/v2/m/head/hairpin.png"
+    },
+    "head/halo.png": {
+      "sha256": "2e136defa53a60294733fd86ae80b9fdd1238b5aa4e83b403416226386481827",
+      "source": "part/v2/m/head/halo.png"
+    },
+    "head/hat.png": {
+      "sha256": "a624a37520d6bd5957c8f8e1e224c9dd7d1d3b51fe58abfe18ec63b0feb213ec",
+      "source": "part/v2/m/head/hat.png"
+    },
+    "head/headband.png": {
+      "sha256": "da80ff928458897be7aee9a8c65f469a036cb3e44757881481198e9bac2b8a4f",
+      "source": "part/v2/m/head/headband.png"
+    },
+    "head/hood.png": {
+      "sha256": "dc3f9c650d78433362d57f36e2ada20177cb2f763e90fed94f3cb217e15c9957",
+      "source": "part/v2/m/head/hood.png"
+    },
+    "head/horns.png": {
+      "sha256": "fe743b4f8dfc52ab6f57e32a04ea37de5ab93b1f4b1dbf59427a9ec1f89da322",
+      "source": "part/v2/m/head/horns.png"
+    },
+    "hf/buzz.png": {
+      "sha256": "3cebced4ac718638c6fbbd7c7ae86ade685203295c7e6064aa1596180bd2a648",
+      "source": "part/v2/m/hf/buzz.png"
+    },
+    "hf/curtain.png": {
+      "sha256": "23060fa6f96171197763864f2164d35dc3afb325b703362c3272a21193525b96",
+      "source": "part/v2/f/hf/curtain.png"
+    },
+    "hf/fringe.png": {
+      "sha256": "762ffa8197872d8509a35e735b6b808973ef5b44bb3da910e093caa17f67f7cf",
+      "source": "part/v2/f/hf/fringe.png"
+    },
+    "hf/hime.png": {
+      "sha256": "d43fdbefed2c7ac1ed17dcf9a938a09b4d235dcc1967bb5591b5ab0155f2f374",
+      "source": "part/v2/f/hf/hime.png"
+    },
+    "hf/messy.png": {
+      "sha256": "49bdf3522f966d8a20a2b3630e6fac2214b297bd6e5fe0b54da1c9aca32ac98e",
+      "source": "part/v2/f/hf/messy.png"
+    },
+    "hf/short.png": {
+      "sha256": "3ff3886cf4e03a84cab83d721e10dbeafdeaed2db0b2ff2206801910b4439f2a",
+      "source": "part/v2/m/hf/short.png"
+    },
+    "hf/sidepart.png": {
+      "sha256": "6a7297dcd14e17c8f754c403b37a592d3034ff373a7a958f42e683fd74cca3ac",
+      "source": "part/v2/f/hf/sidepart.png"
+    },
+    "hf/slick.png": {
+      "sha256": "30bf2a674e847410c3a6e6dfa7ea2a9f4a38166f7a19afbaa6cec8e01dc5b8ec",
+      "source": "part/v2/m/hf/slick.png"
+    },
+    "hf/spiky.png": {
+      "sha256": "5b1e2a8c428e51187b216f1df772f0183b4aec7b187cd435d81b26830e003cca",
+      "source": "part/v2/m/hf/spiky.png"
+    },
+    "hf/swept.png": {
+      "sha256": "97b0c9f2637a02c257e622444be3065b5211ef8d282c2fda7fb9e46f30c1616e",
+      "source": "part/v2/m/hf/swept.png"
+    },
+    "lips/neutral.png": {
+      "sha256": "ff97c47a821f42d5efcc3b38f09a96b3f751d316badfc896e60f330a04947f64",
+      "source": "part/v2/f/lips/neutral.png"
+    },
+    "lips/neutral.tint.png": {
+      "sha256": "218746484208e3b81ecc10d2c573481b378f221f195b8589fa1d65c7f3fe0bf8",
+      "source": "part/v2/f/lips/neutral.tint.png"
+    },
+    "mark/blush.png": {
+      "sha256": "310ad4c79bf5f56f03a38a715c263ec49eec112e03847149072f78496b68b3a7",
+      "source": "part/v2/m/mark/blush.png"
+    },
+    "mark/cheekscar.png": {
+      "sha256": "e77cebcc2b95de7968fd9b196e4afba53f6a4b4f6f401a67a01c399ec98bec2f",
+      "source": "part/v2/m/mark/cheekscar.png"
+    },
+    "mark/freckles.png": {
+      "sha256": "86efa8741757bb24190ee724e50e7b535532c758902a6a7ce6efb83bcf5fa76a",
+      "source": "part/v2/m/mark/freckles.png"
+    },
+    "mark/mole.png": {
+      "sha256": "bdccc1388d5a4d606e50de98b6cc3d1bcac813692698ec90ca8768e9285567ce",
+      "source": "part/v2/m/mark/mole.png"
+    },
+    "mark/rune.png": {
+      "sha256": "865054e754ffaeb2fedda435ac87c41371beb9cd34aa419a1a12a50e10116597",
+      "source": "part/v2/m/mark/rune.png"
+    },
+    "mark/scar.png": {
+      "sha256": "0fcba0cb2a442256cb43f9de1b2a4b8dff4acecd949ab18b09ea11e1bc15ccd3",
+      "source": "part/v2/m/mark/scar.png"
+    },
+    "mark/tattoo.png": {
+      "sha256": "d47167052a2dc90d39e850ba232584bef652bb7c25537e41412986d655bbe2e0",
+      "source": "part/v2/m/mark/tattoo.png"
+    },
+    "mark/warpaint.png": {
+      "sha256": "25e40f2c8ea49f6431328ff593b200fe29e780f1f86f8175c1f50adcce83833d",
+      "source": "part/v2/m/mark/warpaint.png"
+    },
+    "nose/button.png": {
+      "sha256": "f7a601a7910c27ef154ffae9c23d802219dd84432bd3c26a6ab31d17b32a87ac",
+      "source": "part/v2/f/nose/button.png"
+    },
+    "nose/hook.png": {
+      "sha256": "796aa0566b9cc1e05c77ad8660a0924972b55e1b5c354eae3b63f633bd94d87b",
+      "source": "part/v2/m/nose/hook.png"
+    },
+    "nose/line.png": {
+      "sha256": "82040e16721fea0230f484ae327bfe9f071a497701a374ae4be2481f4d83ce67",
+      "source": "part/v2/f/nose/line.png"
+    },
+    "trk/amulet.png": {
+      "sha256": "cc8a9e1de652271bc7f5613b7890a188c77758f55cac04afd748532d98700c1f",
+      "source": "part/v2/m/trk/amulet.png"
+    },
+    "trk/beads.png": {
+      "sha256": "1fd23eea555a80f01516eb24ea53f4f0eaefb4e83d92cf6df147dac1c534498d",
+      "source": "part/v2/m/trk/beads.png"
+    },
+    "trk/bracer.png": {
+      "sha256": "471ebf74282853fb2e2af8f047bc70ee0e062588260b5ef156268d41690a86b4",
+      "source": "part/v2/m/trk/bracer.png"
+    },
+    "trk/brooch.png": {
+      "sha256": "9fd3128d80db3853578929e45ba1da098b05ba580caec5eb95a915a15f01bf44",
+      "source": "part/v2/m/trk/brooch.png"
+    },
+    "trk/calamityheart.png": {
+      "sha256": "47c5e97c1243ccc3e586e173bee8b128a089aab3c460ea90cc607aab2b3876c1",
+      "source": "part/v2/m/trk/calamityheart.png"
+    },
+    "trk/charm.png": {
+      "sha256": "64d058e85cf52196bc1ec06f74c05405e9fd6ce32141c9a0cd0f83cd9972277f",
+      "source": "part/v2/m/trk/charm.png"
+    },
+    "trk/circlet.png": {
+      "sha256": "084bce76526126d8bf5108a21bb3fb897b68c22bf00e1f8a928e3a34705e13d9",
+      "source": "part/v2/m/trk/circlet.png"
+    },
+    "trk/compass.png": {
+      "sha256": "b502b7c6f37cd076b72814420e4084b7d587db5079fec0de7490c2f279ab6222",
+      "source": "part/v2/m/trk/compass.png"
+    },
+    "trk/earring.png": {
+      "sha256": "9bdc9ae6d96feb7f6a80e67237efcc3c659fbf7d60df39312542d51a228bfc33",
+      "source": "part/v2/m/trk/earring.png"
+    },
+    "trk/emptythrone.png": {
+      "sha256": "56b28f2fba015974785f19c588db7b33aba531e69df19a3b45f99ad3142855f0",
+      "source": "part/v2/m/trk/emptythrone.png"
+    },
+    "trk/horn.png": {
+      "sha256": "2d805c3ec1d6fc4f0f194faeb1fd95fe6145ed98f0d808942ddfe42bb9ef442d",
+      "source": "part/v2/m/trk/horn.png"
+    },
+    "trk/kingsseal.png": {
+      "sha256": "c1026a59b600d65b7770c618a1c7f11350aa6b51f5d68c1e33f2062c6d761dff",
+      "source": "part/v2/m/trk/kingsseal.png"
+    },
+    "trk/lanternheart.png": {
+      "sha256": "14b24d2e162bfeff6d32f45f1601ceba5c37dfb13df1acf540c0320b2888dad1",
+      "source": "part/v2/m/trk/lanternheart.png"
+    },
+    "trk/laststair.png": {
+      "sha256": "caeaf59c68eab7ca49e856221a31452091c6d3deb4af49185366f9dce755a5e2",
+      "source": "part/v2/m/trk/laststair.png"
+    },
+    "trk/ring.png": {
+      "sha256": "2bfcd1072d2b190ff670a27f930a1418cbd182bd8055834fe57a8a726eda0469",
+      "source": "part/v2/m/trk/ring.png"
+    },
+    "trk/seal.png": {
+      "sha256": "3d2e68857d4b8ef3cae9c25e25ea422009c0edce1a80242e42edfb6da4368365",
+      "source": "part/v2/m/trk/seal.png"
+    },
+    "trk/signet.png": {
+      "sha256": "8e43ff8e6ceb1622eef9a4d7b62f7b6d89263243bc9e8d3c0b5b24b89c09ea39",
+      "source": "part/v2/m/trk/signet.png"
+    },
+    "trk/talisman.png": {
+      "sha256": "f4ba35611b76d64b7854dea44172bf24862a5a2595770c675c13e8f99e7fa184",
+      "source": "part/v2/m/trk/talisman.png"
+    },
+    "trk/wardeneye.png": {
+      "sha256": "fac551ec3de50937b251cd7510e615ff5b57a09fe9882a79a7e8ad29fadfdedd",
+      "source": "part/v2/m/trk/wardeneye.png"
+    },
+    "wpn/bow.png": {
+      "sha256": "ea085eb71c14d5d165f3c478a87bf0dcd26f8d8a9b7b0959793894456f5a6fa9",
+      "source": "part/v2/m/wpn/bow.png"
+    },
+    "wpn/crossbow.png": {
+      "sha256": "d919b239fecd6b001cd30c553edf3d77bbf90c99966d8f2d67a2e59f7bbb95ed",
+      "source": "part/v2/m/wpn/crossbow.png"
+    },
+    "wpn/daggers.png": {
+      "sha256": "14f505ef4d4acb358a28360bc3166285df105bdcf598ed8130a11bb5ba45149d",
+      "source": "part/v2/m/wpn/daggers.png"
+    },
+    "wpn/fan.png": {
+      "sha256": "cad11e875bb3bf72fed352557c3d75b1dc2b4e66c22d03b9b1f36190cb3c2c2d",
+      "source": "part/v2/m/wpn/fan.png"
+    },
+    "wpn/gatefang.png": {
+      "sha256": "f4ebf3b6c9b393dfdeef2b788ad24e8cb22146b99c6449a05646060d41455d2a",
+      "source": "part/v2/m/wpn/gatefang.png"
+    },
+    "wpn/glaive.png": {
+      "sha256": "c752e6290cdb4fc1d97628503785893db69f5f0b21e2a69be20ad8f1caf32aa0",
+      "source": "part/v2/m/wpn/glaive.png"
+    },
+    "wpn/greataxe.png": {
+      "sha256": "da46fc4acb956471d841973a623ed15995a1c74f97de5d4ae3584d4df3e82fda",
+      "source": "part/v2/m/wpn/greataxe.png"
+    },
+    "wpn/halberd.png": {
+      "sha256": "72ef4cbfa967bb65c9934f25f99ea5a050c94b118488b139a11acd037f42f791",
+      "source": "part/v2/m/wpn/halberd.png"
+    },
+    "wpn/hammer.png": {
+      "sha256": "bf5c9c6c31c7a3d3c44a9f286c7d0fb779726f47e8b987c0d63041e535154815",
+      "source": "part/v2/m/wpn/hammer.png"
+    },
+    "wpn/heartstring.png": {
+      "sha256": "e7aff1eb9a32cb6b8df865ad52216912fe45e89bd2779133da9c4b81a03a1404",
+      "source": "part/v2/m/wpn/heartstring.png"
+    },
+    "wpn/knives.png": {
+      "sha256": "089f12fc108d348e211726b754d312789e89f9fca65d9d1868484e976d152dd6",
+      "source": "part/v2/m/wpn/knives.png"
+    },
+    "wpn/longsword.png": {
+      "sha256": "b3a8b6ffe418681305a91e7ac0558ee8c3168abc76ea8919ae68e96503fc8814",
+      "source": "part/v2/m/wpn/longsword.png"
+    },
+    "wpn/oathkeeper.png": {
+      "sha256": "3ce957904d42c2d854cca8ebce5bf69b8ff23741f48cf4781691797173256c0d",
+      "source": "part/v2/m/wpn/oathkeeper.png"
+    },
+    "wpn/prayerspear.png": {
+      "sha256": "a7c20f82ac8d75b999b1f5d2611fa16f9746ec399e36c7589b99b06769b5188c",
+      "source": "part/v2/m/wpn/prayerspear.png"
+    },
+    "wpn/rapier.png": {
+      "sha256": "86312471cf479c75198f25663c9141a500511e7469dcd06b9fd0ee10cf3a680c",
+      "source": "part/v2/m/wpn/rapier.png"
+    },
+    "wpn/saber.png": {
+      "sha256": "643d0790f13c31c88b9504cfdd440b55727b82a69a7e1e8a4d855f84135d3f7a",
+      "source": "part/v2/m/wpn/saber.png"
+    },
+    "wpn/skysplitter.png": {
+      "sha256": "ced9a5cb257c5a2e8f07608ce0386be1586a42e229ed9c3ca67e693b1896c5c8",
+      "source": "part/v2/m/wpn/skysplitter.png"
+    },
+    "wpn/spear.png": {
+      "sha256": "c9ad3819e69d6c7ad14ec7133750ec90adad92457411126c99fc544a3a690f8b",
+      "source": "part/v2/m/wpn/spear.png"
+    },
+    "wpn/staff.png": {
+      "sha256": "38ef37757f5ef6c231171386dd3fb623ccba5901f257452bfc13ca0b412d17dd",
+      "source": "part/v2/m/wpn/staff.png"
+    },
+    "wpn/stairbrand.png": {
+      "sha256": "39a6d4c5e0d3022480717318970eb712682aa48773694123f686917059322d04",
+      "source": "part/v2/m/wpn/stairbrand.png"
+    },
+    "wpn/wand.png": {
+      "sha256": "7b809be1dd565a5023db36857eb1c05c24587413aca8dde4dd7474acb60f9bff",
+      "source": "part/v2/m/wpn/wand.png"
+    },
+    "wpn/whip.png": {
+      "sha256": "06c37f5e7c9579c53951e4217b1728ae9704189cf73af942f037b1b76f228281",
+      "source": "part/v2/m/wpn/whip.png"
+    },
+    "wpn/windreaver.png": {
+      "sha256": "fe90c3700d9f3854643f901669c0ca12acba56566eec59acd301df0ea0db3adb",
+      "source": "part/v2/m/wpn/windreaver.png"
+    },
+    "wpn/worldsedge.png": {
+      "sha256": "b0fdf450c1b665763b51e1522bb165a7cc69883975b91a22286c7e9d3bca5f4e",
+      "source": "part/v2/m/wpn/worldsedge.png"
+    }
+  }
+}

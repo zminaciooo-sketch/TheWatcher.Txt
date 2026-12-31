@@ -486,6 +486,30 @@ Seeded geography stays in code. Prepared assets are separate from the renderer, 
 
 **12/12 map art files drawn.**
 
+## Neutral portrait profile (D-50)
+
+512 × 512 RGBA, matching every existing v2 m/f filename. Artwork files only; routing belongs to the director.
+
+| Layer | Drawn | Mapped |
+|---|---:|---:|
+| acc | 6 | 6 |
+| beard | 4 | 4 |
+| brow | 5 | 5 |
+| ears | 2 | 2 |
+| eyes | 10 | 10 |
+| face | 5 | 5 |
+| fit | 31 | 31 |
+| hb | 9 | 9 |
+| head | 9 | 9 |
+| hf | 10 | 10 |
+| lips | 2 | 2 |
+| mark | 8 | 8 |
+| nose | 3 | 3 |
+| trk | 19 | 19 |
+| wpn | 24 | 24 |
+
+**147/147 neutral profile files drawn.**
+
 ## In battle
 
 Existing 3D fallback remains optional. Illustrated combat (experimental) maps real troop IDs to reuseable animated weapon families and creature atlases in art/combat; see ART.md and the 2D brief. Exact character shape/gear mapping remains work in progress.

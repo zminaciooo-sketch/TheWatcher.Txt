@@ -32,6 +32,9 @@ for match in re.finditer(r'^\| `(scene/(?:village|castle)-[^ `]+\.jpg)` \|',slot
 for match in re.finditer(r'^\| `(tree/[^ `]+\.png)` \|',slots,re.M):
  f=match.group(1);add('11. Ways of life boons' if f.split('/')[1].split('.')[0] in ('command','trade','shadow','crown','fellow') else '10. Elemental boons',[f])
 for match in re.finditer(r'^\| `(map/[^ `]+\.(?:jpg|png))` \|',slots,re.M):add('13. World map artwork',[match.group(1)])
+# D-50 third profile: every existing canonical v2 m/f filename has a matching neutral layer.
+for f in manifest:
+ if f.startswith(('part/v2/m/','part/v2/f/')) and f.endswith('.png'):add('14. Neutral portrait profile (D-50)',['part/v2/n/'+f.split('/',3)[3]])
 groups=dict(sorted(groups.items(),key=lambda g:int(g[0].split('.')[0])))
 seen=set()
 md=['# Artwork production backlog','','Source of truth: latest HANDOFF.md, ART.md, reports/Portrait art brief.md, and generated reports/Art slots.md. Run this after rebuilding the manifest. Existing-file status is not a new artistic approval; review all new assets before checking them in.','','Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item/worn art by coverage and current handoff priorities. No duplicate generation, no renderer/gameplay changes without need.','','| Batch | Files present | Remaining |','|---|---:|---:|']
