@@ -32,6 +32,45 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 178, 31 December 2026: three battles played by taps (a report; nothing built)
+
+No new word from the owner. All automatic runs for the last version were green. No code changed this cycle.
+
+Three field battles on the phone-size screen, even sides, the default plan, no orders given after "Begin the battle".
+
+| Battle | Sides | Length | Result | Losses |
+|---|---|---|---|---|
+| Small | 19 against 18 | 54 seconds | Victory | 7 of 18 down; theirs 13 down, 5 fled |
+| Middle | 41 against 40 | 52 seconds | **Defeat** | 16 of 40 down; theirs 15 |
+| Large | 73 against 72 | 78 seconds | Victory | 38 of 72 down; theirs 52 down, 20 fled |
+
+**Every button, read from the screen.**
+- Plan phase: "Shield wall", "Advance in line", "All-out charge", "Let the captains lead"; groups "All", "Foot 50 (5 squads)", "Bows 14", "Horse 8", "Companions 1"; orders "Hold", "Advance", "Charge"; "Withdraw"; "Begin the battle".
+- During the fight, added: "Fall back"; "You fight: Recklessly / Steadily / Guardedly"; "Rally. Once. Steadies the line: +9 morale"; "Pause"; "Speed x1"; "Skip to the end"; "Retreat".
+
+**Your sentences, held against the screen.**
+
+| Your words | What the screen does | Gap |
+|---|---|---|
+| "position your troops in a strategy phase" | Yes. "Choose a plan, or pick a group and tap the field to place it." Each squad is labelled on the field ("Foot 2 · Advance") | On a phone the Horse and Companions buttons and the three orders are below the panel's first screen; "Begin the battle" is always visible, so a player can begin without ever seeing them |
+| "simplified rts buttons to say when and how they attack" | Yes: Hold, Advance, Charge, Fall back, by group | "When" is only by tapping at the moment. There is no "charge when they are close" |
+| "save their best troops" | Partly. Horse starts on "Hold" by default. Foot can be told to hold | I did not find a button named for a reserve on the first screen, though the code has one. Foot is one group of five squads in the list; choosing one squad means tapping it on the field |
+| "The cpu also implements strategy ... modes like aggressive, cautious, kite" | **Yes, and it tells you.** "Their captain is **bold**. They will come at you early and hard. A line that holds will break them." Also seen: "slippery" (bows shoot while the rest give ground) and "careful" (waits, keeps men back) | The advice names the answer, which is kind to a new player and may leave little to work out |
+| What beats what | "Swords beat spears, spears beat horse, horse beats bows and swords. Tap an enemy to see what beats it." | None |
+| "battles should be slightly longer" | 52 to 78 seconds with no orders given | Short for a battle of 73 a side. Your call whether this is "slightly longer" enough |
+| "slightly scaled down, so the battles have weight" | Not something three default battles can show | Untested this cycle |
+
+**Two things I did not expect.**
+- **My orders changed without me.** In the middle and large battles I began with Foot on "Advance" and Bows on "Advance"; eighteen seconds in, the buttons read "Foot · Charge", "Bows · Hold", "Horse · Charge". I gave no order. Something moves the groups to new orders during the fight. If that is intended (the line charging on contact), the screen does not say so; a player who set "Advance" on purpose would find it overruled. I have not traced the cause.
+- **The middle battle was lost** on even sides with the default plan, against a captain the screen called "careful" and advised: "Go forward in line, and keep your horse for the moment the lines meet." The default plan did go forward in line. I did not send the horse; a default player would not either.
+
+**What a player cannot do, from what I saw:** set an order to happen later; see how long a "Rally" or a stance lasts; tell from the end card why the battle was lost ("Yours down: 16 of 40" and no word on what broke).
+
+**Doubts.**
+- One battle of each size. A single defeat proves nothing about balance.
+- I asked the game afterwards what temper the enemy had and it gave a different word from the one on the screen in two of three battles. Either the temper is drawn again on each asking or my reading was wrong. To check next cycle.
+- I pressed nothing during the fights, so I have not felt the controls, only read them.
+
 ## Cycle 177, 31 December 2026: the ambition chip, opened as a new player would
 
 No new word from the owner. All automatic runs for the last version were green. Why this: "Choose an ambition" sat unopened for 80 days in the first played life.
