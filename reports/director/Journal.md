@@ -32,6 +32,38 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 215, 31 December 2026: the other worker's first findings, mended
+
+No new word from the owner. I did not start on wars this cycle; this came first.
+
+**The other worker read all my writing and reported ten findings within the hour** (its task D-T1, report only, as asked). They were good. Eight are mended, one part-mended, one open.
+
+| Finding | What was wrong | Now, read on screen |
+|---|---|---|
+| 1 | Rurik Drake said "And the marks were cut by hand, you say. Not sent." even when the hero never found that out | He says it only if the closer look succeeded. Otherwise: "Six. I will have their names from Oswin..." |
+| 2 | Ysolde Vael told the ford's secret "for the first time" twice | After the tally: "She told you a little of it over a tally once. This time she tells all of it." |
+| 3 | Corvin Ashdown "turns the ring on his finger", the ring he hides in his boot | "turns his cup round twice" |
+| 4 | A ring thrown in the ford rolled out of his boot later | That scene is skipped once the ring is drowned |
+| 5 | Lucan Moyong named "all thirty-one" trees after the row made thirty-two | "He tells you all thirty-two... 'Nobody has ever asked for all of them'" |
+| 6 | Kael Dokgo's first scene remembered an earlier field | "The first field you staked for him this week" |
+| 7 | "The king is dying" after the king's death | Corvin: "The king is dead, and never knew." with no "Show the king"; the physician's packet scene is skipped |
+| 9 | Nari Seo's earned answer sat beside a near-copy | The earned answer replaces "Stand beside her"; the same for Ysolde Vael's "Pay them" |
+| 10 | A question ending in a full stop; "reads it twice" too often | The question mark; one repeat varied. Part done |
+| 8 | Two later options assume knowledge an alternate answer did not give | Open. Needs a bridging sentence; not yet read on screen |
+
+**One of my mends was wrong the first time and the screen caught it.** Finding 2 still showed the old line: the text is filled with "she" only after my rule ran. Corrected, read again.
+
+**A side effect worth having.** A scene that no longer fits (a dead king, a drowned ring, a prince who is gone) used to block every later scene for that person. Now it is passed over.
+
+**The failed run on main.** The play test failed on the other worker's report-only commit, in my own check "an errand is told in full once...". Cause: the check serves many times in a row, the road between services can throw up a chance interruption, and the game then rightly refuses the next service. The check now clears such interruptions. Not a fault in the game. (Row for the failure table: cycle 215, main, 10a6f51, loose check, mended.)
+
+**Checks.** Structure in order; cast list without mistakes; the full play test passed after the last change, with a new check covering six of the mends.
+
+**Doubts.**
+- I answered ten findings in one sitting. Each mended line was read on screen once, in a staged state, not met in play.
+- Removing "Pay them" and "Stand beside her" when the earned answer exists takes a choice off the card. The earned answer leads to the same end with a closer bond, so nothing is lost but the plainer wording.
+- Wars that end in terms, the largest approved change, is still untouched.
+
 ## Cycle 214, 31 December 2026: the way out is on the ring; one errand a week
 
 **The owner wrote three more times.** "Yes I confirm them all and seeing as this is the last thing in terms of depth fi gameplay we're adding, for now. What should we use chat gpt for? Play testing, debugging, polishing?" Then: "Yes, write the task list for chat gpt in the handoff. I will also directly order it to obey these new things you're asking". Then: "Ok once they are done with these tasks, you are free to ask more of them". Recorded as D-43 (the six liberties stand), D-44 (the approved list is the last depth for now), D-45 (the task list for the other worker, now in the handoff) and D-46 (I may set it more when it is done).
