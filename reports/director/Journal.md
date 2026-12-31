@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 247, 31 December 2026: the Tower's warden has a body
+
+No new word from the owner. ChatGPT has pushed nothing for three cycles, so under the owner's "you are free to ask more of them" I set it a new task: an hour as a merchant.
+
+- The Tower's first-floor boss was a dark blob in the drawn battle, because only soldiers and people had battle pictures. It now borrows the picture it already has as a gate boss, with its walk and its attack. I looked both ways up: a horned creature over the hero's line, with its name and health bar.
+- When an errand you once failed comes round again, the card now names who has come back ("Bram has come back to you with the same matter, a year on…") where before it said only that the seasons had gone round.
+
+**Checks.** Structure in order; cast list without mistakes; full play test passed last. The first run failed one check because I had mistyped the new sentence into the check; that was my slip, not the game's.
+
+**Doubts.**
+- The warden's size on the field (about twice a hero) is by eye.
+- Other Tower floors use other bosses; each is drawn only if a gate picture exists under its name. I staged only the first.
+- The change is in ChatGPT's drawing file, marked, and I asked it to object if it wants it otherwise.
+
 ## Cycle 246, 31 December 2026: small things from my own list
 
 No new word from the owner; nothing new from ChatGPT. All automatic runs of the last commit passed.

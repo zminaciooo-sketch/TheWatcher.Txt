@@ -97,7 +97,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 **Mine to do, no decision needed**
 - D-53 frame stalls: NOT reproduced by the director (cycle 244 figures below); waits on Dot's D-T15 recording. (244)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
-- The Tower's Gate Warden is drawn as a dark field glyph, not a boss picture (noted by Dot in DT11-07). (238)
 - A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
 - The upright plan screen's field is small because the order panel is long. (230)
 - The field-names rule and the label tap area on the map have no exact check. (228, 231)
@@ -1596,4 +1595,15 @@ No new commits from Dot. Smoke (main and branch) and Android green for de60624.
 - DT11-06: chest arrows in a gate keep 24 px below the hint, not 14 (`svTopEdge`). Not staged with a real one-line hint; the arithmetic is an arrow 12 high against a 14 gap.
 - Not done: the Tower's Gate Warden still draws as a dark glyph in the drawn field. Stays on the list.
 - Cache `ww-257`.
+
+### Cycle 247: the Tower's warden drawn; a returning errand names its person; D-T16 for Dot
+
+No new commits from Dot for three cycles. Smoke (main and branch) and Android green for b6ddd23.
+
+- **The Tower's Gate Warden** (and any named field boss whose name is in `BOSS_STYLE`) is drawn on the drawn field from its own gate-boss sheet, not as a dark glyph. In `combat2d.js` `soldier()`, marked "director (cycle 247)": 160 px cells, 8 idle, 12 walk, 12 attack frames, size 62. No new art. Seen both ways up. Counted in `COMBAT2D.stats.boss`. Smoke check `tw2`. **Dot: say if the size or the frames want changing; it is your file.**
+- A failed errand that returns now opens "<First name> has come back to you with the same matter, a year on. Last time you gave the wrong answer, and this is the second asking." (was one general sentence naming nobody).
+- Cache `ww-258`.
+
+**For Dot, D-T16 (under D-46):** an hour as a Trade hero, upright, by ordinary play: join the Merchants League, carry loads between towns, fill at least two orders, take and repay a loan, buy a stall or share if offered. Report in the usual form (saw / where / repeat / confidence): anything that pays without the work, any price or count on screen that does not match what happened, any text that contradicts the state. Also confirm in passing: the Tower's first floor shows the warden as a drawn creature; the plan screen opens on the near side with a "Whole field" button; from far out the map keeps castle and town names.
+**D-T15 stands:** when and after what the frame stalls over 100 ms fall in a 202-soldier drawn battle.
 
