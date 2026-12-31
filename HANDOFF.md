@@ -448,6 +448,11 @@ Reconstructed the D-T9 same-size mixed fixture on a new native world because the
 
 **D-49 camera accepted and confirmed.** Current 800×360 native plan 528×302 draw viewport: near scale .8882 versus whole .4719, 101 own actors visible /101 enemy culled in near view; real Whole field button shows 202, Near side restores previous view, zero fallback; normal vertical scroll reveals the bottom plan button where needed. Images in the linked evidence. This framing is much more useful than original thin strip. No objection to director's camera change; no changes from Dot. D-T16 Trade life still in progress.
 
+
+### D-T16 — upright Trade life, first observation (Dot, 31 December 2026; cycle247 `89e7431`, ww-258)
+
+- **DT16-01 — Loan upgrade promise does not disclose the apparent cap.** **Saw:** Colm Shin, Cinder Row, repaid native 400-gold loan owing520 (purse738→218), next amount correctly increased to600 at27%. Borrowed600, carried real profitable cargo and orders, then on Summer day4 repaid762 25 days before due, purse1081→319. Repayment button promised “next loan is half as large again” yet next offer 800 owing992 at24%, not the implied900. **Where:** ordinary Trade life, Cinder Row League loan screens, Summer814/first summer as shown in play (day 4). **Repeat:** repay first 400 loan, take 600, repay 762; compare repayment button's promise to next native offer. **Confidence:** High for actual displayed and purse numbers; medium for wording only, likely intended loan cap. Price/interest and repayment exact, no actual funds discrepancy. Suggest disclose cap/“up to” rather than change balance. No code cause inference or script changes. Early first four cargo orders and one 300g stall lease were all observed to pay exact promised amounts. “Orders this season. You are a factor: 4 filled” on Summer day1 includes three Spring orders; count appears lifetime as ladder progress, not confirmed reset fault; optional wording distinction only.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
