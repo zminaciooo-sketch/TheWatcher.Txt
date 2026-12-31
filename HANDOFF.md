@@ -629,3 +629,9 @@ Final QA on the combined cycle 127 build: `node --check` and `node tools/code-ch
 - `towns.js`: `trLoanTerms(person)`, `trLoan(person)`, `trLoanLate()`, `A.twn('loan:take'|'loan:pay')`; `S.p.loan={owe,due,amt}`, `S.p.loanN`. Late loans cut `thJobs` pay by a fifth.
 - `battle.js`: the battle's `spec.sub` (enemy kind) is shown at the top of the planning panel.
 
+### Cycle 141 (battle slope measured; no game change)
+
+- Findings in the Journal: nobody breaks in a near-even battle (morale reached 27 with no squad routed); leaders falling move morale 20 to 30 in a step; the losing side ends 65-80% down; shield wall was worth +50 points in one matchup and nothing in another.
+- Scratch test `curve.js <sizes> <runs> <plans>` needs a fixed hero and a fixed enemy leader before it can steer a balance change (each run is a new world).
+- `tools/smoke.js`: the save-and-reload check prints what it read back when it fails.
+

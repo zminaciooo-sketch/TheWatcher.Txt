@@ -277,7 +277,7 @@ function check(ok,what){if(ok)note('ok: '+what);else{errors.push('FAILED: '+what
  /* closing the cards can itself start a fight (an ambush card's only answer), so go round until neither a battle nor a card is left */
  for(let round=0;round<4;round++){for(let i=0;i<60&&await page.evaluate(()=>BT.on);i++){await page.evaluate(()=>{const q=s=>document.querySelector(s);(q('[data-bt=close]')||q('[data-bt=begin]')||q('[data-bt=skip]'))?.click()});await page.waitForTimeout(150)}if(await page.evaluate(()=>BT.on))console.log('battle still open:',await page.evaluate(()=>JSON.stringify([BT.phase,BT.over,BT.pause,[...document.querySelectorAll('[data-bt]')].map(e=>e.dataset.bt+(e.disabled?'!':'')).join(',')])));await modals();if(!await page.evaluate(()=>BT.on))break}
  const before=await page.evaluate(()=>{if(BT.on)return null;MV.run=false;UI.sheets=[];saveGame();return{name:me()?.name||'',day:S.camp.d,slot:META.slot}});
- check(!!before,'the game can be saved');if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day})`);
+ check(!!before,'the game can be saved');if(before){await page.reload();await page.waitForTimeout(600);const has=await page.evaluate(i=>{const o=readSlot(i);return o?{day:o.camp?.d}:null},before.slot);check(has&&has.day===before.day,`the save survives a reload (day ${before.day}${has&&has.day===before.day?'':', read back '+JSON.stringify(has)})`);
   await act('load',before.slot);await page.waitForTimeout(400);check(await page.evaluate(()=>UI.view==='game'&&!!S),'the saved world opens again')}
 
  console.log('The opening');

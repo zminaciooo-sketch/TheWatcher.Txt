@@ -32,6 +32,46 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 141, 31 December 2026: why battles tip so hard (measured; nothing changed)
+
+Owner: "position your troops in a strategy phase and then use some simplified rts buttons ... This way the player has more control over the battle", "battles should be slightly longer", and D-21 "They should be slightly scaled down, so the battles have weight to them".
+
+**One automatic run failed** (main, commit 5213cd6; the branch run of the same commit passed): "the save survives a reload (day 43)", straight after the random-presses part. I could not find the cause from the log: it did not say what was read back. The check now prints it. Row added to the failure table.
+
+**This cycle I measured and did not change the battle.** The measurements did not support a safe change, and they showed my test itself is not yet good enough to steer one.
+
+**1. The slope.** My hero and 60 soldiers against a balanced captain with a growing army, ten battles each, no plan given:
+| Enemy soldiers | I won | Length | My losses | Their losses |
+|---|---|---|---|---|
+| 42 | 8 in 10 | 53 s | 56% | 62% |
+| 45 | 7 in 10 | 62 s | 63% | 64% |
+| 48 | 1 in 10 | 58 s | 69% | 45% |
+| 50 | 0 | 61 s | 74% | 46% |
+| 53 | 1 in 10 | 57 s | 70% | 43% |
+| 56 | 0 | 50 s | 68% | 31% |
+Three more soldiers in forty-five take it from seven wins in ten to one. That is steep.
+
+**2. The cause is not what I guessed.** I expected a rout feeding on itself. I logged one near-even battle every five seconds: **nobody on either side broke at all**, down to a morale of 27. The battle was decided by killing. Two sudden drops stand out: my side's morale fell from 85 to 57 in one step at 15 seconds, and theirs from 75 to 42 at 35 seconds. Each is a leader going down. The loser ends with 65 to 80% of its soldiers down. So: battles are fights to near-destruction in which the leaders decide more than the lines.
+
+**3. A plan can be worth a great deal, or nothing.** Same battle, 45 enemy soldiers led by Garrick Hale, ten each:
+| Plan | I won |
+|---|---|
+| No plan (the machine leads) | 0 |
+| Shield wall | 5 in 10 |
+| Advance in line | 1 in 10 |
+| All-out charge | 0 |
+| Let the captains lead | 0 |
+The shield wall was worth fifty points. In another world, against Veyra Namgung (a mage), no plan won a single battle at any size, wall included.
+
+**4. What this says about my test.** Each run makes a new world: a different hero strength (872 to 1,202) and a different enemy leader. The three tables above are from three worlds and cannot be laid side by side. Who leads the enemy moved the result more than a third of their soldiers did. Before changing how battles tip, the test needs one fixed hero and one fixed leader.
+
+**Proposals, not built.**
+- Soldiers who never break mean every defeat costs most of an army. Squads breaking earlier and being rallied (by the hero's presence, or the speech skill) would make a loss survivable and give the player something to do in the middle of a battle.
+- A leader's fall is worth 20 to 30 morale in one step. It should be a moment the player sees coming and can act on (pull the hero back, send the reserve), not a silent number.
+- The shield wall may simply be the best plan. Each plan should have a situation where it wins, said on its button, and that needs the fixed test first.
+
+**Doubts.** Ten battles a row is few; the 1-in-10 rows could be 0 or 3. I spent a cycle and changed nothing a player will see.
+
 ## Cycle 140, 31 December 2026: the roll of the dead; Grandmother's loan; the pictures owed (D-34, D-39)
 
 Owner: "add characters if need be, more story, more background" and "if the characters have their stories, the world is connected, it feels alive."
@@ -572,6 +612,7 @@ No game code changed this cycle; only the play test.
 | 80aa475 | main | a gate closed for someone | the test stopped at a gift choice mid-run | the test |
 | c2fb49a | branch | carrying gear loses money untrained | a year of plenty makes buying cheap | my check's premise |
 | 885de51 | branch | a prisoner can only be freed at the holder's seat | the check assumed the hero was elsewhere; in that world the hero stood at the seat | the check moves the hero elsewhere first and prints its figures |
+| 5213cd6 | main | the save survives a reload (day 43) | unknown: the log did not say what was read back; the branch run of the same commit passed | the check now prints what it read |
 
 **Also fixed.** The deep-gate check ("the Heart of the Gate") had the same stop-at-a-gift-choice fault as the second failure; it now answers the choice. One more helper in the gate checks (line 101, `run`) also stops at a choice; its callers read the phase on purpose in places, so I left it and note it here.
 
