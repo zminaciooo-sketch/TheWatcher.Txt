@@ -19,7 +19,8 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 | 11. Ways of life boons | 40/40 | 0 |
 | 12. Trade goods icons | 7/7 | 0 |
 | 13. World map artwork | 12/12 | 0 |
-| 14. Neutral portrait profile (D-50) | 147/147 | 0 |
+| 14. Neutral portrait profile (D-50, historical; withdrawn by D-56) | 147/147 | 0 |
+| 15. Haunted hall (D-57) | 1/1 | 0 |
 
 ## Exact registered filenames
 
@@ -783,6 +784,9 @@ Do portrait batches 1→4, with the Batch 1 gallery gate, followed by skill/item
 - [x] `part/v2/n/wpn/whip.png`
 - [x] `part/v2/n/wpn/windreaver.png`
 - [x] `part/v2/n/wpn/worldsedge.png`
+
+### 15. Haunted hall (D-57)
+- [x] `scene/haunted-hall.jpg` (1200×450; final native crop checked at three phone sizes)
 
 ## Deferred or unregistered work
 - Existing base title/scenes, map icons, troop cards and battle ground: already shipped per ART.md; distinct town/tavern scenes are assigned in batch 8, villages/castles in batch 9; new tree/goods/map batches are listed separately.
