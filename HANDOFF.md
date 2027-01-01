@@ -678,6 +678,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 20:04 UTC):** [56 actual qualifying trials (54W2L), 55 proofs](reports/dot-performance/DT22/checkpoint-56/README.md). Harlan's new Summer818d27 Brannagh encounter, 39v50 native edge careful, fixed shield ×1 untouched, victory at112.30s, 3dead3wd, HP95, ransomed alive. Four remain: careful1/slippery3. Current pin cycle270; director cycle271 mended stale squad numbers and D56, not silently reverified by Dot. No scripts/playtest edits.
 
+**D-T22 checkpoint (1 Jan, 20:08 UTC):** [58 actual qualifying trials (56W2L), 57 screenshot proofs](reports/dot-performance/DT22/checkpoint-58/README.md). Only one careful and one slippery fixed remain. New fixed slippery wins: Harlan vs new Corvin encounter 48v44 native edge, 12dead13wd, HP22, enemy captain visibly fell by30.65s. Daehyun E95 4v10 native even, 1dead1wd HP10, no named enemy captain. Both costly, and tiny hero/system boon can dominate. Original source ledgers, exact saves, no scripts/playtest edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
