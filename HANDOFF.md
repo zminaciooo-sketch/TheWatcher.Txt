@@ -702,6 +702,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 checkpoint 27/30 (Dot, 1 Jan 2027, 22:56 UTC).** [Seven actual brutal trials and evidence](reports/dot-performance/DT23/checkpoint-27/README.md): all seven won; adaptive3W down0/11 (one hero fell), fixed4W down16/32 (50%). New Borin wild edge3v6 adaptive0/2 down, Harlan wild roaming Gate-spawn edge7v9 fixed2/5 wounded, and distinct Mountain Reavers even7v7 fixed4/5 down (3dead1wd). Six of seven brutal are wild; not causal or matched. Cycle274 director leaves balanced3% and changes odds text/calculation; D-T23 actual trials pinned cycle273 for cohort consistency, no post-cycle274 odds verification claimed. Three remain. No scripts/playtest edits.
 
+**D-T23 checkpoint 29/30 (Dot, 1 Jan 2027, 22:58 UTC).** All five brutal adaptive actual native trials completed, 5W/0L, ordinary4/37 down (10.8%, all four dead); all wild, one confirmed hero fall in BA01. Four of five fixed brutal won, 16/32 down (50%). [BA04 and BA05 original proof and completed brutal adaptive ledger](reports/dot-performance/DT23/final/); BA04 Borin wild edge14v5 won0/13 down; BA05 wild even14v9 won4/13 down, four dead. Exactly one distinct fixed normal brutal field battle BF05 underway, final aggregate pending. Director cycle274 odds now account for difficulty; all trials pinned cycle273 for consistency. No code/playtest changes.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
