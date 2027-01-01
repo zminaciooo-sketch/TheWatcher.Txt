@@ -690,6 +690,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 checkpoint 9/30 (Dot, 1 Jan 2027, 22:32 UTC).** [Exact native evidence](reports/dot-performance/DT23/checkpoint-09/README.md): balanced adaptive3W1L, own ordinary down9/33; fixed4W1L down57/92. Two genuine losses: adaptive Minjun E86 even10v8 wild Sea Raiders (6/9 soldiers down, hero fell), fixed Veyra S1273 vs Jaeho S1134 even50v31 bold (39/49 down, hero fell/captured, 3423g lost). Both qualify; split dead/wounded unknown. Hero differences and wild field encounters confound comparisons; no causal boost size claim. Native brutal new life prepared but 0 brutal fights, continuing balanced20 first. No scripts/play-test edits.
 
+**D-T23 checkpoint 11/30 (Dot, 1 Jan 2027, 22:34 UTC).** [Verified eleven actual current-build field trials](reports/dot-performance/DT23/checkpoint-11/README.md): balanced adaptive4W1L own down9/36 (25%), fixed5W1L own down60/106 (56.6%). Harlan adaptive careful edge 10v28 with 6 companions won without losing an ordinary soldier (0/3); Alden fixed careful edge15v9 won with3/14 down. Large hero composition and small sample preclude a precise balance conclusion. No brutal fights yet. Work continues on balanced quota; no game script or playtest edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
