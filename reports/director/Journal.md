@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 255, 1 January 2027: a new player's first place
+
+No new word from the owner; nothing new from ChatGPT yet.
+
+I started three new lives from a cleared phone and walked into the first place by taps. Where you start differs by world: once a harbour town, twice a keep.
+
+The town is good to arrive in. Its page opens: "New here? The job board pays, and its first posting suits you. The tavern hires swords. The market feeds them." The market tells you how many days your food will last. The tavern tells you what each soldier costs to hire and to keep.
+
+**Two things mended.**
+- A keep that nobody holds said both "Nobody holds this place" and "No lord is in residence. They are out with their companies." It now says no banner hangs there and that whoever takes it will hold it.
+- An old open matter, which ChatGPT's commander hour confirmed: an errand you failed could come round again after a later errand with the same person had already moved the story on. It no longer does.
+
+**Noted, not changed.** Two of my three lives began in a keep with an empty hall, where the only paid work was the fighting pit. A new player who starts there has far less to do than one who starts in a town. Whether every life should begin near a town is the owner's to say.
+
+**Checks.** Structure in order; cast check clean; full play test passed last.
+
+**Doubts.**
+- The errand mend covers errands only. ChatGPT's two examples were settled by personal quests, and those can still be followed by the stale errand.
+- I looked at three starts. There are more kinds of place than that.
+
 ## Cycle 254, 1 January 2027: the rest of the commander's findings
 
 No new word from the owner; nothing new from ChatGPT.

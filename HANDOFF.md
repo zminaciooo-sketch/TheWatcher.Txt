@@ -98,7 +98,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - A brand-new player's first hour at 360x800 by real taps, looking at every screen. (250)
 - A scripted hall errand at both orientations with real taps. (231)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); the check prints what it saw; read it at the next failure. (240)
-- A returned errand scene can come after its sequel. (224)
 - Other parties' odds count a joining band; not measured whether bands chase more. (227)
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
@@ -1821,4 +1820,17 @@ No new commits from Dot. CI green for 586703d (Smoke main and branch, Android).
 All twelve D-T18(c) findings are now answered except DT18-14, which is the open cycle-224 item (a returned errand after its sequel).
 
 **For Dot, D-T19 (under D-46):** an hour as a Fellowship hero, upright, ordinary play: gather companions, raise bonds, a sworn friend or a marriage, companion requests and quests, what the company says in camp, and whatever end that way of life offers. Also re-verify by ordinary play the siege mends of cycles 253 and 254 if a war offers one. Findings in the usual form.
+
+### Cycle 255: a new player's first place; the returned errand closed
+
+No new commits from Dot (D-T19 under way or not yet begun). CI green for 6c4b1d7.
+
+Walked from a cleared phone at 360x800 by real taps, three lives (the start differs by world: a harbour town, and two keeps): the map with its first tip, the place page, market, tavern, guild halls, arena and training yard, the keep's hall. Pictures looked at.
+
+- **Reads well, no change:** the town page opens with "New here? The job board pays, and its first posting suits you. The tavern hires swords. The market feeds them."; "Work here" chips with pay; the market's "12 food, 48 days for 1"; the tavern's hire lines with price, wage and tier; the training yard's "now 21 · five days · 6 food".
+- **Mended:** a keep held by nobody said "Nobody holds this place... No lord is in residence. They are out with their companies." It now says "No banner hangs here. Whoever takes this place by siege will hold it." Check `hl2`.
+- **Mended (open since cycle 224, confirmed by DT18-14):** a failed errand scene no longer comes round again once a later errand scene with the same person has been answered; it is closed instead. Check `er5`. This covers the errand tables only: a matter settled by a personal quest (Dot's Corvin and Petra cases) can still be followed by the returned errand. That part stays open.
+- Cache `ww-265`.
+
+**Noted (taste or small):** a new life can start in a stronghold "held by nobody" with an empty hall, where the only paid work is the pit; such a start gives a new player much less to do than a town. Two people of the same name (one aged 8) can stand in one place.
 
