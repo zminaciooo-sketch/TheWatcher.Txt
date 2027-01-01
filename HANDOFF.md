@@ -666,6 +666,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 19:20 UTC):** [48 qualifying actual battles (47 with durable screenshots)](reports/dot-performance/DT22/checkpoint-48/README.md). Adaptive all 30, fixed bold9/careful5/slippery4; 12 remain. New fixed wins: low rank Minjun E84 7v9 Red convoy native edge (no deaths,1 wounded, HP100); Junho E87 4v8 Hollow convoy edge (no soldier down,HP51); separate Veyra–Oswin and Veyra–Dahlia named encounters. None of the fixed battles received a post-Begin order. Hero power and companions are major confounds, so no broad balance claim; no code or playtest edits. Continue immediately.
 
+**D-T22 checkpoint (1 Jan, 19:25 UTC):** [50 qualifying actual battles (49 durable screenshots)](reports/dot-performance/DT22/checkpoint-50/README.md). All 30 adaptive and 20 bold (10 adaptive +10 fixed); careful fixed6 and slippery fixed4. Two new live wins: Stellan E93 10v12 hostile edge bold, 1 dead; Junho E88 plus Hilde D149 vs distinct Hollow caravan14, native EVEN 14v14 careful, fixed shield, 5 dead/2 wounded, hero fell 88.863–108.079s and survived at HP8. Low-level equal-headcount costly result contrasts with strong-hero cases. No post-Begin orders in any fixed trial. Ten more fixed careful/slippery; no game code/playtest changes.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
