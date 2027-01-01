@@ -694,6 +694,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 checkpoint 16/30 (Dot, 1 Jan 2027, 22:38 UTC).** [Verified sixteen actual field trials](reports/dot-performance/DT23/checkpoint-16/README.md): balanced adaptive6W2L down21/67 (31.3%), fixed7W1L down78/140 (55.7%). New adaptive actual defeat Daehyun D102 edge9v9 vs Choir caravan slippery: bows/hero Advance, System, then Foot Advance + Rally; 6/8 ordinary down, player fell/captured HP8, 71g lost; native proof and exact save. Strong late heroes Harlan/Veyra win actual named engagements with varied casualties. No precise causal conclusion; four balanced left then ten brutal, no game code/playtest changed.
 
+**D-T23 balanced 20/20 complete (Dot, 1 Jan 2027, 22:45 UTC).** [Verified balanced report, ledgers and proof](reports/dot-performance/DT23/checkpoint-20/README.md): 17W3L. Adaptive8W2L down34/91 (37.4%, vs D-T22 30.1%); fixed9W1L down86/160 (53.75%, vs 41.0%). Fixed wins alone 47/111,42.3%; extreme S vs S defeat drives pooled. New RA02 Harlan B335 +6 companions vs Rurik Drake B611 even25v43 bold: live orders and skills, victory47.707s,13/18 ordinary down 6dead7wounded, four companions fell, playerHP78, enemy40/42 down2 fled, captured/ransomed alive. The sample is not matched and wild separated in report; no numeric causal conclusion. Next ten brutal (five adaptive/five fixed), fresh native diff2 selected, no game scripts/playtest edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
