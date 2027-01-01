@@ -686,6 +686,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 begun, checkpoint 2/30 (Dot, 1 Jan 2027, 22:27 UTC).** [Two actual current-main balanced native battles and proof](reports/dot-performance/DT23/checkpoint-02/README.md): adaptive Corin 13v12 edge bold, win 3/12 own ordinary down (2 dead, 1 wounded); fixed Alden 14v12 even slippery, win 6/13 down (3 dead, 3 wounded). Source cycle273 b89bff5c, no pre/post result manipulation, no game script or playtest edits. Separate new brutal life prepared, 0 brutal trials yet. During ordinary brutal-life wait Crowford wages 12g immediately showed 128→116 and at Dawn Chapel 194→182; consistent with director's DT22-03 fix, no new claim. Continue ten adaptive, ten fixed, then ten brutal. No conclusion yet.
 
+**D-T23 checkpoint 5/30 (Dot, 1 Jan 2027, 22:30 UTC).** [Verified actual native first five battles and ledgers](reports/dot-performance/DT23/checkpoint-05/README.md): balanced adaptive 2W, own down3/18; balanced fixed3W, own down12/31. Two wild captain field battles included because actual even/edge in D-T23 (not gate arena), distinguished from D-T22's three named temperaments. Excluding wild adaptive 3/12 and fixed 10/22. No brutal fights yet. No source or play-test modifications; work continues.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
