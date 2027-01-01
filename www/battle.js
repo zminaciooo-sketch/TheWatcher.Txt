@@ -45,7 +45,7 @@ function btOpen(spec){if(window.COMBAT2D)COMBAT2D.planWhole=false;btApart(spec);
  BT.temper=btTemper();/* with everyone on the field at once a big battle would be over in a minute; blows are scaled so it lasts long enough to be commanded */
  BT.pace=BT.duel||BT.wall?1:clamp(110/Math.max(1,BT.U.length),.55,1)*BT_LONG;
  if(BT.wall){const g=BT.wall.gate,att=BT.U.filter(u=>u.team!==BT.wall.def&&u.range<40);g.mhp=g.hp=Math.max(60,att.reduce((s,u)=>s+u.atk,0)/Math.max(1,att.length)*(60+BT.wall.lvl*45))}
- btDeploy(0);btDeploy(1);{const P=PRESET[BT.wall&&BT.wall.def===0?'wall':'line'][2];for(const g of Object.values(BT.G[0])){const q=P[g.k];if(!q)continue;g.order=g.k==='cav'&&BT.wall?'hold':q[0];if(q[1])g.form=q[1];if(BT.wall&&BT.wall.def!==0&&(g.k==='inf'||g.k==='hero'))g.order='charge';grpSlots(g)}}BT.ai[1]=btPickAi(1);btApplyAi(1,true);for(const u of BT.U)btSnap(u);
+ btDeploy(0);btDeploy(1);{const P=PRESET[BT.wall&&BT.wall.def===0?'wall':'line'][2];for(const g of Object.values(BT.G[0])){const q=P[g.k];if(!q)continue;g.order=g.k==='cav'&&BT.wall?'hold':q[0];if(q[1])g.form=q[1];if(BT.wall&&BT.wall.def!==0&&(g.k==='inf'||g.k==='hero'))g.order='charge';grpSlots(g)}}BT.ai[1]=btPickAi(1);btApplyAi(1,true);for(const u of BT.U)btSnap(u);/* D-58: said on the field itself, in a life's first three drawn battles; in the side panel it pushed the plans under the Begin button on a short phone */if(window.COMBAT2D&&META.set.combat2d&&!BT.duel&&S.p&&S.p.flags&&(S.p.flags.zt=(S.p.flags.zt||0)+1)<=3){btSay('Pinch to zoom the field. Drag to move it.');BT.msgT=7}
  el.innerHTML=`<div class="bthead"><div class="btside a"><b>${esc(spec.A.name||'You')}</b><div class="bar"><i id="btb0"></i></div><small id="btn0"></small></div><div class="bttitle"><strong>${esc(spec.title)}</strong><small id="btsub"></small></div><div class="btside b"><b>${esc(spec.B.name||'Enemy')}</b><div class="bar r"><i id="btb1"></i></div><small id="btn1"></small></div></div>
  <div class="btwrap" id="btwrap"><canvas id="btcv" aria-label="Battlefield"></canvas><canvas id="btov"></canvas><div id="btmsg" role="status"></div><button id="btrecam" data-bt="recam" hidden aria-label="Let the view follow the fight again">◎ Follow</button><div id="btend" hidden></div></div><div class="btctl" id="btctl"></div>`;el.hidden=false;
  btCanvas();btInput();btCtl();btHud();btWatchSize();if(BT.phase==='run')btBegin(true);cancelAnimationFrame(BT.raf);BT.raf=requestAnimationFrame(btFrame)}
@@ -180,10 +180,10 @@ function btTap(e){const r=$('btwrap').getBoundingClientRect(),[x,y]=btPoint(e.cl
 document.addEventListener('click',e=>{const x=e.target.closest('[data-bt]');if(!x||x.disabled||!BT.on)return;const a=x.dataset.bt,v=x.dataset.x;
  if(a==='sel'){BT.sel=v;btSlow(v!=='all');sfx('tap');btCtl()}else if(a==='ord')btOrder(v)
  else if(a==='form'){const g=BT.G[0][BT.sel];if(g){g.form=v;grpSlots(g);if(BT.phase==='plan')for(const u of g.units)btSnap(u)}sfx('tap');btCtl()}
- else if(a==='whole'){if(window.COMBAT2D)COMBAT2D.planWhole=!COMBAT2D.planWhole;sfx('tap');btCtl()}
+ else if(a==='whole'){if(window.COMBAT2D)COMBAT2D.planWhole=!COMBAT2D.planWhole;/* D-58: after a pinch or a drag this button did nothing, the view being held where the fingers left it */if(BT.cam)BT.cam.free=false;sfx('tap');btCtl()}
  else if(a==='preset'){const P=PRESET[v][2];for(const g of Object.values(BT.G[0])){const q=P[g.k];if(!q||g.res)continue;g.order=q[0];if(q[1])g.form=q[1];g.wp=null;grpSlots(g);if(BT.phase==='plan')for(const u of g.units)btSnap(u)}BT.auto=false;btSay(PRESET[v][1]);sfx('tap');btCtl()}
  else if(a==='auto'){BT.auto=!BT.auto;if(BT.phase==='run'){BT.ai[0]=BT.auto?btPickAi(0):null;if(BT.auto)btApplyAi(0,true)}btCtl()}
- else if(a==='begin')btBegin()
+ else if(a==='begin'){/* D-58: a view moved while planning goes back to following the fight; the Follow button returns it later too */if(BT.cam)BT.cam.free=false;btBegin()}
  else if(a==='res'){const g=BT.G[0][BT.sel];btReserve(g,!(g&&g.res));sfx('tap');btCtl()}else if(a==='commit')btCommit();else if(a==='rally'){btRally(0);btCtl()}else if(a==='offer')btOffer()
  else if(a==='recam'){if(BT.cam)BT.cam.free=false;const e=$('btrecam');if(e)e.hidden=true}
  else if(a==='pause'){BT.pause=!BT.pause;btCtl()}else if(a==='speed'){BT.speed=BT.speed===1?2:BT.speed===2?4:1;btCtl()}

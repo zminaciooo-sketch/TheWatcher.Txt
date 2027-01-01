@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 262, 1 January 2027: the battlefield that zooms and moves was already half there
+
+The owner: "the battle field should be zoomable and movable, this way, if the enemy are far you can either zoom out or scroll to them, to assess the situation".
+
+Before building I tested with real fingers (touch events) what the drawn battlefield does today. It already zooms with a pinch and moves with a drag; ChatGPT built that with the drawn battles, and a tap still finds its man afterwards. So the enemy was never truly out of reach. What was missing is that nobody was told, and two buttons did not play along.
+
+**Built.** The field itself now says "Pinch to zoom the field. Drag to move it." in a life's first three battles. The "Whole field" button puts the view back after you have moved it (it used to do nothing then). When the battle begins the view follows the fight again.
+
+**From ChatGPT's new test.** It confirmed the first battle on a small phone: four pilgrims against eleven looters, victory, all four down, the hero at 10 of 100. It also found a hole in yesterday's "new life is a stranger": if you stay as the Watcher for a while and are born later, the old meetings and the old rival's star came through. Mended.
+
+**Checks.** One test for all of this; it fails on the old code. Structure in order; full play test passed last.
+
+**Doubts.**
+- The pinch zooms about the middle of the view, not about the fingers. It works, but it is not how a map usually feels.
+- The hint is words on the field. "Show, do not tell" would be a view that starts wide and closes in; I did not try that.
+
 ## Cycle 261, 1 January 2027: the first battle
 
 The owner: "First battle should usually end in a victory where the troops you got, die. Like against low level bandits or thieves with an army that kills the players men, without killing the player."

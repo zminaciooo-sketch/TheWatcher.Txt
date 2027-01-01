@@ -94,7 +94,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
-- D-58: the drawn battlefield zooms (pinch, buttons) and moves (drag), on the plan screen and in the fight.
 - D-57: an unheld place can be won by the player: a haunting (a skeleton host to defeat) or a quest. Other lords cannot take it.
 - D-56, second half: the nine cast people written as "they" (Quill, Sable Ferrow, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) become "he" or "she", with their written scenes read through. The creator and new births are done (260).
 - D-54, second half: a Grace that may save a dead hero, as an event with its own picture (a slot for Dot). The stranger half is done (260).
@@ -2006,4 +2005,12 @@ The owner (D-55): "First battle should usually end in a victory where the troops
 - Check `fs5` (tried alone three times; fails on the old code). The day-at-home check prints more at its next chance failure (it failed once on the branch run of 01d08f6 and passed on main for the same commit; cause not found). Cache `ww-272`.
 
 **Noted:** the card says "You have the edge" and the fight costs nearly all the men; the odds line reckons the hero's own strength in. With stronger hired men the losses are a third to a half, not all.
+
+### Cycle 262: D-58, the battlefield zooms and moves; Dot's D-T21 interim findings
+
+- **D-58, found:** the drawn battlefield already took a two-finger pinch and a one-finger drag (Dot's `camMove` in `combat2d.js`, fed by `btInput`), in the plan screen and in the fight, and a tap still found its man afterwards. Tested with real touch events at 800x360, 360x800 and 568x320: pinch out from the near-side view shows the whole field with the enemy; drag moves; tapping an enemy says what beats it. What was wrong: nothing told the player; after any pinch or drag the "Whole field / Near side" button did nothing (the view was held where the fingers left it); and a view moved while planning stayed fixed once the fight began.
+- **Built:** "Whole field / Near side" gives the view back to its framing; Begin gives it back to following the fight (the Follow button still returns it later); in a life's first three drawn battles the field itself says "Pinch to zoom the field. Drag to move it." for seven seconds (in the side panel it pushed the plans under the Begin button at 568x320; seen and moved).
+- **Limits as they are:** never smaller than the whole field, at most four times it. The pinch zooms about the middle of the view, not the fingers.
+- **DT21-R01, R02 (Dot):** after "Stay as the Watcher" then "Be born into this world" the old meetings and the old rival's star came through: `become` called `lifeOver` only while the old life's state was still there. It is called always now. Dot confirmed DT20-03/04 fixed and D-55 on a 568x320 phone (4 Pilgrims against 11 Looters: victory, all four down, hero at 10 of 100).
+- Check `zm2` (tried alone three times; fails on the old code). Cache `ww-273`.
 

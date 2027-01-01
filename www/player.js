@@ -9,7 +9,7 @@ function gain(k,base,train){const m=me(),d=Math.max(1,Math.round(base*dmul()*(tr
 /* D-54: a new life starts over. What the world remembered of the last body (meetings, a face known at a town's gate and its regular's price, the old rival's star, a siege, wages owed) does not pass to the next. */
 function lifeOver(){for(const x of Object.values(S.chars||{})){delete x.pm;delete x.asked;if(x.know)x.know=0;x.fav=false;if(x.titles){const i=x.titles.indexOf('Rival');if(i>=0)x.titles.splice(i,1)}}
  const cp=S.camp;if(cp){for(const st of Object.values(cp.st||{})){delete st.twnVis;delete st.twnDay;delete st.twnLast}cp.owe=0;delete cp.mysg;cp.enc=null}}
-function become(c,kind,name){if(S.p||S.over)lifeOver();S.me=c.id;S.over=null;c.mhp=c.mhp||100;c.hp=c.mhp;c.fav=false;if(!c.sss)c.sss={kind:SSS[kind]?kind:'debt',name:String(name||(SSS[kind]||SSS.debt).name).slice(0,40),lv:1,uses:0,form:''};
+function become(c,kind,name){/* DT21-R01/R02: always. After 'Stay as the Watcher' neither S.p nor S.over is left, and the old meetings and the old rival's star came through */lifeOver();S.me=c.id;S.over=null;c.mhp=c.mhp||100;c.hp=c.mhp;c.fav=false;if(!c.sss)c.sss={kind:SSS[kind]?kind:'debt',name:String(name||(SSS[kind]||SSS.debt).name).slice(0,40),lv:1,uses:0,form:''};
  S.p={tier:1,acts:3,charge:0,sk:[],inv:[],eq:{w:null,a:null,t:null},party:[],boons:{},boonq:0,n:{wins:0,kills:0,spared:0,gates:0,quests:0},tower:0,home:0,stand:0,seen:{},queue:[],flags:{},gods:0,slain:0,shades:0,
   scene:null,battle:null,result:null,boon:null,evolve:false,run:null,life:[],quests:[],gates:[],shop:[],feats:[],cp:null,rk:0};
  if(c.sid&&SK[c.sid])learn(c.sid);S.p.rk=rankI(power(c));S.p.charge=maxCharge();genQuests();genGates();genShop()}
