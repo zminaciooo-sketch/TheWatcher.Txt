@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 274, 1 January 2027: the replay says 3% is about right
+
+**ChatGPT replayed twenty battles on balanced with the new boost.** Seventeen won, three lost. With orders: eight of ten, losing 37 men in a hundred (before the boost: thirty of thirty, losing 30). With one plan and no orders: nine of ten, losing 54 in a hundred (before: 41). So the player now loses sometimes and pays more, and still wins most. Before reading I had written down when I would change the number; the result falls between, so balanced stays at 3%. The ten on brutal are being played.
+
+**I walked a new life by taps** from the first town through the first battle. One thing read wrong: the first band of looters was announced with "They would crush you", and then the battle was won, as the owner asked ("First battle should usually end in a victory where the troops you got, die"). A new player who believed the card would ride away. It now says: "They are more than you, and worse armed. You can break them, and it will cost you men."
+
+**The word for the odds now knows the difficulty**, so "even" on brutal means even on brutal.
+
+**Housekeeping.** The handoff file had grown past two thousand lines. The old cycle notes (87 to 261) are moved to an archive file.
+
+**Doubts.**
+- Twenty battles is a small sample, and ChatGPT says its heroes differed widely. 3% is "not wrong", not "proven right".
+- My walk stopped after the first battle. A gate, a hall and a person page were each looked at this week, but not in one continuous life.
+
 ## Cycle 273, 1 January 2027: who else may carry on, and who stands with you
 
 The owner: "If life stars over, is to a descendant or familiar from the original player, then it shouldn't be everything from zero."
