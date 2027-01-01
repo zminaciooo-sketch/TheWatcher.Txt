@@ -217,6 +217,7 @@ function drawMap(cv){const D=mapData(),W=MW,H=MH,off=document.createElement('can
 function draw(){const g=$('game'),os=g.querySelector('.sheet'),key=os?.dataset.k,st=os?.querySelector('.body').scrollTop||0,oc=g.querySelector('.card'),ct=oc?.scrollTop||0,hadModal=!!oc;
  if(!S||UI.view==='title')g.innerHTML=titleV()+sheetsV();
  else{g.innerHTML=topV()+mainV()+botV()+sheetsV()+modalV();
+  /* cycle 253, DT18-04: a reward or wage paid while the page was being built left the header showing the old gold and morale until the next page */{const m=me(),tb=m&&g.querySelector('#top b.gold');if(tb&&tb.textContent!==num(m.gold)){const t0=g.querySelector('#top'),b0=g.querySelector('#bot');if(t0)t0.outerHTML=topV();if(b0)b0.outerHTML=botV()}}
   if(S.p&&S.p.rk>UI.lastRk){if(UI.lastRk>=0&&S.p.rk<=8)flash('Rank '+RANKS[S.p.rk][0]);UI.lastRk=S.p.rk}saveGame()}
  const ns=g.querySelector('.sheet');if(ns&&ns.dataset.k===key&&!UI.top)ns.querySelector('.body').scrollTop=st;if(ns&&(ns.dataset.k!==key||UI.top))ns.style.animation='';else if(ns)ns.style.animation='none';
  const nc=g.querySelector('.card');if(nc&&hadModal){nc.style.animation='none';if(UI.keepCard)nc.scrollTop=ct}UI.top=false;UI.fresh=false;UI.keepCard=false;

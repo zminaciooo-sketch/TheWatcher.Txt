@@ -243,7 +243,7 @@ function svDraw(){const cv=SV.el.querySelector('canvas'),P=SV.P;if(!SV.W||SV.W!=
  for(const c of SV.chests)if(!c.open)arrow(c,'#d9a441','chest');if(SV.boss)arrow(SV.boss,'#e0443a','boss');for(const e of SV.E)if(e.k==='elite')arrow(e,'#b04ad0','elite');
  if(SV.joy&&(SV.joy.dx||SV.joy.dy)){g.strokeStyle='#fff5';g.lineWidth=2;g.beginPath();g.arc(SV.joy.ox,SV.joy.oy,50,0,7);g.stroke();g.fillStyle='#fff4';g.beginPath();g.arc(SV.joy.ox+SV.joy.kx*50,SV.joy.oy+SV.joy.ky*50,20,0,7);g.fill()}}
 /* ---------- into the game: a gate is entered this way; the Tower keeps its old floors ---------- */
-{const e0=enterGate;enterGate=function(i){e0(i);const r=S.p&&S.p.run;if(r&&r.kind==='gate'&&!S.p.battle){r.cur={t:'surv',mon:r.cur&&r.cur.mon||pick(MON)};svOpen(r)}};
+{const e0=enterGate;enterGate=function(i){e0(i);const r=S.p&&S.p.run;if(r&&r.kind==='gate'&&!S.p.battle){r.cur={t:'surv',mon:r.cur&&r.cur.mon||pick(MON)};S.p.flags.beenIn=1;/* cycle 253, DT18-07: the life remembers having been inside a gate */svOpen(r)}};
  const r0=roomAct;roomAct=function(a){const r=S.p.run;if(r&&r.cur&&r.cur.t==='surv'&&a==='again')return svOpen(r);if(r&&r.cur&&r.cur.t==='surv'&&a==='back')return svOpen(r,true);return r0(a)}}
 Object.assign(A,{surv(x){svAct(x)}});
 /* the gate seen from outside: how long, and how it stands against you */

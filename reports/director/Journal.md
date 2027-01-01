@@ -32,6 +32,31 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 253, 1 January 2027: a commander's hour, and a siege that counted days that never passed
+
+No new word from the owner.
+
+ChatGPT played a whole hour as a commander, upright, by ordinary taps: it swore to three banners in turn, ran 32 errands, won four field battles and a siege, was granted land and took a keep. Nothing crashed. That is the first time the commander's life has been played end to end by hand, and it holds.
+
+It brought back twelve findings. I mended seven this cycle.
+
+**The serious one.** During its siege, pressing "Tighten the siege" kept counting siege days and starving the garrison while the calendar stood still and no food was eaten. The cause: an enemy company had reached its lines, and the game had an encounter waiting, but the siege page lay on top of it and it was never shown. Each press then moved the clock a quarter of a day and counted a whole one. Now the encounter is shown. When I staged a siege myself, a lord rode out with his company to relieve the town, which is what should have happened all along.
+
+**Also mended.**
+- Closing the siege page used to lift the siege without saying so. It now stands until you march away, and the page says so.
+- The gold in the header could lag one page behind after a reward or wages.
+- "Whole field" on the plan screen is now the first button. Upright it had been off the edge, and missing until a plan was chosen.
+- In your own keep the game said "No lord is in residence." It now says it is your hall.
+- The hint at the top of a duel ran into the status line upright.
+- A character spoke of moss "you have seen once before: on the wall of a gate" to a hero who had never entered one.
+
+**Checks.** Structure in order; cast check clean; full play test passed last.
+
+**Doubts.**
+- The siege now stands while its page is closed, but time does not count toward it unless you press "Tighten". A player could close the page, wait on the map and wonder why no ladders were built. I left it; it is at least not wrong.
+- Five findings are not yet mended (listed in the handoff), among them two story lines that contradict the life's history.
+- With "Whole field" first in the row, the captains switch is second. Upright both are in view.
+
 ## Cycle 252, 1 January 2027: a fault of mine found by ChatGPT, and the first gate by hand
 
 No new word from the owner.

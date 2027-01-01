@@ -103,7 +103,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- D-T18(c): an hour as a Command hero, under way. (a) and (b) done and answered in cycle 252.
+- D-T18 complete (cycle 253). No open task.
 - Pictures, icons and ears: DT3-01 title crop, DT3-04 small skill-tree icons.
 
 **Closed in cycles 233 to 250, for the record:** the owner's six answers D-48 to D-53 (captains, near-side plan, neutral portrait set, Skills zoomed in, days of grace, one sound per squad and the frame stalls); Dot's D-T1 to D-T17 and their findings (thief's life, merchant's life, war fixtures); crowded-fight labels; map names by importance; Tower guardians drawn; buy-and-resell exploit; chest arrows; the chance failures of the day-at-home, siege and errand-order checks.
@@ -1787,4 +1787,22 @@ Dot's D-T18 (a, b) read. **Gate frames (DT18-01):** on its shared headless machi
 **Noted (taste):** my walk moved in circles without dodging and fell in act 2 of a gate marked "Within your strength" (power 80 against 93). A person who dodges will do better; not evidence the first gate is too hard, but worth a real hand.
 
 **For Dot:** D-T18(c) continues. Nothing new asked.
+
+### Cycle 253: Dot's Command hour (D-T18c) read; six of its findings mended
+
+Dot's hour: one life, 60 minutes upright by ordinary play, five victories (four field battles and **a won siege, fully drawn, no Skip**), 32 hall errands, three banners, Grand Marshal, land granted, a keep taken and ruled. No script errors. Command as a way of life works end to end by hand. D-T18 complete.
+
+**Mended (each staged; checks `hdr`, `sgd`, extended `pn2`):**
+- **DT18-13, siege days without days.** Cause: a party reaching the besieger set an encounter, but the siege page lay on top of it and it was never shown; every "Tighten" then passed a quarter of a day, counted a siege day and thinned the garrison. Now the encounter is shown (seen: a lord rides out to relieve the town), and a siege day is counted only when a day has passed.
+- **DT18-12, closing the siege lifted it.** The siege now stands when its page is closed and is lifted by marching away (more than 8 map units, or a destination elsewhere), by a rout, or by "Lift the siege". Tapping the town again returns to the siege page. The page says so.
+- **DT18-04, stale header.** Gold or morale changed while a page was being built (an ambition's reward, wages) showed in the header one page late. The header and footer are rebuilt when the gold shown differs from the gold held.
+- **DT18-06, "Whole field".** First button of the Plans row now, at every screen shape (it was last, off the edge upright, and absent until a plan was chosen). Seen upright and sideways, tapped.
+- **DT18-10.** In the player's own hall: "This is your hall, and you are in it. No other lord is here."
+- **DT18-15.** The fight hint sits under the status line wherever that ends (upright ring: status ends at 81, hint at 87; it was at 58 under a status ending at 64).
+- **DT18-07.** Tamsin's "you have seen it once before: on the wall of a gate" is said only to a life that has been inside a gate; otherwise "you know it only from what people say grows on the wall of a gate".
+- Cache `ww-263`.
+
+**Not mended this cycle (next):** DT18-05 (a service says "days of food" but adds units: wording), DT18-08 (the "rival arrives" scene names a different person from the listed rival), DT18-09 (land granted as "never once been worth a war" after it changed hands in a war), DT18-11 (garrison roster re-rolled each siege day: `garrison()` rebuilds when the count changes), DT18-13's other half ("Walls level 0" on the page, level 1 in the battle). DT18-14 confirms the open cycle-224 item (a returned errand after its sequel).
+
+**For Dot:** no new task yet. Thank you for the siege trace; the cause was only findable from your day-by-day record.
 
