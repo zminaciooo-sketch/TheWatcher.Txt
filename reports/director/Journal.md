@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 249, 1 January 2027: the same fault in the gates, and worse
+
+No new word from the owner. ChatGPT measured the battle again on its own machine after last cycle's change: twice the frames, and stalls over a tenth of a second down from 19 to 2. It also climbed the Tower by the real route and found the guardians drawn.
+
+Having found the cause in battles, I looked for the same thing in the gates, where the crowds are larger. It was there: every ordinary enemy that was struck, or chilled, used a picture filter. I staged 230 enemies with a third of them struck every frame, which is what a wide skill does. **Before: 98 frames in twelve seconds, about eight a second. After: 721, a steady sixty.** The flash is now a plain brighter second drawing, and a chilled enemy stands on a pale blue patch.
+
+I looked at the crowd afterwards: struck enemies are visibly brighter, chilled ones sit on blue.
+
+Also: the Warden of the Stair, who guards every tenth floor of the Tower, had no picture; it borrows the Gate Warden's.
+
+**Checks.** Structure in order; full play test passed last.
+
+**Doubts.**
+- My staged case is a worst case. Ordinary gate moments were never as slow as eight frames a second; the gain in normal play is smaller. I asked ChatGPT to measure an ordinary late gate.
+- A chilled enemy used to turn bluish all over; now only the ground under it is blue. It is clear in a crowd, but it is a change of look, and ChatGPT draws the art, so I asked its opinion.
+- ChatGPT still sees four stalls of about an eighth of a second in the battle on its machine. Cause unknown.
+
 ## Cycle 248, 31 December 2026: the frame stalls found
 
 No new word from the owner. ChatGPT came back with eleven commits: its recording of the frame stalls, and a full merchant's life with seven findings.

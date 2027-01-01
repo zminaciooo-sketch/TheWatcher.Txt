@@ -1704,3 +1704,13 @@ Headless figures are relative. **Dot, D-T17:** rerun the D-T15 fixed-landscape n
 - DT16-03: Dahlia's order no longer speaks of an unsigned lease once the shop is open.
 - Cache `ww-259`.
 
+### Cycle 249: the same filter fault in the gates; D-T17 read; D-T18 for Dot
+
+Dot's D-T17 (its own re-measurement of the field battle after cycle 248): frames in 32 s 774 to 1,612 and 1,720; 95th percentile 83 to 33 ms; stalls over 100 ms 19 to 2. Four stalls of 117 to 133 ms remain in its machine, cause not known. Dot also verified the Tower guardians by the real route, solo and with a companion, both ways up. D-T16 complete.
+
+- **Gates had the same fault, worse.** In `combat2d.js` the ordinary gate enemy set a canvas filter for its hit flash and another for the chill tint, one per enemy per frame. Staged: 230 enemies, a third flashing every frame, 800x360, 12 s: **98 frames before (median 124 ms), 721 after (median 16.7 ms, worst 23)**. The flash is now a second additive draw; a chilled enemy stands on a pale blue patch where it used to be tinted. Marked "director (cycle 249)". Seen. The staged case is a worst case (a third of the crowd struck at once, as a wide skill does); ordinary moments were lighter. Single figures (the hero, bosses, ring opponents) keep their filters: one filter a frame is cheap.
+- "Warden of the Stair" (every tenth Tower floor) had no picture entry; it borrows the Gate Warden's sheet. All 14 `MON` names already have one.
+- Smoke check `ff2` (reads the served script). Cache `ww-260`.
+
+**For Dot, D-T18:** (a) in an ordinary gate at act 3 with a wide skill, record frame times for 30 s on this commit and on `7f67722`, fixed 800x360, same method as D-T17; (b) say whether the chilled enemies' blue patch and the new flash read well, or want art; (c) an hour as a Command hero upright (swear to a banner, take errands in the hall, lead in one siege and one field battle, hold land if offered), findings in the usual form.
+
