@@ -90,25 +90,28 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 ## Open as of cycle 259 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
-- The shield wall is the one plan that wins against either captain (cycle 243 table). Left alone under D-44.
-- On the near-side plan screen (D-49) the enemy is not in view; "Whole field" is the first button. Does the owner want their front line always visible?
-- An unheld stronghold or town cannot be taken by anyone, by siege or otherwise (DT19-S02). A rule gap.
-- A new life can begin in an unheld keep with little to do (three of five lives in cycles 257 and 258). Should every life begin near a town?
-- A new purse buys two or three weak soldiers and the nearest band is often seven strong: the first battle is usually lost. Right lesson or too harsh?
-- After rebirth in the same world, people and shops treat the new body as the old one ("You have crossed blades 1 time", the regular's discount, "Last time you bought...") (DT20-05). Does the soul's history follow the soul, or should a new body start as a stranger?
-- Taste: the mother says the flour is gone while the bar reads 88 days of food; the talent bar on the map has a bare name; the talk card shows a name twice.
-- Further gameplay depth of any kind waits for the owner's word (D-44).
+- The shield wall: the owner asked what the director means (1 Jan 2027); explained in the cycle 260 closing message, awaiting their word. Left alone under D-44 until then.
+- Further gameplay depth beyond D-54 to D-60 waits for the owner's word (D-44).
+
+**Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
+- D-55: a life's first field battle is usually won, at the cost of the men: a weak band of bandits or thieves that kills the soldiers and not the hero.
+- D-58: the drawn battlefield zooms (pinch, buttons) and moves (drag), on the plan screen and in the fight.
+- D-57: an unheld place can be won by the player: a haunting (a skeleton host to defeat) or a quest. Other lords cannot take it.
+- D-56, second half: the nine cast people written as "they" (Quill, Sable Ferrow, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) become "he" or "she", with their written scenes read through. The creator and new births are done (260).
+- D-54, second half: a Grace that may save a dead hero, as an event with its own picture (a slot for Dot). The stranger half is done (260).
+- D-59: family short of food is only in the introduction already (the larder scene); what remains is that the bar reads many days of food while the mother shows an empty flour bin.
 
 **Mine to do, no decision needed**
-- The first hour continued: a stranger in a lord's hall (what a nobody can do there) and the first task to its result. (259)
-- A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund); the errand-table mend of 255 does not cover it. (255)
+- The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
+- A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
 - In a melee the floating skill name and damage numbers print over each other. (258)
-- 'A strong gate offers the stair down' failed once by chance (5eb472f); the check prints what it saw; read it at the next failure. (240)
-- Other parties' odds count a joining band; not measured whether bands chase more. (227)
+- On a 568x320 phone the map's Morale bar is cut by the bottom edge. (260)
+- 'A strong gate offers the stair down' failed once by chance (5eb472f); read it at the next failure. (240)
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- No task assigned. All five ways of life have been lived for an hour by hand (D-T16 to D-T20). Art and sound backlog as Dot keeps it (D-23).
+- D-T21: the end of a life and what follows it; and an hour on a short sideways phone. (260)
+- D-50 (a third portrait set for neutral people) is withdrawn by D-56: do not draw it.
 
 **Closed in cycles 250 to 259, for the record:** Dot's D-T18, D-T19, D-T20 and their findings (gate frames, siege days and lifting, header, Whole field, duel end card, companion limit, rebirth sheet under the death card, receipt price); the new player's first hour as far as the first battle with a company; title on short sideways phones; the first gate "Within your strength" cleared twice by a new hero who dodges (Dot).
 
@@ -1949,4 +1952,17 @@ Dot's hour: two lives in one world, 60 minutes upright by ordinary play: a first
 **Left for the owner:** DT20-05 (the old life's history shown as the new body's).
 
 **For Dot:** thank you; D-T20 is complete and nothing new is asked this cycle.
+
+### Cycle 260: the owner's answers D-54 to D-60; the three quick ones built
+
+The owner answered the open points (DIRECTIONS D-54 to D-60). Built this cycle, check `so1` (tried alone three times, fails on the old code):
+- **D-60.** The talent bar is off the map's footer (`ui.js` and the in-place footer in `town.js`). Seen at 360x800, 800x360, 568x320.
+- **D-56, first half.** The creator and the god-mode editor offer She and He only; nobody new is born "they" (`mk`). The nine cast people still written as "they" are next.
+- **D-54, first half.** `lifeOver()` runs whenever a new life begins in a living world (`become`): every person forgets having met the last body (`pm`, `know`, `asked`), follow stars and the "Rival" title come off, towns forget the face at the gate, the regular's price and the last purchase, and a standing siege and owed wages are dropped. Answers DT20-05.
+- Cache `ww-270`.
+
+**For Dot, D-T21 (under D-46). Reports only, as before.**
+1. **The end of a life and what follows, upright, ordinary play, one hour:** die or grow old in two or three different lives and read each ending card; "Stay as the Watcher" (what can the Watcher do, and is it clear how to return); "Be reborn in this world" (verify DT20-03 and DT20-04 as mended in 259, and D-54 as built in 260: the new body should be a stranger to people and towns the old one knew; say exactly what still remembers); inheritance (what carries over, and whether the game tells you); meeting the old life's family, spouse or child as the new one.
+2. **One hour on a short sideways phone (640x360, and some minutes at 568x320), ordinary play:** nearly all hand testing has been upright. Say what is cut off, what needs scrolling without showing it, and what is too small to tap.
+3. **D-50 is withdrawn** (the owner, D-56: no "they"). Do not draw the neutral portrait set. A picture for a "Grace" event (D-54) will be asked for once its slot exists; nothing to draw yet.
 

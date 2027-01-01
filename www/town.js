@@ -29,7 +29,7 @@ topV=function(){const m=me();if(m){const p=S.p,f=F(m.fac);return`<div id="top">$
 {const b0=botV;botV=function(){const m=me();if(!m)return b0();const p=S.p,pw=power(m),r=rankI(pw),nx=RANKS[r+1],pr=nx?(pw-RANKS[r][1])/(nx[1]-RANKS[r][1])*100:100,pp=S.camp.pp,s=pp.in&&site(pp.in);
  return`<div id="bot"><div class="navrow">${nb('path','Character')}${nb('people',`Company`,'company')}<button id="age" data-a="${s?'enter':'camp'}">${s?'Enter<br>'+esc(s.kind==='tower'?'Tower':s.mkt?'Town':cap(s.kind)):'Make<br>camp'}</button>${nb('bonds','Bonds')}${nb('bag','Bag')}</div>
  <div class="bars"><div><span>Health<b>${m.hp}/${m.mhp}</b></span>${bar(m.hp/m.mhp*100,'r')}</div><div><span>Power ${num(pw)}<b>${nx?'next '+nx[0]:'beyond'}</b></span>${bar(pr)}</div>
- <div><span>Morale<b>${Math.round(p.mor)}</b></span>${bar(p.mor,'g')}</div><div><span>${esc(m.sss.name.slice(0,18))}<b>${p.charge}</b></span>${bar(p.charge/Math.max(1,maxCharge())*100,'v')}</div></div></div>`}}
+ <div><span>Morale<b>${Math.round(p.mor)}</b></span>${bar(p.mor,'g')}</div></div></div>`}}
 SH.log=function(){const m=me();return['Chronicle',(m?'':`<div class="seg"><span>Show</span>${[['all','All'],['major','Major'],['fav','Followed']].map(([k,t])=>b(t,'logf',k,UI.logf===k?'on':'')).join('')}</div>`)+`<div id="feed">${feedV()}</div>`]};
 /* ---------- time is the cost of doing things ---------- */
 function passNow(days){const cp=S.camp;let left=days,g=0;while(left>1e-6&&g++<400){const d=Math.min(.25,left);left-=d;campStep(d);if(cp.enc||S.over||!S.me)break}cp.arr=0;MV.dirty=true;if(S.over||!S.me)UI.sheets=[]}

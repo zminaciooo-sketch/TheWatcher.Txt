@@ -24,7 +24,7 @@ const rel=(a,b)=>a.rel[b.id]||{v:0,t:''};
 function bond(a,b,d,t){if(!a||!b||a===b)return;for(const[x,y]of[[a,b],[b,a]]){const r=x.rel[y.id]||(x.rel[y.id]={v:0,t:''});r.v=clamp(r.v+d,-100,100);if(t!==undefined)r.t=t}}
 const kin=(a,b)=>rel(a,b).t==='kin',romOK=(a,b)=>a&&b&&a!==b&&a.age>=18&&b.age>=18&&!kin(a,b)&&!a.cal&&!b.cal,
 partner=c=>{for(const i in c.rel)if(['lover','spouse'].includes(c.rel[i].t)&&C(i)?.alive)return C(i)},emo=(c,o)=>{for(const k in o)if(k in c.emo)c.emo[k]=clamp(c.emo[k]+o[k],0,100)};
-function mk(o={}){const sex=['f','m','n'].includes(o.sex)?o.sex:pick(['f','f','f','m','m','m','n']),id='c'+(S.nid++),cls=CLS[o.cls]?o.cls:o.child?'farmer':pick(Object.keys(CLS).slice(0,11)),base=o.child?ri(3,10):ri(10,34);
+function mk(o={}){const sex=['f','m','n'].includes(o.sex)?o.sex:/* D-56: nobody new is 'they' */pick(['f','m']),id='c'+(S.nid++),cls=CLS[o.cls]?o.cls:o.child?'farmer':pick(Object.keys(CLS).slice(0,11)),base=o.child?ri(3,10):ri(10,34);
  const st={};for(const k in STATS)st[k]=clamp(Math.round(+o.stats?.[k]||base+ri(-6,14)+(o.stats?0:CLS[cls].s[k]||0)),1,99999);
  const em={};for(const k in EMO)em[k]=clamp(+o.emo?.[k]||ri(5,40),0,100);
  let skill,sid=null;if(Array.isArray(o.skill))skill=[String(o.skill[0]).slice(0,40),RANKB[o.skill[1]]?o.skill[1]:'C'];else{sid=SK[o.sid]?o.sid:pick(skPool(pick(['E','D','D','C','C','C','B','B','A'])));skill=[SK[sid].n,SK[sid].r]}

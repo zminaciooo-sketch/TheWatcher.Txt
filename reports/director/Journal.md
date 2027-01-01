@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 260, 1 January 2027: the owner answers; three of the answers built at once
+
+The owner answered my open points, in their words: "After rebirth meaning a new life, life starts over"; "First battle should usually end in a victory where the troops you got, die"; "we don't need the option for "they""; unheld places "maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)"; "the battle field should be zoomable and movable"; family food scenes "reserved for the early early game"; "the talent bar, probably shouldn't appear on the map, it's pointless". On the shield wall: "need clarification on what you mean". All recorded as D-54 to D-60.
+
+**Built now.**
+- The talent bar is gone from the map.
+- The creator offers She and He only, and nobody new in the world is "they".
+- A new life is a stranger: people forget having met the last body, towns forget the face and the regular's price, the old rival's star comes off.
+
+**Next, in order.** The first battle (won, at the cost of the men); a battlefield that zooms and moves; unheld places the player can win; the nine written people who are "they"; a Grace that may save the dead, with a picture.
+
+**Checks.** One test for the three built things; it fails on the old code. Structure in order; full play test passed last.
+
+**Doubts.**
+- "Starts over" I have read as: the world forgets the body. The inheritance the game already gives a reborn life (some gold, gear, a share of ability) I have left; if the owner means that too, it is a small change.
+- The family's empty flour bin is already only in the introduction, so that answer asks nothing new; but the bar still reads weeks of food at that moment.
+
 ## Cycle 259, 1 January 2027: the Arms hour is in; all five ways have been lived by hand
 
 No new word from the owner.
