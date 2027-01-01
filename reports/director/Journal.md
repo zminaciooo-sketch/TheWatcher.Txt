@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 272, 1 January 2027: difficulty, and what a child inherits
+
+The owner: "Wait for chat gpts battles, then you can balance the difficulties".
+
+**ChatGPT finished: sixty battles, 58 won.** With orders it won all thirty and lost about three men in ten. With one plan and no orders it won 28 of thirty and lost four in ten. Both losses were to a "slippery" captain whose archers shot men standing still. So orders matter, and the computer can punish a player who gives none, but not often.
+
+**Built: a small boost.** On balanced the enemy's soldiers are 3% tougher and hit 3% harder; on brutal 8%; on power fantasy nothing. Heroes are untouched, on both sides.
+
+**Why so small.** I measured equal armies with no heroes. With no boost the player's side wins about two in three. With a boost of only 2% it wins one in seven, and at 10% never. Identical armies sit on a knife edge, so that table cannot tell me the right number. Real battles are not mirrors: ChatGPT's players had heroes and gave orders. I have asked ChatGPT to play twenty more on balanced and ten on brutal so the number can be set by play.
+
+**A child's halls.** Last cycle's doubt: did a parent's hall pass to the child? It did not. Now a child who takes up the life becomes lord of each hall the parent held, if the banner still holds it when the child comes of age, and leads the banner if the parent did.
+
+**Doubts.**
+- 3% may be too little to notice or, by the knife-edge table, enough to turn even fights. Only play will say.
+- The word "even" on the meeting card does not yet know about the boost.
+- Relatives other than children are still not offered on the death card.
+
 ## Cycle 271, second part, 1 January 2027: the owner's four answers
 
 **The owner answered.**

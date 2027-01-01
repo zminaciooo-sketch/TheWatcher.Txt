@@ -2229,3 +2229,13 @@ The owner (D-57): "Maybe they're haunted and you need to defeat a skeleton army,
 - Open, mine: does a lordship pass to the heir (what `kill()` does with `g.lord` and a faction the parent led); only a child is offered, not another relative.
 - Cache `ww-283`.
 
+### Cycle 272: D-65 difficulty boost (small, and why); the heir's halls
+
+- **D-T22 read in full (Dot, final):** 58 won of 60 on balanced. With orders 30 of 30, own soldiers down 30%; one plan and no orders 28 of 30, own soldiers down 41%; both losses against a slippery captain with no orders given. Dot's caution: heroes and companions decide many.
+- **D-65 built, small.** `DIFB=[1,1.03,1.08]` and `difB(team)` in battle.js: in `soldier()` the computer's soldiers (team 1) get that factor on health and on blows, by `S.diff`. Heroes, bosses and the player's soldiers are untouched. Stated where difficulty is chosen and on the Menu line. Check `db5`.
+- **Why so small (measured, scratch `m272.js`, `m272b.js`, equal armies, no heroes, 14 battles a row):** at +0 the player's side wins 9 or 10 of 14; at +2% it wins 2 of 14; at +3% to +7% 0 or 1; at +10% 0. Equal armies of identical troops sit on a knife edge (a few per cent changes how many blows a man takes), so a mirror cannot size the boost. Dot's real battles are not mirrors: the player brings a hero and orders. +3% and +8% are a first step to be tested by play, not a tuned answer.
+- **For Dot, D-T23:** on the current main, balanced difficulty, replay twenty "even or edge" field battles (ten with orders, ten with Shield wall and no orders), then ten on brutal; report wins and own soldiers down against the D-T22 figures (30% and 41%).
+- **D-64, the halls.** `die()` records in `S.inherit` the regions the parent was lord of, the parent's banner and whether the parent led it. `legacy()` gives the child, on coming of age, each of those halls the banner still holds, membership of the banner, and its leadership if the parent led it and it still stands. Check `ld3`. Death card button text says so.
+- Open, mine: relatives other than children on the death card; DT22-02 first half (allies not counted on the meeting card; Dot saw the same with a second caravan joining unannounced); DT22-03 (the purse on the map lags behind wages while waiting: a redraw is missing after the wage is paid); "advised" plan mark; L10, L05, L06.
+- Cache `ww-284`.
+
