@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 270, 1 January 2027: a town that chooses its lord
+
+The owner: "Maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)".
+
+The haunted half was built five cycles ago. This is the other half.
+
+**Built.** About half of the places nobody holds are now not haunted but kept: the people hold their own gate under an elder and have sent every banner home. Their hall tells you what they want, and the figure is on the button. One of three, fixed per place:
+- fill their granary (around 175 to 200 food for a keep);
+- buy back their debt (around 340 gold);
+- give your word in the hall, close any one gate, and come back.
+
+Do it and the elder hands you the gate key. No lord of the computer's can ever take such a place.
+
+I walked all three by taps on three screen sizes, with a company.
+
+**Nothing new from ChatGPT** this cycle; its battle test stands at 31.
+
+**Doubts.**
+- Food and gold are payments more than quests. Only the gate is something you go and do. If the owner wants more of a story here (a named elder, a rival claimant, a lost heir), these places are where it should go.
+- The prices are my guess: a kept place pays about 160 gold a season, so 340 gold is earned back in about two seasons. That may be cheap next to fighting the dead for the haunted kind.
+- The land's stated pay drops a little after you take it (169 promised, 154 on the card). That was already so for haunted places; I have not yet found why.
+
 ## Cycle 269, 1 January 2027: the short sideways phone
 
 No new word from the owner and nothing new from ChatGPT this cycle. I worked through the list of things cut off on a short phone held sideways.

@@ -94,7 +94,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
-- D-57 remainder: a place won by a quest instead of a battle (the haunting is built, cycle 265); and whether land emptied later should also be closed to other lords.
+- D-57: both kinds built (haunted, cycle 265; kept by its people, cycle 270). Open, asked of the owner: should land emptied later (revolt, calamity) also be closed to other lords.
 
 **Mine to do, no decision needed**
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
@@ -2162,4 +2162,15 @@ No new commits from Dot this cycle. All measured before and after at 568x320, 64
 - **DT21-L01.** At 568x320 the map's side column was 22 px too tall and Morale was cut. Under 340 px of height its buttons are a little lower. The full play test then showed the worse case: with a company there are three buttons (Character, Company, Bonds), the third wrapped to a row of its own and pushed Power and Morale off the screen at 640x360 too (286 of 224). Sideways under 430 px the three now share one row; the column fits at both sizes with and without a company. `#bot` is also watched by `moreBelow()`, so if it ever overflows again it says so.
 - The larder store (cycle 268) also returns when the introduction ends, in case the errand was left.
 - Check `sp4` (resizes to 568x320 and back). Cache `ww-280`.
+
+### Cycle 270: D-57 finished, a place won by a service instead of a battle
+
+The owner (D-57): "Maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)".
+
+- At world start the unheld regions alternate: haunted (`r.hn`, cycle 265) and **kept** (`r.kp=1`, with `r.kq` one of `gate`, `food`, `debt` in turn). A kept place is held by its own people under an elder. `nextLand` and `freeRegion` skip both kinds, so no banner, the player's included, can buy either. Saves made before this cycle keep what they had (all haunted).
+- Hall page (town.js): says why nobody holds it, what the people ask, and what the land pays. `keptAsk(g)` gives the service with its figure on the button: **food** = `landPrice/3` in food (about 175 to 200 for a keep); **debt** = half of `landPrice` in gold (about 340); **gate** = give your word in the hall (`g.kq0` records `p.n.gates`), clear any one gate, come back. Button is disabled without the means, or while the gate is still to do.
+- `keptTake(s,g)`: the same banner logic as the haunted hall's win (own banner, or lordship under the faction you serve), renown, karma +4, chronicle line, result card "… is yours".
+- Staged by taps with a company at 360x800 (food), 800x360 (debt), 568x320 (gate). Check `kp6` (fails on the old code).
+- Not done: the short-phone News chip (L10), gate cards (L05, L06); the "advised plan" tag.
+- Cache `ww-281`.
 
