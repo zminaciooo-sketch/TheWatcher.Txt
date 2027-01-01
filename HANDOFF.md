@@ -680,6 +680,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 20:08 UTC):** [58 actual qualifying trials (56W2L), 57 screenshot proofs](reports/dot-performance/DT22/checkpoint-58/README.md). Only one careful and one slippery fixed remain. New fixed slippery wins: Harlan vs new Corvin encounter 48v44 native edge, 12dead13wd, HP22, enemy captain visibly fell by30.65s. Daehyun E95 4v10 native even, 1dead1wd HP10, no named enemy captain. Both costly, and tiny hero/system boon can dominate. Original source ledgers, exact saves, no scripts/playtest edits.
 
+**D-T22 checkpoint (1 Jan, 20:13 UTC):** [59 actual qualifying trials (57W2L), 58 durable screenshot proofs](reports/dot-performance/DT22/checkpoint-59/README.md). All 30 adaptive, all 20 bold and slippery fixed10 (8W2L). Exactly ONE careful fixed remains. Alden fresh E88 10v13 native EVEN, slippery fixed victory (1dead, HP10, actual no live input). New native Brannagh after prior careful encounter actually displayed slippery despite same named lord (withdraw before Begin, 4 lost; excluded). Identify temperament by observed plan, not name. No script/playtest edits; Dot completing final actual careful before D-65 director balance.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
