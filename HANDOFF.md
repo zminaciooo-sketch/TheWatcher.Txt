@@ -2239,3 +2239,13 @@ The owner (D-57): "Maybe they're haunted and you need to defeat a skeleton army,
 - Open, mine: relatives other than children on the death card; DT22-02 first half (allies not counted on the meeting card; Dot saw the same with a second caravan joining unannounced); DT22-03 (the purse on the map lags behind wages while waiting: a redraw is missing after the wage is paid); "advised" plan mark; L10, L05, L06.
 - Cache `ww-284`.
 
+### Cycle 273: kin on the death card (D-64 finished); allies on the meeting card; the purse follows the gold
+
+No new commits from Dot this cycle (D-T23 not begun).
+
+- **D-64, "a descendant or familiar".** `kinOf(c)` (player.js): living wife or husband, grandchildren, brothers and sisters (a shared parent in `par`). With no living child the death card offers the first two. `heirTo` works out what the heir was to the dead; `legacy(c,I,kin)` gives kin a smaller share: one fifth of each bond, a sixth of the renown, half the gold a child would get (35% of the purse), no share of the stats; the halls and the banner only to a wife or husband. The button says so. Staged by taps at 360x800 and 568x320. Check `kn4`.
+- **DT22-02 first half, mended.** `nearAllies(q)` is now the one gathering of the player's side (lords of the player's banner within 9 who are at war with the foe's banner), used by `fightParty`, by `fightRate` (so the odds line counts them) and by the card. `joinSay(q)` writes both sentences ("... close enough to join them: N more." / "NAME is close enough to stand with you: N more.") on the hostile card and on the Attack choice of a peaceful meeting (Dot's second sighting: a caravan of 9 that became 19). Check `jn7`. Note: enemy bands decide whether to chase the player by the same `fightRate`, so they are now warier of a player with friends nearby.
+- **DT22-03, mended.** The purse and renown at the top of the map were written only by a full redraw. `mvHud()` now keeps `#hdgold` and `#hdfame` current every frame. Check `pg6`.
+- Open, mine: "advised" plan mark; L10; L05; L06; the word "even" on the card does not know about the difficulty boost.
+- Cache `ww-285`.
+

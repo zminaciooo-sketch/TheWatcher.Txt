@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 273, 1 January 2027: who else may carry on, and who stands with you
+
+The owner: "If life stars over, is to a descendant or familiar from the original player, then it shouldn't be everything from zero."
+
+**Kin on the death card.** Until now only a child could take up the life. When there is no living child, the card now offers the nearest family: a wife or husband first, then grandchildren, then brothers and sisters. They inherit less than a child would: a fifth of the bonds, a sixth of the renown, about a third of the gold. Only a wife or husband keeps the hall.
+
+**"They would crush you", and then an even fight.** ChatGPT was warned off a fight that turned out even because lords of its own banner joined. The card now says who would stand with you and how many they bring, and the odds line counts them. The same for a second caravan that joins a first.
+
+**The purse.** ChatGPT saw wages paid while waiting but the gold at the top of the map unchanged until the next tap. It now follows at once.
+
+**Doubts.**
+- A sister aged nine can be chosen; years pass until she is eighteen, as for a child. The world moves on without you for a long time. That was already so for children.
+- Enemy bands use the same odds to decide whether to chase you, so friends nearby now make them warier. I think that is right, but it is a change in behaviour nobody asked for.
+
 ## Cycle 272, 1 January 2027: difficulty, and what a child inherits
 
 The owner: "Wait for chat gpts battles, then you can balance the difficulties".
