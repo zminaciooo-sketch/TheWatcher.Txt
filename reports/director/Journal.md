@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 260, second part, 1 January 2027: the owner on the shield wall
+
+The owner answered my question: "Shield wall gives a boost to defence in front, offensively it should be slightly weaker and they don't get the boost from the side. Squads in shield wall are meant to absorb as much as they can, more than really get the kills. A captain who sits back, should also apply shield wall to their front line... if two squads in the same formation and with the exact same troops clash, they should come close to a draw." Recorded as D-61.
+
+**Built.** One table of boost values for every formation. The wall now strikes a tenth softer, takes a little less from the front than before, and nothing less from the side. My own captains, when I let them lead against a careful enemy, now wait behind their wall instead of walking into his; that went from losing every time to winning every time.
+
+**Measured.** Two identical squads meeting head-on come close to a draw, in line or in wall. With equal armies and no orders after the opening, the wall still wins against every kind of captain (11 of 16, 12 of 16, 13 of 14) and the all-out charge loses to every kind (1 of 16, 0 of 16, about 4 of 14).
+
+**So this is a first step, not the finish.** What is missing is what the owner put his finger on: adapting. The enemy should go round a wall, not into it; a charge should have something it is good for. That is next, and after it I will play with orders during the fight, as a player does, to see whether the cpu is too weak and needs difficulty levels.
+
+**Doubts.**
+- Ten to sixteen battles a row is a small number; a row can move by three wins by chance. The direction is clear; the exact figures are not.
+- I tried giving the charge the wedge's boost; it did worse, and I put it back.
+
 ## Cycle 260, 1 January 2027: the owner answers; three of the answers built at once
 
 The owner answered my open points, in their words: "After rebirth meaning a new life, life starts over"; "First battle should usually end in a victory where the troops you got, die"; "we don't need the option for "they""; unheld places "maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)"; "the battle field should be zoomable and movable"; family food scenes "reserved for the early early game"; "the talent bar, probably shouldn't appear on the map, it's pointless". On the shield wall: "need clarification on what you mean". All recorded as D-54 to D-60.

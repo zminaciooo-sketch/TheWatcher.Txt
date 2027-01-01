@@ -1966,3 +1966,22 @@ The owner answered the open points (DIRECTIONS D-54 to D-60). Built this cycle, 
 2. **One hour on a short sideways phone (640x360, and some minutes at 568x320), ordinary play:** nearly all hand testing has been upright. Say what is cut off, what needs scrolling without showing it, and what is too small to tap.
 3. **D-50 is withdrawn** (the owner, D-56: no "they"). Do not draw the neutral portrait set. A picture for a "Grace" event (D-54) will be asked for once its slot exists; nothing to draw yet.
 
+### Cycle 260b: D-61, tactics balanced by boost values (first step)
+
+The owner on the shield wall (DIRECTIONS D-61): boosts per tactic; the wall defends in front, strikes slightly weaker, has no bonus from the side; a careful captain walls their front line; equal squads in equal formation come close to a draw; the cpu adapts; difficulty may boost cpu troops if the cpu proves weak.
+
+- **Built:** `FBOOST` in `battle.js`, one table for every formation: `atk` (melee dealt), `front` and `side` (melee taken), `shot` (arrows taken from the front). Wall: atk .9, front .72, side 1, shot .3 (it was: atk 1, front .78). Line: all 1, shot .55. Wedge: atk 1.1, side 1.08. Loose: atk .95, front and side 1.08, shot .4. From behind the old rule stands (wall 1.9, others 1.35). Heroes are outside the table.
+- **Built:** with "Let the captains lead" against a careful enemy the player's captains now wait in their own wall (they used to advance into his and lost 10 of 10; now 16 of 16, he loses patience first).
+- **Already so:** a careful enemy captain holds his foot in a shield wall (`defend` mode).
+- **Measured, equal armies of 41 with a hero each, fixed opening plan and no orders after (m261.js, 14 to 16 battles a row):**
+
+| enemy captain | advance in line | shield wall | all-out charge | captains lead |
+|---|---|---|---|---|
+| bold | 3 of 16 | 11 of 16 | 1 of 16 | 9 of 16 |
+| careful | 3 of 10 (earlier values) | 12 of 16 | 0 of 16 | 16 of 16 |
+| slippery | 3 of 10 (earlier values) | 13 of 14 | 3 to 5 of 14 | 5 of 10 (earlier values) |
+
+  Two identical squads of 20 foot meeting head-on, no heroes: both in line 5 of 16, both in wall 7 of 16, with 13 to 15 down on each side: close to a draw.
+- **Not yet right, next:** the wall still wins against all three captains when nothing is done after the opening, and the all-out charge loses to all three. The cpu attacking a wall should go for its side or rear rather than its front (the bold captain's horse already rides round; his foot does not); a slippery captain's arrows do almost nothing to a wall and he then walks into it; the charge needs a reason to exist (it should catch a slippery captain's bows). Then: play like a player (orders during the fight) against the cpu and decide on difficulty levels.
+- Check `fb1` (a blow on a walled man from the front lands at about .71 of the same blow on a man in line, from the side at about 1; own captains choose to wait against a careful one). Fails on the old code. Cache `ww-271`.
+
