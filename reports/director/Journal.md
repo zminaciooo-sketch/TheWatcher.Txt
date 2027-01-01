@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 271, 1 January 2027: three of ChatGPT's reports, and what 48 battles say
+
+**ChatGPT drew the Grace.** A pale shape with no face holding a fallen figure on a dark field. I looked at it on the card; it fits.
+
+**Mended from ChatGPT's reports.**
+- In a battle, the cards for Foot, Bows and Horse kept old numbers while men fell: 30 foot on the card when 39 soldiers were left in all. They now keep count every second.
+- An older saved game still said "Ride to where they is now". The change to he and she ran only when the game started, not when a save was brought in another way. It now runs every way a save comes in.
+- A hall promised a place would pay about 169 gold a season; the card after taking it said 154. Taking a place was costing it wealth as if it had been stormed. A place won from the dead or by a service now keeps what it had.
+
+**Not mended yet.** ChatGPT met a lord, was told "They would crush you", and then found its own side's lords had joined and the numbers were even. The warning does not count your allies. That is next.
+
+**The battle test: 48 played, 48 won.** Thirty with orders, eighteen with one plan chosen and no order after. The owner said: "If you note that the cpu is too weak compared to a player in this capability, we can add difficulties to the game, where what changes for now is just boosts to the cpu troops". ChatGPT warns that a strong hero decides many of these fights, so it is not proof the enemy's captains are bad. But a player who cannot lose an "even" fight is not being told the truth by the word "even". I have put a proposal to the owner instead of building it unasked, because it changes every battle in the game.
+
+**Doubts.**
+- The game already has three difficulties (power fantasy, balanced, brutal). My proposal is to hang the boost on those, not add a second setting.
+
 ## Cycle 270, 1 January 2027: a town that chooses its lord
 
 The owner: "Maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)".

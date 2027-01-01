@@ -2190,3 +2190,14 @@ The owner (D-57): "Maybe they're haunted and you need to defeat a skeleton army,
 - Not done: the short-phone News chip (L10), gate cards (L05, L06); the "advised plan" tag.
 - Cache `ww-281`.
 
+### Cycle 271: three of Dot's reports mended; the Grace picture is in; D-T22 read at 48
+
+- **Grace picture (Dot, 265bdd1)** seen on the card at 360x800 and 800x360. Cache bumped for it.
+- **DT22-02, second half, mended.** The battle's group cards were only redrawn when something else redrew the panel, so they kept old numbers while men fell. `btCounts()` (battle.js) brings the numbers up to date in place once a second. Check `bc7`.
+- **DT22-02, first half, OPEN (mine).** The meeting card said "They would crush you" (42 against 40 plus 98 allies) and did not mention that the player's own faction lords nearby would join (141 against 138 at deployment). `oddsText` in town.js line 120 is fed a ratio that leaves out the player's allies; find where the joiners are gathered in `fieldBattle` and count them, and name them on the card.
+- **D-56 residual (Dot), mended.** `oldThey()` ran only at boot. A save brought in by its code, or a return to a checkpoint, skipped it; and it converted only `sex:'n'`, not a missing or other value. It now runs on those two paths too and converts anything that is not f or m. Check `ot9`. (A slot loaded from the Menu goes through `readSlot`; if Dot still sees "they is" there, look at `readSlot` next.)
+- **Promised pay.** A hall promised about 169 gold a season and the card said 154, because `capture()` takes ten from a place's wealth as for a place taken in war. A haunted or kept place won by the player now keeps its wealth. Check `yp8`.
+- **D-T22 at 48 (Dot):** 48 won of 48; 30 with orders, 18 with one plan and no order after Begin (bold 9, careful 5, slippery 4). Dot's own caution: strong heroes and companions decide many of them. Twelve to go. No difficulty setting built; proposal put to the owner.
+- Not done this cycle: L10, L05, L06, the "advised plan" mark.
+- Cache `ww-282`.
+
