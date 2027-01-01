@@ -676,6 +676,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 19:53 UTC):** [55 qualifying actual battles (53W2L), 54 durable proofs](reports/dot-performance/DT22/checkpoint-55/README.md). Remaining five fixed: careful2/slippery3. New Veyra–Ravenna even 35v45 slippery fixed victory (9dead6wd, HP75, native auto-charge), and fresh Daehyun E85 6v12 edge careful fixed victory (all three ordinary soldiers down, 1dead2wd, player HP8, only two actual D parent companions standing). This underscores that wins can be costly and hero/companion composition is a major confound. Exact native evidence saved; work continues. No game script or playtest edits.
 
+**D-T22 checkpoint (1 Jan, 20:04 UTC):** [56 actual qualifying trials (54W2L), 55 proofs](reports/dot-performance/DT22/checkpoint-56/README.md). Harlan's new Summer818d27 Brannagh encounter, 39v50 native edge careful, fixed shield ×1 untouched, victory at112.30s, 3dead3wd, HP95, ransomed alive. Four remain: careful1/slippery3. Current pin cycle270; director cycle271 mended stale squad numbers and D56, not silently reverified by Dot. No scripts/playtest edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
