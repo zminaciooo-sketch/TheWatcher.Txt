@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 266, 1 January 2027: nobody is "they" any more
+
+The owner: "Talking of the characters, we don't need the option for \"they\" it's either \"him\" or \"her\"".
+
+**Done.** Nine written characters were still "they". Sable Ferrow, Ash, Wren, Fen and Rook are she; Quill, Nim, Marlowe and Dirge are he. I went by what was already written where there was anything (another character's note already called Ash "she"), and shared out the rest. I rewrote their stories' pronouns by hand and read three of their pages on screen. Old saves are brought over when loaded. The page of any person said "ride there to deal with them"; it says him or her now.
+
+**From ChatGPT's battle test.** In a tavern, after buying out the first group of swords, the second group said "Your company is full" though it was not. A numbering mistake; mended. ChatGPT also drew the cold haunted hall, and it is in.
+
+**The haunted hall was too hard.** I measured it as I said I would: with my first numbers, 35 second-rank soldiers lost every time against the poorest hall. I made the host smaller. Now 25 second-rank soldiers (400 gold to hire, near the old price of the land) win every time and lose about eight of their number.
+
+**Doubts.**
+- Which of the nine is he and which she is partly my choice. They are easy to change: one letter each, and the stories' sentences.
+- I read three of nine pages on screen, not all nine; the rest I checked in the text.
+
 ## Cycle 265, 1 January 2027: the land nobody holds is haunted
 
 The owner: "Unheld places, is there a reason no one can take them? Maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)".

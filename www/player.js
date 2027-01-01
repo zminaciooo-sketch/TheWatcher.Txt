@@ -191,7 +191,7 @@ function doAct(a,x){const p=S.p,m=me(),T=p.tier-1;if(busy())return;const cost=![
  else if(a==='cal'){const c=alive().find(z=>z.cal);if(!c){p.acts++;return}startB(c);return}
  else if(a==='god'){const q=GODS[p.gods];if(!q){p.acts++;return}startB(null,{name:q[0],pw:q[1],kind:'god',art:'god',msg:'The stairs end. '+q[0]+' puts down what it was reading.'});return}
  else if(a==='box'){p.acts++;if(p.charge<1)return;use();sfx('sys');t='[Reward box opened.]';n='You receive '+sysReward(1)}
- else if(a==='kidtrain'){const k=C(x);if(!k){p.acts++;return}bond(m,k,10);for(const s of['str','agi','mag','wit'])k.stats[s]+=ri(2,4+p.tier*2)+Math.round(tg()*.3);t=`You spend the season with ${k.name}. ${cap(sub(k)[0])} ${k.sex==='n'?'are':'is'} quicker than you were.`;n='Bond +10 · Their stats rise'}
+ else if(a==='kidtrain'){const k=C(x);if(!k){p.acts++;return}bond(m,k,10);for(const s of['str','agi','mag','wit'])k.stats[s]+=ri(2,4+p.tier*2)+Math.round(tg()*.3);t=`You spend the season with ${k.name}. ${cap(sub(k)[0])} is quicker than you were.`;n='Bond +10 · Their stats rise'}
  else{p.acts++;return}
  note(t+(n?' ('+n+')':''));res(actTitle(a,t,n),t,n);sfx('tap');prog()}
 /* cycle 172: each day action carries its own title; it used to be 'Time well spent' for all of them, the dice included */

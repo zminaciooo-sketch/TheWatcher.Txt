@@ -95,7 +95,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
 - D-57 remainder: a place won by a quest instead of a battle (the haunting is built, cycle 265); and whether land emptied later should also be closed to other lords.
-- D-56, second half: the nine cast people written as "they" (Quill, Sable Ferrow, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) become "he" or "she", with their written scenes read through. The creator and new births are done (260).
 - D-54, second half: a Grace that may save a dead hero, as an event with its own picture (a slot for Dot). The stranger half is done (260).
 - D-59: family short of food is only in the introduction already (the larder scene); what remains is that the bar reads many days of food while the mother shows an empty flour bin.
 
@@ -2115,4 +2114,15 @@ The owner (D-57): "Unheld places, is there a reason no one can take them? Maybe 
 - Staged by taps at 800x360, 360x800, 568x320: hall page, the fight, "Mistfall is yours", banner raised. Check `hn5` (tried alone three times; fails on the old code).
 - The map-tap check that failed once in cycle 264 now moves other companies off the name first.
 - Cache `ww-276`.
+
+### Cycle 266: D-56 finished (nobody is "they"); the tavern's second row; the first haunted hall made reachable
+
+- **D-56, second half.** The nine cast people written as "they" are he or she: **she** Sable Ferrow, Ash, Wren, Fen, Rook; **he** Quill, Nim, Marlowe, Dirge. Chosen from what was already written (Cassian's tie called Ash "she"; Oswin calls Sable "the child"; the rest alternate). Their written-out pronouns are rewritten in `cast-major.js`, `cast-minor.js`, `towns.js`; the `{they}` tokens conjugate by themselves (`fillRaw`). `tools/cast-check.js` refuses `sex:'n'` now. A calamity keeps it: it is not a person.
+- Old saves: `oldThey()` (cast.js, called in `boot`) turns every "they" person into he or she on load, the cast as written, others by their own number.
+- The person page said "You must ride there to deal with them" and "Ride to them" of everybody; it uses the person's own pronoun now.
+- **DT22-01 (Dot), mended:** in a tavern the second row of swords said "Your company is full" once the first row was bought out: rows were numbered after sold-out rows were dropped, so the second pointed at the first. Rows keep their own number. Check `mr6` (fails on the old code).
+- **D-57, first land measured:** with the floor at 24 dead, 35 tier-two soldiers (560 gold) lost eight battles of eight to the poorest hall. The host is now the land's pay divided by nine, at least 12 (was divided by six, at least 24): the poorest land has about 14 dead, and 25 tier-two soldiers (400 gold, against the old price of about 500) win eight of eight losing about eight. 15 still lose.
+- Dot drew `scene/haunted-hall.jpg` (merged); cache `ww-277` for it.
+- Dot's D-T22 is under way (four strict battles so far); nothing to act on yet beyond DT22-01.
+- Checks `np` (rewritten: nobody is "they", the nine have portraits, an old save is brought over), `mr6`.
 

@@ -13,6 +13,8 @@ const castOf=c=>c&&c.cid?CASTI[c.cid]:null,castC=id=>S&&S.cast&&S.cast.ids[id]?C
  tend=(c,k)=>{const e=castOf(c);return e?+e.t[TEND.indexOf(k)]:5},castFac=k=>facs().find(f=>f.name===FACK[k]),regByName=n=>Math.max(0,S.regions.findIndex(r=>r.n===n)),
  castFill=t=>String(t).replace(/\[(\w+)\]/g,(m,id)=>CASTI[id]?castName(id):m),castRefs=t=>[...String(t).matchAll(/\[(\w+)\]/g)].map(x=>x[1]).filter(id=>CASTI[id]);
 /* the five seats of power sit where their names say. Called by newWorld */
+/* D-56: a save from before the change still holds people written as 'they'. The nine of the cast take what is written for them now; anyone else takes one or the other by their own number, so it never changes between loads. A calamity is not a person and stays as it is. */
+function oldThey(){if(!S||!S.chars)return;const by={};if(S.cast&&S.cast.ids)for(const k in S.cast.ids)by[S.cast.ids[k]]=k;for(const c of Object.values(S.chars)){if(c.sex!=='n'||c.cal)continue;const e=by[c.id]&&CASTI[by[c.id]];c.sex=e&&e.sex!=='n'?e.sex:[...String(c.id)].reduce((s,ch)=>s+ch.charCodeAt(0),0)%2?'f':'m'}}
 function castCaps(){return FAC.map(f=>regByName(FACSEAT[f[0]]))}
 function castMk(e){const f=e.fac?castFac(e.fac):null,c=mk({name:e.n,sex:e.sex,age:e.age,cls:e.cls,fac:f?.id,traits:e.traits,goal:e.goal});
  const pool=skPool(e.rank==='E'?'D':e.rank);if(pool.length){c.sid=pick(pool);c.skill=[SK[c.sid].n,SK[c.sid].r]}

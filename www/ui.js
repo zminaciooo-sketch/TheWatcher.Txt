@@ -312,6 +312,6 @@ document.addEventListener('input',e=>{const x=e.target,v=x.value;
  $('pv').innerHTML=face(c);if(f==='age'||f==='sex')$('pf').innerHTML=figure(c);saveGame()});
 document.addEventListener('change',e=>{const x=e.target;if(x.id==='pfile'&&x.files[0])x.files[0].text().then(t=>addPack(JSON.parse(t))).catch(z=>UI.toast(typeof z==='string'?z:'That file is not a complete pack'));
  if(x.dataset.lb||x.dataset.lk||x.dataset.fn||x.dataset.fc||['age','sex','cls','fac'].includes(x.dataset.f))keepSheet();if(x.dataset.f&&S?.p)prog()});
-function boot(d){loadMeta();applySet();try{if(d&&d.S&&d.S.v===2){S=d.S;UI.view='game';UI.lastRk=S.p?S.p.rk:0}}catch{S=null}draw()}
+function boot(d){loadMeta();applySet();try{if(d&&d.S&&d.S.v===2){S=d.S;if(typeof oldThey==='function')oldThey();UI.view='game';UI.lastRk=S.p?S.p.rk:0}}catch{S=null}draw()}
 {const hot=window.claude?.hot;try{hot?.snapshot?.(()=>UI.view==='game'&&S?{S}:{})}catch{}if(hot?.ready)hot.ready(boot);else boot(hot?.data)}
 window.__t={A,UI,get S(){return S},draw};
