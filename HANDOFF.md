@@ -108,7 +108,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- D-T21: the end of a life and what follows it; and an hour on a short sideways phone. (260)
+- D-T22: battles by hand against each captain, twenty a temper, half with orders and half without (264). D-T21 is complete.
 - D-50 (a third portrait set for neutral people) is withdrawn by D-56: do not draw it.
 
 **Closed in cycles 250 to 259, for the record:** Dot's D-T18, D-T19, D-T20 and their findings (gate frames, siege days and lifting, header, Whole field, duel end card, companion limit, rebirth sheet under the death card, receipt price); the new player's first hour as far as the first battle with a company; title on short sideways phones; the first gate "Within your strength" cleared twice by a new hero who dodges (Dot).
@@ -2064,3 +2064,31 @@ The owner (D-55): "First battle should usually end in a victory where the troops
 - **Tried and taken back, measured no better:** a first-blow boost for foot that arrives at a run; one enemy foot squad sent round a wall; the hero behind the foot in the all-out charge. The charge still wins 1/10, 0/10, 4/10 with no heroes. Next: find out why with the second-by-second record (`d264.js`) before changing anything.
 - Cache `ww-274`.
 
+### Cycle 264: Dot's D-T21 final reports; D-T22 for Dot; the charge, read second by second
+
+- **Dot's D-T21 is complete** (two one-hour plays; four real deaths; heir and ageing; short sideways phone). Mended this cycle: **R09** only the living count toward "Three who would follow"; **R10** "Leave your body and watch" asks once ("Tap again: this life ends here. Company, gear and oaths are lost"); **R11** a choice that names its own gold figure moves exactly that figure (`goldExact`; it was scaled by rank, 150 written and 225 taken); **R04** the Gate Tyrant is drawn as a gate guardian; **L04** the header is redrawn after an ambition pays. Check `rg4`. Mended in cycle 263 (Dot tested before them): R01a, R05, R06, R08.
+- **Not mended, mine, one layout cycle on the short sideways phone:** L01 Power and Morale cut on the map; L02 and L03 choices and battle controls below the fold with no sign that the panel scrolls; L05 gift card text cropped in a gate; L08 a raid's five-line subtitle; L10 the News chip covering a place on the map; L06 two edge badges overlapping in a gate.
+- **Not a fault, left:** R03 ("The party you joined this morning" when you are alone: the event supplies its own party). L09, L11, L12 clarity notes.
+
+#### D-T22 for Dot: battles by hand against each captain (the evidence D-61 needs)
+
+The owner (D-61): "Since battles have real time commands now, it's important both the player and the cpu adapt to the battlefield at hand... If you note that the cpu is too weak compared to a player in this capability, we can add difficulties to the game, where what changes for now is just boosts to the cpu troops". My own measuring plays a fixed opening and gives no orders afterwards, and moves by three wins in twelve by chance alone; it cannot answer this. Yours can.
+
+1. On a phone-sized screen, drawn battles on, play **twenty field battles against each captain's temper** (bold, careful, slippery: the plan screen names it), with companies of about equal worth (the meeting card says "An even fight" or "You have the edge", not "They would crush you"). Ordinary play; travel and hire as a player would.
+2. For each battle write one line: the temper; your plan; each order you gave during the fight and roughly when; whether your hero fell and when; whether their captain fell; who won; your dead and theirs.
+3. Play the first ten of each temper as well as you can. Play the second ten with one opening plan and **no orders after Begin**. The difference between the two halves is the figure I need.
+4. Say what felt unfair, unclear or pointless: an order that did nothing, a plan that never works, a captain who always does the same thing, a battle decided before you could act.
+5. Note any time the field's pinch and drag (D-58) failed you, and whether "Their captain out-thinks you: theirs hit N% harder" on the plan screen was understood.
+
+Report as before under `reports/dot-performance/DT22/`, with an interim note in HANDOFF after the first twenty.
+
+#### D-61, the charge and the line, read second by second (no heroes, `d265.js`)
+
+- **Charge against the slippery captain:** my bows (order "skirmish") run forward alone and are all dead by thirty seconds; the foot fight itself is won.
+- **Line against the bold captain:** the foot is even (16 against 14 at thirty seconds); my horse rides straight into the melee when the lines meet and is dead by forty seconds, theirs went round at five seconds and lives, then kills my bows. That decides it.
+- **Slippery captain against a wall:** his bows walk into range of mine behind the wall and fall from 8 to 3 in ten seconds; his horse charges the wall's front and dies; only then does his foot come.
+- **Tried:** the player's waiting horse goes round the flank when the lines meet instead of straight in. Twelve battles a row: line 3, 5, 3 (was 5, 1, 6). No clear gain inside the chance of three either way, so taken back.
+- **Conclusion:** twelve battles a row cannot tell a small change from chance, and a fixed opening with no orders is not how the game is played. No more tuning by this table until D-T22 is in. D-61 waits on that and on the owner's answer about the hero's fall; next in the owner's order is D-57.
+- Cache `ww-275`.
+
+- The play test failed once and passed on the next run, nothing changed between: "on the map a tap on a place name goes to that place" (site false). A check that depends on the random world; to be read next cycle.

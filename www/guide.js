@@ -38,7 +38,7 @@ const AMB=[ // id, name, what it asks, [have, need], reward
  ['backroom','The back room','Be let into the Hollow Court\'s back room. This is not the Thieves\' Guild of the guild halls, which anyone may join for a fee: the Court finds you, once you have robbed someone: ask in a town tavern.',()=>[S.p.thief?1:0,1],{fame:15,gold:100},'shadow'],
  ['ghost','Nobody saw','Rob five caravans by night without being seen.',()=>[S.p.n.night||0,5],{fame:60,gold:400},'shadow'],
  ['friend','Someone at your side','Have a companion march with you.',()=>[S.p.party.length,1],{mor:8,fame:5},'fellow'],
- ['bonds','Three who would follow','Hold three bonds of 60 or more.',()=>[Object.values(me().rel||{}).filter(r=>r.v>=60).length,3],{fame:30,mor:8},'fellow'],
+ ['bonds','Three who would follow','Hold three bonds of 60 or more.',()=>[/* DT21-R09: the living only; a dead mother's bond counted as a follower */Object.entries(me().rel||{}).filter(([id,r])=>r.v>=60&&C(id)&&C(id).alive).length,3],{fame:30,mor:8},'fellow'],
  ['fellowship','A fellowship','March with five companions. The Fellowship way makes room for them.',()=>[S.p.party.length,5],{fame:120,gold:300},'fellow'],
  ['oath','Something to march for','When five march with you, one of them will ask what it is for. Answer.',()=>[S.p.oath?1:0,1],{fame:150},'fellow'],
  ['rulings','A lord who is asked','Hold land, and rule on three matters brought to you.',()=>[S.p.n.rulings||0,3],{fame:120,gold:300},'crown']];
@@ -50,7 +50,7 @@ const ambOf=id=>AMB.find(x=>x[0]===id),ambOpen=()=>{const a=ambState(),seen={};r
  ambPay=r=>[r.gold?r.gold+' gold':'',r.fame?r.fame+' renown':'',r.mor?'morale +'+r.mor:''].filter(Boolean).join(', ');
 function ambCheck(){const m=me();if(!m||!S.p||S.over)return;const a=ambState(),x=a.cur&&ambOf(a.cur);if(!x)return;const[h,n]=x[3](a);if(h<n)return;
  const r=x[4];a.done.push(x[0]);a.cur=null;if(r.gold)m.gold+=r.gold;if(r.fame)m.fame=(m.fame||0)+r.fame;if(r.mor)S.p.mor=Math.min(100,S.p.mor+r.mor);
- say(`Ambition fulfilled: ${x[1]}. ${cap(ambPay(r))} gained.`,2,[m.id],'up');sfx('up');buzz(30);UI.toast(`Ambition fulfilled: ${x[1]}`)}
+ say(`Ambition fulfilled: ${x[1]}. ${cap(ambPay(r))} gained.`,2,[m.id],'up');sfx('up');buzz(30);UI.toast(`Ambition fulfilled: ${x[1]}`);/* DT21-L04: the purse and morale in the header stayed at the old figures until the next action */setTimeout(()=>{try{draw()}catch(_){}},0)}
 SH.amb=function(){const a=ambState(),cur=a.cur&&ambOf(a.cur);if(!cur&&S.p&&S.camp)S.p.ambSeen=Math.floor(S.camp.d/28);const line=x=>{const[h,n]=x[3](a);return`${esc(x[2])} <b>${num(clamp(h,0,n))}/${num(n)}</b>`};
  return['Ambition',`${cur?`<p class="where here"><strong>${esc(cur[1])}</strong><br>${line(cur)}<br><small>Reward: ${ambPay(cur[4])}</small></p><p class="dim">You may set it aside and choose another. Nothing is lost.</p>`:'<p>What will you set your company to? Choose one. Reaching it pays a reward, and then you choose again.</p>'}
  ${ambOpen().filter(x=>x!==cur).map(x=>`<button class="choice" data-a="amb" data-x="${x[0]}">${esc(x[1])}<small>${(v=>v[0]>=v[1]?'You have already done this: choose it to take the reward · ':'')(x[3](ambState()))}${AMB_WAYN[ambWay(x)]} · ${line(x)} · ${ambPay(x[4])}</small></button>`).join('')||'<p class="dim">You have done everything this list can ask. The island is yours to shape.</p>'}

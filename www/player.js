@@ -52,9 +52,9 @@ function nextScene(){const m=me(),p=S.p;p.queue=p.queue.filter(q=>!q.who||C(q.wh
  for(let n=0;n<8&&fresh.length;n++){const e=pick(fresh),w=e.who?who(e.who):null;if(e.who&&!w){fresh.splice(fresh.indexOf(e),1);continue}p.seen[e.id]=S.tick;p.scene={id:e.id,who:w?.id};return}}
 function oddsRaw(stat,nd){const m=me();return clamp(Math.round(55+(m.stats[stat]+m.stats.luck*.2-nd)/nd*70),5,95)}
 const odds=k=>oddsRaw(k.stat,k.dc*DM[S.p.tier-1]*[.85,1,1.1][S.diff]);
-function fx(o,w){const m=me(),p=S.p,n=[],T=p.tier-1;if(!o)return'';if(o.spawn){w=mk({age:o.spawn==='child'?9:ri(20,30),goal:'power'});w.loc=m.loc}
+function fx(o,w,exact){const m=me(),p=S.p,n=[],T=p.tier-1;if(!o)return'';if(o.spawn){w=mk({age:o.spawn==='child'?9:ri(20,30),goal:'power'});w.loc=m.loc}
  for(const k in STATS)if(o[k]){const d=o[k]>0?Math.max(1,Math.round(o[k]*TM[T]*dmul()*.8)):o[k];m.stats[k]=Math.max(1,m.stats[k]+d);n.push(`${STATS[k]} ${d>0?'+':''}${d}`)}
- if(o.gold){const d=Math.round(o.gold*GM[T]);m.gold=Math.max(0,m.gold+d);n.push(`Gold ${d>0?'+':''}${d}`)}if(o.fame){const d=Math.round(o.fame*FM[T]);m.fame=Math.max(0,m.fame+d);n.push(`Fame ${d>0?'+':''}${d}`)}
+ if(o.gold){const d=Math.round(o.gold*(exact?1:GM[T]));m.gold=Math.max(0,m.gold+d);n.push(`Gold ${d>0?'+':''}${d}`)}if(o.fame){const d=Math.round(o.fame*FM[T]);m.fame=Math.max(0,m.fame+d);n.push(`Fame ${d>0?'+':''}${d}`)}
  if(o.karma){m.karma=clamp(m.karma+o.karma,-200,200);n.push(`Karma ${o.karma>0?'+':''}${o.karma}`)}
  if(o.threat)S.threat=clamp(S.threat+o.threat,0,99);if(o.emo)emo(m,o.emo);if(o.flag)p.flags[o.flag]=1;if(o.charge){p.charge+=o.charge;n.push('SSS charges +'+o.charge)}
  if(o.tower){p.tower+=o.tower;n.push(`Tower floor ${p.tower}`)}
@@ -74,10 +74,12 @@ function fx(o,w){const m=me(),p=S.p,n=[],T=p.tier-1;if(!o)return'';if(o.spawn){w
  prog();return n.join(' · ')}
 /* cycle 148: a choice that spends gold the hero does not have. "Give generously" with an empty purse reported "Gold -80", took nothing, and paid the karma and the bond in full.
    Such a choice is closed, with what it needs, unless every choice on the card is beyond the purse (then the card stays answerable). */
-function choiceCost(c){const g=c&&c.ok&&c.ok.fx&&c.ok.fx.gold;return g<0?-Math.round(g*GM[S.p.tier-1]):0}
+/* DT21-R11: a choice that names its own figure ("150 gold") moves exactly that much; it was scaled by rank, so a lord paid 225 for a price written as 150 */
+function goldExact(c,o){const g=o&&o.fx&&o.fx.gold;return!!g&&new RegExp('(^|[^0-9])'+Math.abs(g)+'([^0-9]|$)').test((c&&c.t||'')+' '+(o.text||''))}
+function choiceCost(c){const g=c&&c.ok&&c.ok.fx&&c.ok.fx.gold;return g<0?-Math.round(g*(goldExact(c,c.ok)?1:GM[S.p.tier-1])):0}
 function choiceShut(e,i){const m=me(),k=x=>choiceCost(x)>m.gold;return k(e.choices[i])&&e.choices.some(x=>!k(x))}
 function choose(i,sure){const p=S.p,q=p.scene,e=sceneEv(q);if(!e){p.scene=null;return}if(e.choices[i]&&choiceShut(e,i))return;const c=e.choices[i],w=C(q.who);p.scene=null;const win=!c.check||sure||rnd()*100<odds(c.check),o=win?c.ok:c.bad,x={place:place(),me:me().name},text=fillRaw(o.text,w,x);
- if(sure)use();let n=fx(o.fx||{},w);if(!S.p)return;if(o.run){const r=o.run(w,q);if(r)n=n?n+' · '+r:r}if(!S.p)return;note(fillRaw(e.title,w,x)+'. '+text,win?'':'bad');sfx(win?'sys':'bad');
+ if(sure)use();let n=fx(o.fx||{},w,goldExact(c,o));if(!S.p)return;if(o.run){const r=o.run(w,q);if(r)n=n?n+' · '+r:r}if(!S.p)return;note(fillRaw(e.title,w,x)+'. '+text,win?'':'bad');sfx(win?'sys':'bad');
  if(S.p.battle){S.p.battle.msg=text}else if(!S.p.result)res(c.check?(win?'Success':'It goes wrong'):fillRaw(e.title,w,x),text,n);else S.p.result.text=text+' '+S.p.result.text}
 /* battle */
 function startB(w,o={}){const m=me(),nm=o.name||w.name;S.p.battle={id:w?.id||null,name:nm,pw:Math.max(20,Math.round((o.pw||Math.max(power(w),o.scale?power(m)*.6:0))*[.85,1,1.15][S.diff])),hp:100,ult:true,kind:o.kind||(w?.cal?'calamity':'person'),art:o.art||null,boss:!!o.boss,spar:!!o.spar,usurp:o.usurp||null,

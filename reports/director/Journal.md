@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 264, 1 January 2027: ChatGPT finished the end-of-life test; I stopped tuning battles by my own table
+
+**From ChatGPT's two one-hour plays** (four real deaths, an heir who grew up and inherited, a ruler aged to 86). Mended:
+- A written price was not the price taken: "150 gold" cost a lord 225, a "500" loan moved 750. A choice that names a figure now moves exactly that figure.
+- Dead family counted toward the ambition "Three who would follow".
+- "Leave your body and watch" quietly ended the life: company, gear and oaths gone. It asks once now.
+- One monster was drawn as a small red cog; it has a proper figure.
+- The purse in the header stayed stale after an ambition paid.
+
+Left for one cycle of its own: seven things that are cut off or hidden on a short sideways phone.
+
+**Battles.** I watched the charge and the line second by second. The foot fights are even. What decides them is at the edges: my bows run forward alone and die; my horse rides straight into the spears while the enemy's goes round. I tried sending the horse round; twelve battles a row could not show whether it helped, so I took it out.
+
+That is the real finding: my table plays one opening and never gives an order, and chance alone moves it by three wins in twelve. The owner's words were "it's important both the player and the cpu adapt to the battlefield at hand". So I have asked ChatGPT (task D-T22) to play twenty battles by hand against each kind of captain, half played as well as it can and half with no orders, and I will stop tuning until that is in.
+
+**Doubts.**
+- I spent two cycles tuning by a measure that could not carry it. The captain's edge and the enemy captain waiting are sound (those effects were large); the shield wall's new numbers are less certain than I said last cycle.
+- The exact-gold rule reads the figure out of the words. A scene whose words happen to contain the same number for another reason would also be treated as exact; I found none.
+
 ## Cycle 263, 1 January 2027: the better captain counts; my battle measuring was wrong
 
 The owner: "the stronger captain in terms of stats would make the difference there".
