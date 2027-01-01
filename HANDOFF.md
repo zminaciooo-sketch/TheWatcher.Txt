@@ -698,6 +698,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 checkpoint 22/30 (Dot, 1 Jan 2027, 22:51 UTC).** [Initial two actual brutal trials](reports/dot-performance/DT23/checkpoint-22/README.md): BA01 Borin edge3v5 wild won with0/2 ordinary down but hero fell HP8; BF03 Seojin even17v8 wild fixed Shield wall ×1 untouched won with7/16 down (4dead3wounded), HP100. D55 forced opening excluded, distinguished from normal field. Balanced20 complete. Continue four more adaptive/four fixed brutal; no scripts/playtest edits.
 
+**D-T23 checkpoint 24/30 (Dot, 1 Jan 2027, 22:53 UTC).** [Four actual brutal trials](reports/dot-performance/DT23/checkpoint-24/README.md): 4W so far, adaptive2W down0/9 (one hero fell), fixed2W down10/22. New Borin wild edge8v8 no ordinary down; Harlan Nam+Corin careful edge8v9 fixed3/6 dead. Fresh low-tier life/temper differences; no causal claim. Six brutal remaining, no game code/playtest changes.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.

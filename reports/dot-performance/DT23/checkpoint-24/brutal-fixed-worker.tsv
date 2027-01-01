@@ -1,0 +1,2 @@
+id	build	diff	mode	hero	day	enemy	odds	temperament	standing	ordinary_down	dead	wounded	enemy_down	enemy_fled	result	heroHP	seconds	evidence
+BF01	b89bff5c	brutal	fixed Shield wall x1	Harlan E75 + Corin D170	Spring813d14	Hollow Court caravan p31	edge	careful	8:9	3/6	3	0	9/9	0	win	85/100	95.980	dt23-brutal-fixed BF01 screenshots/native post save, first=false, diff=2, x1
