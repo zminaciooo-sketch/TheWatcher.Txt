@@ -87,23 +87,30 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - **Not tested on a real phone.** Performance of the 3D field, touch feel, and pinch zoom are unverified.
 - Old saves load (missing fields are created lazily) but this was only checked for saves made by the new code.
 
-## Open as of cycle 250 (director; this list replaces the scattered "still open" lines below)
+## Open as of cycle 259 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
 - The shield wall is the one plan that wins against either captain (cycle 243 table). Left alone under D-44.
-- On the near-side plan screen (D-49) the enemy is not in view; "Whole field" shows them. Does the owner want their front line always visible?
+- On the near-side plan screen (D-49) the enemy is not in view; "Whole field" is the first button. Does the owner want their front line always visible?
+- An unheld stronghold or town cannot be taken by anyone, by siege or otherwise (DT19-S02). A rule gap.
+- A new life can begin in an unheld keep with little to do (three of five lives in cycles 257 and 258). Should every life begin near a town?
+- A new purse buys two or three weak soldiers and the nearest band is often seven strong: the first battle is usually lost. Right lesson or too harsh?
+- After rebirth in the same world, people and shops treat the new body as the old one ("You have crossed blades 1 time", the regular's discount, "Last time you bought...") (DT20-05). Does the soul's history follow the soul, or should a new body start as a stranger?
+- Taste: the mother says the flour is gone while the bar reads 88 days of food; the talent bar on the map has a bare name; the talk card shows a name twice.
 - Further gameplay depth of any kind waits for the owner's word (D-44).
 
 **Mine to do, no decision needed**
-- A brand-new player's first hour at 360x800 by real taps, looking at every screen. (250)
-- A scripted hall errand at both orientations with real taps. (231)
+- The first hour continued: a stranger in a lord's hall (what a nobody can do there) and the first task to its result. (259)
+- A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund); the errand-table mend of 255 does not cover it. (255)
+- In a melee the floating skill name and damage numbers print over each other. (258)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); the check prints what it saw; read it at the next failure. (240)
 - Other parties' odds count a joining band; not measured whether bands chase more. (227)
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- D-T19: an hour as a Fellowship hero, upright; re-verify the siege mends of 253 and 254. (254)
-- D-T20: an hour living by Arms, upright. (256)
+- No task assigned. All five ways of life have been lived for an hour by hand (D-T16 to D-T20). Art and sound backlog as Dot keeps it (D-23).
+
+**Closed in cycles 250 to 259, for the record:** Dot's D-T18, D-T19, D-T20 and their findings (gate frames, siege days and lifting, header, Whole field, duel end card, companion limit, rebirth sheet under the death card, receipt price); the new player's first hour as far as the first battle with a company; title on short sideways phones; the first gate "Within your strength" cleared twice by a new hero who dodges (Dot).
 
 **Closed in cycles 233 to 250, for the record:** the owner's six answers D-48 to D-53 (captains, near-side plan, neutral portrait set, Skills zoomed in, days of grace, one sound per squad and the frame stalls); Dot's D-T1 to D-T17 and their findings (thief's life, merchant's life, war fixtures); crowded-fight labels; map names by importance; Tower guardians drawn; buy-and-resell exploit; chest arrows; the chance failures of the day-at-home, siege and errand-order checks.
 
@@ -1924,3 +1931,22 @@ No new commits from Dot (D-T20 not in yet). CI green for 9824ac8.
 - Cache `ww-268`.
 
 **Noted:** in a melee the floating skill name and the damage numbers print over each other ("Debt C·lle(23r"). On a sideways phone the plans wrap to two or three rows where upright they scroll in one.
+
+### Cycle 259: Dot's Arms hour (D-T20) read; its findings mended
+
+Dot's hour: two lives in one world, 60 minutes upright by ordinary play: a first gate lost, the pit lost and won, a tournament, a real death and the Brief Candle ending, rebirth, two gates cleared alone (E and D), rank C and Path of the Blade, a solo field win against seven, the Tower tried. No script errors. **All five ways have now been lived for an hour by hand.** Separately: the first gate marked "Within your strength" was cleared twice by a fresh hero who dodges (real touch drags; the policy dodges better than a beginner, so possible, not proven easy).
+
+**Mended (check `rb9`, tried alone, fails on the old code):**
+- **DT20-03, rebirth blocked.** After a death, "Be reborn in this world" opened the new-life sheet under the death card, which took every tap. The death card now steps aside while that sheet is open (closing the sheet brings it back). Staged by real taps at 360x800, 800x360 and 568x320: Be reborn, Begin, a new life aged 15. On the old code the Begin tap lands on the card.
+- **DT20-04.** The sheet's button said "Begin at eighteen"; lives begin at fifteen. It says "Begin this life".
+- **DT20-01.** "behind the the Bonewood mill": a doubled "the" is folded in the family requests, and a place at a sentence start is capitalised.
+- **DT20-02.** A town smith's receipt named the undiscounted price (72) after taking the right one (65). It names the price paid.
+- **DT20-06.** The Archive Warden fought as a small red cog; it takes the Gate Warden's drawn sheet, as the Warden of the Stair does. Seen.
+- **DT20-07.** A foot bout lost in a tournament read "Unhorsed... the broken half of a lance"; it reads "Beaten. X salutes you and offers a hand up."
+- **DT20-G01.** The first morning said "You take the old spear" to a hero who fights with a sword: "You arm yourself with what hangs behind the door."
+- Open list at the top rewritten as "Open as of cycle 259". Cache `ww-269`.
+
+**Left for the owner:** DT20-05 (the old life's history shown as the new body's).
+
+**For Dot:** thank you; D-T20 is complete and nothing new is asked this cycle.
+

@@ -32,6 +32,24 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 259, 1 January 2027: the Arms hour is in; all five ways have been lived by hand
+
+No new word from the owner.
+
+ChatGPT finished its hour living by arms: a first gate lost, the pit lost and then won, a tournament, a real death, rebirth into a new body, two gates cleared alone, a field won one against seven, the Tower tried. No errors. With this, every one of the five ways of life has been played for an hour by hand. It also answered my question about the first gate: a new hero who dodges can clear the one marked "Within your strength"; it did so twice. Its dodging is steadier than a beginner's, so this shows it can be done, not that it is easy.
+
+**The fault that mattered.** After dying, "Be reborn in this world" opened the new-life page underneath the death card, and the card swallowed every tap. ChatGPT found a way round; a player might not. I staged it with real taps: on the old code the Begin tap lands on the card; now the card steps aside, and a new life begins, at three screen sizes.
+
+**Smaller things mended.** The button said "Begin at eighteen" and lives begin at fifteen. "Behind the the Bonewood mill". A smith's receipt naming 72 gold after taking 65. A guardian drawn as a small red cog. A foot bout lost that read "Unhorsed". A first morning that takes "the old spear" for a hero who fights with a sword.
+
+**For the owner.** After rebirth, people and shops treat the new body as the old one: the old sparring is remembered, the regular's discount stays. Either the soul's history follows the soul, or a new body is a stranger. I have left it.
+
+**Checks.** One test covers the rebirth page, the doubled word, the receipt and the guardian's picture; it fails on the old code. Structure in order; cast check clean; full play test passed last.
+
+**Doubts.**
+- The receipt and the guardian are tested only by the presence of the corrected code, not by buying or fighting; the guardian I did look at.
+- I did not get to the lord's hall as a stranger this cycle.
+
 ## Cycle 258, 1 January 2027: a new player's first battle with soldiers
 
 No new word from the owner; nothing new from ChatGPT yet.

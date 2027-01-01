@@ -23,7 +23,7 @@ const HOME={
  sib:['Home, before light',`{Who} shakes you awake, eyes too wide. "There is a hole in the air past the far field. It is breathing. I went as close as the wall and I am not going closer." A swallow. "You are going to go and look, are you not. You always do."`]};
 GEN.home=function(q){const w=C(q.who),m=me();if(!w||!w.alive||openGateI()<0)return null;const par=(m.par||[]).includes(w.id),k=!par?'sib':rel(m,w).v>=50?'warm':'cool',kn='Your '+kinName(m,w).toLowerCase(),fn=w.name.split(' ')[0],F=t=>t.replace(/^\{Who\}/,kn).replace(/\{Who\}/g,fn),[title,t0]=HOME[k],text=F(t0);
  return{id:'home',title,text,choices:[
-  {t:'Go and look at it',ok:{text:'You take the old spear from behind the door.',run(){S.p.flags.toGate=2;return''}}},
+  {t:'Go and look at it',ok:{text:'You arm yourself with what hangs behind the door.',run(){S.p.flags.toGate=2;return''}}},
   {t:'Sit down and eat first',ok:{text:F(par?`Bread, an egg, and nobody saying what everyone is thinking. {Who} puts a second egg on your plate without being asked.`:`You eat standing up, the two of you, out of the same pan. {Who} keeps looking at the door.`),fx:{bond:4},run(){S.p.food=(S.p.food||0)+3;S.p.flags.toGate=1;return'Food +3'}}},
   {t:'Not today',ok:{text:F(`{Who} nods as though that was the answer expected. The tear will still be there. They do not close on their own.`).replace(/^Your /,'Your '),run(){return''}}}]}};
 /* D-38: the introduction is the tutorial. A day at home before the gate: a parent trains you (what training does), someone sends you to
