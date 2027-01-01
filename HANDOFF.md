@@ -696,6 +696,10 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 balanced 20/20 complete (Dot, 1 Jan 2027, 22:45 UTC).** [Verified balanced report, ledgers and proof](reports/dot-performance/DT23/checkpoint-20/README.md): 17W3L. Adaptive8W2L down34/91 (37.4%, vs D-T22 30.1%); fixed9W1L down86/160 (53.75%, vs 41.0%). Fixed wins alone 47/111,42.3%; extreme S vs S defeat drives pooled. New RA02 Harlan B335 +6 companions vs Rurik Drake B611 even25v43 bold: live orders and skills, victory47.707s,13/18 ordinary down 6dead7wounded, four companions fell, playerHP78, enemy40/42 down2 fled, captured/ransomed alive. The sample is not matched and wild separated in report; no numeric causal conclusion. Next ten brutal (five adaptive/five fixed), fresh native diff2 selected, no game scripts/playtest edits.
 
+**D-T23 checkpoint 22/30 (Dot, 1 Jan 2027, 22:51 UTC).** [Initial two actual brutal trials](reports/dot-performance/DT23/checkpoint-22/README.md): BA01 Borin edge3v5 wild won with0/2 ordinary down but hero fell HP8; BF03 Seojin even17v8 wild fixed Shield wall ×1 untouched won with7/16 down (4dead3wounded), HP100. D55 forced opening excluded, distinguished from normal field. Balanced20 complete. Continue four more adaptive/four fixed brutal; no scripts/playtest edits.
+
+**D-T23 checkpoint 24/30 (Dot, 1 Jan 2027, 22:53 UTC).** [Four actual brutal trials](reports/dot-performance/DT23/checkpoint-24/README.md): 4W so far, adaptive2W down0/9 (one hero fell), fixed2W down10/22. New Borin wild edge8v8 no ordinary down; Harlan Nam+Corin careful edge8v9 fixed3/6 dead. Fresh low-tier life/temper differences; no causal claim. Six brutal remaining, no game code/playtest changes.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
