@@ -1,0 +1,12 @@
+# D-T22 checkpoint 36 — adaptive quota complete (1 Jan 2027, 18:44 UTC)
+Prior 31 durable + the D8 native result reported before usage-limit restart (report only, see ../checkpoint-31/D8-recovered.md); four new qualifying trials are documented here. 36 actual qualifying, 35 supported with durable screen evidence. All 30 adaptive trials completed and won (bold10, careful10, slippery10); six fixed bold trials completed and won. Remaining 24 fixed: bold4, careful10, slippery10. Continue without any after-Begin player orders (Shield wall at ×1) for every temper now.
+
+New:
+- R1 Harlan vs Ravenna, bold fixed #5, 58:48 native edge. WIN, 12/51 down=6dead6wd, 29/47 enemy down18 fled, Harlan97/100; Ravenna captured alive, fall unobserved. Mandatory tutorial dismissal only, no tactical input after Begin. 
+- SLIP-R01 Veyra vs Brannagh, slippery adaptive #10, 28:48 even: WIN, 7/27 down2dead5wd,37/47 enemy down10 fled; Veyra100. Word of Truth and Stormcaller Surge cause drastic enemy loss precontact, major confound.
+- C23B Borin vs Grit, bold fixed #6, 58:35 even: WIN, own hero fell by native19.7979s, troops won anyway 40.479s. Own28/57 down17dead11wd, enemy27/34 down7 fled, hero10/130 after. Mandatory non-tactical tutorial dismissal only.
+- CARE-R01 Veyra vs Oswin, careful adaptive #10, 27:30 edge: WIN, 0/26 own down,26/29 enemy down3 fled. **Actual campaign HP79/100, not 100 stale HUD**. Oswin captured/ransomed alive; fall unverified. First result read116.6s due context gap, last live46.5s, not exact fight duration.
+
+All four on native cycle270 9c549ae, no forced battle outcomes. Non-matching near-disadvantage, proxy, Wild, and coalition battles remain excluded. ROOT-P06: actual 141v138 coalition bold fixed defeated after failed native Outrun, despite prior card they would crush you (own company42 and no allied count declared). Own hero8/100 campaign after capture, group cards stopped updating counts; see root-proxy-ledger and proof, not qualifying. D56 residual: Harlan old native save World→Ash page displays "Ride to where they is now" on cycle270 (screens 0174/0195 and exact native export in D56-grammar-evidence.zip). High confidence literal grammar, uncertain migration cause; director owns correction.
+
+No game scripts or playtest edits. Native save snapshots are all actual postbattle exports; exact old lives continued without re-fighting. No difficulty claim until fixed groups complete; selection bias and hero strength remain central.
