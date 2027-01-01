@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 265, 1 January 2027: the land nobody holds is haunted
+
+The owner: "Unheld places, is there a reason no one can take them? Maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)".
+
+**How it was.** Six to eight of the sixteen lands start with no lord, and anyone could simply buy one with gold, the player and the other banners alike.
+
+**How it is.** Those lands are held by the dead. No banner can take them and no gold buys them. The keep's page says why, and offers "Go in against the dead": a battle against shades, bone stalkers, wraiths and brutes that do not run, 24 for a poor land up to 80 for a rich one. Win and the land is yours, with a banner raised if you had none. The town around the hall goes on living; only the hall is haunted.
+
+I played it by taps on three screen sizes: the page, the fight, "Mistfall is yours".
+
+**Not built.** The owner's other idea, a place won by a quest. All of them are haunted for now.
+
+**Doubts.**
+- The hall's picture still shows living lords by a fire. I have registered a slot for ChatGPT to draw a cold empty hall.
+- With the sale of free land gone, a hero's first land now always costs a battle of at least 24 dead. Before, about 500 gold bought it. That is a harder first step and I have not measured when in a life a player can win it.
+- Land emptied later by revolt or calamity is not haunted and can still be bought by anyone. Whether those should also be closed to other lords is the owner's to say.
+
 ## Cycle 264, 1 January 2027: ChatGPT finished the end-of-life test; I stopped tuning battles by my own table
 
 **From ChatGPT's two one-hour plays** (four real deaths, an heir who grew up and inherited, a ruler aged to 86). Mended:

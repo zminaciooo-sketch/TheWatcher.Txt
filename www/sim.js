@@ -38,8 +38,8 @@ function mkFac(n,color,kind){const id='f'+(S.nid++);S.facs[id]={id,name:String(n
 /* D-36: land pays by its importance. Wild land feeds a hero and about ten low soldiers, a keep about twenty, a town about forty; eight mixed lands keep a hundred. Figures per season, set against measured wages and food (cycle 127). */
 const landYield=r=>Math.round(r.kind==='town'||r.kind==='port'?450+r.w*6:r.kind==='keep'?250+r.w*4:70+r.w*1.5),landPrice=r=>Math.round(landYield(r)*.4)*10,landsYield=f=>S.regions.filter(r=>r.o===f.id).reduce((s,r)=>s+landYield(r),0),
  landSay=r=>{const y=landYield(r);return y>=560?'keeps a small army of about forty':y>=330?'keeps about twenty soldiers':'feeds you and pays about ten spears'},
- nextLand=near=>{const w=S.regions.filter(r=>!r.o);if(!w.length)return null;const a=near?w.filter(r=>r.adj.some(j=>S.regions[j].o===near)):[];return(a.length?a:w).sort((x,y)=>landPrice(x)-landPrice(y))[0]};
-function freeRegion(near){const w=S.regions.map((r,i)=>r.o?-1:i).filter(i=>i>=0);if(!w.length)return-1;if(near){const a=w.filter(i=>S.regions[i].adj.some(j=>S.regions[j].o===near));if(a.length)return pick(a)}return pick(w)}
+ nextLand=near=>{const w=S.regions.filter(r=>!r.o&&!r.hn);if(!w.length)return null;const a=near?w.filter(r=>r.adj.some(j=>S.regions[j].o===near)):[];return(a.length?a:w).sort((x,y)=>landPrice(x)-landPrice(y))[0]};
+function freeRegion(near){const w=S.regions.map((r,i)=>r.o||r.hn?-1:i).filter(i=>i>=0);if(!w.length)return-1;if(near){const a=w.filter(i=>S.regions[i].adj.some(j=>S.regions[j].o===near));if(a.length)return pick(a)}return pick(w)}
 function newWorld(){const seed=ri(1,2e9),r=mulberry(seed);S={v:2,seed,diff:META.set.diff,start:812,tick:0,nid:1,me:null,p:null,chars:{},facs:{},regions:[],log:[],annals:[],legends:[],packs:[],threat:15,calN:0,top:[],scene:null,over:null,inherit:null};
  const nm=[...REG];for(let i=nm.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[nm[i],nm[j]]=[nm[j],nm[i]]}let k=0;
  for(let row=0;row<4;row++)for(let col=0;col<5;col++){if((row===0||row===3)&&(col===0||col===4))continue;S.regions.push({n:nm[k][0],kind:nm[k][1],x:(.17+col*.165+(r()-.5)*.07)*MW,y:(.2+row*.2+(r()-.5)*.09)*MH,o:null,adj:[]});k++}
@@ -47,7 +47,7 @@ function newWorld(){const seed=ri(1,2e9),r=mulberry(seed);S={v:2,seed,diff:META.
  for(let y=0;y<MH-1;y++)for(let x=0;x<MW-1;x++){const a=reg[y*MW+x];if(a<0)continue;sum[a][0]+=x;sum[a][1]+=y;sum[a][2]++;for(const b of[reg[y*MW+x+1],reg[(y+1)*MW+x]])if(b>=0&&b!==a&&!S.regions[a].adj.includes(b)){S.regions[a].adj.push(b);S.regions[b].adj.push(a)}}
  S.regions.forEach((g,i)=>{if(sum[i][2]){g.cx=sum[i][0]/sum[i][2];g.cy=sum[i][1]/sum[i][2]}else{g.cx=g.x;g.cy=g.y}});
  const caps=typeof castCaps==='function'?castCaps():shuffle(S.regions.map((g,i)=>i)).slice(0,FAC.length);
- FAC.forEach((f,i)=>{const x=mkFac(...f);S.regions[caps[i]].o=x.id;const e=freeRegion(x.id);if(e>=0)S.regions[e].o=x.id});
+ FAC.forEach((f,i)=>{const x=mkFac(...f);S.regions[caps[i]].o=x.id;const e=freeRegion(x.id);if(e>=0)S.regions[e].o=x.id});/* D-57: land nobody holds at the world's start is held by the dead (hn). No banner can buy it; the player wins it in its hall. Land left empty later (a revolt, a calamity) is only empty, and can be bought as before. */for(const r of S.regions)if(!r.o)r.hn=1;
  if(typeof castSeed==='function')castSeed();else{for(const x of facs()){const l=mk({fac:x.id,age:ri(32,58),cls:x.kind==='kingdom'?'noble':x.kind==='church'?'priest':x.kind==='mage order'?'mage':undefined});for(const s in STATS)l.stats[s]+=ri(18,45);
   l.sid=pick(skPool(pick(['A','S'])));l.skill=[SK[l.sid].n,SK[l.sid].r];l.fame=60;x.leader=l.id;if(x.kind==='kingdom')l.look.head='crown';for(let i=0;i<4;i++){const m=mk({fac:x.id});bond(m,l,ri(-30,50))}}
  for(let i=0;i<7;i++)mk();const a=all();for(let i=0;i<50;i++){const x=pick(a),y=pick(a);if(x!==y)bond(x,y,ri(-55,60))}}

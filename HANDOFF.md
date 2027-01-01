@@ -94,7 +94,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
-- D-57: an unheld place can be won by the player: a haunting (a skeleton host to defeat) or a quest. Other lords cannot take it.
+- D-57 remainder: a place won by a quest instead of a battle (the haunting is built, cycle 265); and whether land emptied later should also be closed to other lords.
 - D-56, second half: the nine cast people written as "they" (Quill, Sable Ferrow, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) become "he" or "she", with their written scenes read through. The creator and new births are done (260).
 - D-54, second half: a Grace that may save a dead hero, as an event with its own picture (a slot for Dot). The stranger half is done (260).
 - D-59: family short of food is only in the introduction already (the larder scene); what remains is that the bar reads many days of food while the mother shows an empty flour bin.
@@ -2092,3 +2092,19 @@ Report as before under `reports/dot-performance/DT22/`, with an interim note in 
 - Cache `ww-275`.
 
 - The play test failed once and passed on the next run, nothing changed between: "on the map a tap on a place name goes to that place" (site false). A check that depends on the random world; to be read next cycle.
+
+### Cycle 265: D-57, land nobody holds is held by the dead
+
+The owner (D-57): "Unheld places, is there a reason no one can take them? Maybe they're haunted and you need to defeat a skeleton army, or maybe you just need to complete a quest (I'd say the cpu can't conquer them)".
+
+- **Before:** six to eight of sixteen lands start with no holder. Anyone could buy one with gold: the player from the hall ("Raise your own banner", "Claim free land"), other banners at a tenth chance a season when rich.
+- **Now:** land with no holder at the world's start is marked `hn` (sim.js). `freeRegion` and `nextLand` skip it, so no banner and no purse takes it. The keep or hall page of such a place says why ("The dead walk the old hall of X; every lord who came to sit in it was carried out") and offers "Go in against the dead": a field battle against `hauntHost(g)`, Shades, Bone Stalkers, Lantern Wraiths and Marrow Brutes, 24 to 80 of them by what the land pays, fearless. Winning clears `hn` and gives the land through `capture`, as a storming does: your own banner, a new banner if you had none, or held of your lord if you are sworn. No spoils of gold; renown and the land.
+- The town or castle around the hall lives as before (tavern, market, pit): only the hall is haunted.
+- Land emptied LATER (a revolt, a calamity, a fallen star) is not haunted and is bought as before, by anyone.
+- **Not built, the owner's second idea:** a place won by a quest instead of a battle. Every such place is haunted for now.
+- Old saves: their empty lands have no mark and stay for sale.
+- Picture slot `scene/haunted-hall.jpg` registered in ART.md for Dot (one cold hall, no living people); the ordinary hall picture shows until it is drawn.
+- Staged by taps at 800x360, 360x800, 568x320: hall page, the fight, "Mistfall is yours", banner raised. Check `hn5` (tried alone three times; fails on the old code).
+- The map-tap check that failed once in cycle 264 now moves other companies off the name first.
+- Cache `ww-276`.
+
