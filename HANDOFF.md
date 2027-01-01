@@ -90,10 +90,10 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 ## Open as of cycle 259 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
-- The shield wall: the owner asked what the director means (1 Jan 2027); explained in the cycle 260 closing message, awaiting their word. Left alone under D-44 until then.
 - Further gameplay depth beyond D-54 to D-60 waits for the owner's word (D-44).
 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
+- D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
 - D-55: a life's first field battle is usually won, at the cost of the men: a weak band of bandits or thieves that kills the soldiers and not the hero.
 - D-58: the drawn battlefield zooms (pinch, buttons) and moves (drag), on the plan screen and in the fight.
 - D-57: an unheld place can be won by the player: a haunting (a skeleton host to defeat) or a quest. Other lords cannot take it.
