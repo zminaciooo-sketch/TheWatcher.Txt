@@ -32,6 +32,24 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 263, 1 January 2027: the better captain counts; my battle measuring was wrong
+
+The owner: "the stronger captain in terms of stats would make the difference there".
+
+**Built.** Every captain now has a worth, from wit and charm. While both captains stand, the better one's soldiers hit up to 8% harder and keep their nerve a little longer. The plan screen says it in one sentence ("Their captain out-thinks you: theirs hit 7% harder."). Measured with the same armies and the same play on both sides: equal captains come out about even, the better captain wins 12 of 16, the worse one none.
+
+**Found.** The enemy's captain ran ahead of his own men, died first, and his side lost heart. The player's hero has had a rule against that since cycle 61; the enemy never got it. He has it now, so the enemy is a better opponent.
+
+**A mistake of mine.** The table of plans I gave two cycles ago was measured with a tilted scale: the enemy hero did not count as a commander, and mine started wounded. With that put right, the biggest single thing in a battle is whether your hero falls, far more than the formation. I now measure formations with no heroes at all. On that measure the shield wall was too strong (9 of 10); I set it a little weaker and it is near even against the bold and the careful captain (8 and 6 of 14).
+
+**Not done.** Three ideas for the charge and for going round a wall made no measurable difference, so I took them out again. The all-out charge still loses almost always.
+
+**From ChatGPT's test.** Mended: a spouse being asked to marry a second time; the player's marriage never having children (the world's head count blocked it); one line of an old life's memory surviving; no word on why a child cannot be possessed.
+
+**Doubts.**
+- The wall's strength changes from "wins nine in ten" to "wins two in twelve" over a small step in its numbers. A balance that steep will feel arbitrary; it probably needs a different mechanism and not a better number.
+- A hero's fall costing 20 morale at once may be too much. I have not touched it; it is the owner's to say whether a fallen hero should break an army.
+
 ## Cycle 262, 1 January 2027: the battlefield that zooms and moves was already half there
 
 The owner: "the battle field should be zoomable and movable, this way, if the enemy are far you can either zoom out or scroll to them, to assess the situation".

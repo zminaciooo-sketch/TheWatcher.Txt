@@ -33,7 +33,7 @@ const EV=[
  {t:`"What do you want?"`,check:{stat:'cha',dc:18},ok:{text:`{They} answer without words. In the morning the rain has stopped, and neither of you is in a hurry to leave.`,fx:{bond:50,love:1,emo:{love:30,joy:25}}},bad:{text:`The door opens, someone calls, and the moment folds itself away.`,fx:{bond:10}}},
  {t:`Give {them} your coat and go inside`,ok:{text:`{They} keep the coat.`,fx:{bond:20,karma:3}}},
  {t:`Use the moment to learn {their} secrets`,check:{stat:'wit',dc:20},ok:{text:`You learn three things that could ruin {them}. {They} realise it a second too late.`,fx:{bond:-35,wit:4,gold:60,karma:-10}},bad:{text:`"Is that all this was?" {They} pour the wine over the rail.`,fx:{bond:-40}}}]},
-{id:'lovers',adult:1,who:'lover',title:`The question at breakfast`,text:`{Who} has been quiet all morning. "Everyone near you ends up in a song or a grave," {they} say. "Which am I?"`,choices:[
+{id:'lovers',adult:1,who:'lover',/* DT21-R05: not asked of someone already married to you */c:m=>!adults().some(x=>rel(m,x).t==='spouse'),title:`The question at breakfast`,text:`{Who} has been quiet all morning. "Everyone near you ends up in a song or a grave," {they} say. "Which am I?"`,choices:[
  {t:`Ask {them} to marry you`,ok:{text:`"Idiot," {they} say. "Yes." The bells carry to the next valley.`,fx:{marry:1,emo:{joy:40},bond:30}}},
  {t:`Promise nothing`,ok:{text:`{They} nod, as if you had confirmed something, already pouring the tea.`,fx:{bond:-25,emo:{grief:25}}}},
  {t:`Train {them} until neither can happen`,ok:{text:`{They} are better at it than you expected, and far too fond of winning.`,fx:{bond:15,str:4,buff:12}}}]},

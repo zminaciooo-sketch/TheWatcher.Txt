@@ -7,7 +7,7 @@ const maxActs=()=>3+(S.p.boons.act||0),maxCharge=()=>{const m=me();return m.sss.
 dmul=()=>[1.4,1,.8][S.diff],tg=()=>UU[S.p.tier-1],busy=()=>{const p=S.p;return!!(p&&(p.scene||p.battle||p.result||p.boon||p.evolve||p.run||p.cpick))},/* cycle 154: a season that turned while a result card was up (every errand for a lord ends on one) skipped every written scene that was due. A result card is read first and the scene follows it, as the older scenes always did */busyS=()=>{const p=S.p;return!!(p&&(p.scene||p.battle||p.boon||p.evolve||p.run||p.cpick))};
 function gain(k,base,train){const m=me(),d=Math.max(1,Math.round(base*dmul()*(train?(1+.5*(S.p.boons.train||0))*trainMul(k):1)));m.stats[k]+=d;return d}
 /* D-54: a new life starts over. What the world remembered of the last body (meetings, a face known at a town's gate and its regular's price, the old rival's star, a siege, wages owed) does not pass to the next. */
-function lifeOver(){for(const x of Object.values(S.chars||{})){delete x.pm;delete x.asked;if(x.know)x.know=0;x.fav=false;if(x.titles){const i=x.titles.indexOf('Rival');if(i>=0)x.titles.splice(i,1)}}
+function lifeOver(){for(const x of Object.values(S.chars||{})){delete x.pm;delete x.asked;delete x.gm;if(x.know)x.know=0;x.fav=false;if(x.titles){const i=x.titles.indexOf('Rival');if(i>=0)x.titles.splice(i,1)}}
  const cp=S.camp;if(cp){for(const st of Object.values(cp.st||{})){delete st.twnVis;delete st.twnDay;delete st.twnLast}cp.owe=0;delete cp.mysg;cp.enc=null}}
 function become(c,kind,name){/* DT21-R01/R02: always. After 'Stay as the Watcher' neither S.p nor S.over is left, and the old meetings and the old rival's star came through */lifeOver();S.me=c.id;S.over=null;c.mhp=c.mhp||100;c.hp=c.mhp;c.fav=false;if(!c.sss)c.sss={kind:SSS[kind]?kind:'debt',name:String(name||(SSS[kind]||SSS.debt).name).slice(0,40),lv:1,uses:0,form:''};
  S.p={tier:1,acts:3,charge:0,sk:[],inv:[],eq:{w:null,a:null,t:null},party:[],boons:{},boonq:0,n:{wins:0,kills:0,spared:0,gates:0,quests:0},tower:0,home:0,stand:0,seen:{},queue:[],flags:{},gods:0,slain:0,shades:0,
@@ -159,7 +159,7 @@ function season(){const p=S.p;worldTick();const m=me();if(!m||!m.alive){if(S.me&
  for(const id of[...p.party]){const c=C(id);if(!c?.alive)p.party=p.party.filter(x=>x!==id);else{bond(m,c,2);c.loc=m.loc;if(rnd()<.5)c.stats[pick(['str','agi','mag'])]+=ri(1,2+p.tier)}}
  if(m.sss.kind==='system')note(`[System] Seasonal reward: ${sysReward()}.`,'sys');
  const f=F(m.fac);if(f&&f.leader===m.id){/* land income is paid once, in depthSeason (D-36) */}else if(f){m.gold+=5+p.stand*4}
- const sp=partner(m);if(sp&&rel(m,sp).t==='spouse'&&sp.age<48&&m.age<60&&alive().length<62&&rnd()<.08){const k=child(m,sp);note(`Your child ${k.name} is born.`,'up')}
+ const sp=partner(m);if(sp&&rel(m,sp).t==='spouse'&&sp.age<48&&m.age<60&&/* DT21-R06: the world's head count (62) stopped every child of the player's in a world that starts above a hundred; the player's own family has its own, far higher, limit */alive().length<260&&kidsOf(m).filter(k=>k.alive).length<5&&rnd()<.08){const k=child(m,sp);note(`Your child ${k.name} is born.`,'up')}
  const lim=72+m.stats.mag/8+(p.boons.life||0)*30+[0,0,0,0,10,30,80,9999,9999][rankI(power(m))];if(m.age>lim&&rnd()<.12)return die('old age, with the window open');
  if(S.tick%4===0&&m.sss.kind==='regress'){p.cp=null;p.cp=JSON.stringify({...S,log:S.log.slice(-50),annals:S.annals.slice(-80)})}
  if(S.tick%4===1&&(year()-S.start)%3===0&&!p.queue.some(q=>q.id==='tournament'))p.queue.push({id:'tournament',at:S.tick});
