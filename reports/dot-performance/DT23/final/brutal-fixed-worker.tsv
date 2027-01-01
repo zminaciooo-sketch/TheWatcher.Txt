@@ -1,0 +1,5 @@
+id	build	diff	mode	hero	day	enemy	odds	temperament	standing	ordinary_down	dead	wounded	enemy_down	enemy_fled	result	heroHP	seconds	evidence
+BF01	b89bff5c	brutal	fixed Shield wall x1	Harlan E75 + Corin D170	Spring813d14	Hollow Court caravan p31	edge	careful	8:9	3/6	3	0	9/9	0	win	85/100	95.980	dt23-brutal-fixed BF01 screenshots/native post save, first=false, diff=2, x1
+BF02	b89bff5c	brutal	fixed Shield wall x1	Harlan E76 + Corin D170	Spring813d18	roaming Gate-spawn p22	edge	wild (monster field, not gate/tower)	7:9	2/5	0	2	9/9	0	win	94/100	30.816	dt23-brutal-fixed BF02 screenshots/native post save, first=false, diff=2, x1
+BF04	b89bff5c	brutal	fixed Shield wall x1	Harlan E77 + Corin D170	Spring813d20	Mountain Reavers p35	even	wild (humanoid bandit field)	7:7	4/5	3	1	7/7	0	win	98/100	42.265	dt23-brutal-fixed BF04 screenshots/native post save, first=false, diff=2, x1
+BF05	b89bff5c	brutal	fixed Shield wall x1	Harlan E78 + Corin D170	Spring813d21	Forest Bandits p36	edge	wild (humanoid bandit field)	4:10	0/2	0	0	8/10	2	win	76/100	38.199	dt23-brutal-fixed BF05 screenshots/native post save, first=false, diff=2, x1
