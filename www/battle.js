@@ -110,7 +110,7 @@ const PRESET={wall:['Shield wall','Infantry lock shields and hold. Archers shoot
  line:['Advance in line','The foot goes forward together and the archers move into range. The horse waits, and goes in when the lines have met.',{inf:['advance','line'],rng:['advance','loose'],cav:['hold','wedge'],hero:['advance']}],
  charge:['All-out charge','Everyone runs at the nearest enemy. Fast, loud and costly.',{inf:['charge','line'],rng:['skirmish','loose'],cav:['charge','wedge'],hero:['charge']}]};
 /* ---------- controls ---------- */
-const sqName=g=>g.k==='hero'?GRPN.hero:({inf:'Foot',rng:'Bows',cav:'Horse'})[g.k]+(g.of>1?' '+(g.i+1):'');
+const sqName=g=>g.k==='hero'?(/* cycle 257: a hero with nobody beside them is not 'Companions 1' */g.units&&g.units.length===1&&g.team===0?'You':GRPN.hero):({inf:'Foot',rng:'Bows',cav:'Horse'})[g.k]+(g.of>1?' '+(g.i+1):'');
 /* BT.sel is 'all', a squad id, or 'k:inf' and the like for every squad of one kind */
 const selKind=()=>typeof BT.sel==='string'&&BT.sel.startsWith('k:')?BT.sel.slice(2):'';
 function btSel(){const K=selKind();return BT.sel==='all'||K?Object.values(BT.G[0]).filter(g=>g.n&&!g.res&&(!K||g.k===K)):[BT.G[0][BT.sel]].filter(g=>g&&g.n)}

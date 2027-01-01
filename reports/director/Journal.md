@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 257, 1 January 2027: the other duel cards, and a new player's first job and first fight
+
+No new word from the owner; nothing new from ChatGPT yet.
+
+After last cycle's wrong card on a won duel, I looked at the other cards of single combat by the real route, at three screen sizes: losing, pausing and yielding. All nine are right and fully drawn.
+
+Then I went on with the new player's first hour, by taps. The job board is clear: each posting shows which of your abilities it tests, your chance, the pay and the risk. Buying a round in the tavern introduces you to someone by name. Asking a stranger far stronger than you to join gets a refusal worth reading: "Corisande is not ready to follow someone she would have to carry". Riding at the first band of raiders alone ends as it should: "Left for dead... Gold -31".
+
+**One thing mended.** On the battle plan, a hero standing alone was labelled as the group "Companions 1". It now says "You".
+
+**Checks.** Structure in order; full play test passed last.
+
+**Doubts.**
+- My walk did not manage to hire soldiers (my script's fault, not the game's), so I have not yet seen a new player's first battle with a company. Next cycle.
+- I once read a picture that the old-code run had overwritten and thought my change had failed. I now name the pictures of the two runs differently.
+
 ## Cycle 256, 1 January 2027: an hour of fellowship, and a wrong card on every won duel
 
 No new word from the owner.

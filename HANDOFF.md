@@ -1878,3 +1878,14 @@ Dot's hour: one life aged 15 to 19 by ordinary play upright, six companions and 
 
 **For Dot, D-T20 (under D-46):** an hour living by Arms, upright, ordinary play: the pit and tournaments, duels with a reason, gates alone up the ranks, the Tower, weapons and their different attacks, and whatever end that way offers. It is the last of the five ways not yet lived for an hour by hand. Also say whether the first gate marked "Within your strength" can be cleared by a new hero who dodges.
 
+### Cycle 257: every duel card looked at; a new player's first job, tavern and battle
+
+No new commits from Dot (D-T20, the Arms hour, under way or not yet begun). CI green for 61837e5.
+
+- **Single combat cards, by the real route (the father's bout), at 360x800, 800x360 and 568x320:** lost ("You fall. Leofric is still standing. It is over"), paused ("Paused. Single combat with Minjun. Go on / Yield"), yielded (straight to the supper scene). Words right, heading and buttons fully drawn and on the screen in all nine. No change.
+- **A new player's first hour, 360x800, real taps, from a town start (the second life of two began in a town; the first in a keep):** job board (each posting shows the stat, the chance, the pay and the risk; a job is a result card, no fight), the tavern, buying a round ("You share a table with Nim, rogue... Met Nim · Bond +13"), a person's page, the talk card, an invitation refused ("Corisande is not ready to follow someone she would have to carry"), the first hostile band's card, the plan screen, the fight, and the result of losing it alone ("Left for dead... Gold -31"). All read well.
+- **Mended:** on the plan screen and on the field a hero with nobody beside them was the group "Companions 1"; it is "You". Check `al7`. Seen.
+- Cache `ww-267`.
+
+**Noted (taste):** the talk card shows the person's name twice, as the header and as the title. A disabled "Collect a debt" button on a person's page keeps its gold colour.
+
