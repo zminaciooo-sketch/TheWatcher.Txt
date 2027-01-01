@@ -32,6 +32,26 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 271, second part, 1 January 2027: the owner's four answers
+
+**The owner answered.**
+- "Should a hero's fall cost all that morale, yes it should be very impactful". It stays.
+- "Land that is emptied later, should be able to be taken by other lords, including the originally \"abandoned\" ones that only the player can take, if the player loses them". That is how it already works: once you have won a haunted or kept place it is ordinary land.
+- "If life stars over, is to a descendant or familiar from the original player, then it shouldn't be everything from zero. Yes there should be inheritance and while the bonus of the bonds from the original life should be reduced, there should be a legacy bonus". Built, below.
+- "Wait for chat gpts battles, then you can balance the difficulties". Nothing built; I wait for the sixty.
+
+**A child's legacy.** Continuing as your child already passed on the skill, the gear, most of the gold and the home. It now also passes on:
+- two fifths of every strong bond the parent had, friends and enemies both;
+- a third of the parent's renown;
+- half the parent's standing with each banner.
+
+Being reborn as a stranger still starts from nothing.
+
+**Doubts.**
+- I have not yet checked whether a parent's lordship of a place passes to the child. If it does not, the "inheritance" is missing its largest part.
+- The owner said "a descendant or familiar". The death card offers only children. A brother, sister or spouse could be offered too.
+- The shares (two fifths, a third, a half) are my guess.
+
 ## Cycle 271, 1 January 2027: three of ChatGPT's reports, and what 48 battles say
 
 **ChatGPT drew the Grace.** A pale shape with no face holding a fallen figure on a dark field. I looked at it on the card; it fits.

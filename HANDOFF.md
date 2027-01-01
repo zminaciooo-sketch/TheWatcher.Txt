@@ -2201,3 +2201,13 @@ The owner (D-57): "Maybe they're haunted and you need to defeat a skeleton army,
 - Not done this cycle: L10, L05, L06, the "advised plan" mark.
 - Cache `ww-282`.
 
+### Cycle 271b: the owner's four answers (D-62 to D-65); a child's legacy
+
+- **D-62** (a hero's fall "should be very impactful"): no change; the immediate morale loss stays.
+- **D-63** (land emptied later is open to every lord, "including the originally \"abandoned\" ones ... if the player loses them"): already so. The haunted and kept marks are cleared when the player wins the place (`g.hn=0`, `g.kp=0`), so once lost it is ordinary land.
+- **D-64** (a life continued through a child is not from zero; bonds reduced; a legacy bonus): built. `die()` now also sets aside in `S.inherit` the parent's renown, standing (`p.fh`, `p.stand`) and every bond of 15 or more either way. `legacy(c,I)` (player.js), called from `heirTo`: the child gets two fifths of each such bond, good and bad, on top of their own; a third of the parent's renown; half the standing with each banner. A note says so. This is on top of what an heir already had (the skill, gear, 70% of the gold, the home, 8% of the stats). "Be reborn" into a stranger still starts from nothing (D-54). Check `lg2`.
+- **D-65** ("Wait for chat gpts battles, then you can balance the difficulties"): nothing built. When D-T22 reaches 60, the director balances the three existing difficulties.
+- A slot loaded from the Menu now also runs `oldThey()` (it was plainly missing there; see D-56 residual above).
+- Open, mine: does a lordship pass to the heir (what `kill()` does with `g.lord` and a faction the parent led); only a child is offered, not another relative.
+- Cache `ww-283`.
+
