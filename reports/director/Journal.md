@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 252, 1 January 2027: a fault of mine found by ChatGPT, and the first gate by hand
+
+No new word from the owner.
+
+ChatGPT finished two parts of its task. It measured an ordinary late gate on its own machine before and after my change: about twice the frames. It judged the new blue patch and flash: "Keep both; no generated art needed."
+
+It also found two faults.
+- **Mine.** When I shortened the title picture last cycle so the buttons would fit a sideways phone, I cut off the Watcher's eye, which is the point of the picture. The picture now takes whatever room the text leaves and is framed toward the top. I looked at three sizes; the eye is in all of them.
+- **Older.** Enemy bolts flew on past the edge of the gate floor, over the black. They now stop at the wall.
+
+Then I played the first gate as a new player, by real finger drags. Upright, the level-up card is clear: three gifts, each with a picture and one line. On a small phone held sideways, the third gift and the "Offer others" button ran off the bottom. The three gifts now sit side by side there.
+
+**Checks.** Structure in order; full play test passed last.
+
+**Doubts.**
+- My check for the level-up card and the title picture only confirms the rules are written; the proof is that I looked. A later change could break the look without a test failing.
+- My walk in the gate fell in the second act. I moved in circles and dodged nothing, so it says little about difficulty.
+- I did not reach the first town. Next cycle.
+
 ## Cycle 251, 1 January 2027: the first ten minutes as someone who has never seen the game
 
 No new word from the owner; nothing new from ChatGPT.

@@ -103,7 +103,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- D-T18: gate frame measurement; opinion on the chill patch and the new flash; an hour as a Command hero. (249)
+- D-T18(c): an hour as a Command hero, under way. (a) and (b) done and answered in cycle 252.
 - Pictures, icons and ears: DT3-01 title crop, DT3-04 small skill-tree icons.
 
 **Closed in cycles 233 to 250, for the record:** the owner's six answers D-48 to D-53 (captains, near-side plan, neutral portrait set, Skills zoomed in, days of grace, one sound per squad and the frame stalls); Dot's D-T1 to D-T17 and their findings (thief's life, merchant's life, war fixtures); crowded-fight labels; map names by importance; Tower guardians drawn; buy-and-resell exploit; chest arrows; the chance failures of the day-at-home, siege and errand-order checks.
@@ -1754,4 +1754,18 @@ Played from a cleared phone at 360x800 by real taps (`page.touchscreen.tap`), a 
 **A mistake of mine, not the game's:** my first walk set the test hook `SV.bot` during the bout; it stops the drawing loop, and the gate afterwards looked frozen. Replayed with plain taps only: the gate runs.
 
 Not yet played: the level-up choice, the way out of the gate, the first town. Next cycle.
+
+### Cycle 252: Dot's D-T18 findings mended; the first gate as a new player
+
+Dot's D-T18 (a, b) read. **Gate frames (DT18-01):** on its shared headless machine an ordinary act-3 gate (130 enemies, real cold bursts) went from 169/218 frames in 30 s to 363/372, median 150/117 ms to 83/67 ms. The improvement is confirmed under like conditions; that machine is slow in itself, so these are not phone figures. Chill patch and flash: "Keep both; no generated art needed." DT3-04 closed by Dot.
+
+- **DT18-02, my fault from cycle 251:** the shortened sideways title cut off the Watcher's eye. The picture now takes whatever height the text leaves (about 160 px at 800x360, 92 at 568x320) and is framed toward the top. Seen at 568x320, 800x360, 360x800: the eye is in all three; buttons still on the first screen (smoke `ttl`).
+- **DT18-03:** enemy bolts and the hero's shots flew on over the black beyond the gate floor. They now end at the wall (`surv.js`, both lists). Smoke `blt`, fails on the old code.
+- **First gate as a new player, real touch drags, 360x800 and 568x320:** the drag moves the hero; the level-up card reads well upright. **On 568x320 the card's third gift and "Offer others" ran past the bottom** (one could scroll inside the card; nothing showed it). Gifts now sit in one row on short sideways screens. Seen by the real route.
+- The fall card ("You fall. Level 8, 3:09 inside, 373 killed. What you found stays in there.") and the "Carried out" card read well.
+- Smoke `pk3` only confirms the two style rules are present; the proof is the pictures. Cache `ww-262`.
+
+**Noted (taste):** my walk moved in circles without dodging and fell in act 2 of a gate marked "Within your strength" (power 80 against 93). A person who dodges will do better; not evidence the first gate is too hard, but worth a real hand.
+
+**For Dot:** D-T18(c) continues. Nothing new asked.
 
