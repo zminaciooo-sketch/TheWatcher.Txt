@@ -48,7 +48,7 @@ GEN.intro=function(q){const m=me(),K=introKin();if(!K.kin)return null;const nm=c
  return{id:'intro',who:K.kin.id,title:'Supper',text:`${won===1?`"Put ${fn(K.spar)} on the ground, this one did," ${fn(K.kin===K.spar?K.other:K.kin)} tells the table, and ${fn(K.spar)} lets it stand. `:won===2?`${fn(K.spar)} says nothing about the yard, and passes you the bread first. `:''}${list} around one table, one lamp, the same stew as yesterday. You know every scratch on this table. Tomorrow will be the same as today; everybody here would bet on it.`,choices:[
    {t:`Ask ${fn(K.kin)} how things were at your age`,ok:{text:'',run(){for(const c of all)bond(m,c,2);bond(m,K.kin,3);S.p.flags.inx=9;S.p.flags.inow=1;return''}}},
    {t:'Eat, and listen to them talk',ok:{text:'',run(){for(const c of all)bond(m,c,3);S.p.flags.inx=9;S.p.flags.inow=1;return''}}}]}};
-function introNext(){const p=S.p;if(!p||!p.flags.inx)return false;const n=p.flags.inx;p.flags.inx=0;p.flags.inow=0;p.result=null;const kin=openKin();if(n===9)p.flags.intro=0;p.scene=n===9?(kin?{gen:'home',who:kin.id}:null):{gen:'intro',step:n};return true}
+function introNext(){const p=S.p;if(!p||!p.flags.inx)return false;const n=p.flags.inx;p.flags.inx=0;p.flags.inow=0;p.result=null;const kin=openKin();if(n===9){p.flags.intro=0;larderBack()}p.scene=n===9?(kin?{gen:'home',who:kin.id}:null):{gen:'intro',step:n};return true}
 GEN.wake=function(){const e=evs().find(v=>v.id==='awake');return e?{...e,text:'Whoever comes out of a gate alive is sent to town to be tested. '+e.text}:null};
 function openGateSheet(i=openGateI()){if(i<0||!S.p.gates[i])return false;UI.sheets=[];open({k:'gate',i});return true}
 /* the one thing somebody is waiting on you for: the first gate, else a gate asked by the person closest to you */

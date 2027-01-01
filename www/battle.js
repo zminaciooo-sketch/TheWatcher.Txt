@@ -345,3 +345,5 @@ function btOverlay(proj){const c=BT.octx,W=BT.vw,H=BT.vh;c.clearRect(0,0,W,H);c.
 {const btCtl0=btCtl;btCtl=function(){const c=$('btctl'),L=c?[...c.querySelectorAll('.scroll')].map(e=>e.scrollLeft):[];btCtl0();if(c&&L.some(Boolean)){const N=c.querySelectorAll('.scroll');if(N.length===L.length)N.forEach((e,i)=>{e.scrollLeft=L[i]})}}}
 /* DT21-L02: the battle panel shows when there is more below (moreBelow, ui.js) */
 {const b0=btCtl;btCtl=function(){const r=b0.apply(this,arguments);try{moreBelow()}catch(_){}return r}}
+/* cycle 269: a tap on a shortened paragraph of the battle panel opens it (index.html shortens them on a short sideways screen); it stays open through redraws */
+{const b1=btCtl;let open=false;btCtl=function(){const r=b1.apply(this,arguments);const c=document.querySelector('.btctl');if(c)for(const p of c.querySelectorAll(':scope>.bthint')){if(open)p.classList.add('open');p.onclick=()=>{open=!open;for(const q of c.querySelectorAll(':scope>.bthint'))q.classList.toggle('open',open);try{moreBelow()}catch(_){}}}return r}}

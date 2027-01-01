@@ -44,7 +44,7 @@ label{display:block;font-size:calc(14px*var(--ts));color:var(--dim)}svg{display:
 .sheet>.body{flex:1;overflow-y:auto;padding:12px 16px 60px}
 .modal{position:absolute;inset:0;z-index:20;background:#0c0804e0;display:flex;align-items:center;justify-content:center;padding:14px}
 .morebelow{position:sticky;bottom:-16px;margin:0 -16px -16px;padding:18px 0 5px;text-align:center;font-size:.72rem;letter-spacing:.04em;color:var(--gold);background:linear-gradient(#0000,#15100af2 55%);pointer-events:none}
-.sheet>.body>.morebelow{bottom:-60px;margin-bottom:-60px;padding-bottom:8px}.btctl>.morebelow{bottom:-8px;margin:0 -8px -8px}
+.sheet>.body>.morebelow{bottom:-60px;margin-bottom:-60px;padding-bottom:8px}.btctl>.morebelow{bottom:-8px;margin:0 -8px -8px}#bot>.morebelow{bottom:-6px;margin:0 -8px -6px;padding-top:10px}
 .card{background:var(--sysbg);border:1px solid var(--sys);border-radius:6px;max-height:100%;overflow-y:auto;width:100%;max-width:520px;padding:16px;animation:pop .2s}
 .card h2{color:var(--sys);margin-bottom:8px}.card.dead{background:#120d08;border-color:var(--line)}.card.dead h2{color:var(--ink)}
 .choice{display:block;width:100%;text-align:left;margin:8px 0;background:#3a2c1c;border-color:#7a6340}.choice b{color:var(--sys);float:right;margin-left:10px}.choice small{display:block;color:#cdbb96}
@@ -98,8 +98,17 @@ button.go{background:linear-gradient(#edc763,#c9982f);border-color:#f3d98a;text-
 .btctl{background:linear-gradient(#1d160e,#15100a);border-top:1px solid var(--line);padding:6px 8px calc(8px + env(safe-area-inset-bottom))}.btctl .scroll{padding:2px 0 6px}.btctl .scroll button{min-height:48px;padding:4px 11px;font-size:calc(14px*var(--ts));line-height:1.15}.btctl button small{font-size:calc(11.5px*var(--ts));color:var(--dim)}.btctl button.on small{color:#4a3a22}.btctl button b{color:var(--gold)}.btctl button.on b{color:#231505}
 .btctl .row{margin:2px 0 0}.btctl .row.tight button{min-height:46px;padding:4px 8px;font-size:calc(14px*var(--ts))}.btctl .lbl{align-self:center;font-size:calc(12.5px*var(--ts));color:var(--dim);padding-right:2px}.bthint{font-size:calc(13.5px*var(--ts));color:var(--dim);margin:2px 2px 6px}.bthint b{color:var(--sys)}
 @media (orientation:landscape) and (max-height:400px){.bthint .btmore{display:none}}
+/* DT21-L08: a raid's subtitle ran to five lines and, on a short sideways phone, left no field at all. Two lines at most, one on a short screen. */
+#btsub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+@media (orientation:landscape) and (max-height:430px){#btsub{-webkit-line-clamp:1}
+/* cycle 269: sideways, the plans sat under three paragraphs and below the fold. Each paragraph shows two lines; a tap opens it. */
+.btctl>.bthint:not(.open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
 /* D-54: on the shortest sideways phones a result card with a picture (the Grace) pushed its Continue button off the screen */
 @media (orientation:landscape) and (max-height:340px){.card>.scene{display:none}}
+/* DT21-L01: on the shortest sideways phones the Morale bar was cut at the bottom of the map's side column. The buttons above them are a little lower there. */
+/* cycle 269: with a company there are three buttons, and the third took a row of its own on a sideways phone, pushing Power and Morale off the screen. One row for all of them. */
+@media (orientation:landscape) and (max-height:430px){#bot .navrow{display:flex;flex-wrap:wrap}#bot .navrow button{flex:1 1 0;min-width:0;font-size:calc(12px*var(--ts))}#bot .navrow #age{flex:1 1 100%;order:9}}
+@media (orientation:landscape) and (max-height:340px){#bot .navrow button{min-height:36px;padding:2px}#bot .navrow button svg{width:20px;height:20px;margin-bottom:0}#bot .navrow #age{min-height:36px;margin-top:2px;padding:2px}#bot .bars{margin-top:3px;gap:2px}#bot{padding-bottom:2px}}
 .btctl button.go b,.btctl button.go small{color:#2a1c08}.btctl button.half{border-color:rgba(242,201,76,.5)}.btctl .scroll.sub{padding-left:10px;border-left:2px solid rgba(242,201,76,.4)}
 .btctl button.sk{border-color:#7a6340}.btctl button.sk.go small{color:#231505}
 #tip{position:fixed;left:10px;right:10px;bottom:calc(150px + env(safe-area-inset-bottom));max-width:560px;margin:auto;z-index:60;background:linear-gradient(#3a2d1c,#2a2014);border:1px solid var(--sys);border-radius:6px;padding:12px 14px;box-shadow:0 8px 30px #000c;animation:rise .2s;display:flex;gap:12px;align-items:center}#tip.high{bottom:auto;top:calc(86px + env(safe-area-inset-top))}#tip p{margin:0;flex:1;font-size:calc(15px*var(--ts));line-height:1.4}#tip button{flex:none}

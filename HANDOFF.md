@@ -2149,7 +2149,17 @@ The owner (D-54): "If you want to give a chance for people that die to continue,
 
 - **D-59.** Walked by taps: at "The larder" the father or mother tips the flour bin to show its bottom while the bar read 48 to 80 days of food. Now, when that scene is first shown, the house's store is set aside (`p.flags.lard`) and the bar reads two days, in red; `larderBack()` returns the store with the sack on all three ways the errand ends (going yourself, the market purchase, letting the other go). A family with a fuller larder still has it afterwards. Check `fd9`.
 - **DT21-L02, L03.** One helper, `moreBelow()` (ui.js), called after every `draw()` and every `btCtl()`: any `.card`, sheet body or battle panel that scrolls gets a small "more below" marker on its bottom edge until the end is reached; taps pass through it. In the battle panel it sits above the pinned last row (Begin, Retreat), because that row is pinned by `:last-child`. Staged at 568x320 and 640x360: a lord's meeting card (Attack and Ride on were below the fold) and the battle plan panel. Check `mb3`.
-- **Still open from the short-phone list:** L01 (Power and Morale cut on the map), L05, L06 (gate gift card and edge badges), L08 (a raid's long subtitle), L10 (News chip over a place). On 568x320 the plan row itself is still below the fold under the captain's text; the marker now says so, but the plans deserve to be first.
+- **Still open from the short-phone list (after cycle 269):** L05, L06 (gate gift card and edge badges), L10 (News chip over a place). On 568x320 the plan row itself is still below the fold under the captain's text; the marker now says so, but the plans deserve to be first.
 - **Dot's D-T22 at 31 battles:** all 31 won (with orders: bold 10, careful 8, slippery 9; fixed plan and no orders: bold 4 of 4). Dot warns the sample is selected (named lords are hard to catch at even odds, and "even" can hide a strong hero against eight). No setting built yet; waiting for the no-orders half.
 - Cache `ww-279`.
+
+### Cycle 269: the short sideways phone: battle subtitle, plans in sight, the map's side column
+
+No new commits from Dot this cycle. All measured before and after at 568x320, 640x360, 800x360 and 360x800 (scratch `sp269.js`, `l01.js`).
+
+- **DT21-L08, and worse than reported.** During a fight the heading shows `spec.sub`. With a long subtitle it ran to many lines; at 568x320 the field was left with a height of 0. `#btsub` now shows two lines at most, one on a short sideways screen, with an ellipsis.
+- **Plans in sight.** Sideways, the plan buttons sat under three paragraphs (bottom edge at 353 px of a 262 px window). On short sideways screens each paragraph of the battle panel shows two lines; a tap on any of them opens them all and they stay open through redraws (wrapper at the end of battle.js). Plans now end at 252 px.
+- **DT21-L01.** At 568x320 the map's side column was 22 px too tall and Morale was cut. Under 340 px of height its buttons are a little lower. The full play test then showed the worse case: with a company there are three buttons (Character, Company, Bonds), the third wrapped to a row of its own and pushed Power and Morale off the screen at 640x360 too (286 of 224). Sideways under 430 px the three now share one row; the column fits at both sizes with and without a company. `#bot` is also watched by `moreBelow()`, so if it ever overflows again it says so.
+- The larder store (cycle 268) also returns when the introduction ends, in case the errand was left.
+- Check `sp4` (resizes to 568x320 and back). Cache `ww-280`.
 

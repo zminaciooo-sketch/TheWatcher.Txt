@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 269, 1 January 2027: the short sideways phone
+
+No new word from the owner and nothing new from ChatGPT this cycle. I worked through the list of things cut off on a short phone held sideways.
+
+**A battle with no battlefield.** ChatGPT had reported that a raid's description took five lines at the top of the fight. I measured it with a long description on the shortest phone: the description took the whole height and the field was not drawn at all. It is now held to one line there, two on an upright phone.
+
+**Choosing a plan without scrolling.** Sideways, the plan buttons (shield wall, charge, let the captains lead) were under three paragraphs of advice, below the edge. The paragraphs now show two lines each; tap one and they all open. The plans are in sight from the start.
+
+**The map's side column.** On the shortest phone the Morale bar was cut at the bottom. The buttons above it are a little lower there, and it fits. My first fix only held for a hero with no company. The full play test caught it: with a company a third button appeared, took a row of its own, and pushed Power and Morale off the screen on larger sideways phones too. The three buttons now share one row.
+
+**Doubts.**
+- Shortened advice about the enemy captain may go unread. It is the advice that tells you which plan to pick. If players pick badly, the plans should carry a mark for the one the advice recommends.
+- Still open on the short phone: the News chip that covers a place on the map, and two things inside a gate.
+
 ## Cycle 268, 1 January 2027: the empty flour bin, and a sign that there is more below
 
 The owner: "quests/events about family low food, should be reserved for the early early game, like the introduction, this way we can guarantee that it has the right context".
