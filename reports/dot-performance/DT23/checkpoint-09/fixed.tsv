@@ -1,0 +1,6 @@
+id	build	diff	mode	hero	day	enemy	odds	temperament	standing	ordinary_down	dead	wounded	enemy_down	enemy_fled	result	heroHP	seconds	evidence
+F01	b89bff5c	balanced	fixed Shield wall x1	Alden E88	Autumn813d13	Red Banner caravan p30	even	slippery	14:12	6/13	3	3	9/12	3	win	96/100	45.615	dt23-fixed F01 screenshots/save
+F02	b89bff5c	balanced	fixed Shield wall x1	Junho E94 + Hilde	Winter813d8	Sea Raiders p21	even	wild	11:10	2/9	2	0	5/10	5	win	64/100	34.915	dt23-fixed-j F02 screenshots/save
+F03	b89bff5c	balanced	fixed Shield wall x1	Alden E89	Autumn813d14	Red Banner caravan p42	edge	careful	10:11	4/9	3	1	10/11	1	win	91/100	99.246	dt23-fixed F03 screenshots/save
+F04	b89bff5c	balanced	fixed Shield wall x1	Junho E94 + Hilde	Winter813d10	Sea Raiders p58	even	wild	14:15	6/12	5	1	10/15	5	win	8/100; both heroes fell	53.115	dt23-fixed-j F04 screenshots/save
+F05	b89bff5c	balanced	fixed Shield wall x1	Veyra S1273 vs Jaeho S1134	Autumn829d6	Jaeho Kwon p361	even	bold	50:31	39/49	unknown	unknown	5/30	0	defeat	8/100; player fell	16.816	dt23-fixed-v F05 screenshots/save; 10 own fled; captured, 3423g lost

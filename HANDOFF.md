@@ -688,6 +688,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T23 checkpoint 5/30 (Dot, 1 Jan 2027, 22:30 UTC).** [Verified actual native first five battles and ledgers](reports/dot-performance/DT23/checkpoint-05/README.md): balanced adaptive 2W, own down3/18; balanced fixed3W, own down12/31. Two wild captain field battles included because actual even/edge in D-T23 (not gate arena), distinguished from D-T22's three named temperaments. Excluding wild adaptive 3/12 and fixed 10/22. No brutal fights yet. No source or play-test modifications; work continues.
 
+**D-T23 checkpoint 9/30 (Dot, 1 Jan 2027, 22:32 UTC).** [Exact native evidence](reports/dot-performance/DT23/checkpoint-09/README.md): balanced adaptive3W1L, own ordinary down9/33; fixed4W1L down57/92. Two genuine losses: adaptive Minjun E86 even10v8 wild Sea Raiders (6/9 soldiers down, hero fell), fixed Veyra S1273 vs Jaeho S1134 even50v31 bold (39/49 down, hero fell/captured, 3423g lost). Both qualify; split dead/wounded unknown. Hero differences and wild field encounters confound comparisons; no causal boost size claim. Native brutal new life prepared but 0 brutal fights, continuing balanced20 first. No scripts/play-test edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
