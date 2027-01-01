@@ -1889,3 +1889,15 @@ No new commits from Dot (D-T20, the Arms hour, under way or not yet begun). CI g
 
 **Noted (taste):** the talk card shows the person's name twice, as the header and as the title. A disabled "Collect a debt" button on a person's page keeps its gold colour.
 
+
+
+### Cycle 258: a new player's first battle with a company
+
+No new commits from Dot (D-T20 not in yet). CI green for 9824ac8.
+
+- **Walked by real taps at 360x800 from a town start (the third life of three began in a town):** one job for coin (+55), the tavern's cheapest soldiers (two Knives, 16 gold each: all a new purse of about 150 affords), the Company page, a ride at the nearest hostile band (7 Gate-spawn against 3: "They have the edge"), the plan screen, Shield wall, Whole field, Begin, the fight, "Defeat. Yours down: 2 of 2; some may only be wounded. Theirs: 3 of 7", "Left for dead... Gold -31". Every line read plainly. The orders turn from Hold to Charge when the enemy reaches the line ("They are on your line. Your foot meets them"): by design.
+- **Mended:** "You have fallen. Your company fights on." was shown even when nobody of yours still stood (always, for a hero who fights alone). It now says "You have fallen." then. Check `fl8`, fails on old code.
+- **Mended:** on a short sideways phone (568x320) the plan panel's instruction took four lines and pushed the second row of plans (Shield wall) half under the Begin button. The second half of the instruction is left out when the screen is sideways and under 400 high. Check `pm8` (rule present). Seen at 568x320 and 800x360; upright unchanged.
+- Cache `ww-268`.
+
+**Noted:** in a melee the floating skill name and the damage numbers print over each other ("Debt C·lle(23r"). On a sideways phone the plans wrap to two or three rows where upright they scroll in one.

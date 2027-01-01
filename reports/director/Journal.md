@@ -32,6 +32,22 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 258, 1 January 2027: a new player's first battle with soldiers
+
+No new word from the owner; nothing new from ChatGPT yet.
+
+I walked a new life by taps as far as its first battle with a company. One job paid 55 gold; the tavern's cheapest soldiers were two knife-men at 16 gold each, which is about all a new purse affords. Three of us rode at seven gate-creatures; the card said honestly "They have the edge", and we lost: "Yours down: 2 of 2... Left for dead... Gold -31". Every screen on the way could be understood by someone who has never played.
+
+**Two things mended.**
+- When the hero fell the battle always said "You have fallen. Your company fights on", even with nobody left. It now says only "You have fallen" then.
+- On a short phone held sideways, the plan screen's instruction was four lines long and pushed the plan buttons half under the "Begin the battle" button. It is two lines there now.
+
+**Checks.** Each mend has a test; the first fails on the old code. Structure in order; full play test passed last.
+
+**Doubts.**
+- A new player with about 150 gold can afford two or three weak soldiers, and the nearest enemy band was seven strong. That first fight is lost unless they pick a smaller band or do more jobs first. Whether that is the right lesson or too harsh is a matter of taste; I have not changed it.
+- The sideways picture of the battle was staged directly, not reached by the whole route.
+
 ## Cycle 257, 1 January 2027: the other duel cards, and a new player's first job and first fight
 
 No new word from the owner; nothing new from ChatGPT yet.
