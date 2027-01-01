@@ -664,6 +664,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 19:12 UTC):** [44 qualifying actual drawn battles, 43 with durable proofs](reports/dot-performance/DT22/checkpoint-44/README.md). All 30 adaptive, fixed bold8/careful3/slippery3. New distinct encounters include two fresh low-rank Junho careful wins (8v9 and 6v9 native edge), Veyra vs Brannagh slippery and Rurik bold, both native even. Every fixed trial shield wall at ×1, no live orders. Native captured/escaped and down counts recorded separately. No game script or playtest edits. 16 still to go; work continues.
 
+**D-T22 checkpoint (1 Jan, 19:20 UTC):** [48 qualifying actual battles (47 with durable screenshots)](reports/dot-performance/DT22/checkpoint-48/README.md). Adaptive all 30, fixed bold9/careful5/slippery4; 12 remain. New fixed wins: low rank Minjun E84 7v9 Red convoy native edge (no deaths,1 wounded, HP100); Junho E87 4v8 Hollow convoy edge (no soldier down,HP51); separate Veyra–Oswin and Veyra–Dahlia named encounters. None of the fixed battles received a post-Begin order. Hero power and companions are major confounds, so no broad balance claim; no code or playtest edits. Continue immediately.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.

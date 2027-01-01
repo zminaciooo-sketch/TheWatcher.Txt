@@ -1,0 +1,8 @@
+# D-T22 checkpoint48 (1 Jan, 19:20 Lisbon)
+48 actual native strict battles (all victories; 47 durable screenshot proofs, D8 recovered report only); adaptive 10 each complete; fixed bold9, careful5, slippery4. Remaining 12 fixed: bold1, careful5, slippery6. Pinned native cycle270 9c549ae; drawn phone-sized mode, no game scripts/playtest edits.
+New four:
+- ROOT-07 Minjun E84, 7:9 hostile Red caravan edge, bold fixed, 1/6 own down (0 dead,1 wounded); 6/9 enemy down3 fled; HP100; native auto Charge by25s, victory observed56s. Exact native saved.
+- CARE-R03 Veyra18 vs Oswin Thornbury30 native edge, distinct Winter828d23 encounter, careful fixed; 4/17 own down3dead1wd, enemy19/29 down10 fled; alive100, Oswin red bar~15%, not captured, fall unverified. First victory93.73s.
+- J07 fresh Junho E87/Hilde D149, 4v8 new hostile Hollow convoy after swearing Choir when war began, Summer813d4 native edge, careful fixed; 0/2 soldiers down, enemy7/8 down1 fled, HP51, 75.497s. No named enemy captain.
+- SLIP-R04 Veyra11 vs Dahlia Han32 native edge, Spring829d12, slippery fixed; own2/10 down2dead0wd, enemy24/31 down7 fled; HP83; Dahlia captured/ransomed alive181g, live fall unverified. Live final header3 standing vs result7 fled: may reflect actors already exited field. First victory51.24s.
+All strict fixed one pre-Begin Shield wall, ×1, no live orders. Native auto-charge not an input. High S hero in named battles is a substantial confound. Fresh ordinary lower rank samples add diversity but are not controlled comparison. Enemy deaths unknown; down not dead. Separate neutral/raid proxy rows not counted.
