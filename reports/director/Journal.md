@@ -32,6 +32,25 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 267, 1 January 2027: the Grace
+
+The owner: "If you want to give a chance for people that die to continue, they need to be saved by some higher \"Grace\". Like an event (would need artwork of the event too)".
+
+**Built.** When the hero would die, a Grace may carry them back. Once in a life, never from old age, never certain. The chance starts at 8 in 100 and is earned: a good name with heaven, offerings left at temples, the saint's calling, a priest riding with you. At most 45 in 100. The player never sees a roll, only what happened: a card called "Grace", waking five days later on a temple floor with a sliver of health and half the company scattered. The character page then says it happened, and if they die again the death card says it did not come twice.
+
+I staged it on three screen sizes. On the shortest sideways phone the picture pushed the Continue button off the screen, so the picture is left out there.
+
+The picture itself is a slot for ChatGPT to draw; the temple picture stands in.
+
+**From ChatGPT's battle test.** Twenty battles played with orders: twenty won. That looks like the enemy is too weak against a player who gives orders, but its company was often the stronger one, and the half played without orders is only begun. I am not drawing a conclusion yet.
+
+**A mistake caught.** My first test of the Grace passed twice by luck and failed the third time: the game keeps its own copy of the dice, so forcing the dice from outside did nothing. The test now forces the chance itself.
+
+**Doubts.**
+- The numbers of the chance are my guess. An ordinary player with a fair name has about one chance in six; a devout one nearly one in two.
+- A Grace costs half the company. For a death in a duel, where no company was at risk, that may feel unfair.
+- Easy difficulty already spares the hero in most fights, so the Grace will mostly be met on the harder settings.
+
 ## Cycle 266, 1 January 2027: nobody is "they" any more
 
 The owner: "Talking of the characters, we don't need the option for \"they\" it's either \"him\" or \"her\"".

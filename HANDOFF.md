@@ -95,7 +95,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
 - D-57 remainder: a place won by a quest instead of a battle (the haunting is built, cycle 265); and whether land emptied later should also be closed to other lords.
-- D-54, second half: a Grace that may save a dead hero, as an event with its own picture (a slot for Dot). The stranger half is done (260).
 - D-59: family short of food is only in the introduction already (the larder scene); what remains is that the bar reads many days of food while the mother shows an empty flour bin.
 
 **Mine to do, no decision needed**
@@ -2131,4 +2130,17 @@ The owner (D-57): "Unheld places, is there a reason no one can take them? Maybe 
 - Dot drew `scene/haunted-hall.jpg` (merged); cache `ww-277` for it.
 - Dot's D-T22 is under way (four strict battles so far); nothing to act on yet beyond DT22-01.
 - Checks `np` (rewritten: nobody is "they", the nine have portraits, an old save is brought over), `mr6`.
+
+### Cycle 267: D-54 finished, the Grace
+
+The owner (D-54): "If you want to give a chance for people that die to continue, they need to be saved by some higher \"Grace\". Like an event (would need artwork of the event too)".
+
+- Every death of the player goes through `die(why)` (player.js). Before it ends the life it asks `graceAsk(why)`: once in a life (`p.flags.grace`), never for old age or "the turning of the world", at the chance `graceChance()`: 8%, +8 at karma 20, +8 more at karma 60, +3 for each temple offering in this life up to three (`p.n.offer`, new), +10 for the saint's calling, +6 with a priest or saint in the party, -6 at karma -40 or worse; between 2% and 45%. The roll is never shown.
+- `graced(why)`: the hero lives with 15% health, five days pass, they wake in the nearest town or castle, half the company is scattered and prisoners are gone (as a rout), any siege is lifted. A result card "Grace" with picture slot `scene/grace.jpg` (ART.md; the temple picture until Dot draws it; `p.result.pic` is new and any result card may use it). The character page carries one line; a later death card says "You were carried back from death once in this life. It did not come twice."
+- On sideways phones 340 px high or less a result card's picture is hidden so Continue stays on screen (seen at 568x320).
+- The heir line on the death card said "until they come of age"; it uses the child's pronoun.
+- Staged at 360x800, 800x360, 568x320 with the chance forced in the staging script only. Check `gr7` (fails on the old code).
+- **For Dot:** draw `scene/grace.jpg` (description in ART.md).
+- **Dot's D-T22 interim (read):** twenty battles played with orders, twenty won (bold 10, careful 5, slippery 5), the player's company often the stronger; the no-orders half is only begun. No conclusion yet; DT22-01 confirmed mended.
+- Cache `ww-278`.
 
