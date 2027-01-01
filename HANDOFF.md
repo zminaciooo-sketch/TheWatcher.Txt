@@ -87,25 +87,26 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - **Not tested on a real phone.** Performance of the 3D field, touch feel, and pinch zoom are unverified.
 - Old saves load (missing fields are created lazily) but this was only checked for saves made by the new code.
 
-## Open as of cycle 232 (director; this list replaces the scattered "still open" lines below)
+## Open as of cycle 250 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
-- The shield wall is best or equal against every captain. Left alone under D-44. (225, 228)
+- The shield wall is the one plan that wins against either captain (cycle 243 table). Left alone under D-44.
+- On the near-side plan screen (D-49) the enemy is not in view; "Whole field" shows them. Does the owner want their front line always visible?
 - Further gameplay depth of any kind waits for the owner's word (D-44).
-- Nothing else is waiting: the six questions were answered on 31 Dec (D-48 to D-53).
 
 **Mine to do, no decision needed**
-- 'A strong gate offers the stair down' failed once by chance (5eb472f); cause unknown; the check now prints what it saw. Read it at the next failure. (240)
-- A returned errand scene (second chance) can come after its sequel, and all returned scenes share one opening sentence. (224)
-- The upright plan screen's field is small because the order panel is long. (230)
-- The field-names rule and the label tap area on the map have no exact check. (228, 231)
-- Other parties' odds now count a joining band; not measured whether bands chase more. (227)
-- Never done: a whole life played by a person, or a trading life by a person. Every figure is from a script. (all)
-- A scripted hall errand at both orientations with real taps (the hero must be sworn first). (231)
+- A brand-new player's first hour at 360x800 by real taps, looking at every screen. (250)
+- A scripted hall errand at both orientations with real taps. (231)
+- 'A strong gate offers the stair down' failed once by chance (5eb472f); the check prints what it saw; read it at the next failure. (240)
+- A returned errand scene can come after its sequel. (224)
+- Other parties' odds count a joining band; not measured whether bands chase more. (227)
+- Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- D-T1 to D-T11 all done and answered. New tasks D-T12 and D-T13: see cycle 239 at the end of this file.
-- DT3-01 title crop, DT3-04 small skill-tree icons, DT3-07 dense battle sound: pictures, icons and ears.
+- D-T18: gate frame measurement; opinion on the chill patch and the new flash; an hour as a Command hero. (249)
+- Pictures, icons and ears: DT3-01 title crop, DT3-04 small skill-tree icons.
+
+**Closed in cycles 233 to 250, for the record:** the owner's six answers D-48 to D-53 (captains, near-side plan, neutral portrait set, Skills zoomed in, days of grace, one sound per squad and the frame stalls); Dot's D-T1 to D-T17 and their findings (thief's life, merchant's life, war fixtures); crowded-fight labels; map names by importance; Tower guardians drawn; buy-and-resell exploit; chest arrows; the chance failures of the day-at-home, siege and errand-order checks.
 
 **Closed since cycle 200, for the record:** telling at the next meeting, Yield and powers, one errand a week, wars end in terms, seven towns, small tavern purse, second chance, battle advice and reserve line, drawn combat default (D-47), joining band named, name taps on the map, squashed upright battlefield, squad names, upright gate size, edge arrows under the hint line; home seats and refuges closed unbuilt.
 
@@ -1713,4 +1714,12 @@ Dot's D-T17 (its own re-measurement of the field battle after cycle 248): frames
 - Smoke check `ff2` (reads the served script). Cache `ww-260`.
 
 **For Dot, D-T18:** (a) in an ordinary gate at act 3 with a wide skill, record frame times for 30 s on this commit and on `7f67722`, fixed 800x360, same method as D-T17; (b) say whether the chilled enemies' blue patch and the new flash read well, or want art; (c) an hour as a Command hero upright (swear to a banner, take errands in the hall, lead in one siege and one field battle, hold land if offered), findings in the usual form.
+
+### Cycle 250: a chance failure pinned; the open list rewritten
+
+No new commits from Dot. Android green and branch Smoke green for 13b6746; **Smoke on main failed** on one check by chance ("Tamsin Oake and Thessaly Cheon each have a second errand scene": Thessaly's first scene was not offered first). Not reproduced in 14 fresh worlds run alone. Cause by reading: each errand scene has its own condition in the world; where the first scene's condition does not hold the hall rightly offers the later one, and the check assumed it always held. The check now tests the order only where the first scene's condition holds. No game fault found.
+
+- Open list at the top rewritten as "Open as of cycle 250".
+- No other canvas filter or shadow blur is set per unit per frame in `surv.js`, `battle.js`, `mapview.js` or `duel.js` (searched).
+- No www change; cache stays `ww-260`.
 

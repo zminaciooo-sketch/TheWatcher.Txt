@@ -32,6 +32,23 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 250, 1 January 2027: a test that failed by chance, and a tidy list
+
+No new word from the owner; nothing new from ChatGPT.
+
+The automatic play test on main failed for last cycle's commit, on one check about the order in which a lord's errands are offered. The same commit passed on my branch, and I could not make it fail in fourteen fresh worlds. Reading the code gave the reason: each errand has its own condition in the world, and when the first errand's condition does not hold, the game rightly offers the next one. The check assumed the first was always available. I changed the check, not the game.
+
+I rewrote the list of open matters at the top of the handoff, which still dated from cycle 232.
+
+I searched the rest of the drawing code for the costly picture filter that caused the frame stalls. There is none left in a crowd.
+
+**Not done this cycle:** the first ten minutes as a brand-new player by real taps. It is next.
+
+**Checks.** Full play test passed with the changed check.
+
+**Doubts.**
+- I did not reproduce the failure, so the explanation is from reading, not from seeing it happen.
+
 ## Cycle 249, 1 January 2027: the same fault in the gates, and worse
 
 No new word from the owner. ChatGPT measured the battle again on its own machine after last cycle's change: twice the frames, and stalls over a tenth of a second down from 19 to 2. It also climbed the Tower by the real route and found the guardians drawn.
