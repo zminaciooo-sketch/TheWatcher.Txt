@@ -1,0 +1,17 @@
+{
+  "bold": {
+    "adaptive": 10,
+    "fixed": 8,
+    "phase": "fixed"
+  },
+  "careful": {
+    "adaptive": 10,
+    "fixed": 3,
+    "phase": "fixed"
+  },
+  "slippery": {
+    "adaptive": 10,
+    "fixed": 3,
+    "phase": "fixed"
+  }
+}

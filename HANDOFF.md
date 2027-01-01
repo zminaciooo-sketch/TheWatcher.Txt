@@ -662,6 +662,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 18:58 UTC):** [40 qualifying trials completed, 39 with durable proof](reports/dot-performance/DT22/checkpoint-40/README.md): 30/30 adaptive, fixed bold7/7, careful1/1, slippery2/2. All wins in strict pool, but actual disadvantage/coalition proxy losses separate. Fresh low-rank Minjun E83 10v12 explicit even slippery hostile caravan won without any player order (Shield wall ×1, 2 dead1 wounded, HP88), a useful non-S-hero example. Veyra fixed Ottilie 10v30 native edge remains extreme hero-dominated. 20 fixed trials remain; continuous work, no code changes or difficulty recommendation yet. Exact postbattle saves/ledgers/screens recorded.
 
+**D-T22 checkpoint (1 Jan, 19:12 UTC):** [44 qualifying actual drawn battles, 43 with durable proofs](reports/dot-performance/DT22/checkpoint-44/README.md). All 30 adaptive, fixed bold8/careful3/slippery3. New distinct encounters include two fresh low-rank Junho careful wins (8v9 and 6v9 native edge), Veyra vs Brannagh slippery and Rurik bold, both native even. Every fixed trial shield wall at ×1, no live orders. Native captured/escaped and down counts recorded separately. No game script or playtest edits. 16 still to go; work continues.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
