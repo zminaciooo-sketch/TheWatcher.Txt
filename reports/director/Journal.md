@@ -32,6 +32,24 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 256, 1 January 2027: an hour of fellowship, and a wrong card on every won duel
+
+No new word from the owner.
+
+ChatGPT lived an hour by fellowship: a hero of fifteen who gathered six companions and no soldiers, brought every bond to its height, married, cleared a gate beside a friend, and won a field battle with companions alone. The ending that way of life offers came ("What is this for?" / "For each other. That is enough"), and a year later, starving and hurt, the company recalled it by the fire. Nothing crashed. Four of the five ways of life have now been lived for an hour by hand.
+
+It also confirmed last cycle's siege mends by ordinary play.
+
+**The fault worth the cycle.** After winning a friendly spar it saw "The gate is yours. Chests 0/0." I won the father's practice bout by the real route and saw the same. Every won duel, spar and ring had been showing the gate's card. My first fix put the right words up but I looked at the picture and the heading and button were invisible: they were being redrawn so often they never finished appearing. The second fix is right: "Godric is down. You are the one still standing. Lower your weapon."
+
+**Also mended.** The company page said "Companions 6 of 3". The attack button said "Fight them alone" with six friends beside you. A mother riding in the party sent parcels "from home". Withdrawing from an assault before it began cost the defenders a fifth of their number. A quest said "the wards will admit two" and the whole party went in. And a line I wrote last cycle promised that an unheld keep could be taken by siege, which it cannot.
+
+**Checks.** Structure in order; cast check clean; full play test passed last.
+
+**Doubts.**
+- The wrong duel card must have been there a long time, and no test of mine saw it because my tests close a duel without looking at its card. There is a check now.
+- An unheld stronghold cannot be taken by anyone. That is a gap in the rules, not a fault I may fill without the owner.
+
 ## Cycle 255, 1 January 2027: a new player's first place
 
 No new word from the owner; nothing new from ChatGPT yet.

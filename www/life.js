@@ -107,7 +107,7 @@ function lifeBegin(c,origin){const fam=mkFamily(c,origin),live=fam.filter(x=>x.a
  note(`You are ${START_AGE}. ${S.p.famT}${live.length?' '+live.map(x=>x.name.split(' ')[0]).join(', ')+(live.length>1?' are':' is')+' listed under Bonds.':''}`,'sys');
  note('Training burns food. Buy it in villages and markets, earn it at harvest work or simple postings, or join a guild in any town.','sys')}
 {const s0=season;season=function(){s0();const p=S.p,m=me();if(!p||!m||!m.alive)return;
-  if(m.age<18){const kin=famLiving().filter(x=>x.age>=18&&rel(m,x).v>20);if(kin.length){const f=4+kin.length*2;p.food=(p.food||0)+f;note(`${kin[0].name.split(' ')[0]} sends a parcel from home: bread, cheese and advice. Food +${f}.`,'up')}}
+  if(m.age<18){const kin=famLiving().filter(x=>x.age>=18&&rel(m,x).v>20&&!p.party.includes(x.id)/* DT19-02: a parent riding with you sends no parcel from home */);if(kin.length){const f=4+kin.length*2;p.food=(p.food||0)+f;note(`${kin[0].name.split(' ')[0]} sends a parcel from home: bread, cheese and advice. Food +${f}.`,'up')}}
   else if(!p.flags.ofage){p.flags.ofage=1;if(p.fam){for(const k in STATS)m.stats[k]+=ri(3,8);note('You are eighteen. Nobody sends parcels to a grown adult, but you are stronger for the years.','up')}}}}
 function lifeAct(x){const p=S.p,m=me(),s=site(S.camp.pp.in);if(busy()||!s)return;
  if(x==='harvest'){const st=sst(s.id);if(st.raid>0)return UI.toast('There is no harvest left to bring in');const f=harvestFood();p.food=(p.food||0)+f;UI.sheets=[];sfx('coin');res('Two days in the fields','Blisters, sunburn, and a farmer who pays in what he has.',`Food +${f}`);passNow(2);prog();return draw()}}

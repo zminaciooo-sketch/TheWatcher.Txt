@@ -103,7 +103,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Dot's**
 - D-T19: an hour as a Fellowship hero, upright; re-verify the siege mends of 253 and 254. (254)
-- Pictures, icons and ears: DT3-01 title crop, DT3-04 small skill-tree icons.
+- D-T20: an hour living by Arms, upright. (256)
 
 **Closed in cycles 233 to 250, for the record:** the owner's six answers D-48 to D-53 (captains, near-side plan, neutral portrait set, Skills zoomed in, days of grace, one sound per squad and the frame stalls); Dot's D-T1 to D-T17 and their findings (thief's life, merchant's life, war fixtures); crowded-fight labels; map names by importance; Tower guardians drawn; buy-and-resell exploit; chest arrows; the chance failures of the day-at-home, siege and errand-order checks.
 
@@ -1859,4 +1859,22 @@ Walked from a cleared phone at 360x800 by real taps, three lives (the start diff
 - Cache `ww-265`.
 
 **Noted (taste or small):** a new life can start in a stronghold "held by nobody" with an empty hall, where the only paid work is the pit; such a start gives a new player much less to do than a town. Two people of the same name (one aged 8) can stand in one place.
+
+### Cycle 256: Dot's Fellowship hour (D-T19) read; its findings mended
+
+Dot's hour: one life aged 15 to 19 by ordinary play upright, six companions and no soldiers, all six bonds at 100, Fellowship 8/8, a marriage, a D-rank gate cleared with a companion, a field battle won by companions alone, a named companion quest, and **the Fellowship ending scene offered and later called back in hardship**. No script errors. With Command (253) and the thief's and merchant's hours before, four of the five ways have now been lived for an hour by hand; Arms has not. Dot also confirmed by ordinary play the siege mends of 253 and 254, the header, food wording, "Whole field" first, the own-hall line and the title's eye.
+
+**Mended (check `fl6`, tried alone three times, fails on the old code):**
+- **DT19-05, a won single combat read "The gate is yours... Chests 0/0".** Reproduced by the real route (the father's bout). Cause: the gate's card was redrawn under the duel's card at the next update and the duel's was not put back. Fixed in `duel.js`; seen: "Godric is down. You are the one still standing. Lower your weapon." Every won duel, spar and ring showed the wrong card before.
+- **DT19-01.** The company sheet's "Companions N of 3" now shows the real limit.
+- **DT19-04.** With companions and no soldiers the Attack button reads "You and your companions, without soldiers".
+- **DT19-02.** A parent riding in the party sends no parcel "from home".
+- **DT19-S01.** Withdrawing from an assault before it begins no longer removes a fifth of the garrison and redraws its roster.
+- **DT19-S02, my line from cycle 255.** An unheld stronghold cannot be besieged, so its hall no longer says it can: "No banner hangs here. The garrison answers to nobody and keeps the gate for itself."
+- **DT19-06.** Nari's archive quest no longer says "The wards will admit two" (the whole party fights): "The wards will open for whoever can read them, and I can read the script."
+- Cache `ww-266`.
+
+**Left:** DT19-03 (a camp story's narrator knows more than the teller; I read it as the narrator's voice). An unheld stronghold has no way to be taken at all: that is a rule, the owner's (D-44).
+
+**For Dot, D-T20 (under D-46):** an hour living by Arms, upright, ordinary play: the pit and tournaments, duels with a reason, gates alone up the ranks, the Tower, weapons and their different attacks, and whatever end that way offers. It is the last of the five ways not yet lived for an hour by hand. Also say whether the first gate marked "Within your strength" can be cleared by a new hero who dodges.
 
