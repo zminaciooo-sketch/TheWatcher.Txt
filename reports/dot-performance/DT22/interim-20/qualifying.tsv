@@ -1,0 +1,22 @@
+id	temper	mode	odds	own_standing	enemy_standing	own_down	own_troops	own_dead	enemy_down	enemy_troops	enemy_fled	hero_fell	enemy_captain_fell	result	build
+ROOT-01	bold	adaptive	edge	24	37	2	17	1	27	36	9	no	not observed	W	4942aab
+ROOT-02	bold	adaptive	edge	41	50	16	34	10	43	49	6	no	empty HP at result	W	4942aab
+BOLD-A01	bold	adaptive	even	45	55	3	44	2	42	53	11	no	captured; second unknown	W	4942aab
+BOLD-A02	bold	adaptive	edge	54	45	3	53	2	31	44	13	no	yes	W	4942aab
+BOLD-A03	bold	adaptive	edge	18	32	1	17	0	30	31	1	no	captured; live fall unverified	W	4942aab
+C06	bold	adaptive	edge	11	13	1	10	0	12	13	1	no	N/A caravan	W	4942aab
+S01	bold	adaptive	even	38	40	21	34	10	31	39	8	yes	yes	W	4942aab
+D2	bold	adaptive	edge	6	10	0	5	0	9	10	1	no	N/A caravan	W	4942aab
+D4	bold	adaptive	edge	12	10	2	11	1	9	10	1	no	N/A caravan	W	4942aab
+D5	bold	adaptive	even	11	13	5	10	3	11	13	2	no	N/A caravan	W	4942aab
+C05	careful	adaptive	edge	14	12	2	13	1	11	12	1	no	N/A caravan	W	4942aab
+C10	careful	adaptive	even	26	33	11	25	5	16	32	16	no	yes	W	4942aab
+S05	careful	adaptive	even	45	40	30	44	17	27	39	12	no	yes	W	4942aab
+S06	careful	adaptive	even	56	55	34	55	23	47	54	7	no	yes	W	4942aab
+D3	careful	adaptive	edge	7	8	1	6	0	5	8	3	no	N/A caravan	W	4942aab
+SLIP-A01	slippery	adaptive	edge	4	9	2	3	1	9	9	0	no	N/A caravan	W	4942aab
+SLIP-A02	slippery	adaptive	even	52	46	9	51	6	30	45	15	no	yes	W	4942aab
+C08	slippery	adaptive	even	10	11	0	9	0	5	11	6	no	N/A caravan	W	4942aab
+C09	slippery	adaptive	edge	11	11	0	10	0	4	11	7	no	N/A caravan	W	4942aab
+D1	slippery	adaptive	edge	8	11	1	7	0	10	11	1	no	N/A caravan	W	4942aab
+C17	bold	fixed	even	38	31	21	37	10	18	30	12	yes	yes	W	62b1106
