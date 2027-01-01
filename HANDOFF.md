@@ -674,6 +674,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **DT22-03 — campaign purse lags while waiting (Dot, cycle270 9c549ae; report only).** Sera Cooper at Redwater Ford, Summer813d1 purse315g: select Wait here, Break camp d16. Map logs show paid 21g wages, purse still315g; tap a road target, purse updates273g (two correct deductions). Repeat Salt Market d20→27: 517g display with paid46g log, opening Company shows471g. [Screens0622–26 and0660–63, exact native continuation and steps](reports/dot-performance/DT22/checkpoint-53/SERA-proxy-and-wage-proof.zip). **Confidence:** high display lag; underlying wages are correct. Related to earlier D-T18 refresh finding; director owns cause. Also native neutral caravan 9 card inflated to 19 deployment with second caravan not announced, separate no-odds proxy, comparable to DT22-02 information discrepancy. No debugging or code changes.
 
+**D-T22 checkpoint (1 Jan, 19:53 UTC):** [55 qualifying actual battles (53W2L), 54 durable proofs](reports/dot-performance/DT22/checkpoint-55/README.md). Remaining five fixed: careful2/slippery3. New Veyra–Ravenna even 35v45 slippery fixed victory (9dead6wd, HP75, native auto-charge), and fresh Daehyun E85 6v12 edge careful fixed victory (all three ordinary soldiers down, 1dead2wd, player HP8, only two actual D parent companions standing). This underscores that wins can be costly and hero/companion composition is a major confound. Exact native evidence saved; work continues. No game script or playtest edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.

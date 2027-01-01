@@ -1,0 +1,56 @@
+id	temper	mode	odds	own_standing	enemy_standing	own_down	own_troops	own_dead	enemy_down	enemy_troops	enemy_fled	hero_fell	enemy_captain_fell	result	build
+ROOT-01	bold	adaptive	edge	24	37	2	17	1	27	36	9	no	not observed	W	4942aab
+ROOT-02	bold	adaptive	edge	41	50	16	34	10	43	49	6	no	empty HP at result	W	4942aab
+BOLD-A01	bold	adaptive	even	45	55	3	44	2	42	53	11	no	captured; second unknown	W	4942aab
+BOLD-A02	bold	adaptive	edge	54	45	3	53	2	31	44	13	no	yes	W	4942aab
+BOLD-A03	bold	adaptive	edge	18	32	1	17	0	30	31	1	no	captured; live fall unverified	W	4942aab
+C06	bold	adaptive	edge	11	13	1	10	0	12	13	1	no	N/A caravan	W	4942aab
+S01	bold	adaptive	even	38	40	21	34	10	31	39	8	yes	yes	W	4942aab
+D2	bold	adaptive	edge	6	10	0	5	0	9	10	1	no	N/A caravan	W	4942aab
+D4	bold	adaptive	edge	12	10	2	11	1	9	10	1	no	N/A caravan	W	4942aab
+D5	bold	adaptive	even	11	13	5	10	3	11	13	2	no	N/A caravan	W	4942aab
+C05	careful	adaptive	edge	14	12	2	13	1	11	12	1	no	N/A caravan	W	4942aab
+C10	careful	adaptive	even	26	33	11	25	5	16	32	16	no	yes	W	4942aab
+S05	careful	adaptive	even	45	40	30	44	17	27	39	12	no	yes	W	4942aab
+S06	careful	adaptive	even	56	55	34	55	23	47	54	7	no	yes	W	4942aab
+D3	careful	adaptive	edge	7	8	1	6	0	5	8	3	no	N/A caravan	W	4942aab
+SLIP-A01	slippery	adaptive	edge	4	9	2	3	1	9	9	0	no	N/A caravan	W	4942aab
+SLIP-A02	slippery	adaptive	even	52	46	9	51	6	30	45	15	no	yes	W	4942aab
+C08	slippery	adaptive	even	10	11	0	9	0	5	11	6	no	N/A caravan	W	4942aab
+C09	slippery	adaptive	edge	11	11	0	10	0	4	11	7	no	N/A caravan	W	4942aab
+D1	slippery	adaptive	edge	8	11	1	7	0	10	11	1	no	N/A caravan	W	4942aab
+C17	bold	fixed	even	38	31	21	37	10	18	30	12	yes	yes	W	62b1106
+C18	slippery	adaptive	edge	4	9	1	3	0	9	9	0	no	N/A caravan	W	62b1106
+C20	slippery	adaptive	edge	7	11	2	6	1	9	11	2	no	N/A caravan	W	62b1106
+D6	careful	adaptive	edge	2	8	0	1	0	7	8	1	no	N/A caravan	W	4942aab
+S11	bold	fixed	edge	40	45	24	39	17	36	44	8	no	yes; alive afterward	W	4942aab
+BOLD-F01	bold	fixed	edge	30	43	5	29	2	28	42	14	no	not observed	W	62b1106
+C22	slippery	adaptive	edge	2	8	1	1	1	8	8	0	no	N/A caravan	W	62b1106
+ROOT-04	slippery	adaptive	even	49	40	18	42	9	20	39	19	no	yes; ransomed	W	62b1106
+D7	careful	adaptive	edge	5	11	2	4	2	10	11	1	no	N/A caravan	W	4942aab
+S12	bold	fixed	edge	45	50	6	44	2	32	49	17	no	yes; ransomed	W	4942aab
+ROOT-05	careful	adaptive	edge	42	48	8	35	4	34	47	13	no	captured; fall unverified	W	62b1106
+D8	careful	adaptive	edge	6	11	0	5	0	9	11	2	no	N/A caravan	W	4942aab
+R1	bold	fixed	edge	58	48	12	51	6	29	47	18	no	captured; fall unverified	W	9c549ae
+SLIP-R01	slippery	adaptive	even	28	48	7	27	2	37	47	10	no	captured; fall unverified	W	9c549ae
+C23B	bold	fixed	even	58	35	28	57	17	27	34	7	yes	not observed	W	9c549ae
+CARE-R01	careful	adaptive	edge	27	30	0	26	0	26	29	3	no	captured; fall unverified	W	9c549ae
+SLIP-R02	slippery	fixed	even	39	46	10	38	6	28	45	17	no	captured; fall unverified	W	9c549ae
+CARE-R02	careful	fixed	edge	10	30	2	9	2	25	29	4	no	captured; fall unverified	W	9c549ae
+BOLD-R01	bold	fixed	even	27	40	6	26	4	25	39	14	no	captured; fall unverified	W	9c549ae
+ROOT-06	slippery	fixed	even	10	12	3	9	2	9	12	3	no	N/A caravan	W	9c549ae
+SLIP-R03	slippery	fixed	even	23	46	10	22	6	37	45	8	no	captured; fall unverified	W	9c549ae
+J03	careful	fixed	edge	8	9	1	6	0	6	9	3	no	N/A caravan	W	9c549ae
+BOLD-R02	bold	fixed	even	42	40	25	41	11	25	39	14	no	captured; fall unverified	W	9c549ae
+J05	careful	fixed	edge	6	9	1	4	0	8	9	1	no	N/A caravan	W	9c549ae
+ROOT-07	bold	fixed	edge	7	9	1	6	0	6	9	3	no	N/A caravan	W	9c549ae
+CARE-R03	careful	fixed	edge	18	30	4	17	3	19	29	10	no	not captured; live fall unverified	W	9c549ae
+J07	careful	fixed	edge	4	8	0	2	0	7	8	1	no	N/A caravan	W	9c549ae
+SLIP-R04	slippery	fixed	edge	11	32	2	10	2	24	31	7	no	captured; fall unverified	W	9c549ae
+R2	bold	fixed	edge	10	12	1	9	1	9	12	3	no	N/A caravan	W	9c549ae
+J09	careful	fixed	even	14	14	7	12	5	14	14	0	yes	N/A caravan	W	9c549ae
+FRESH-CARE01	careful	fixed	edge	11	13	4	10	3	13	13	0	no	N/A caravan	W	9c549ae
+J10	slippery	fixed	even	42	30	31	40	?	20	29	5	yes	not observed	L	9c549ae
+FRESH-SLIP01	slippery	fixed	edge	13	14	9	12	?	3	14	?	unclear; HP8	N/A caravan	L	9c549ae
+SLIP-R05	slippery	fixed	even	35	45	15	34	9	31	44	13	no	captured; fall unverified	W	9c549ae
+R3	careful	fixed	edge	6	12	3	3	1	10	12	2	yes	N/A caravan	W	9c549ae
