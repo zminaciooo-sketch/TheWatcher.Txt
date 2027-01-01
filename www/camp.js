@@ -80,7 +80,7 @@ function aiDay(p){const cp=S.camp,pp=cp.pp,M=S.me&&!pp.in&&!cp.enc;
   if(p.in){if(stN(p.tr)<want)for(const x of mkHost(cultOf(f),Math.min(3,want-stN(p.tr)),lordQ(c)))stAdd(p.tr,x.id,x.n);for(const x of p.tr)x.w=0}
   if(p.sg)return;if(p.rest>0){p.rest--;return}
   const foe=p.in?null:nearFoe(p,30),ps=pStr(p);
-  if(M&&hostile(p)&&!graceOf(p.fac)&&!p.in&&dist(p,pp)<32&&visibleToFoe(p)){const fr=fightRate(p);if(fr<.87){p.chase='me';p.goal=null;return}if(fr>1.3&&dist(p,pp)<20){p.chase=null;return flee(p,pp)}}
+  if(M&&hostile(p)&&!graceOf(p.fac)&&!p.in&&dist(p,pp)<32&&visibleToFoe(p)){const fr=fightRate(p);if(fr<.87){p.chase='me';p.goal=null;return}if(fr>1.3&&dist(p,pp)<20&&!(p.fb&&p.hunt>cp.d)/* D-55: the first band comes on whatever the odds */){p.chase=null;return flee(p,pp)}}
   if(p.chase==='me'&&(!M||(dist(p,pp)>44&&!(p.hunt>cp.d))||!hostile(p)))p.chase=null;
   if(foe&&p.chase!=='me'){const fs=pStr(foe);if(ps>fs*1.15){p.chase=foe.id;return}if(fs>ps*1.3){p.chase=null;return flee(p,foe)}}
   if(p.chase)return;const e=F(f.war);

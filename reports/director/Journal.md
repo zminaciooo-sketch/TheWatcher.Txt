@@ -32,6 +32,21 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 261, 1 January 2027: the first battle
+
+The owner: "First battle should usually end in a victory where the troops you got, die. Like against low level bandits or thieves with an army that kills the players men, without killing the player."
+
+I first tried to get this by the size of the enemy band alone. It cannot be done that way: with four spearmen, ten looters cost almost nothing and eleven wiped the company out and the hero with it. So the first battle has three parts. A band of looters, sized to the company, comes looking for a new company soon after it first hires. Whatever band of outlaws a new company meets first is cut to that measure. And in that one battle the hero is beaten down to the edge and no further.
+
+**Measured.** Ten battles each with two, four and six cheap spearmen: won every time; the men lost were 1.7 of 2, 3.9 of 4 and 6 of 6; the hero left standing at 8% health.
+
+**Walked by taps.** Six acolytes hired; fifteen looters found us; "Victory. Yours down: 5 of 6"; four dead and one wounded, three prisoners, 71 gold; the hero at 10 of 100 health and the title "Blooded". That is the owner's picture.
+
+**Doubts.**
+- The card before the fight says "You have the edge", and then nearly all the men die. It is true (we win), but a player may feel misled. I left the odds line honest by its own rule.
+- A player who first meets gate-creatures or a lord gets no such help; only outlaws are cut down to size.
+- One test failed once on the server and passed on the same code a minute later; I could not reproduce it, and made it say more next time.
+
 ## Cycle 260, second part, 1 January 2027: the owner on the shield wall
 
 The owner answered my question: "Shield wall gives a boost to defence in front, offensively it should be slightly weaker and they don't get the boost from the side. Squads in shield wall are meant to absorb as much as they can, more than really get the kills. A captain who sits back, should also apply shield wall to their front line... if two squads in the same formation and with the exact same troops clash, they should come close to a draw." Recorded as D-61.

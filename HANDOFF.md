@@ -94,7 +94,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
-- D-55: a life's first field battle is usually won, at the cost of the men: a weak band of bandits or thieves that kills the soldiers and not the hero.
 - D-58: the drawn battlefield zooms (pinch, buttons) and moves (drag), on the plan screen and in the fight.
 - D-57: an unheld place can be won by the player: a haunting (a skeleton host to defeat) or a quest. Other lords cannot take it.
 - D-56, second half: the nine cast people written as "they" (Quill, Sable Ferrow, Ash, Wren, Nim, Fen, Marlowe, Dirge, Rook) become "he" or "she", with their written scenes read through. The creator and new births are done (260).
@@ -1984,4 +1983,19 @@ The owner on the shield wall (DIRECTIONS D-61): boosts per tactic; the wall defe
   Two identical squads of 20 foot meeting head-on, no heroes: both in line 5 of 16, both in wall 7 of 16, with 13 to 15 down on each side: close to a draw.
 - **Not yet right, next:** the wall still wins against all three captains when nothing is done after the opening, and the all-out charge loses to all three. The cpu attacking a wall should go for its side or rear rather than its front (the bold captain's horse already rides round; his foot does not); a slippery captain's arrows do almost nothing to a wall and he then walks into it; the charge needs a reason to exist (it should catch a slippery captain's bows). Then: play like a player (orders during the fight) against the cpu and decide on difficulty levels.
 - Check `fb1` (a blow on a walled man from the front lands at about .71 of the same blow on a man in line, from the side at about 1; own captains choose to wait against a careful one). Fails on the old code. Cache `ww-271`.
+
+### Cycle 261: D-55, the first battle is won at the cost of the men
+
+The owner (D-55): "First battle should usually end in a victory where the troops you got, die. Like against low level bandits or thieves with an army that kills the players men, without killing the player."
+
+- **Before (cycle 258 walk):** three against seven gate-creatures, "They have the edge", lost, "Left for dead". Simulated, the outcome turned from no losses to total defeat within one or two extra looters, so sizing alone could not give the owner's picture.
+- **Built (`town.js` `firstSize`, `firstBand`, `firstBandNear`; `battle.js` `spec.A.first`; flags `fb`, `fbN`):**
+  1. When a life that has fought no field battle first hires soldiers, a band of Looters sized to the company (1.75 a man, plus 4; counted up to ten men) appears 15 to 21 map units off and comes looking for it, whatever the odds, for ten days.
+  2. The first band of outlaws such a life meets with soldiers (any band of kind `bandit` without a lord) becomes Looters of that size when the encounter card opens, so the card's count and odds line are the truth. Gate bands, lords and caravans are untouched.
+  3. In that one battle the hero cannot fall below 8% of health. After any field battle the flag `fb` is set and none of this applies again.
+- **Measured, 10 battles a row, a new hero of power 82:** with 2, 4 and 6 Militia against 8, 11 and 15 looters: won 10 of 10 each; men lost 1.7 of 2, 3.9 of 4, 6.0 of 6; hero left at 8%. With the stronger Knives: won 10 of 10; men lost 1.3 of 2, 1.2 of 4, 2.6 of 6.
+- **Walked by real taps (n261.js), 360x800:** six Acolytes hired; nearest hostile "Looters (15)" 15 units off; card "15 Looters. You have the edge."; "Victory. Yours down: 5 of 6... Theirs: 10 of 15, 5 fled"; result "4 dead, 1 wounded", 3 prisoners, +71 gold; hero at 10 of 100 health, "Blooded".
+- Check `fs5` (tried alone three times; fails on the old code). The day-at-home check prints more at its next chance failure (it failed once on the branch run of 01d08f6 and passed on main for the same commit; cause not found). Cache `ww-272`.
+
+**Noted:** the card says "You have the edge" and the fight costs nearly all the men; the odds line reckons the hero's own strength in. With stronger hired men the losses are a third to a half, not all.
 

@@ -52,7 +52,7 @@ const troopN=()=>S.p?stN(S.p.tr)+S.p.party.length:0,
  myStr=()=>{const p=S.p,m=me();return stStr(p.tr)*leadMul()+power(m)*3*m.hp/m.mhp+p.party.map(C).filter(c=>c?.alive).reduce((s,c)=>s+power(c)*2.4,0)+Math.min(p.shades,2000)},
  moraleAim=()=>{const p=S.p,m=me(),n=troopN();return clamp(55+Math.min(15,m.stats.cha/(4*DM[p.tier-1]))+(p.won||0)*4-n/6+(p.food>0?6:-30)+(hasCls('warlord')?8:0),5,99)};
 function recruit(id,n,free){const p=S.p,m=me(),room=partyCap()-troopN();n=Math.min(n,room);if(n<=0){UI.toast('Your company is full. Fame and rank raise the limit');return 0}
- if(!free){const c=Math.round(trCost(id)*(p.sk.some(x=>x.id==='haggle')?.8:1));n=Math.min(n,Math.floor(m.gold/c));if(n<=0){UI.toast(`Each ${TR[id].n} wants ${c} gold`);return 0}m.gold-=n*c}stAdd(p.tr,id,n);sfx('coin');return n}
+ if(!free){const c=Math.round(trCost(id)*(p.sk.some(x=>x.id==='haggle')?.8:1));n=Math.min(n,Math.floor(m.gold/c));if(n<=0){UI.toast(`Each ${TR[id].n} wants ${c} gold`);return 0}m.gold-=n*c}stAdd(p.tr,id,n);sfx('coin');if(typeof firstBandNear==='function')firstBandNear();return n}
 function promote(id,to,n){const p=S.p,m=me(),h=p.tr.find(x=>x.id===id);if(!h||!TR[id].up.includes(to))return;n=Math.min(n,h.up||0,Math.floor(m.gold/upCost(to)));if(n<=0)return UI.toast(`Promotion costs ${upCost(to)} gold a head`);
  m.gold-=n*upCost(to);h.up-=n;const fit=Math.min(n,h.n-(h.w||0));stTake(p.tr,id,n);stAdd(p.tr,to,n);if(fit<n)p.tr.find(x=>x.id===to).w+=n-fit;sfx('up')}
 function dismiss(id,n){stTake(S.p.tr,id,n)}
