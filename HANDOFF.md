@@ -668,6 +668,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D-T22 checkpoint (1 Jan, 19:25 UTC):** [50 qualifying actual battles (49 durable screenshots)](reports/dot-performance/DT22/checkpoint-50/README.md). All 30 adaptive and 20 bold (10 adaptive +10 fixed); careful fixed6 and slippery fixed4. Two new live wins: Stellan E93 10v12 hostile edge bold, 1 dead; Junho E88 plus Hilde D149 vs distinct Hollow caravan14, native EVEN 14v14 careful, fixed shield, 5 dead/2 wounded, hero fell 88.863–108.079s and survived at HP8. Low-level equal-headcount costly result contrasts with strong-hero cases. No post-Begin orders in any fixed trial. Ten more fixed careful/slippery; no game code/playtest changes.
 
+**D-T22 checkpoint (1 Jan, 19:39 UTC):** [52 qualifying actual battles (51W/1L, 51 durable screenshots)](reports/dot-performance/DT22/checkpoint-52/README.md). Eight remain: careful fixed3, slippery fixed5. **First strict loss**: Junho E94/Hilde D149, Command7/8, named Brannagh in a native EVEN 42v30 match, explicitly slippery (+5% enemy). Shield wall ×1 no live inputs; cavalry auto-charged but foot, bows and companions held, five distant archers kept killing stationary men; hero fell 122–151s, defeat164.84s, 31/40 soldiers down and alive8HP captured. This demonstrates that fixed opening need not beat slippery tactics; compare against active bow advance/skirmish/adaptive trials, not a bug claim or code fix. Fresh Alden careful 11v13 edge won costly (3dead1wd, HP33); separate neutral slippery no-odds defeat excluded. All native steps and captures documented. No scripts or playtest edits.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
