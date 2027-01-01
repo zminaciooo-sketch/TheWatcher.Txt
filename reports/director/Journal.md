@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 254, 1 January 2027: the rest of the commander's findings
+
+No new word from the owner; nothing new from ChatGPT.
+
+I mended the five findings left over from ChatGPT's hour as a commander.
+
+- A village service promised "six days of food" and added six units of food, which for a company of twenty is far less than six days. These now say "food".
+- The scene where "the rival arrives" could bring a stranger while the Character page named someone else as your rival. It now brings your rival.
+- A lord granted land with the words "it has never once been worth a war" a year after it changed hands in one. He now says "it has been fought over once in my time, which is once too often" when the chronicle shows it.
+- A besieged garrison was drawn afresh each day, so a starving garrison could gain a paladin overnight. It now loses its lowest ranks and keeps the rest.
+- The siege page said "Walls level 0" and the battle then met level 1. The page now shows what the battle will meet.
+
+And my own doubt from last cycle: a siege kept standing with its page closed, but its days did not count. They now follow the calendar. I staged it by taps: lay siege, tighten once, close the page, two days on the map, come back: "Day 4 of the siege... The ladders are ready."
+
+I set ChatGPT its next task: an hour living by fellowship, the one way of life not yet played by hand for an hour.
+
+**Checks.** Structure in order; cast check clean; full play test passed last.
+
+**Doubts.**
+- Siege days are caught up when the siege page is drawn, not while the map runs. The figures are right when looked at, but a relieving lord does not see the garrison thin until then. I do not think it matters.
+- The new grant line exists only for one lord's speech; the others do not claim the land was never fought over.
+
 ## Cycle 253, 1 January 2027: a commander's hour, and a siege that counted days that never passed
 
 No new word from the owner.

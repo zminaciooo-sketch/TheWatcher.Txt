@@ -34,8 +34,8 @@ const TWN_NEWS={smith:['has more orders than iron','says the new ore is soft and
 const twnByName=n=>/salt|fish|haven|harbou?r|tide|gull/i.test(n)?'salt':/cinder|forge|iron|anvil|hammer|ember/i.test(n)?'smith':/mill|grain|wheat|barley|granary/i.test(n)?'grain':/loom|weav|wool|tann|dye/i.test(n)?'loom':/herb|physic|leech/i.test(n)?'herb':/quill|ink|scribe|book/i.test(n)?'book':'';
 /* what a town is good for: one service of its trade, once a season in each town. This is the reason to ride to one town and not another.
    [what it is good for, the button, what it costs in base gold (0: worked out), what it does] */
-const TWN_GOOD={smith:['a better edge','Have your weapon tempered',60,'The weapon in your hand, a tenth stronger for good. Once for each weapon'],herb:['mending a hurt company','Leave your wounded with the apothecary',0,'Every wounded soldier back on their feet, and you with them'],grain:['filling the wagons before a march','Fill the wagons',0,'Twenty days of food at a village price'],
- salt:['feeding a company well','Salt fish for the company',25,'Eight days of food and a company in better heart'],loom:['a company that looks like one','New colours for the company',40,'Morale, and a little renown: people notice a company in one colour'],book:['learning','Two days with the copyists',50,'Two days. Magic, as if you had trained it'],charm:['luck in a gate','A charm against the gate',45,'One more "offer others" in the next gate you enter']};
+const TWN_GOOD={smith:['a better edge','Have your weapon tempered',60,'The weapon in your hand, a tenth stronger for good. Once for each weapon'],herb:['mending a hurt company','Leave your wounded with the apothecary',0,'Every wounded soldier back on their feet, and you with them'],grain:['filling the wagons before a march','Fill the wagons',0,'Twenty food at a village price'],
+ salt:['feeding a company well','Salt fish for the company',25,'Eight food and a company in better heart'],loom:['a company that looks like one','New colours for the company',40,'Morale, and a little renown: people notice a company in one colour'],book:['learning','Two days with the copyists',50,'Two days. Magic, as if you had trained it'],charm:['luck in a gate','A charm against the gate',45,'One more "offer others" in the next gate you enter']};
 const twnWounded=()=>(S.p.tr||[]).reduce((n,h)=>n+(h.w||0),0);
 function twnGoodCost(s){const t=townOf(s),T=S.p.tier-1,g=TWN_GOOD[t.trade];return t.trade==='herb'?Math.max(Math.round(10*GM[T]),twnWounded()*Math.round(3*GM[T])):t.trade==='grain'?Math.round(foodPrice(s)*20*.7):Math.round(g[2]*GM[T])}
 function twnGoodWhy(s){const t=townOf(s),p=S.p,m=me(),st=sst(s.id);if(st.twnG===S.tick)return'Once a season';if(t.trade==='smith')return!p.eq.w?'You carry no weapon':p.eq.w.tmp?'This one has been tempered already':'';if(t.trade==='herb')return!twnWounded()&&m.hp>=m.mhp?'Nobody is hurt':'';if(t.trade==='charm')return p.twnCharm?'You already carry one':'';return''}
@@ -138,7 +138,7 @@ A.twn=function(x){const[a,v]=String(x).split(':'),cp=S.camp,s=site(cp.pp.in),t=t
  if(a==='good'){const g=TWN_GOOD[t.trade],why=twnGoodWhy(s),c=twnGoodCost(s);if(why)return UI.toast(why);if(m.gold<c)return UI.toast('Not enough gold');sfx('town.'+t.trade);m.gold-=c;st.twnG=S.tick;const k=t.trade,mf=t.maker.split(' ')[0];
   if(k==='smith'){const w=p.eq.w;w.pw=Math.max(w.pw+1,Math.round(w.pw*1.1));w.tmp=1;say(`${mf} takes your ${w.n} to the back and gives it back with a different voice.`,'up')}
   else if(k==='herb'){const n=twnWounded();for(const h of p.tr||[])h.w=0;m.hp=m.mhp;say(n?`${mf} takes in your ${n} wounded. They walk out.`:`${mf} sees to you.`,'up')}
-  else if(k==='grain'){p.food+=20;say(`${mf} fills your wagons at the weigh-house door. Twenty days of food.`,'up')}
+  else if(k==='grain'){p.food+=20;say(`${mf} fills your wagons at the weigh-house door. Twenty food.`,'up')}
   else if(k==='salt'){p.food+=8;p.mor=Math.min(99,p.mor+10);say(`Salt fish from ${mf}'s sheds. The company eats well for once.`,'up')}
   else if(k==='loom'){p.mor=Math.min(99,p.mor+12);m.fame+=2;say(`${mf} dyes the company's cloth in one colour. They look like something now.`,'up')}
   else if(k==='book'){const d=gain('mag',Math.max(1,tg()*.6),true);say(`Two days among ${mf}'s copyists. Magic +${d}.`,'up');passNow(2)}
@@ -188,9 +188,9 @@ siteRule(function siteTown(sh,r){const s=site(sh.id),t=townOf(s);if(!t||!r||type
    [what the place lives by, the sentence on its page, the offer, what the offer says, kind of gain]. Chosen by the village's name, so it never changes. */
 const VIL_KIND={
  orchard:['orchards','Apple trees right up to the doors, and a press that has not been dry since harvest.','A cask of cider for the company','gold. Morale, at once','mor'],
- sheep:['sheep','Dry-stone walls, more sheep than people, and dogs that watch you the whole way in.','Mutton for the road','gold. Six days of food, cheaper than grain','food'],
+ sheep:['sheep','Dry-stone walls, more sheep than people, and dogs that watch you the whole way in.','Mutton for the road','gold. Six food, cheaper than grain','food'],
  bees:['bees','Straw hives along every south wall. The honey is famous and so is the mead.','Honey for the wounded','gold. Up to two of your wounded return to the ranks','wound'],
- river:['the river','Eel traps and flat boats. The smokehouse is the biggest building in the place.','Smoked eel by the string','gold. Six days of food, cheaper than grain','food'],
+ river:['the river','Eel traps and flat boats. The smokehouse is the biggest building in the place.','Smoked eel by the string','gold. Six food, cheaper than grain','food'],
  charcoal:['charcoal','Stacks smouldering in the trees and a whole village with soot to the elbows.','Sit with the burners','Half a day. They know every path: no hunter finds your trail for a week','hide'],
  shrine:['a shrine','A stone older than the village with fresh flowers on it every morning.','Leave an offering','gold. A fifth of your health back, and you ride on lighter','heal'],
  horses:['horses','Paddocks, a farrier, and children who ride before they walk.','Have the farrier look at the mounts','gold. Your company rides faster for three days','speed'],
@@ -204,7 +204,7 @@ siteRule(function siteVillage(sh,r){const s=site(sh.id);if(!s||s.kind!=='village
  const card=`<h3>Only in ${esc(s.n)}</h3>${b(`${d[2]}<small>${c?c+' ':''}${c?d[3]:d[3]}${why?'. '+why:''}</small>`,'vil','go','choice',why?'disabled':'')}`,i=r[1].indexOf('<h3>Supplies');r[1]=i>=0?r[1].slice(0,i)+card+r[1].slice(i):r[1]+card;return r});
 A.vil=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='village'||busy()||vilWhy(s))return;const k=vilKind(s),d=VIL_KIND[k],e=d[4],st=sst(s.id),c=vilCost(k);m.gold-=c;st.vilD=cp.d;let t='';
  if(e==='mor'){p.mor=Math.min(100,p.mor+10);t='The company drinks to you, and means it.'}
- else if(e==='food'){p.food+=6;t='Six days of food on the wagons.'}
+ else if(e==='food'){p.food+=6;t='Six food on the wagons.'}
  else if(e==='wound'){let n=2;for(const h of p.tr){while(n>0&&(h.w||0)>0){h.w--;n--}}t='Honey on the dressings. Some of your wounded are on their feet.'}
  else if(e==='heal'){m.hp=Math.min(m.mhp,m.hp+m.mhp*.2);t='You leave the stone feeling lighter than you came.'}
  else if(e==='hide'){p.vilHide=cp.d+7;if(typeof passNow==='function')passNow(.5);t='They draw you a map in the ash. For a week nobody will pick up your trail.'}
@@ -216,7 +216,7 @@ A.vil=function(){const cp=S.camp,s=site(cp.pp.in),p=S.p,m=me();if(!s||s.kind!=='
 const CAS_KIND={
  yard:['The yard is never empty. Somebody is always being knocked down in it, and somebody else is always laughing.','Call out the yard champion','Strength against the garrison\'s best. Renown if you put them down, bruises if not','champ'],
  armoury:['The armourer here will tell you what is wrong with your company\'s kit before you have dismounted.','Let the armourer at your company','gold. Straps mended, edges seen to: morale','mor'],
- table:['The hall keeps an open table, and a seat at it says a good deal about where you stand.','Talk your way to the high table','Charm. A meal, four days of food, and a company that feels noticed','table'],
+ table:['The hall keeps an open table, and a seat at it says a good deal about where you stand.','Talk your way to the high table','Charm. A meal, four food, and a company that feels noticed','table'],
  chapel:['A chapel is cut into the rock under the keep, cold in summer and quiet always.','Keep a vigil in the chapel','Half a day. A fifth of your health back','heal'],
  stables:['The stables are finer than the hall, and the grooms know it.','Have the grooms see to the mounts','gold. Your company rides faster for three days','speed'],
  watch:['From the watchtower you can see two days\' ride in every direction, and the watch misses nothing.','Ask the watch what they have seen','gold. Who is on the roads near here, and how many','watch']};

@@ -35,7 +35,7 @@ function takeBoon(id){const p=S.p,m=me(),b=BOONS.find(x=>x.id===id);p.boon=null;
 /* scenes */
 const evs=()=>EV.concat(...S.packs.map(p=>p.events));
 function who(k){const m=me(),A=adults().filter(c=>c!==m),v=c=>rel(m,c).v,P=S.p.party.map(C).filter(c=>c?.alive);
- const L=k==='friend'?A.filter(c=>v(c)>25):k==='enemy'?(A.filter(c=>v(c)<-20).length?A.filter(c=>v(c)<-20):A.filter(c=>c.goal==='power'&&v(c)<30&&!P.includes(c))):k==='strong'?A.filter(c=>power(c)>power(m)*.9&&!P.includes(c)):
+ const L=k==='rival'&&C(S.p.rival)?.alive&&A.includes(C(S.p.rival))?[C(S.p.rival)]:k==='friend'?A.filter(c=>v(c)>25):k==='enemy'||k==='rival'?(A.filter(c=>v(c)<-20).length?A.filter(c=>v(c)<-20):A.filter(c=>c.goal==='power'&&v(c)<30&&!P.includes(c))):k==='strong'?A.filter(c=>power(c)>power(m)*.9&&!P.includes(c)):
   k==='single'?A.filter(c=>romOK(m,c)&&!partner(c)&&v(c)>-20):k==='lover'?A.filter(c=>['lover','spouse'].includes(rel(m,c).t)):k==='spouse'?A.filter(c=>rel(m,c).t==='spouse'):k==='party'?P:
   k==='child'?kidsOf(m).filter(c=>c.alive&&c.age>=10&&c.age<20):k==='ruler'?A.filter(c=>isLeader(c)&&c.fac!==m.fac&&romOK(m,c)&&!partner(c)):k==='dead'?all().filter(c=>!c.alive&&!c.cal):A;
  return pick(k==='strong'&&!L.length?A.sort((a,b)=>power(b)-power(a)).slice(0,3):L)}

@@ -103,7 +103,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 
 **Dot's**
-- D-T18 complete (cycle 253). No open task.
+- D-T19: an hour as a Fellowship hero, upright; re-verify the siege mends of 253 and 254. (254)
 - Pictures, icons and ears: DT3-01 title crop, DT3-04 small skill-tree icons.
 
 **Closed in cycles 233 to 250, for the record:** the owner's six answers D-48 to D-53 (captains, near-side plan, neutral portrait set, Skills zoomed in, days of grace, one sound per squad and the frame stalls); Dot's D-T1 to D-T17 and their findings (thief's life, merchant's life, war fixtures); crowded-fight labels; map names by importance; Tower guardians drawn; buy-and-resell exploit; chest arrows; the chance failures of the day-at-home, siege and errand-order checks.
@@ -1805,4 +1805,20 @@ Dot's hour: one life, 60 minutes upright by ordinary play, five victories (four 
 **Not mended this cycle (next):** DT18-05 (a service says "days of food" but adds units: wording), DT18-08 (the "rival arrives" scene names a different person from the listed rival), DT18-09 (land granted as "never once been worth a war" after it changed hands in a war), DT18-11 (garrison roster re-rolled each siege day: `garrison()` rebuilds when the count changes), DT18-13's other half ("Walls level 0" on the page, level 1 in the battle). DT18-14 confirms the open cycle-224 item (a returned errand after its sequel).
 
 **For Dot:** no new task yet. Thank you for the siege trace; the cause was only findable from your day-by-day record.
+
+### Cycle 254: the rest of Dot's Command findings; siege days follow the calendar
+
+No new commits from Dot. CI green for 586703d (Smoke main and branch, Android).
+
+- **DT18-05.** Services that add food units now say "food", not "days of food" (towns.js six texts, the caravan's "Ten food for 14 gold"). The top bar still shows days for the present company.
+- **DT18-08.** The scene "The rival arrives" takes the life's own rival when it has one alive (`who('rival')`), any enemy otherwise.
+- **DT18-09.** Aldric's grant speech says "it has been fought over once in my time, which is once too often" when the annals show the holding yielded, fallen, taken or stormed; "never once been worth a war" otherwise.
+- **DT18-11.** `garrison()` no longer redraws a thinned garrison: it removes the lowest ranks first and keeps everyone else. Seen: 31 Pilgrims to 25 over three siege days, every other rank unchanged.
+- **DT18-13 (walls).** The siege page shows the wall level the assault will meet (at least 1; a castle one more).
+- **Siege days follow the calendar** (my doubt from 253): `sg.t` records when the siege began; days and the garrison's thinning are caught up whenever the siege page is drawn or "Tighten" is pressed, so days passed on the map with the page closed count. Staged by taps: lay siege, tighten once, close, two days on the map, back: "Day 4 of the siege... The ladders are ready."
+- Checks `sg4`, `rv2`, each tried alone three times and failing on the old code. Cache `ww-264`.
+
+All twelve D-T18(c) findings are now answered except DT18-14, which is the open cycle-224 item (a returned errand after its sequel).
+
+**For Dot, D-T19 (under D-46):** an hour as a Fellowship hero, upright, ordinary play: gather companions, raise bonds, a sworn friend or a marriage, companion requests and quests, what the company says in camp, and whatever end that way of life offers. Also re-verify by ordinary play the siege mends of cycles 253 and 254 if a war offers one. Findings in the usual form.
 

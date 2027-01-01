@@ -81,7 +81,7 @@ const EV=[
 {id:'dream',tier:[4,5],title:`A hand on the page`,text:`In the dream someone enormous is reading you. They turn back a page, change one word, and you wake up loving a song you used to hate.`,choices:[
  {t:`Shout at the reader`,check:{stat:'mag',dc:38},ok:{text:`The page tears. For one second you see an eye, startled, and it sees you.`,fx:{mag:16,fame:10,threat:5}},bad:{text:`You wake up hoarse, with ink under your nails.`,fx:{mag:8,hp:-10}}},
  {t:`Ask what happens next`,ok:{text:`"I was hoping you would tell me," it says, and sounds sincere.`,fx:{wit:10,luck:8}}}]},
-{id:'rival',who:'enemy',tier:[1,5],title:`The rival arrives`,text:`{Who} blocks the bridge. "Every tavern says your name before mine now. I would like that to stop."`,choices:[
+{id:'rival',who:'rival'/* cycle 254, DT18-08: the life's own rival when it has one; any enemy otherwise */,tier:[1,5],title:`The rival arrives`,text:`{Who} blocks the bridge. "Every tavern says your name before mine now. I would like that to stop."`,choices:[
  {t:`Fight on the bridge`,ok:{text:`The ferrymen start taking bets.`,fx:{fight:1}}},
  {t:`Propose a contest instead`,check:{stat:'wit',dc:20},ok:{text:`Eleven rounds of cards, two of drinking. You win by one, and {who} demands a rematch like a friend would.`,fx:{bond:50,gold:40}},bad:{text:`{Who} wins, and is unbearable about it, but the bridge is open.`,fx:{gold:-50,bond:15}}},
  {t:`Let {them} have the bridge`,ok:{text:`You take the long way. It gives you time to think about what you are doing.`,fx:{fame:-6,wit:4,karma:3}}}]},
