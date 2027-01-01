@@ -660,6 +660,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **D56 residual (cycle270, Dot report only):** Older native Harlan save loaded through Menu, World→Ash page Summer818d3–8 displays "Ride to where they is now" and they/their elsewhere. [Screens0174/0195 and exact native save](reports/dot-performance/DT22/checkpoint-36/D56-grammar-evidence.zip). High confidence literal visible grammar; uncertain whether old-save conversion or separate wording. No code changed.
 
+**D-T22 checkpoint (1 Jan, 18:58 UTC):** [40 qualifying trials completed, 39 with durable proof](reports/dot-performance/DT22/checkpoint-40/README.md): 30/30 adaptive, fixed bold7/7, careful1/1, slippery2/2. All wins in strict pool, but actual disadvantage/coalition proxy losses separate. Fresh low-rank Minjun E83 10v12 explicit even slippery hostile caravan won without any player order (Shield wall ×1, 2 dead1 wounded, HP88), a useful non-S-hero example. Veyra fixed Ottilie 10v30 native edge remains extreme hero-dominated. 20 fixed trials remain; continuous work, no code changes or difficulty recommendation yet. Exact postbattle saves/ledgers/screens recorded.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
