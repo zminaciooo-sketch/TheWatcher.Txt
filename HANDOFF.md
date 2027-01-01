@@ -649,6 +649,8 @@ Registered `scene/haunted-hall.jpg` drawn, 1200×450 RGB JPEG (145,696 bytes), c
 
 **DT22-01 regression (cycle266 62b1106):** previous Harlan Cinder Row refusal no longer reproduced. Loaded exact ordinary continuation, rode back to Cinder Row Autumn817 day10, recruited the six Spellblades at 16g. Company 36→42/91, purse 902→806, offer gone. Other two ordinary lives also independently hired consecutive offers. [Screens and state evidence](reports/dot-performance/DT22/interim-20/recruit-retest-cycle266.zip). **Confidence:** high. Director's fix verified, no script changes by Dot.
 
+**D-T22 continuation checkpoint (1 Jan, 15:32 UTC):** [31 qualifying trials with additional exact saves, screenshots and ledgers](reports/dot-performance/DT22/checkpoint-31/README.md): bold adaptive 10/10 and fixed 4/4; careful adaptive 8/8; slippery adaptive 9/9. All wins, distinctly recorded proxy losses outside these odds. Named lord selection is time-consuming because parties move, combine, go into towns and grow; the actual in-game "even"/"edge" label can mean extreme 2:8 head disparity due hero strength, flagged separately. Veyra fixed Rurik victory cost 17 dead; fixed Ravenna cost 2. Harlan actual even Corvin adaptive after an earlier genuine near-disadvantage retreat, 49v40, 9 dead; new season Brannagh careful 42v48 edge, 4 dead. Temperament can vary for the same name (earlier root Brannagh bold, now careful; Ravenna bold in another world), so record actual plan. Continue 60, no conclusions from this selected sample, no game scripts/play test changed.
+
 ## Recent work
 
 Newest at the bottom. Everything older is in `reports/Handoff archive.md`.
