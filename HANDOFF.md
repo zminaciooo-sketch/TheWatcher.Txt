@@ -1723,3 +1723,25 @@ No new commits from Dot. Android green and branch Smoke green for 13b6746; **Smo
 - No other canvas filter or shadow blur is set per unit per frame in `surv.js`, `battle.js`, `mapview.js` or `duel.js` (searched).
 - No www change; cache stays `ww-260`.
 
+### Cycle 251: a new player's first ten minutes, by taps
+
+No new commits from Dot. Smoke green on main and branch for 6c75c07.
+
+Played from a cleared phone at 360x800 by real taps (`page.touchscreen.tap`), a picture at every screen, each looked at: title, Begin a life, the day before, the yard, the larder and the village market, the bout with the father, supper, the morning, the gate page, into the gate. First three screens also at 800x360.
+
+**Mended**
+- **Title on a short sideways phone (568x320):** the four buttons were below the first screen (row bottom at 375 of 320); the page did scroll, but nothing showed there was more. Now the picture and heading shrink in landscape and the buttons are on the first screen at 568x320, 640x360 and 800x360. The heading is smaller in landscape than before (about 32 px at 800x360, was about 48).
+- **Title, both ways up:** a small line under the buttons: "Begin a life starts at once, as someone the world picks for you. New world lets you choose who you are and how hard the world is." Before, nothing told a new player the choosing existed (D: random origin is an option, not a must).
+- Smoke check `ttl` (own page at 568x320). Cache `ww-261`.
+
+**Read well, no change:** the day before, the yard, the larder card, the village page with its "The errand" paragraph, the gate page ("About 6 minutes, three acts... Things inside have about power 80. Yours is 93."), the first seconds in the gate ("Drag to move. You strike by yourself.", chest arrows).
+
+**Noted, a matter of taste (owner's or Dot's):**
+- The mother says the flour is gone while the top bar reads "Food 88d".
+- The map's fourth bar is the hero's talent by bare name ("Debt Collector 1"); a new player cannot tell what it is.
+- In the father's bout upright, "Single combat · Too far" wraps to two lines and sits tight against the hint.
+
+**A mistake of mine, not the game's:** my first walk set the test hook `SV.bot` during the bout; it stops the drawing loop, and the gate afterwards looked frozen. Replayed with plain taps only: the gate runs.
+
+Not yet played: the level-up choice, the way out of the gate, the first town. Next cycle.
+

@@ -32,6 +32,28 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 251, 1 January 2027: the first ten minutes as someone who has never seen the game
+
+No new word from the owner; nothing new from ChatGPT.
+
+I cleared the phone's memory and played from the title by taps only, upright, looking at a picture of every screen: the title, the day at home, the yard, the errand to the village market, the bout with the father, supper, the morning after, and into the first gate.
+
+Most of it reads well. The village page says plainly which purchase the family is waiting for. The gate page says how long it lasts and how strong the things inside are against you.
+
+**Two things mended, both on the title.**
+- The gold button, "Begin a life", starts at once as a person the game picks. The choosing of who you are is behind "New world", and nothing said so. There is now one small line under the buttons saying what each does. The owner asked earlier that a random origin be "an option, not necessarily a must"; it was, but a new player could not know.
+- On a small phone held sideways the four buttons were below the bottom of the first screen. One could scroll to them, but nothing showed that. They are now on the first screen. The price: the game's name is drawn smaller when the phone is sideways.
+
+**Noted, not changed (taste):** the mother says the flour is gone while the top of the screen says 88 days of food; the fourth bar on the map shows the hero's talent by its bare name, which means nothing to a new player.
+
+**A mistake of mine.** My first walk used a test switch during the father's bout which stops the drawing, and the gate afterwards looked frozen. I thought for some minutes I had found a serious fault. Played again by plain taps, the gate runs. The rule stands: real taps only.
+
+**Checks.** Structure in order; full play test passed last.
+
+**Doubts.**
+- I did not reach the first level-up choice or the way out of the gate. Next cycle.
+- I first wrote that the title "could not be scrolled"; measuring the right element showed it could. The comment in the code says so wrongly and I have corrected it.
+
 ## Cycle 250, 1 January 2027: a test that failed by chance, and a tidy list
 
 No new word from the owner; nothing new from ChatGPT.
