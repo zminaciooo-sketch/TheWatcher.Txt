@@ -343,3 +343,5 @@ function btOverlay(proj){const c=BT.octx,W=BT.vw,H=BT.vh;c.clearRect(0,0,W,H);c.
   else if(f.k==='r'){const k=1-f.t/.6,[x,y]=proj(f.x,f.y,.05),[x2]=proj(f.x+f.R*(.3+.7*k),f.y,.05),[,y3]=proj(f.x,f.y+f.R*(.3+.7*k),.05);c.globalAlpha=Math.min(1,f.t*2.4);c.strokeStyle=f.c;c.lineWidth=2.5;c.beginPath();c.ellipse(x,y,Math.abs(x2-x),Math.max(2,Math.abs(y3-y)),0,0,7);c.stroke()}}c.globalAlpha=1}
 /* DT11-02: a sideways-scrolled row of battle buttons keeps its place when the panel is redrawn; before, every tap threw the row back to its start */
 {const btCtl0=btCtl;btCtl=function(){const c=$('btctl'),L=c?[...c.querySelectorAll('.scroll')].map(e=>e.scrollLeft):[];btCtl0();if(c&&L.some(Boolean)){const N=c.querySelectorAll('.scroll');if(N.length===L.length)N.forEach((e,i)=>{e.scrollLeft=L[i]})}}}
+/* DT21-L02: the battle panel shows when there is more below (moreBelow, ui.js) */
+{const b0=btCtl;btCtl=function(){const r=b0.apply(this,arguments);try{moreBelow()}catch(_){}return r}}

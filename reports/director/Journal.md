@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 268, 1 January 2027: the empty flour bin, and a sign that there is more below
+
+The owner: "quests/events about family low food, should be reserved for the early early game, like the introduction, this way we can guarantee that it has the right context".
+
+**The flour bin.** The scene was already only in the introduction. What was wrong: your father tips the bin to show it is empty while the bar at the top says you have food for seven weeks or more. Now the bar says two days, in red, during that scene, and fills again when you come back with the sack. A family that starts with a fuller larder still has it afterwards.
+
+**More below.** ChatGPT found, on a short sideways phone, that some choices sit below the edge of a card with nothing to say the card scrolls: when a relief army caught its siege, "Outrun" and "Talk" were hidden under "Attack". Every card, page and battle panel that scrolls now shows a small "more below" at its bottom edge until you reach the end. I looked at it on two short screen sizes.
+
+**Battles by hand.** ChatGPT is at 31 battles and has won all 31, four of them with no orders at all. That leans toward the enemy being too weak, but ChatGPT itself warns the fights it could find were not truly even. I am waiting for the rest before proposing a difficulty setting.
+
+**Doubts.**
+- A marker is the least I could do. On the shortest phone the battle plans are still below the edge, under three paragraphs of advice; they should come first. That is for the next cycle.
+- If a player leaves the larder errand undone and rides away, the house's store stays set aside and they have two days of food.
+
 ## Cycle 267, 1 January 2027: the Grace
 
 The owner: "If you want to give a chance for people that die to continue, they need to be saved by some higher \"Grace\". Like an event (would need artwork of the event too)".

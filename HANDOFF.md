@@ -95,7 +95,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 **Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
 - D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
 - D-57 remainder: a place won by a quest instead of a battle (the haunting is built, cycle 265); and whether land emptied later should also be closed to other lords.
-- D-59: family short of food is only in the introduction already (the larder scene); what remains is that the bar reads many days of food while the mother shows an empty flour bin.
 
 **Mine to do, no decision needed**
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
@@ -2145,4 +2144,12 @@ The owner (D-54): "If you want to give a chance for people that die to continue,
 - **For Dot:** draw `scene/grace.jpg` (description in ART.md).
 - **Dot's D-T22 interim (read):** twenty battles played with orders, twenty won (bold 10, careful 5, slippery 5), the player's company often the stronger; the no-orders half is only begun. No conclusion yet; DT22-01 confirmed mended.
 - Cache `ww-278`.
+
+### Cycle 268: D-59 finished (the flour bin and the food bar); "more below" on every scrolling card and panel
+
+- **D-59.** Walked by taps: at "The larder" the father or mother tips the flour bin to show its bottom while the bar read 48 to 80 days of food. Now, when that scene is first shown, the house's store is set aside (`p.flags.lard`) and the bar reads two days, in red; `larderBack()` returns the store with the sack on all three ways the errand ends (going yourself, the market purchase, letting the other go). A family with a fuller larder still has it afterwards. Check `fd9`.
+- **DT21-L02, L03.** One helper, `moreBelow()` (ui.js), called after every `draw()` and every `btCtl()`: any `.card`, sheet body or battle panel that scrolls gets a small "more below" marker on its bottom edge until the end is reached; taps pass through it. In the battle panel it sits above the pinned last row (Begin, Retreat), because that row is pinned by `:last-child`. Staged at 568x320 and 640x360: a lord's meeting card (Attack and Ride on were below the fold) and the battle plan panel. Check `mb3`.
+- **Still open from the short-phone list:** L01 (Power and Morale cut on the map), L05, L06 (gate gift card and edge badges), L08 (a raid's long subtitle), L10 (News chip over a place). On 568x320 the plan row itself is still below the fold under the captain's text; the marker now says so, but the plans deserve to be first.
+- **Dot's D-T22 at 31 battles:** all 31 won (with orders: bold 10, careful 8, slippery 9; fixed plan and no orders: bold 4 of 4). Dot warns the sample is selected (named lords are hard to catch at even odds, and "even" can hide a strong hero against eight). No setting built yet; waiting for the no-orders half.
+- Cache `ww-279`.
 

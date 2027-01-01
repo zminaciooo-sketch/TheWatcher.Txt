@@ -315,3 +315,8 @@ document.addEventListener('change',e=>{const x=e.target;if(x.id==='pfile'&&x.fil
 function boot(d){loadMeta();applySet();try{if(d&&d.S&&d.S.v===2){S=d.S;if(typeof oldThey==='function')oldThey();UI.view='game';UI.lastRk=S.p?S.p.rk:0}}catch{S=null}draw()}
 {const hot=window.claude?.hot;try{hot?.snapshot?.(()=>UI.view==='game'&&S?{S}:{})}catch{}if(hot?.ready)hot.ready(boot);else boot(hot?.data)}
 window.__t={A,UI,get S(){return S},draw};
+/* DT21-L02, L03: a card or panel that scrolls gave no sign of it, and choices sat unseen below the fold on a short phone ("Outrun" and "Talk" under "Attack").
+   One helper for every scrolling card, sheet body and battle panel: while there is more below, a small marker rests on the bottom edge; it goes when the end is reached. */
+function moreBelow(){for(const el of document.querySelectorAll('.card,.sheet>.body,.btctl')){if(el.querySelector(':scope>.morebelow'))continue;if(el.scrollHeight-el.clientHeight<24)continue;const d=document.createElement('div');d.className='morebelow';d.textContent='\u25be more below';/* the battle panel pins its last row (Begin, Retreat) by :last-child, so there the marker goes in before that row and rests on top of it */if(el.classList.contains('btctl')&&el.lastElementChild){const last=el.lastElementChild;el.insertBefore(d,last);d.style.bottom=(last.offsetHeight-8)+'px';d.style.margin='0 -8px';d.style.marginTop='-28px'}else el.appendChild(d);const f=()=>{d.style.visibility=el.scrollTop+el.clientHeight>=el.scrollHeight-d.offsetHeight-6?'hidden':'visible'};el.addEventListener('scroll',f,{passive:true});f()}}
+{const d0=draw;draw=function(){const r=d0.apply(this,arguments);try{moreBelow()}catch(_){}return r}}
+
