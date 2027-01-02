@@ -60,7 +60,7 @@
  function warm(){if(!META.set.sfx)return Promise.resolve();const a=ac();if(!a)return Promise.resolve();if(warming)return warming;
   // Limit simultaneous fetch/decode; the tiny pack fits comfortably in decoded memory.
   warming=manifestReady.then(()=>{const list=[...new Set([...all.map(file),...listed])];let idx=0;return Promise.all(Array.from({length:4},async()=>{while(idx<list.length)await load(list[idx++],a)}))});return warming}
- function syncMute(){if(!META.set.sfx){for(const v of voices){try{v.source.stop()}catch{}}voices.clear()}if(mixer)mixer.gain.value=META.set.sfx?.78:0}
+ function syncMute(){if(!META.set.sfx){for(const v of voices){try{v.source.stop()}catch{}}voices.clear()}if(mixer)mixer.gain.value=META.set.sfx?.78*(typeof volK==='function'?volK('sfx'):1):0}
  function play(key,opt={}){if(!META.set.sfx)return true;const slot=key,r=resolve(slot,opt.alias);if(!r)return false;const ids=r.ids;key=r.group;const a=ac();if(!a)return false;syncMute();if(!warming)warm();
   const prefix=slot.split('.')[0],c=({syn:'signature',sig:'signature',skill:'skill',voice:'voice',town:'ui',ui:'ui',beast:'creature',gate:'reward',duel:'reward'}[prefix])||category[key]||'weapon',q=config[c],cursor=ids[0],n=counts.get(cursor)||0,id=ids[n%ids.length];
   let actual=id,buf=cached(id);if(!buf){load(id,a,true);actual=ids.find(i=>buffers.has(i))||groups[key]?.map(file).find(i=>buffers.has(i));buf=actual&&cached(actual)}

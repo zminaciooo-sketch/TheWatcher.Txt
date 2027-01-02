@@ -1207,3 +1207,14 @@ No new commits from Dot this cycle (D-T23 not begun).
 - Cache `ww-291`.
 - **The director now checks in every six hours** (merge, CI, Dot's plain faults, owner words) and builds nothing new without the owner's word (D-44).
 
+### Cycle 281: D-66, the owner's soundtrack and loudness settings
+
+- **Owner, 2 Jan 2027:** "Time to just add the soundtrack, you can put it looping the way you find most pertinent" and "of course there should be a setting for how loud things are". Three files given.
+- **Files:** `www/music/aurea-nox.mp3` (2:13), `kingdoms-edge.mp3` (3:00), `voice-remix.mp3` (3:34). Re-encoded from the owner's files to one loudness (-16 LUFS), 128 kbit, trailing silence trimmed so the loop has no gap; 8.4 MB together. They are the owner's; do not replace or re-cut them without the owner's word.
+- **Where each plays** (`MUS`, `musicWant()`, `music()` in core.js; the old synth notes are gone): title screen, Watcher and the end of a life: Aurea Nox. A life on the map, in towns and pages: The Kingdom's Edge. Battles, duels and gates: the Voice remix (the loudest and the one that builds). Each loops and is kept where it was left, with a fade of under a second between them. Music pauses when the app is in the background. It starts at the first tap (browsers and Android allow no sound before one).
+- **Loudness:** the Menu's Sound and Music buttons each step off, quiet, medium, loud (`A.vol`, `VOLK`, `volK`; `META.set.sfxv`, `musicv`). Sound defaults to loud (as before), music to medium. Music is now on by default and is switched on once for a save made before the soundtrack (`mus1`).
+- The service worker leaves `/music/` alone (range requests cannot be cached).
+- Check `mz2`. Staged by a real run: title, Menu steps, a life, a battle, back to the map (scratch `mu.js`).
+- To add a track later: put the file in `www/music/`, add a key to `MUS`, and return that key from `musicWant()` for the place it belongs.
+- Cache `ww-292`.
+

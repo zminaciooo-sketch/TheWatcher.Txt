@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 281, 2 January 2027: the soundtrack
+
+The owner sent three pieces of music: "Time to just add the soundtrack, you can put it looping the way you find most pertinent", and then "of course there should be a setting for how loud things are".
+
+**Where each plays.** Aurea Nox on the title screen, while watching as the Watcher, and at the end of a life. The Kingdom's Edge through a life on the map and in towns. The Voice remix in battles, duels and gates; it is the loudest of the three and the one that builds. Each loops, and each picks up where it left off, so a short battle does not always play the same opening. They fade into each other in under a second.
+
+**Loudness.** In the Menu, Sound and Music each step through off, quiet, medium and loud. Music starts on medium so it sits under the sound effects.
+
+**What I did to the files.** I evened their loudness so one does not jump out after another, trimmed the silence at the ends so the loop has no gap, and made them smaller (12 MB to 8). The music itself is untouched.
+
+**Doubts.**
+- I cannot hear. I chose the places from measurements (length, loudness, how each builds) and the names. If a piece sits in the wrong place, it is a one-line change.
+- If the Voice remix has singing, it may be too much under a long battle; the owner will hear that at once.
+
 ## Cycle 280, 2 January 2027: skill names stack, and I stop here to wait
 
 **The play test failed once on main**, by chance again. A test picked "the first bandit band" to meet, and this time that band was not an enemy on the road, so the screen it expected never appeared. The test now picks a proper one.

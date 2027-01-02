@@ -15,10 +15,10 @@ function hueName(h){const[r,g,b]=hex2(h).map(v=>v/255),mx=Math.max(r,g,b),mn=Mat
  return u<15?'red':u<42?(l<.42?'brown':'copper'):u<66?(l<.4?'brown':'gold'):u<165?'green':u<200?'teal':u<255?'blue':u<292?'violet':u<348?'pink':'red'}
 /* ---------- persistent data ---------- */
 const MKEY='ww2-meta',SKEY=i=>'ww2-slot-'+i;
-let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1,hap:1,shake:1,slow:1,ts:1,confirm:1,tips:1,ill:1,flash:1,pace:0,combat2d:1,c2d:1}};
-function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v===2){Object.assign(META,m,{set:Object.assign(META.set,m.set)});/* D-47: drawn combat became the default; a save from before that is switched on once, and the menu switch is the player's after that */if(!(m.set&&m.set.c2d)){META.set.combat2d=1;META.set.c2d=1}}}catch{}
+let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:1,sfxv:3,musicv:2,mus1:1,diff:1,hap:1,shake:1,slow:1,ts:1,confirm:1,tips:1,ill:1,flash:1,pace:0,combat2d:1,c2d:1}};
+function loadMeta(){try{const m=JSON.parse(localStorage.getItem(MKEY));if(m&&m.v===2){Object.assign(META,m,{set:Object.assign(META.set,m.set)});/* D-47: drawn combat became the default; a save from before that is switched on once, and the menu switch is the player's after that */if(!(m.set&&m.set.c2d)){META.set.combat2d=1;META.set.c2d=1}/* D-66: the soundtrack arrived; a save from before it has music switched on once, and the Menu is the player's after that */if(!(m.set&&m.set.mus1)){META.set.music=1;META.set.musicv=2;META.set.mus1=1}}}catch{}
  if(!META.mig){META.mig=1;try{const p=JSON.parse(localStorage.getItem('watched-world-packs'));if(Array.isArray(p))for(const x of p)if(!META.packs.some(y=>y.name===x.name))META.packs.push(x)}catch{}}}
-const TSCALE=[.9,1,1.15,1.3],TSNAME=['small','normal','large','largest'];
+const TSCALE=[.9,1,1.15,1.3],TSNAME=['small','normal','large','largest'],VOLNAME=['off','quiet','medium','loud'];
 function applySet(){document.documentElement.style.setProperty('--ts',TSCALE[META.set.ts]??1)}
 function saveMeta(){window.WWSound?.syncMute();try{localStorage.setItem(MKEY,JSON.stringify(META))}catch{}}
 function saveGame(){if(!S)return;const m=S.me&&S.chars[S.me];META.slots[META.slot]={name:m?m.name:'The Watcher',year:S.start+Math.floor(S.tick/4),mode:m?'life':'watch'};
@@ -28,7 +28,7 @@ function oldSave(){try{const o=JSON.parse(localStorage.getItem('watched-world-1'
 /* ---------- sound ---------- */
 let AC=null,musicT=null,musicN=0;
 function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch{return null}}if(AC.state==='suspended')AC.resume().catch(()=>{});return AC}
-function tone(f,d=.12,type='sine',v=.1,when=0,slide=0){const a=ac();if(!a)return;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+when;o.type=type;o.frequency.setValueAtTime(f,t);
+function tone(f,d=.12,type='sine',v=.1,when=0,slide=0){const a=ac();if(!a)return;v*=typeof volK==='function'?volK('sfx')||1:1;const o=a.createOscillator(),g=a.createGain(),t=a.currentTime+when;o.type=type;o.frequency.setValueAtTime(f,t);
  if(slide)o.frequency.exponentialRampToValueAtTime(Math.max(30,f*slide),t+d);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(a.destination);o.start(t);o.stop(t+d+.05)}
 let NB=null;
 function noise(d=.12,f=1800,q=1,v=.1,when=0,type='bandpass',slide=0){const a=ac();if(!a)return;if(!NB){NB=a.createBuffer(1,a.sampleRate*.6,a.sampleRate);const D=NB.getChannelData(0);for(let i=0;i<D.length;i++)D[i]=Math.random()*2-1}
@@ -43,9 +43,16 @@ const SFX={clash:()=>{const f=2200+Math.random()*1800;noise(.07,f,6,.07);tone(f*
 function sfx(n,fallback=n,opt){if(META.set.sfx)try{if(!window.WWSound?.play(n,opt)){const k=fallback===n&&!SFX[n]?window.WWSound?.fallback(n):fallback;SFX[k]?.()}}catch{}}
 /* a short tap in the hand. Uses the native plugin inside the app, the browser's vibration elsewhere */
 function buzz(ms){if(!META.set.hap)return;try{const H=window.Capacitor?.Plugins?.Haptics;if(H&&window.Capacitor.isNativePlatform?.())H.impact({style:ms>=40?'HEAVY':ms>=20?'MEDIUM':'LIGHT'}).catch(()=>{});else navigator.vibrate?.(ms)}catch{}}
-function music(on){clearInterval(musicT);musicT=null;if(!on||!ac())return;const sc=[196,220,261.6,293.7,329.6,392,440,523.3,587.3];
- const step=()=>{if(!META.set.music)return music(0);musicN++;if(musicN%8===1)tone(pick([65.4,73.4,98]),5,'sine',.045);if(rnd()<.62)tone(pick(sc),2.2,'triangle',.028);if(rnd()<.2)tone(pick(sc)*2,1.6,'sine',.014,.3)};
- step();musicT=setInterval(step,640)}
+/* D-66 (2 Jan 2027): the owner's soundtrack. Three tracks, each looping, each kept where it was left so a short battle does not always play the same opening:
+   title, Watcher and the end of a life: Aurea Nox; the map, towns and pages of a life: The Kingdom's Edge; battles, duels and gates: the Voice remix.
+   VOLK are the Menu's three loudness steps (quiet, medium, loud) for both sound and music. */
+const MUS={title:'music/aurea-nox.mp3',map:'music/kingdoms-edge.mp3',fight:'music/voice-remix.mp3'},VOLK=[0,.35,.65,1],MUSV=.6,musA={};let musNow='';
+const volK=k=>META.set[k]?VOLK[clamp(META.set[k+'v']||(k==='music'?2:3),1,3)]:0;
+function musicWant(){if(typeof BT!=='undefined'&&BT.on||typeof SV!=='undefined'&&SV.on)return'fight';return S&&S.p&&S.me&&typeof UI!=='undefined'&&UI.view==='game'?'map':'title'}
+function music(on){clearInterval(musicT);musicT=null;if(!on||typeof Audio==='undefined'){for(const k in musA)try{musA[k].pause()}catch{}musNow='';return}
+ const step=()=>{if(!META.set.music)return music(0);if(typeof document!=='undefined'&&document.hidden){for(const k in musA)if(!musA[k].paused)musA[k].pause();return}const w=musicWant(),top=MUSV*volK('music');if(w!==musNow){musNow=w;if(!musA[w]){const a=musA[w]=new Audio(MUS[w]);a.loop=true;a.volume=0;a.preload='auto'}}
+  for(const k in musA){const a=musA[k],t=k===musNow?top:0;a.volume=clamp(a.volume+clamp(t-a.volume,-.05,.04),0,1);if(k===musNow){if(a.paused)a.play().catch(()=>{})}else if(a.volume<=.001&&!a.paused)a.pause()}};
+ step();musicT=setInterval(step,120)}
 /* ---------- text ---------- */
 const PRON={f:['she','her','her','herself'],m:['he','him','his','himself'],n:['they','them','their','themself']},sub=c=>PRON[c?.sex]||PRON.n;
 const KEEPV=/ed$|^(will|would|could|should|can|might|must|did|had|only|finally|never|always|already|just|still|almost|simply|also|then|once|not|took|left|said|went|came|gave|knew|saw|made|kept|told|let|put)$/;
