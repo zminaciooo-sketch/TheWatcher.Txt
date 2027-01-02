@@ -95,7 +95,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, no decision needed**
 - Dot's D-T21 short-phone list is closed (L05 in cycle 277, L10 and L06 in 276).
-- One continuous life walked by taps past the first battle: a gate entered and left, a haunted or kept hall reached by riding, a lord spoken to. (Each was staged alone this week.)
+- Cassian Voss's page says "copper hair" under a white-haired portrait (cycle 278 walk). Either the description or the picture is wrong for a named person; check the other named cast the same way (compare `hair` in the cast files with the portraits in ART.md).
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
 - In a melee the floating skill name and damage numbers print over each other. (258)
@@ -1182,4 +1182,13 @@ No new commits from Dot this cycle (D-T23 not begun).
 - **L05.** At 568x320 the three gift cards gave the picture a column of its own; the words ran to 390px in a 296px panel with no sign of more. On sideways phones up to 340px high the picture is 30px and the words wrap round it; the "Choose a gift" line is dropped (the heading says the level). All three gifts and "Offer others" fit (194px). Style only, in the style string in surv.js. Check `gc5` (resizes to 568x320 and back). Pictures `l05-new.png`, `l05-old.png` (scratch).
 - Not done: the continuous walk past the first battle (open item); melee floating text.
 - Cache `ww-289`.
+
+### Cycle 278: one life walked by taps (town, hall, lord, oath, road, village); no code change
+
+- No owner word, no commits from Dot. CI green for 27a3dd9 (Smoke main and branch, Android).
+- **The walk** (scratch `w278.js`, 800x360, real taps; pictures `w278-NN-*.png`, sheet `w278-sheet.png`): new life, town page, lord's hall, a lord's page, Talk and its result, the oath and the hall after it, a route marked by tapping the map, the ride (1.7 days, food fell by the right amount), a village page on arrival. Text and six pictures read. Nothing cut, no button hidden without a marker, no "they" of one person, figures agree.
+- One fault, listed in the open list, not mended: a named lord's page says "copper hair" under a white-haired portrait.
+- Looked at and left: the oath binds on one tap with no question. From standing 0 with no land it can be renounced at no cost, so it is not a trap.
+- The nearest "kept" place my script chose was a village inside a kept region; a village there reads as any village (recruit, raid). The region's hall is at its town or castle, staged in cycle 270.
+- Not reached: a gate by taps in the same life; the Menu. Not done: melee floating text (258).
 

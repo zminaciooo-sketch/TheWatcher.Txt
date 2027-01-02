@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 278, 2 January 2027: the walk, at last
+
+I walked one new life by taps: into a town, up to the lord's hall, onto a lord's page, a word with him (he did not like being encouraged), an oath to his banner, then a route marked on the map and a two-day ride to a village. I read every screen and looked at six pictures.
+
+**It reads well.** Nothing was cut off, nothing hidden, the numbers agreed, the food fell by what the ride should cost.
+
+**One fault, not mended:** a named lord's page describes copper hair under a picture with white hair. That needs a look across all the named people, picture against description, and may be the artist's to settle.
+
+No game code changed this cycle.
+
+**Doubts.**
+- The walk still did not enter a gate or open the Menu in the same life.
+- With the list this short, I am now checking more than building. The next real step is the owner's.
+
 ## Cycle 277, 2 January 2027: a test that failed by chance, and the last short-phone fault
 
 **The play test failed once on my branch** and passed on main, for the same code. An old test kills the hero to see that an open town page closes. Since the Grace was added, a death is averted about one time in ten, and this time it was. The game was right and the test was wrong; the test now rules the Grace out.
