@@ -94,7 +94,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Put to the owner as doubts, unanswered: are the kept places too cheap next to the haunted ones; should kept places carry more story (a named elder, a rival claimant); the Grace costing half the company after a duel.
 
 **Mine to do, no decision needed**
-- Short sideways phone, left from Dot's D-T21: L05 (upgraded gift cards inside a gate at 568x320, synergy text cropped). L10 and L06 mended in cycle 276.
+- Dot's D-T21 short-phone list is closed (L05 in cycle 277, L10 and L06 in 276).
 - One continuous life walked by taps past the first battle: a gate entered and left, a haunted or kept hall reached by riding, a lord spoken to. (Each was staged alone this week.)
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
@@ -1175,4 +1175,11 @@ No new commits from Dot this cycle (D-T23 not begun).
 - **"their" of one lord:** "has ridden out to find you, with N at their back" now says his or her. A grep of town, player, ui, people, surv and duel text for they/their/them after a single name found no other case; "they" of a banner or a band stays.
 - Not done: L05; the continuous walk past the first battle; melee floating text.
 - Cache `ww-288`.
+
+### Cycle 277: a chance failure in CI traced to the Grace; L05 gift cards on a short phone
+
+- **Smoke failed on the branch for 21423eb** (passed on main, same commit): "a hero who dies with a town page open". Cause: since the Grace (D-54, cycle 267) `die()` is averted about one time in ten, and this older check did not rule it out. The check now sets `graceChance=()=>0` and restores it. The other checks that call `die` already force the chance. **Rule for checks: any check that calls `die()` must fix `graceChance` first.**
+- **L05.** At 568x320 the three gift cards gave the picture a column of its own; the words ran to 390px in a 296px panel with no sign of more. On sideways phones up to 340px high the picture is 30px and the words wrap round it; the "Choose a gift" line is dropped (the heading says the level). All three gifts and "Offer others" fit (194px). Style only, in the style string in surv.js. Check `gc5` (resizes to 568x320 and back). Pictures `l05-new.png`, `l05-old.png` (scratch).
+- Not done: the continuous walk past the first battle (open item); melee floating text.
+- Cache `ww-289`.
 

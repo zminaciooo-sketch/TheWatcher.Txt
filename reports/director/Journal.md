@@ -32,6 +32,15 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 277, 2 January 2027: a test that failed by chance, and the last short-phone fault
+
+**The play test failed once on my branch** and passed on main, for the same code. An old test kills the hero to see that an open town page closes. Since the Grace was added, a death is averted about one time in ten, and this time it was. The game was right and the test was wrong; the test now rules the Grace out.
+
+**Gift cards inside a gate on a short phone.** The three gifts offered at a new level ran off the bottom of the screen: each card gave its picture a whole column and squeezed the words. The words now wrap round a small picture, and all three gifts and "Offer others" fit. That closes ChatGPT's short-phone list.
+
+**Doubts.**
+- The longer walk of one life by taps is still owed; I chose the failing test and the last layout fault first.
+
 ## Cycle 276, 2 January 2027: two small faults on short phones
 
 A quiet cycle: no word from the owner, nothing new from ChatGPT.
