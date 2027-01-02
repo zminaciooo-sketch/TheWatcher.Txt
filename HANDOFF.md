@@ -95,7 +95,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 
 **Mine to do, no decision needed**
 - Dot's D-T21 short-phone list is closed (L05 in cycle 277, L10 and L06 in 276).
-- Cassian Voss's page says "copper hair" under a white-haired portrait (cycle 278 walk). Either the description or the picture is wrong for a named person; check the other named cast the same way (compare `hair` in the cast files with the portraits in ART.md).
+- In the same walked life: a gate entered and left by taps, and the Menu. (278)
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
 - In a melee the floating skill name and damage numbers print over each other. (258)
@@ -1191,4 +1191,12 @@ No new commits from Dot this cycle (D-T23 not begun).
 - Looked at and left: the oath binds on one tap with no question. From standing 0 with no land it can be renounced at no cost, so it is not a trap.
 - The nearest "kept" place my script chose was a village inside a kept region; a village there reads as any village (recruit, raid). The region's hall is at its town or castle, staged in cycle 270.
 - Not reached: a gate by taps in the same life; the Menu. Not done: melee floating text (258).
+
+### Cycle 279: the palest hair was named "copper"; "their company" of one lord
+
+- No owner word, no commits from Dot. CI green for 865dec4.
+- **Hair word against portrait.** Not the cast data: a person's look is drawn per world from the palette `HAIRC` (portrait.js), and the word comes from `hueName` (core.js). Of the eighteen palette colours two were misnamed: `#f7f3ec` (near white) was "copper" and `#e08aa6` (pink) was "red". `hueName` now calls anything lighter than 0.9 white, and pink runs to hue 348. The existing colour-name check carries five more colours.
+- **"At their company near the Bonewood"** on a lord's page and in two other lines (`whereIs`, town.js): now "the head of his company" or "her company".
+- Not done: melee floating text (258); a gate and the Menu in the walked life.
+- Cache `ww-290`.
 

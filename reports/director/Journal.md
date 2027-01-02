@@ -32,6 +32,15 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 279, 2 January 2027: why a white-haired lord had "copper hair"
+
+Last cycle a lord's page said copper hair under a white-haired picture. I expected a mistake in his description. It was not: people's looks are drawn fresh for each world from a palette of eighteen hair colours, and the game names the colour from its value. Two of the eighteen were named wrongly: the palest white was called copper, and the pink was called red. Both are fixed, so picture and word now agree for everyone.
+
+While there I saw a lord's page say "At their company near the Bonewood". It now says "the head of his company" (or her).
+
+**Doubts.**
+- The melee floating text is still owed; I have put it behind other things five times, which says it is small, but it is on the list.
+
 ## Cycle 278, 2 January 2027: the walk, at last
 
 I walked one new life by taps: into a town, up to the lord's hall, onto a lord's page, a word with him (he did not like being encouraged), an oath to his banner, then a route marked on the map and a two-day ride to a village. I read every screen and looked at six pictures.

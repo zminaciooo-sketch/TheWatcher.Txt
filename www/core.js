@@ -10,9 +10,9 @@ const okHex=h=>/^#[0-9a-f]{6}$/i.test(h||''),hex2=h=>[1,3,5].map(i=>parseInt(h.s
 rgb2=a=>'#'+a.map(v=>clamp(Math.round(v),0,255).toString(16).padStart(2,'0')).join(''),
 mix=(a,b,t)=>{const x=hex2(a),y=hex2(b);return rgb2(x.map((v,i)=>v+(y[i]-v)*t))},dark=(h,t=.25)=>mix(h,'#000000',t),lite=(h,t=.25)=>mix(h,'#ffffff',t);
 function hueName(h){const[r,g,b]=hex2(h).map(v=>v/255),mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn,s=d?d/(1-Math.abs(2*l-1)):0;
- if(l<.24&&s<.3||l<.16)return'black';if(s<.14)return l>.82?'white':l>.55?'silver':'grey';if(l>.8&&s<.4)return'white';/* cycle 71: near-black read as grey, and a pale tint as its hue, beside portraits that showed black and white */
+ if(l<.24&&s<.3||l<.16)return'black';if(s<.14)return l>.82?'white':l>.55?'silver':'grey';if(l>.8&&s<.4||l>.9)return'white';/* cycle 279: the palest hair in the palette (#f7f3ec) was named copper under a white-haired portrait, and the pink (#e08aa6) was named red *//* cycle 71: near-black read as grey, and a pale tint as its hue, beside portraits that showed black and white */
  let u=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;u=(u*60+360)%360;
- return u<15?'red':u<42?(l<.42?'brown':'copper'):u<66?(l<.4?'brown':'gold'):u<165?'green':u<200?'teal':u<255?'blue':u<292?'violet':u<340?'pink':'red'}
+ return u<15?'red':u<42?(l<.42?'brown':'copper'):u<66?(l<.4?'brown':'gold'):u<165?'green':u<200?'teal':u<255?'blue':u<292?'violet':u<348?'pink':'red'}
 /* ---------- persistent data ---------- */
 const MKEY='ww2-meta',SKEY=i=>'ww2-slot-'+i;
 let S=null,META={v:2,slot:0,slots:[null,null,null],soul:0,perks:{},feats:{},legends:[],packs:[],set:{sfx:1,music:0,diff:1,hap:1,shake:1,slow:1,ts:1,confirm:1,tips:1,ill:1,flash:1,pace:0,combat2d:1,c2d:1}};
