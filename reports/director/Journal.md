@@ -32,6 +32,12 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 282, 2 January 2027: a gate, by hand
+
+No word yet from the owner's play-test. I did the one walk still owed: tapped the nearest gate on the map, rode to it, stepped through, fought for half a minute with the stick by real touch, paused, and left. Every screen read correctly and the figures agreed. No game code changed.
+
+Two old items remain on my list (an errand that returned after its matter was settled; short stalls in very large battles). I will try each once and otherwise wait for what the owner finds.
+
 ## Cycle 281, 2 January 2027: the soundtrack
 
 The owner sent three pieces of music: "Time to just add the soundtrack, you can put it looping the way you find most pertinent", and then "of course there should be a setting for how loud things are".

@@ -94,7 +94,6 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Put to the owner as doubts, unanswered: are the kept places too cheap next to the haunted ones; should kept places carry more story (a named elder, a rival claimant); the Grace costing half the company after a duel.
 
 **Mine to do, no decision needed**
-- In the same walked life: a gate entered and left by taps, and the Menu. (278)
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); read it at the next failure. (240)
@@ -1217,4 +1216,11 @@ No new commits from Dot this cycle (D-T23 not begun).
 - Check `mz2`. Staged by a real run: title, Menu steps, a life, a battle, back to the map (scratch `mu.js`).
 - To add a track later: put the file in `www/music/`, add a key to `MUS`, and return that key from `musicWant()` for the place it belongs.
 - Cache `ww-292`.
+
+### Cycle 282: a gate walked by taps and touch; no code change
+
+- No owner word since the soundtrack build (7709175; green on Smoke main, Smoke branch, Android). No commits from Dot.
+- **Walk** (scratch `g282.js`, 800x360; pictures `g282-NN-*.png`, sheet `g282-sheet.png`): tap the nearest gate on the map, route marked ("To the gate, 0.4 days"), ride, the gate page on arrival (mother's word, length, "An even fight", power 80 against 86), Step through, the mouth card, Go in, 24 seconds with the stick by real touch drags (level 2, 21 killed, health 151 of 165), a gift pick, Pause (figures agree with the top bar), Leave with what you have, "You withdraw, Gold +0", then the awakening scene. Nothing cut, hidden or disagreeing.
+- The Menu was not opened after: the awakening scene rightly holds the screen. The Menu itself was read and pictured in cycle 281.
+- Struck from the open list: the gate and Menu walk.
 
