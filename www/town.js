@@ -367,7 +367,7 @@ const peaceCost=f=>Math.max(150,Math.round(-((S.p.fh||{})[f.id]||0)*8*GM[S.p.tie
 function sendHunters(){const p=S.p,cp=S.camp;if(!p||!p.fh||p.jail>0)return;if(p.vilHide>cp.d)return;/* the charcoal burners' paths (towns.js) */
  for(const fid in p.fh){if(p.fh[fid]>-40||cp.d-((p.fhT||{})[fid]??-99)>30)continue;const L=parties().filter(q=>q.k==='lord'&&q.fac===fid&&C(q.lead)&&C(q.lead).alive);if(L.some(q=>q.hunt>cp.d))continue;
   const q=L.filter(q=>!q.in&&!q.sg&&dist(q,cp.pp)<120&&fightRate(q)<.87).sort((a,b)=>dist(a,cp.pp)-dist(b,cp.pp))[0];if(!q)continue;q.hunt=cp.d+12;q.chase='me';q.goal=null;q.rest=0;
-  note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at their back.`,'bad')}}
+  note(`Word reaches you: ${C(q.lead).name} of the ${F(fid).name} has ridden out to find you, with ${stN(q.tr)} at ${C(q.lead).sex==='f'?'her':'his'} back.`,'bad')}}
 dayRule(function dayHunters(){if(S.p&&S.camp.d%7===5)sendHunters()})
 /* Things other files add to a site's page. Each rule gets the page so far, [title, html, ...], and returns it; they run in the order registered (load order).
    Add one with siteRule(function myName(sh,r){...return r}); do not wrap SH.site. A rule that throws is logged and the page stays as it was */

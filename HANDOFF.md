@@ -94,7 +94,7 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - Put to the owner as doubts, unanswered: are the kept places too cheap next to the haunted ones; should kept places carry more story (a named elder, a rival claimant); the Grace costing half the company after a duel.
 
 **Mine to do, no decision needed**
-- Short sideways phone, left from Dot's D-T21: L10 (News chip over a place at 640x360), L05 and L06 inside a gate at 568x320.
+- Short sideways phone, left from Dot's D-T21: L05 (upgraded gift cards inside a gate at 568x320, synergy text cropped). L10 and L06 mended in cycle 276.
 - One continuous life walked by taps past the first battle: a gate entered and left, a haunted or kept hall reached by riding, a lord spoken to. (Each was staged alone this week.)
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
@@ -1166,4 +1166,13 @@ No new commits from Dot this cycle (D-T23 not begun).
 - **Walk by taps (Character, Bonds, a person's page):** a mother's page said "They come at you three times." The shared signature-move lines in sigs.js (five lines, three texts) spoke of one person as "they"; reworded without a pronoun.
 - The open list near the top is rewritten as "Open as of cycle 275".
 - Cache `ww-287`.
+
+### Cycle 276: short-phone leftovers L10 and L06; one "their" for a named lord
+
+- No owner word, no new commits from Dot. CI green for 7855a84.
+- **L10 (map chips).** On sideways phones up to 430px high the "Choose an ambition" and "News of ..." chips were 44px tall and, wrapped, took up to 115px of a 320px map. They now take the date chip's height (26px); the chip block is 90px at 568x320 and 61px at 640x360. CSS only (index.html, by `#mvhud .chip.amb`). Pictures `l10-568.png`, `l10-640.png` (scratch).
+- **L06 (gate edge arrows).** `svDraw`'s `arrow` keeps the frame's placed arrows in `SV.arw`; one that would land within 44x24px of another steps along the edge. Check `ea6`. Picture `ea-568.png`.
+- **"their" of one lord:** "has ridden out to find you, with N at their back" now says his or her. A grep of town, player, ui, people, surv and duel text for they/their/them after a single name found no other case; "they" of a banner or a band stays.
+- Not done: L05; the continuous walk past the first battle; melee floating text.
+- Cache `ww-288`.
 

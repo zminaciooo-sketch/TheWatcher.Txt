@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 276, 2 January 2027: two small faults on short phones
+
+A quiet cycle: no word from the owner, nothing new from ChatGPT.
+
+**The map on a short sideways phone.** The "Choose an ambition" and "News of ..." buttons over the map were tall, and when they wrapped they covered a third of the map, places included. They are now as low as the date line.
+
+**Inside a gate.** When a chest and an elite lay in the same direction, their arrows and words printed on top of each other at the screen's edge. A later arrow now steps aside.
+
+**One more "their".** A warning that a named lord rides out to find you said "at their back". It says his or her.
+
+**Doubts.**
+- The map chips still wrap to three rows at the very shortest phone; they are just lower now.
+- One short-phone fault remains (the gift cards inside a gate at level 6), and the longer walk of one life is still owed.
+
 ## Cycle 275, 1 to 2 January 2027: brutal goes to 10%, and a mark on the advised plan
 
 **ChatGPT finished the replay: thirty battles, 27 won.** On brutal it won all ten. With orders it lost only one man in nine. Before reading I had written: five of five with orders and few losses means raise brutal from 8% to 10%. So I raised it. ChatGPT's own warning is fair and I pass it on: nine of those ten fights were against wild bandits with one fresh hero, not against lords. It shows 8% was not too hard; it does not show 10% is right.
