@@ -28,9 +28,9 @@ const SIG={
  cassian:['Voss Flourish','Three fans of knives, each thrown where you are.','volley'],lucan:['Plum Blossom Palm','He is behind you. Then he is behind you.','blink2'],bastien:['Kingsgrave Stillness','He does not move. The ground does.','quake2'],
  kestrel:['Salt Market Snare','Snares, laid where you were going.','mines'],
  /* everyone else, by calling */
- c_sword:['Cross Cut','Two cuts cross where you stand.','cross'],c_mage:['Falling Stars','Fire falls where you stand.','rain'],c_rogue:['Back Step','They are behind you.','blink'],c_priest:['Closing Prayer','A ring of light closes round you.','cage'],
- c_monk:['Earth Step','The ground round them breaks.','quake'],c_hunter:['Three Flights','Three flights of arrows.','volley'],c_noble:['Stand Aside','A line is drawn across the floor with one gap.','wall'],
- c_scholar:['Worked Example','A spiral of sparks, exactly as written.','spiral'],c_smith:['Hammerfall','The ground round them breaks.','quake'],c_farmer:['Bull Rush','They come at you three times.','charge3'],c_any:['All In','They come at you three times.','charge3']},
+ c_sword:['Cross Cut','Two cuts cross where you stand.','cross'],c_mage:['Falling Stars','Fire falls where you stand.','rain'],c_rogue:['Back Step','Gone, and then behind you.','blink'],c_priest:['Closing Prayer','A ring of light closes round you.','cage'],
+ c_monk:['Earth Step','The ground breaks all round.','quake'],c_hunter:['Three Flights','Three flights of arrows.','volley'],c_noble:['Stand Aside','A line is drawn across the floor with one gap.','wall'],
+ c_scholar:['Worked Example','A spiral of sparks, exactly as written.','spiral'],c_smith:['Hammerfall','The ground breaks all round.','quake'],c_farmer:['Bull Rush','Three rushes, one on the heels of another.','charge3'],c_any:['All In','Three rushes, one on the heels of another.','charge3']},
 SIG_MON={'Gate Warden':'portcullis','Bonewood Stag':'antler','Drowned Choir':'lastverse','Lantern Eater':'lightsout','Salt Wyrm':'brine','Ash Hound':'toground','Rust Paladin':'oathiron','Mirror Fiend':'secondself','Carrion Saint':'flies',
  'Thousand-Eyed Toad':'everyeye','Glass Serpent':'shatter','Night Gardener':'planting','Marrow Colossus':'footfall','Laughing Tide':'undertow'},
 SIG_NAME={'the oathbound':'oathbound','the gale that lost':'galelost',"the bow's shadow":'bowshadow','the ashen archmage':'archmage','the first castellan':'castellan','the king without a grave':'graveless','the first smith':'firstsmith',

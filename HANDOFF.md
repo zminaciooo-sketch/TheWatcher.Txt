@@ -87,26 +87,26 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - **Not tested on a real phone.** Performance of the 3D field, touch feel, and pinch zoom are unverified.
 - Old saves load (missing fields are created lazily) but this was only checked for saves made by the new code.
 
-## Open as of cycle 259 (director; this list replaces the scattered "still open" lines below)
+## Open as of cycle 275 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
-- Further gameplay depth beyond D-54 to D-60 waits for the owner's word (D-44).
-
-**Mine to do, from the owner's answers of 1 January 2027 (D-54 to D-60), in this order**
-- D-61 (answered 1 Jan 2027): tactics balanced by boost values. Shield wall: more defence in front, slightly less attack, no bonus from the side; a careful enemy captain puts their front line in shield wall; equal squads in equal formation come close to a draw, so the captain's stats or a flank decide; the cpu adapts during the fight; measure player-like play against the cpu and, if the cpu is too weak, add difficulty levels that only boost cpu troops.
-- D-57: both kinds built (haunted, cycle 265; kept by its people, cycle 270). Open, asked of the owner: should land emptied later (revolt, calamity) also be closed to other lords.
+- Further gameplay depth waits for the owner's word (D-44). Every direction to D-65 is built.
+- Put to the owner as doubts, unanswered: are the kept places too cheap next to the haunted ones; should kept places carry more story (a named elder, a rival claimant); the Grace costing half the company after a duel.
 
 **Mine to do, no decision needed**
+- Short sideways phone, left from Dot's D-T21: L10 (News chip over a place at 640x360), L05 and L06 inside a gate at 568x320.
+- One continuous life walked by taps past the first battle: a gate entered and left, a haunted or kept hall reached by riding, a lord spoken to. (Each was staged alone this week.)
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
 - In a melee the floating skill name and damage numbers print over each other. (258)
-- On a 568x320 phone the map's Morale bar is cut by the bottom edge. (260)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); read it at the next failure. (240)
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
+- Difficulty (D-65): balanced 3%, brutal 10%, set from Dot's D-T22 and D-T23. Dot's own caution stands: the samples were not matched. Revisit only with a matched comparison.
 
 **Dot's**
-- D-T22: battles by hand against each captain, twenty a temper, half with orders and half without (264). D-T21 is complete.
-- D-50 (a third portrait set for neutral people) is withdrawn by D-56: do not draw it.
+- Nothing assigned. D-T21, D-T22 and D-T23 are complete. D-50 (a third portrait set) is withdrawn by D-56.
+
+**Closed in cycles 260 to 275, for the record:** the owner's D-54 to D-65 (a new life starts over, the Grace and its picture, the first battle, he and she, haunted and kept places, the battlefield zooms, the flour bin, no talent bar on the map, the shield wall and the captain's edge, a hero's fall, emptied land, a child's and kin's legacy, difficulty); Dot's D-T21 short-phone list except the three above; DT22-01, DT22-02, DT22-03, the D-56 residual; "more below" markers; the handoff archive.
 
 **Closed in cycles 250 to 259, for the record:** Dot's D-T18, D-T19, D-T20 and their findings (gate frames, siege days and lifting, header, Whole field, duel end card, companion limit, rebirth sheet under the death card, receipt price); the new player's first hour as far as the first battle with a company; title on short sideways phones; the first gate "Within your strength" cleared twice by a new hero who dodges (Dot).
 
@@ -1158,4 +1158,12 @@ No new commits from Dot this cycle (D-T23 not begun).
 - **HANDOFF trimmed:** cycle sections 87 to 261 moved to `reports/director/handoff-archive.md` (1,100 lines).
 - Open, mine: "advised" plan mark; L10; L05; L06; the walk did not yet reach a gate, a hall, a person page.
 - Cache `ww-286`.
+
+### Cycle 275: D-T23 complete (brutal to 10%); the advised plan; three lines that said "they" of one person
+
+- **D-T23 final (Dot):** 27 won of 30. Balanced as in cycle 274. Brutal: with orders 5 of 5, own soldiers down 11%; one plan and no orders 5 of 5, 47% down. Rule written before reading: 5 of 5 with orders and under 40% down raises brutal to 10%. **`DIFB=[1,1.03,1.1]`.** Dot's caution, which I accept: nine of the ten brutal fights were against wild bands with one fresh hero, so this is weak evidence; it is enough to say 8% was not too much.
+- **The advised plan.** On the plan screen the Shield wall button carries a small "advised" when the captain is bold, careful or slippery (the advice text names a wall for all three); none for a wild captain. Pictures at 568x320 and 360x800. Check `ad3`.
+- **Walk by taps (Character, Bonds, a person's page):** a mother's page said "They come at you three times." The shared signature-move lines in sigs.js (five lines, three texts) spoke of one person as "they"; reworded without a pronoun.
+- The open list near the top is rewritten as "Open as of cycle 275".
+- Cache `ww-287`.
 

@@ -32,6 +32,20 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 275, 1 to 2 January 2027: brutal goes to 10%, and a mark on the advised plan
+
+**ChatGPT finished the replay: thirty battles, 27 won.** On brutal it won all ten. With orders it lost only one man in nine. Before reading I had written: five of five with orders and few losses means raise brutal from 8% to 10%. So I raised it. ChatGPT's own warning is fair and I pass it on: nine of those ten fights were against wild bandits with one fresh hero, not against lords. It shows 8% was not too hard; it does not show 10% is right.
+
+**The advised plan.** On a small screen the advice about the enemy captain is cut to two lines, and that advice is what tells you which plan to choose. The plan it names now carries a small "advised" on its button.
+
+**One more "they".** Walking through the pages by taps I found a mother's page saying "They come at you three times." Five shared lines about signature moves spoke of one person as "they". Reworded.
+
+**The open list** at the top of the handoff is rewritten. Every direction the owner has given is built. What is left is mine: three small faults on a short phone, a longer continuous walk, and a few old items.
+
+**Doubts.**
+- The difficulty numbers rest on unmatched samples. I would not touch them again without a matched test.
+- With every direction built, the next meaningful work needs the owner's word on where the game goes next.
+
 ## Cycle 274, 1 January 2027: the replay says 3% is about right
 
 **ChatGPT replayed twenty battles on balanced with the new boost.** Seventeen won, three lost. With orders: eight of ten, losing 37 men in a hundred (before the boost: thirty of thirty, losing 30). With one plan and no orders: nine of ten, losing 54 in a hundred (before: 41). So the player now loses sometimes and pays more, and still wins most. Before reading I had written down when I would change the number; the result falls between, so balanced stays at 3%. The ten on brutal are being played.
