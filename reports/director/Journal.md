@@ -32,6 +32,16 @@ Then Menu, Play log, Copy, and send it.
 - A lost battle still costs about half the company.
 - No horse in two years. Town people are names, not people.
 
+## Cycle 280, 2 January 2027: skill names stack, and I stop here to wait
+
+**The play test failed once on main**, by chance again. A test picked "the first bandit band" to meet, and this time that band was not an enemy on the road, so the screen it expected never appeared. The test now picks a proper one.
+
+**Skill names in a melee.** When two or three heroes called a skill at the same spot, the names printed on top of each other. Each now takes its own line. (I had remembered this as names over damage numbers; there are no damage numbers on the field.)
+
+**Where things stand.** Every direction the owner has given is built. ChatGPT's replays and lists are closed. What is left on my list is small: a gate and the Menu in one walked life, one old errand case, and short stalls in very large battles that I could not tie to a cause.
+
+**I am stopping active work here.** I will look in every six hours to merge, confirm the builds and mend anything plain, and nothing more, until the owner says where the game goes next. The owner's rule is that further depth waits for their word.
+
 ## Cycle 279, 2 January 2027: why a white-haired lord had "copper hair"
 
 Last cycle a lord's page said copper hair under a white-haired picture. I expected a mistake in his description. It was not: people's looks are drawn fresh for each world from a palette of eighteen hair colours, and the game names the colour from its value. Two of the eighteen were named wrongly: the palest white was called copper, and the pink was called red. Both are fixed, so picture and word now agree for everyone.

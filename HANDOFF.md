@@ -87,18 +87,16 @@ Order matters: later files reassign functions defined in earlier ones (`doAct`, 
 - **Not tested on a real phone.** Performance of the 3D field, touch feel, and pinch zoom are unverified.
 - Old saves load (missing fields are created lazily) but this was only checked for saves made by the new code.
 
-## Open as of cycle 275 (director; this list replaces the scattered "still open" lines below)
+## Open as of cycle 280 (director; this list replaces the scattered "still open" lines below)
 
 **The owner's to decide**
 - Further gameplay depth waits for the owner's word (D-44). Every direction to D-65 is built.
 - Put to the owner as doubts, unanswered: are the kept places too cheap next to the haunted ones; should kept places carry more story (a named elder, a rival claimant); the Grace costing half the company after a duel.
 
 **Mine to do, no decision needed**
-- Dot's D-T21 short-phone list is closed (L05 in cycle 277, L10 and L06 in 276).
 - In the same walked life: a gate entered and left by taps, and the Menu. (278)
 - The first hour continued: a stranger in a lord's hall and the first task to its result. (259)
 - A returned errand after a personal quest settled the matter (Corvin's ring, Petra's fund). (255)
-- In a melee the floating skill name and damage numbers print over each other. (258)
 - 'A strong gate offers the stair down' failed once by chance (5eb472f); read it at the next failure. (240)
 - Four stalls of about 120 ms remain in Dot's 202-soldier battle measurement; cause unknown. (249)
 - Difficulty (D-65): balanced 3%, brutal 10%, set from Dot's D-T22 and D-T23. Dot's own caution stands: the samples were not matched. Revisit only with a matched comparison.
@@ -1199,4 +1197,13 @@ No new commits from Dot this cycle (D-T23 not begun).
 - **"At their company near the Bonewood"** on a lord's page and in two other lines (`whereIs`, town.js): now "the head of his company" or "her company".
 - Not done: melee floating text (258); a gate and the Menu in the walked life.
 - Cache `ww-290`.
+
+### Cycle 280: a chance failure on main (a check's band); skill names stack; the director waits
+
+- **Smoke failed on main for 525560b** (passed on the branch): the check "companions without soldiers are not alone" took the first bandit in the list, which need not be hostile or on the road; then the card has no Attack line. The check now picks a hostile band on the road without a captain, passes if there is none, and prints what it saw on failure.
+- **Skill names in a melee (open since 258).** There are no damage numbers on the field; what collided was two or three skill names called at one spot. In `btOverlay` a name that would land on another takes the next line up (`f.o`, up to four). Check `ft4`. Picture `ft.png` (scratch).
+- "You might still beat X alone, if they will come out" now says he or she.
+- Not attempted: a gate and the Menu in one walked life; the returned errand (255); the 120 ms stalls (249). They stay on the open list.
+- Cache `ww-291`.
+- **The director now checks in every six hours** (merge, CI, Dot's plain faults, owner words) and builds nothing new without the owner's word (D-44).
 
